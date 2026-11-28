@@ -1,0 +1,30 @@
+{
+  "checked_utc": "2026-11-28T14:01:39.665837+00:00",
+  "parent_commit": "95ab4b8162deb63e668c01b4e23b3bf622f3e8c3",
+  "toolchain": "leanprover/lean4:v4.35.0",
+  "official_kit": "5fb591588cfa869bfdc47946799b5ddd70a903d1",
+  "proof_sha256": "9e27261e116660582182349dc3d3c2316623b9ad54a6a0f6dfcf7dd924214fd1",
+  "checks": {
+    "replay-independent.log": {
+      "verdict": "pass",
+      "headlines": 22,
+      "all_local_declarations": 177,
+      "official_targets": [],
+      "replay": {
+        "constants": 177,
+        "ok": true
+      }
+    },
+    "replay-primary.log": {
+      "verdict": "pass",
+      "headlines": 22,
+      "all_local_declarations": 177,
+      "official_targets": [],
+      "replay": {
+        "constants": 177,
+        "ok": true
+      }
+    }
+  },
+  "qualifies_for_prize_submission": false
+}
