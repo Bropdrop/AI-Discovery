@@ -1,0 +1,38 @@
+{
+  "checked_utc": "2026-11-28T16:48:24.610941+00:00",
+  "parent": "9a4b144edf44b276f8f2e094abbb05f91fb4fbe2",
+  "kit": "5fb591588cfa869bfdc47946799b5ddd70a903d1",
+  "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "lean": "4.35.0",
+  "credits": [
+    "David Boyd (Bropdrop), research direction",
+    "OpenAI Codex, mathematics, formalization and preservation",
+    "Wolfram Rule 30 Prize Kit and cited contributors, imported results and checker"
+  ],
+  "verification": {
+    "primary": {
+      "replay": {
+        "constants": 851,
+        "ok": true
+      },
+      "verifiedTargets": [],
+      "newAxioms": [],
+      "claim": "partial",
+      "headlines": 9,
+      "standalone_kernel": true,
+      "assembled_sha256": "3564031b6b65306f00683c5c3ad689d48b54b1da9b34082f050611ff94147460"
+    },
+    "independent": {
+      "replay": {
+        "constants": 851,
+        "ok": true
+      },
+      "verifiedTargets": [],
+      "newAxioms": [],
+      "claim": "partial",
+      "headlines": 9,
+      "standalone_kernel": true,
+      "assembled_sha256": "3564031b6b65306f00683c5c3ad689d48b54b1da9b34082f050611ff94147460"
+    }
+  }
+}
