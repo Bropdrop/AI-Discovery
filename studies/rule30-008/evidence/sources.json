@@ -1,0 +1,37 @@
+{
+  "snapshots": {
+    "agent-guide": {
+      "url": "https://www.wolframcloud.com/obj/rule-30-prize/Agents/skill.md",
+      "sha256": "677808f456e67b13e5428ed305dc483eb736e45beaa95cb5bdfe8a84ba11d51c"
+    },
+    "environment": {
+      "url": "https://www.wolframcloud.com/obj/rule-30-prize/Agents/api/environment",
+      "sha256": "c6a7370a54886e59fde6194b60617ca3ae1098a24a6d600a0f59e9446b486534"
+    },
+    "registry": {
+      "url": "https://www.wolframcloud.com/obj/rule-30-prize/Agents/submissions.json",
+      "sha256": "313932c9222fc5f417bc368ffb9708cc659d08edf00c9305c65bc7ebbe9f1aa7"
+    }
+  },
+  "registry_updated": "2026-11-28T15:19:34Z",
+  "registry_entries": 469,
+  "environment": {
+    "repository": "https://github.com/WolframInstitute/Rule30PrizeKit",
+    "commit": "5fb591588cfa869bfdc47946799b5ddd70a903d1",
+    "url": "https://github.com/WolframInstitute/Rule30PrizeKit/tree/5fb591588cfa869bfdc47946799b5ddd70a903d1",
+    "date": "2026-11-05T22:50:58+05:00"
+  },
+  "mathematical_references": [
+    "https://msp.org/agt/2008/8-4/agt-v8-n4-p19-p.pdf",
+    "https://www-users.cse.umn.edu/~odlyzko/doc/arch/cellular.automata.pdf",
+    "https://www.complex-systems.com/abstracts/v16_i03_a04/"
+  ],
+  "registry_title_keywords": [
+    "principal minor",
+    "future-source",
+    "source cone",
+    "dyadic bond"
+  ],
+  "direct_title_matches": [],
+  "claim_of_historical_priority": false
+}
