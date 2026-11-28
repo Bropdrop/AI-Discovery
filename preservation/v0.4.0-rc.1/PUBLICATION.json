@@ -1,0 +1,13 @@
+{
+  "all_seven_verified_file_links_in_public_release_notes": true,
+  "binary_delivery": "The GitHub uploads endpoint returned HTTP 401. The public prerelease links to the anonymous, commit-pinned files in the repository. The complete archive verification is in PUBLIC-RECOVERY.json.",
+  "checked_utc": "2026-11-28T03:56:10+00:00",
+  "draft_pr": "https://github.com/Bropdrop/AI-Discovery/pull/4",
+  "prerelease": true,
+  "public_url": "https://github.com/Bropdrop/AI-Discovery/releases/tag/v0.4.0-rc.1",
+  "published_utc": "2026-11-28T03:55:44Z",
+  "release_id": 461283681,
+  "source_research": "Suspended by owner direction. Existing read-only A368635 recognition watch remains enabled.",
+  "tag": "v0.4.0-rc.1",
+  "tag_commit": "6e32164d250196d5267163ababf02c85a4f86f6e"
+}
