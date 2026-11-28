@@ -1,0 +1,30 @@
+{
+  "checked_utc": "2026-11-28T15:34:25.361581+00:00",
+  "source_commit": "4d36721c98929c91e8eafb8adc1eb9bcf6452fe1",
+  "archive_commit": "7116f34a14f080e394662898d291d9d7b222bbe9",
+  "files": {
+    "SHA256SUMS": {
+      "bytes": 272,
+      "sha256": "093cc76503d12002428f66f6f83282629fa1aa728e67ac69aa8d70139fd775f4",
+      "url": "https://raw.githubusercontent.com/Bropdrop/AI-Discovery/7116f34a14f080e394662898d291d9d7b222bbe9/releases/RULE30-009-baseline/SHA256SUMS"
+    },
+    "RULE30-009-baseline.bundle": {
+      "bytes": 20379689,
+      "sha256": "af82147cf510e15fdba963cc6a6bb1e364d8b7057ba411310ae91932228fb429",
+      "url": "https://raw.githubusercontent.com/Bropdrop/AI-Discovery/7116f34a14f080e394662898d291d9d7b222bbe9/releases/RULE30-009-baseline/RULE30-009-baseline.bundle"
+    },
+    "SOURCE_COMMIT": {
+      "bytes": 41,
+      "sha256": "f9532416b052a3be75c1c3e8641d3ecb89aca24c7bf030eda36b3c89b1aa840b",
+      "url": "https://raw.githubusercontent.com/Bropdrop/AI-Discovery/7116f34a14f080e394662898d291d9d7b222bbe9/releases/RULE30-009-baseline/SOURCE_COMMIT"
+    },
+    "RULE30-009-baseline-evidence.zip": {
+      "bytes": 2675344,
+      "sha256": "e4293b008d5f49fc081c7fb3f6c136010b3ab2fc10e952946359a09871361c48",
+      "url": "https://raw.githubusercontent.com/Bropdrop/AI-Discovery/7116f34a14f080e394662898d291d9d7b222bbe9/releases/RULE30-009-baseline/RULE30-009-baseline-evidence.zip"
+    }
+  },
+  "restored_head": "4d36721c98929c91e8eafb8adc1eb9bcf6452fe1",
+  "fsck": true,
+  "all_study_manifests_verified_in_both_archives": true
+}
