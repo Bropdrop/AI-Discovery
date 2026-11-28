@@ -1,0 +1,23 @@
+Official kit 6289b3b984d26df4885564eced98164cad388bd2
+Build completed successfully (4067 jobs).
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+b594db046f77a021c216a87b6d08bb3f7f95ab1280b382044e791ff9fb5fc388  Rule30Submission.lean
+/tmp/r016current/Check.lean:124:17: warning: `Lean.Environment.replay` has been deprecated: Use `Lean.Kernel.Environment.replay` instead
+
+Note: The updated constant has a different type:
+  Std.HashMap Name ConstantInfo → Kernel.Environment → IO Kernel.Environment
+instead of
+  Std.HashMap Name ConstantInfo → Environment → IO Environment
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.replay` to `Kernel.Environment.replay x`).
+{"claim":"partial","declared":[{"kind":"theorem","name":"Rule30Submission.Ray.beyond_clock","standardAxioms":true},{"kind":"def","name":"Rule30Submission.Ray.edge","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.Ray.equal_pairs","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.Ray.exact_field","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.Ray.filtered_edge","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.Ray.filtered_rest","standardAxioms":true},{"kind":"def","name":"Rule30Submission.Ray.layer","standardAxioms":true},{"kind":"def","name":"Rule30Submission.Ray.remainder","standardAxioms":true},{"kind":"def","name":"Rule30Submission.Ray.response","standardAxioms":true},{"kind":"def","name":"Rule30Submission.Ray.rest","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.Ray.rest_step","standardAxioms":true},{"kind":"def","name":"Rule30Submission.Ray.stepField","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.Ray.edge.eq_1","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.Ray.edge.eq_2","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.Ray.edge.eq_def","standardAxioms":true},{"kind":"def","name":"Rule30Submission.Ray.edge.match_1","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.Ray.layer.eq_1","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.Ray.layer.eq_2","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.Ray.layer.eq_def","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.Ray.rest.eq_1","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.Ray.stepField.eq_1","standardAxioms":true}],"headlines":[{"axioms":["propext","Classical.choice","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.Ray.exact_field","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Classical.choice","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.Ray.filtered_edge","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.Ray.rest_step","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Classical.choice","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.Ray.filtered_rest","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.Ray.equal_pairs","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.Ray.beyond_clock","ok":true,"problems":[],"typeMatches":true}],"importsStatements":true,"module":"Rule30Submission","newAxioms":[],"official":[],"reasons":[],"replay":{"constants":102,"ok":true},"verdict":"pass","verifiedTargets":[]}
+Standalone kernel replay passed.
+Audit.lean:124:17: warning: `Lean.Environment.replay` has been deprecated: Use `Lean.Kernel.Environment.replay` instead
+
+Note: The updated constant has a different type:
+  Std.HashMap Name ConstantInfo → Kernel.Environment → IO Kernel.Environment
+instead of
+  Std.HashMap Name ConstantInfo → Environment → IO Environment
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.replay` to `Kernel.Environment.replay x`).
+All 102 local declarations passed transitive axiom audit. Union: #[propext, Classical.choice, Quot.sound]
