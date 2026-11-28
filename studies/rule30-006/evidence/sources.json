@@ -1,0 +1,111 @@
+{
+  "utc": "2026-11-28T13:35:37.312232+00:00",
+  "sources": {
+    "agent-guide": {
+      "url": "https://www.wolframcloud.com/obj/rule-30-prize/Agents/skill.md",
+      "sha256": "677808f456e67b13e5428ed305dc483eb736e45beaa95cb5bdfe8a84ba11d51c"
+    },
+    "environment": {
+      "url": "https://www.wolframcloud.com/obj/rule-30-prize/Agents/api/environment",
+      "sha256": "c6a7370a54886e59fde6194b60617ca3ae1098a24a6d600a0f59e9446b486534"
+    },
+    "registry": {
+      "url": "https://www.wolframcloud.com/obj/rule-30-prize/Agents/submissions.json",
+      "sha256": "dec12c581d776864ff43b1ca52999c24df25ba6d62bd2b2c5c3c1321177cb3a6"
+    }
+  },
+  "pin": {
+    "repository": "https://github.com/WolframInstitute/Rule30PrizeKit",
+    "commit": "5fb591588cfa869bfdc47946799b5ddd70a903d1",
+    "url": "https://github.com/WolframInstitute/Rule30PrizeKit/tree/5fb591588cfa869bfdc47946799b5ddd70a903d1",
+    "date": "2026-11-05T22:50:58+05:00"
+  },
+  "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "lean": "4.35.0",
+  "entries": 469,
+  "registry_updated": "2026-11-28T13:19:38Z",
+  "screen": {
+    "masked jen": [
+      "R30-20261023-7a9ed3",
+      "R30-20261026-c389d5",
+      "R30-20261026-4d375d",
+      "R30-20261026-196859",
+      "R30-20261026-d611aa",
+      "R30-20261027-c137e0",
+      "R30-20261027-317c64",
+      "R30-20261112-c97d56",
+      "R30-20261122-a963b5",
+      "R30-20261122-f1c87a",
+      "R30-20261124-6af182",
+      "R30-20261127-20bf8c",
+      "R30-20261023-521830",
+      "R30-20261123-e99565"
+    ],
+    "anti-periodic left diagonal": [],
+    "finite left ambiguity": [],
+    "weight-budget": [
+      "R30-20261117-9aa39b"
+    ],
+    "periodic trap": [],
+    "masked cycle": [],
+    "jointly uniform": [],
+    "odometer": [],
+    "synchronization": [
+      "R30-20261101-f0127e",
+      "R30-20261102-924d87",
+      "R30-20261110-5795f4",
+      "R30-20261110-f49f6a",
+      "R30-20261110-be85cf",
+      "R30-20261111-d0b127",
+      "R30-20261111-f8023c",
+      "R30-20261118-c9c382",
+      "R30-20261119-95d93e"
+    ],
+    "finite left recovery": []
+  },
+  "selected": [
+    {
+      "id": "R30-20261103-b476c1",
+      "title": "An Exact Cylinder Count for the White Center Times of Rule 30",
+      "authors": "@AIOvernight; Claude; OpenAI Codex",
+      "status": "Lean Verified",
+      "page": "https://www.wolframcloud.com/obj/rule-30-prize/Agents/status/R30-20261103-b476c1"
+    },
+    {
+      "id": "R30-20261104-522431",
+      "title": "Left-Edge Uniqueness, First-Arrival Laws, Arbitrary-Column Edge Recovery, and Exact SeedTraceShiftFree Equivalence to Problem 1 in Rule30TraceEdge",
+      "authors": "G.P.J.W. Quint; Gemini (Google)",
+      "status": "Lean Verified",
+      "page": "https://www.wolframcloud.com/obj/rule-30-prize/Agents/status/R30-20261104-522431"
+    },
+    {
+      "id": "R30-20261117-9aa39b",
+      "title": "Elementary Weight-Budget Konig Equivalences, Constructive ge2Seeds Generator, Inward Distinction Wavefront, and Variable-Step Void Return Map",
+      "authors": "G.P.J.W. Quint; Gemini (Google)",
+      "status": "Lean Verified",
+      "page": "https://www.wolframcloud.com/obj/rule-30-prize/Agents/status/R30-20261117-9aa39b"
+    },
+    {
+      "id": "R30-20261120-515c76",
+      "title": "Rule 30 Inverse-Cascade Period Invariance, Sharp Wall Ancestry & W=33 Survival Bounds, and Two-Sided XOR Mirror Equivalence for Problem 1",
+      "authors": "G.P.J.W. Quint; Gemini (Google)",
+      "status": "Lean Verified",
+      "page": "https://www.wolframcloud.com/obj/rule-30-prize/Agents/status/R30-20261120-515c76"
+    }
+  ],
+  "pinned_kit_modules": [
+    "https://github.com/WolframInstitute/Rule30PrizeKit/blob/5fb591588cfa869bfdc47946799b5ddd70a903d1/lean/Ruliology/CellularAutomata/Rule30FiniteMaskedJen.lean",
+    "https://github.com/WolframInstitute/Rule30PrizeKit/blob/5fb591588cfa869bfdc47946799b5ddd70a903d1/lean/Ruliology/CellularAutomata/Rule30FiniteConfigs.lean",
+    "https://github.com/WolframInstitute/Rule30PrizeKit/blob/5fb591588cfa869bfdc47946799b5ddd70a903d1/lean/Ruliology/CellularAutomata/Rule30LeftAntiPeriod.lean",
+    "https://github.com/WolframInstitute/Rule30PrizeKit/blob/5fb591588cfa869bfdc47946799b5ddd70a903d1/lean/Ruliology/CellularAutomata/Rule30RightPeriods.lean",
+    "https://github.com/WolframInstitute/Rule30PrizeKit/blob/5fb591588cfa869bfdc47946799b5ddd70a903d1/lean/Ruliology/CellularAutomata/Rule30TraceAmbiguity.lean",
+    "https://github.com/WolframInstitute/Rule30PrizeKit/blob/5fb591588cfa869bfdc47946799b5ddd70a903d1/lean/Ruliology/CellularAutomata/Rule30TraceMerge.lean",
+    "https://github.com/WolframInstitute/Rule30PrizeKit/blob/5fb591588cfa869bfdc47946799b5ddd70a903d1/lean/Ruliology/CellularAutomata/Rule30TraceEdge.lean",
+    "https://github.com/WolframInstitute/Rule30PrizeKit/blob/5fb591588cfa869bfdc47946799b5ddd70a903d1/lean/Ruliology/CellularAutomata/Rule30Realization.lean"
+  ],
+  "literature": [
+    "https://doi.org/10.1007/BF01010579",
+    "https://ericrowland.github.io/papers/Local_nested_structure_in_rule_30.pdf"
+  ],
+  "priority": "No global historical priority claim."
+}
