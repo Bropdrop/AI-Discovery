@@ -1,0 +1,20 @@
+{
+  "utc_recorded": "2026-11-28T13:10:14.085307+00:00",
+  "baseline": "ee48b13fbeb1e4a0b597e6938b235da04689d547",
+  "kit": "5fb591588cfa869bfdc47946799b5ddd70a903d1",
+  "lean_version": "4.35.0",
+  "lean_commit": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+  "source_sha256": "e677cec5b4bcf3c78e6640e0b176ce9fa84d68a3911cb05b4037e6e2f7b6382b",
+  "local_declarations": 644,
+  "headlines_checked": 61,
+  "claim": "partial",
+  "verified_prize_targets": [],
+  "agent": "OpenAI Codex, GPT-6 family",
+  "investigator": "David Boyd (Bropdrop), research direction",
+  "remote_receipt": null,
+  "standard_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

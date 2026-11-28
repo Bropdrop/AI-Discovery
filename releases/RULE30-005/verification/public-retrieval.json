@@ -1,0 +1,32 @@
+{
+  "utc": "2026-11-28T13:26:58.835785+00:00",
+  "public_files": {
+    "RULE30-005-evidence.zip": {
+      "sha256": "905c4bc5d5eb6976b21e1c60266030ca1483f612c961c0a679a9eecc2a33d842",
+      "url": "https://raw.githubusercontent.com/Bropdrop/AI-Discovery/18e921e964299afea5ae0dee8e9fd522d2cd519e/releases/RULE30-005/RULE30-005-evidence.zip"
+    },
+    "RULE30-005.bundle": {
+      "sha256": "51f167cd9077e7725fcadb8a014143be06df0d3238adc05f2f2d8ba401479a64",
+      "url": "https://raw.githubusercontent.com/Bropdrop/AI-Discovery/18e921e964299afea5ae0dee8e9fd522d2cd519e/releases/RULE30-005/RULE30-005.bundle"
+    },
+    "SOURCE_COMMIT": {
+      "sha256": "581bb15e78db8c8b92efdcdeda97473d0a3e62f7842900377f6cc69762a1ed2a",
+      "url": "https://raw.githubusercontent.com/Bropdrop/AI-Discovery/18e921e964299afea5ae0dee8e9fd522d2cd519e/releases/RULE30-005/SOURCE_COMMIT"
+    },
+    "SHA256SUMS": {
+      "sha256": "be90bcfe55c75c7964476b46862c48230f2f2ecf91278521acaf1cbd082647b4",
+      "url": "https://raw.githubusercontent.com/Bropdrop/AI-Discovery/18e921e964299afea5ae0dee8e9fd522d2cd519e/releases/RULE30-005/SHA256SUMS"
+    }
+  },
+  "restored_source": "b325acd222b8d8f77857461285fccea3fa9382ed",
+  "prior_study_manifests": "all five checked after ZIP extraction",
+  "replay": "pinned independent kit checkout, pinned compiler bin first on PATH",
+  "official_partial_check": "pass",
+  "audited": 644,
+  "headlines": 61,
+  "prize_targets": [],
+  "rank_and_examples": [
+    "Budget-five graph, rank table and radius-13 obstruction independently reproduced.",
+    "Independent finite light-cone implementation agreed with all example receipts."
+  ]
+}

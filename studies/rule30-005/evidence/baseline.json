@@ -1,0 +1,54 @@
+{
+  "utc": "2026-11-28T12:28:47.793506+00:00",
+  "pr": "https://github.com/Bropdrop/AI-Discovery/pull/8",
+  "state": "open",
+  "draft": true,
+  "baseline_head": "ee48b13fbeb1e4a0b597e6938b235da04689d547",
+  "prior_checks": {
+    "001": {
+      "study_files_checked": 13,
+      "manifest_sha256": "a5ef309ed4011ea5be023354de5c911273794fa308ef1cf45073b064c38a7cd7"
+    },
+    "002": {
+      "study_files_checked": 18,
+      "manifest_sha256": "c0a16a6dcdc3ced1c4e463bcf9da126a70b22913eb094fd36654efaa5c3a04e5",
+      "release_manifest_verified": true
+    },
+    "003": {
+      "study_files_checked": 16,
+      "manifest_sha256": "f568a9df77a317d13343104344bf87671a7d99396b7b75ef90edf559b13900d5",
+      "release_manifest_verified": true
+    },
+    "004": {
+      "study_files_checked": 14,
+      "manifest_sha256": "42725f205415385b3d1df5668da379d18258e91296e6dc6062d54dc801937f91",
+      "release_manifest_verified": true
+    }
+  },
+  "historical_receipts": {
+    "primary": {
+      "source_sha256": "9c08f1a0e9555c209adeeddba2679bc9b31ee08f4f9125e9d5ccd5ae5970e69a",
+      "checker": "pass",
+      "claim": "partial",
+      "headlines": 94,
+      "kernel_replay": {
+        "constants": 706,
+        "ok": true
+      },
+      "prize_targets": [],
+      "custom_axioms": []
+    },
+    "independent": {
+      "source_sha256": "9c08f1a0e9555c209adeeddba2679bc9b31ee08f4f9125e9d5ccd5ae5970e69a",
+      "checker": "pass",
+      "claim": "partial",
+      "headlines": 94,
+      "kernel_replay": {
+        "constants": 706,
+        "ok": true
+      },
+      "prize_targets": [],
+      "custom_axioms": []
+    }
+  }
+}
