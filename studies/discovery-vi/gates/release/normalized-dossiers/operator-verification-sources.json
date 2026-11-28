@@ -1,0 +1,12 @@
+{
+  "PointedPolynomialExistence.lean": "38e98565272548f0afae9d1336bcb98f402843f4334dcb7e254cec60b878b3ac",
+  "PolynomialMapCertificate.lean": "aa7eeefa1cb0422c2e6b360306e346cae1a80305894af17358d5d1918d36189b",
+  "PolynomialRigidity.lean": "5887be8237d4ceca2f82ac1882cf380c781ab90b278256aae12688e8bd4b2cc1",
+  "ReflectedCatalan.lean": "94acd9ba5275296ca34cb3f4e150c7ff2fb13df089f7a3d8fcd704c0fe75bf84",
+  "ReflectedCentralResidues.lean": "addb186fa74ed55fe98eb63e486455dee1cc0915404f28cc9219e7f7385ccc0a",
+  "ReflectedExistence.lean": "97f85dc95e7a9b5bbabb7a25fa0d02cd66aa369b0ee5f3ba31662e4e40b5f088",
+  "ReflectedOptimalModulus.lean": "ab92638ae2122b9f4f3e21a0e8133a64822e089e08985c75ab8dea5c9efd2880",
+  "ReflectedPrimaryLifts.lean": "cc357abedc4f8db62d8253f0eed5a87452d25a1d7b4cdcd4b4d6e929d49e93f2",
+  "ReflectedSource.lean": "a8bb99819e9c962f956978bf86579533194833ab9968daeede0730fa5ce2f844",
+  "ReflectedSquareZero.lean": "3e92c12c83ba99c2e693f3a9bf61376253f1673aee4c329399f3039021524c52"
+}

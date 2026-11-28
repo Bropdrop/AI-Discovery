@@ -1,0 +1,4 @@
+Normalized evidence, derived by registry.py from studies/discovery-vi/dossiers/descent/verification/finite-source-replay.txt
+Original SHA-256 2e034342ed33e3dee700f08d80fba1d9fd99d203be5dac453c1d6c402fcb3cb9
+replaying FiniteSourceCutoff
+PASS | 1 modules independently replayed

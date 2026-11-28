@@ -1,0 +1,33 @@
+test_actual_false_source_with_valid_replayed_model (test_gates.GateTests.test_actual_false_source_with_valid_replayed_model) ... ok
+test_algorithmic_reviewer_is_not_human (test_gates.GateTests.test_algorithmic_reviewer_is_not_human) ... ok
+test_ambiguous_duplicate_evidence_fails (test_gates.GateTests.test_ambiguous_duplicate_evidence_fails) ... ok
+test_authorization_wrong_venue_or_revision_rejected (test_gates.GateTests.test_authorization_wrong_venue_or_revision_rejected) ... ok
+test_claim_transplant_fails (test_gates.GateTests.test_claim_transplant_fails) ... ok
+test_draft_only_does_not_authorize_qualified_publication (test_gates.GateTests.test_draft_only_does_not_authorize_qualified_publication) ... ok
+test_false_source_positive_formal_receipt_contradiction (test_gates.GateTests.test_false_source_positive_formal_receipt_contradiction) ... ok
+test_forbidden_axiom_fails (test_gates.GateTests.test_forbidden_axiom_fails) ... ok
+test_forged_promotion_fails (test_gates.GateTests.test_forged_promotion_fails) ... ok
+test_hypothetical_known_source_with_all_controls_is_eligible (test_gates.GateTests.test_hypothetical_known_source_with_all_controls_is_eligible) ... ok
+test_missing_source_hash_in_replay_fails (test_gates.GateTests.test_missing_source_hash_in_replay_fails) ... ok
+test_model_authorization_does_not_cover_source_publication (test_gates.GateTests.test_model_authorization_does_not_cover_source_publication) ... ok
+test_mutated_proof_file_fails_hash (test_gates.GateTests.test_mutated_proof_file_fails_hash) ... ok
+test_no_kernel_replay_fails (test_gates.GateTests.test_no_kernel_replay_fails) ... ok
+test_prior_result_and_no_human_review_still_allow_formal_proof (test_gates.GateTests.test_prior_result_and_no_human_review_still_allow_formal_proof) ... ok
+test_publication_status_does_not_create_math_validity (test_gates.GateTests.test_publication_status_does_not_create_math_validity) ... ok
+test_refutation_is_not_proof_of_the_assertion (test_gates.GateTests.test_refutation_is_not_proof_of_the_assertion) ... ok
+test_reproduction_from_other_sha_rejected (test_gates.GateTests.test_reproduction_from_other_sha_rejected) ... ok
+test_same_actor_under_alias_cannot_count_as_independent (test_gates.GateTests.test_same_actor_under_alias_cannot_count_as_independent) ... ok
+test_same_build_identifier_cannot_count_as_independent (test_gates.GateTests.test_same_build_identifier_cannot_count_as_independent) ... ok
+test_search_absence_never_proves_firstness (test_gates.GateTests.test_search_absence_never_proves_firstness) ... ok
+test_status_injected_outside_derived_fields_fails (test_gates.GateTests.test_status_injected_outside_derived_fields_fails) ... ok
+test_trusted_role_cannot_impersonate_designated_owner (test_gates.GateTests.test_trusted_role_cannot_impersonate_designated_owner) ... ok
+test_unassessed_source_cannot_pass_on_an_unrelated_reference (test_gates.GateTests.test_unassessed_source_cannot_pass_on_an_unrelated_reference) ... ok
+test_undocumented_person_cannot_pass_human_gate (test_gates.GateTests.test_undocumented_person_cannot_pass_human_gate) ... ok
+test_unpinned_ledger_fails (test_gates.GateTests.test_unpinned_ledger_fails) ... ok
+test_wrong_declaration_fails (test_gates.GateTests.test_wrong_declaration_fails) ... ok
+test_wrong_polarity_blocks_release (test_gates.GateTests.test_wrong_polarity_blocks_release) ... ok
+
+----------------------------------------------------------------------
+Ran 28 tests in 0.065s
+
+OK

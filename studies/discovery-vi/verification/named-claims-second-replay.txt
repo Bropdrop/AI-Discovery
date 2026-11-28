@@ -1,0 +1,1325 @@
+Separate named-claim replay by the release integrator; independent execution on the same host.
+Anonymous public source f71ced2aa83a14ef4ab9f4292b37ba172761e9e8 started UTC 2026-11-28T03:41:53+00:00 roots A186997PrimeCounterexamples,PrescribedSupportPrefix,PurePrefix,ReflectedOptimalModulus,ReflectedPrimaryLifts,RepunitNumeralDFA
+Inventory: 143 baseline, 47 VI research, 11 VI blind; selected closure: 62
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+pin formal-conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+pin mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+pin plausible b7eb3304aeae834b12dda98993a37f6a41f6f0bb
+pin LeanSearchClient 5f4d51b81cbd3f6b32b156bfad9056621a040404
+pin importGraph 16f02aa7642864af59f1ff0e384a015994db9118
+pin proofwidgets 4be2e3d5087eeb272cf5a8853b8f9dd025ef5957
+pin aesop 3448c0bcc5ce01b2d1546e483ec3620e32df3d0e
+pin Qq 92c15be17b7caf78c2ad767ec40f89052d908d81
+pin batteries 4488d40d070b9700d4d5a6aa342f0d40c31b2a2d
+pin Cli 6130a47896ce867c6a4a55373441e59e565bad0f
+Source scan passed for 201 staged modules.
+Mathlib overlay checked 31 direct imports.
+Mathlib.Algebra.Field.ZMod
+Mathlib.Algebra.Polynomial.Expand
+Mathlib.Tactic.ProxyType
+Mathlib.Tactic.DeriveFintype
+Mathlib.Computability.Language
+Mathlib.Computability.DFA
+5087007a2b3815740e3e8d8afefd30447a36c6494bfecef1bd4e2da0993e79c2 HannaCoefficientValuation.lean
+compile HannaCoefficientValuation studies/governed-discovery/lean/HannaCoefficientValuation.lean
+'GovernedDiscovery.Hanna.central_valuation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.Hanna.shifted_choose_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.Hanna.marked_numerator_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.Hanna.marked_coefficient_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+cca9381b2250f28b969aeeefe528388db5f560a07a3c9c030d0eb909234c558e A186997Series.lean
+compile A186997Series studies/governed-discovery/lean/A186997Series.lean
+'GovernedDiscovery.A186997.series_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.A186997.series_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.A186997.coeff_u' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.A186997.coeff_u_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.A186997.coeff_decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+a0231b829f3f93af9817ece324e0fbf880332382e2c5a12379787f46325f9fb2 A186997Dominance.lean
+compile A186997Dominance studies/governed-discovery/lean/A186997Dominance.lean
+'GovernedDiscovery.A186997.exact_two_adic_dominance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.A186997.exact_dvd_valuation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.A186997.finite_difference_valuation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.A186997.range_difference_valuation' depends on axioms: [propext, Classical.choice, Quot.sound]
+6436583256ce3b550c02cb5233726eda9020442b01f2dd78647c06c5142380c7 BoundedDFAComparison.lean
+compile BoundedDFAComparison studies/discovery-vi/lean/BoundedDFAComparison.lean
+'GovernedDiscovery.BoundedDFAComparison.accepts_eq_iff_bounded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GovernedDiscovery.BoundedDFAComparison.counterexample_none_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GovernedDiscovery.BoundedDFAComparison.counterexample_some_sound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+5887be8237d4ceca2f82ac1882cf380c781ab90b278256aae12688e8bd4b2cc1 PolynomialRigidity.lean
+compile PolynomialRigidity studies/discovery-v/lean/PolynomialRigidity.lean
+'GovernedDiscovery.PolynomialRigidity.detects_multipliers_iff_regular' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GovernedDiscovery.PolynomialRigidity.first_difference_general' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GovernedDiscovery.PolynomialRigidity.first_discrepancy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.PolynomialRigidity.prefix_iff_of_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.PolynomialRigidity.rigidity_iff_of_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.PolynomialRigidity.first_discrepancy_at_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GovernedDiscovery.PolynomialRigidity.rigidity_at_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+1d5c15ca6ea97c3aa5c929701622888a16873bcf69c95604aad35818fd425469 MultivariateCartier.lean
+compile MultivariateCartier studies/discovery-vi/lean/MultivariateCartier.lean
+'GovernedDiscovery.MultivariateCartier.section_mul_expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.MultivariateCartier.rational_transition' depends on axioms: [propext, Classical.choice, Quot.sound]
+ed937b23944703b95171176d4436efaee564b43c0c51b25b1ddcf911f936346e FinitePolynomialBox.lean
+compile FinitePolynomialBox studies/discovery-vi/lean/FinitePolynomialBox.lean
+'GovernedDiscovery.FinitePolynomialBox.coefficientTable_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+af0e705b6c909b1495e3c45476b477cd14046d36fa0094b7a0ebf4f06968a404 FiniteDriverCore.lean
+compile FiniteDriverCore studies/discovery-vi/lean/FiniteDriverCore.lean
+'GovernedDiscovery.FiniteDriver.polynomial_iff_eventually_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GovernedDiscovery.FiniteDriver.domain_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.FiniteDriver.finite_of_nilpotent_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+930b98341026a4dbd67d557871344a64074c7bc76745718cd079a7427fe40adc MixedCRT.lean
+compile MixedCRT studies/discovery-vi/lean/MixedCRT.lean
+'GovernedDiscovery.MixedCRT.coeff_nonzero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.MixedCRT.target_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.MixedCRT.support_all_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+386db7a4c4d3f7befd74bfb88166ce7c4a161de3359adb2b38e2df4151a37e1f PointedCoefficients.lean
+compile PointedCoefficients studies/governed-discovery/lean/PointedCoefficients.lean
+'GeneralizedParity.repunitIndex_eq_sum' depends on axioms: [propext, Quot.sound]
+'GeneralizedParity.repunitIndex_mul_add_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedParity.index_iff_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedParity.index_succ_iff' depends on axioms: [propext]
+'GeneralizedParity.coeff_values' depends on axioms: [propext]
+'GeneralizedParity.recurrence_of_coeff_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedParity.coeff_ne_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedParity.coeff_one_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedParity.coeff_one_iff_binary' depends on axioms: [propext, Classical.choice, Quot.sound]
+b3b2ac122d5cb33ddcfc1491dde36cc915686b8d7422f445ae2f6dc4828b398c PrescribedCorrection.lean
+compile PrescribedCorrection studies/governed-discovery/lean/PrescribedCorrection.lean
+'GeneralizedParity.existsUnique_prescribed_correction' depends on axioms: [propext, Classical.choice, Quot.sound]
+0c0f0296a8d563d05b032b0b4745664da49f00761741a90a6ba1aaa444a1c13d A186997Arithmetic.lean
+compile A186997Arithmetic studies/governed-discovery/lean/A186997Arithmetic.lean
+'GovernedDiscovery.A186997.even_degree_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.A186997.odd_degree_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+7803569425394e049b059110b415a03e6d12878d5e4ec74f9f3e744df54955c4 A186997Ballot.lean
+compile A186997Ballot studies/discovery-v/lean/A186997Ballot.lean
+'GovernedDiscovery.A186997.Signed.catalan_power_marked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.A186997.Signed.catalan_power_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.A186997.Signed.catalan_power_ballot' depends on axioms: [propext, Classical.choice, Quot.sound]
+6eb2b2f23c22f2cd59a62bf873c0a0566d503e8e7796efb04aaeef1a5ce1649a BoundedMultiplierGap.lean
+compile BoundedMultiplierGap studies/discovery-v/lean/BoundedMultiplierGap.lean
+'GovernedDiscovery.PolynomialRigidity.degree_bounded_iff_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+38e98565272548f0afae9d1336bcb98f402843f4334dcb7e254cec60b878b3ac PointedPolynomialExistence.lean
+compile PointedPolynomialExistence studies/discovery-v/lean/PointedPolynomialExistence.lean
+'GovernedDiscovery.PolynomialRigidity.gains_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.PolynomialRigidity.solution_equation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.PolynomialRigidity.existsUnique_pointed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.PolynomialRigidity.existsUnique_at_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+847987e4d518fd1f03ccc2a52d66c6f0fd4d74bfa96afe87ac88bc98aa17db9e CartierPrimePower.lean
+compile CartierPrimePower studies/discovery-vi/lean/CartierPrimePower.lean
+'GovernedDiscovery.MultivariateCartier.power_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.MultivariateCartier.frobenius_denominator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.MultivariateCartier.prime_power_transition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+8dbf1c4fda98621cd6f4316218d322e8e3f090f9f3cd0061e73c576e789a479c FiniteDriverModular.lean
+compile FiniteDriverModular studies/discovery-vi/lean/FiniteDriverModular.lean
+'GovernedDiscovery.FiniteDriver.unit_finite_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.FiniteDriver.prime_power_approx' depends on axioms: [propext, Classical.choice, Quot.sound]
+2c7065933d92f57220453c3396facff36dbcaa3ba38364394324dd976e1f7459 PrimeFrobenius.lean
+compile PrimeFrobenius studies/governed-discovery/lean/PrimeFrobenius.lean
+'GeneralizedParity.integral_correction_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedParity.prime_pow_eq_subst' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedParity.integral_pow_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedParity.prime_equation_iff_residues' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedParity.prime_equation_iff_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedParity.prime_nondivisibility_iff_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+5496253480300dcff1fb1b06e6beeb96060fa3c8d4a5bbd4ffcdc5982b159636 RepunitGapObstruction.lean
+compile RepunitGapObstruction studies/discovery-vi/lean/RepunitGapObstruction.lean
+'GovernedDiscovery.RepunitGap.gap_ratio_dvd' depends on axioms: [propext, Quot.sound]
+'GovernedDiscovery.RepunitGap.prime_base_forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+a24d81d6fba6b15baf515e901672a2f19f728b3d3f36218d9ada4e5ca3cec8bd RepunitNumeralDFA.lean
+compile RepunitNumeralDFA studies/discovery-vi/lean/RepunitNumeralDFA.lean
+'GovernedDiscovery.RepunitNumeralDFA.card_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.RepunitNumeralDFA.accepts_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+413c2b112d88117bd9ac844469d5e869e22513dc195f378dd680ba62d2b5a057 SparseRepunitTail.lean
+compile SparseRepunitTail studies/discovery-vi/lean/SparseRepunitTail.lean
+'GovernedDiscovery.SparseTail.decompose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.SparseTail.tail_thin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.SparseTail.tail_unbounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.SparseTail.unbounded_of_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+fea7794e7c4a69d94ffc62b3d504255a51099e6b194e0b28ce15804233d44d87 TwistedCoefficients.lean
+compile TwistedCoefficients studies/governed-discovery/lean/TwistedCoefficients.lean
+'GeneralizedParity.twisted_orbit_at' depends on axioms: [propext]
+'GeneralizedParity.twisted_zero_off' depends on axioms: [propext]
+'GeneralizedParity.twisted_support_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedParity.twisted_coeff_values' depends on axioms: [propext]
+'GeneralizedParity.twisted_step_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+8f0d7092db7f2f4494ea4ef575970581496ef3a279069f82b8a9c8778e9272c1 A186997TailOrders.lean
+compile A186997TailOrders studies/discovery-vi/lean/A186997TailOrders.lean
+'GovernedDiscovery.A186997.TailOrders.term_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.A186997.TailOrders.adjacent' depends on axioms: [propext, Classical.choice, Quot.sound]
+a0fd227a7aac9355efbe6a4bc7e2df8cf31bb9227102e537cfc7c251d005b7ed ImplicitDiagonal.lean
+compile ImplicitDiagonal studies/discovery-vi/lean/ImplicitDiagonal.lean
+'GovernedDiscovery.ImplicitDiagonal.eval_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.ImplicitDiagonal.source_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+aa7eeefa1cb0422c2e6b360306e346cae1a80305894af17358d5d1918d36189b PolynomialMapCertificate.lean
+compile PolynomialMapCertificate studies/discovery-v/catalog/lean/PolynomialMapCertificate.lean
+ef6290e33fb16a888d6cd7af62bc09d0cbfe746cbe4be0578a4cab6b46fb7479 CartierDigitMachine.lean
+compile CartierDigitMachine studies/discovery-vi/lean/CartierDigitMachine.lean
+'GovernedDiscovery.MultivariateCartier.word_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+ee4a90671f5be2c7f062e3f03c091e57cbc7bd148d7690fd51b7c0976e003225 ForeignBaseBound.lean
+compile ForeignBaseBound studies/discovery-vi/lean/ForeignBaseBound.lean
+'GovernedDiscovery.ForeignBase.foreign_length_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+053d3f18b3dd7ac412c7684d257fc1781653f51637dc73bd6d6ba1949903b2a5 FrobeniusOverRing.lean
+compile FrobeniusOverRing studies/governed-discovery/lean/FrobeniusOverRing.lean
+'GeneralizedParity.primePower_eq_map_expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedParity.ring_equation_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedParity.ring_equation_iff_residues' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedParity.ring_support_iff_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedParity.integral_primePower_iff_residues' depends on axioms: [propext, Classical.choice, Quot.sound]
+311cdd9e37edbf92a8392e15e272ccfb868abe0402c1b08ea8604bfb35190b33 A186997DyadicPivot.lean
+compile A186997DyadicPivot studies/discovery-vi/lean/A186997DyadicPivot.lean
+'GovernedDiscovery.A186997.TailOrders.dyadic_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+9621db5928e23cabb55e422aa9427a67d76b65cc9c129bad8c98b39b1fc81c3c BivariateSourceDiagonal.lean
+compile BivariateSourceDiagonal studies/discovery-vi/lean/BivariateSourceDiagonal.lean
+'GovernedDiscovery.BivariateSource.rational_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.BivariateSource.diagonal_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+a8bb99819e9c962f956978bf86579533194833ab9968daeede0730fa5ce2f844 ReflectedSource.lean
+compile ReflectedSource studies/discovery-v/catalog/lean/ReflectedSource.lean
+'GovernedDiscovery.ReflectedSource.a368633_mod_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.ReflectedSource.a368633_mod_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.ReflectedSource.a368634_mod_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.ReflectedSource.a369083_mod_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+9c36ef2a03faa08d2dbd8d49fd9475b8902562daf9e166bd6b2208043cfe892b FiniteCartierMachine.lean
+compile FiniteCartierMachine studies/discovery-vi/lean/FiniteCartierMachine.lean
+'GovernedDiscovery.MultivariateCartier.boxStep_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.MultivariateCartier.finite_rational_diagonal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GovernedDiscovery.MultivariateCartier.finite_rational_diagonal_nat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+82b1d4200c570f2e21d61edf5fcff3b3d9ecb694c38139533a04e733461d05a7 ForeignPrefixTest.lean
+compile ForeignPrefixTest studies/discovery-vi/lean/ForeignPrefixTest.lean
+'GovernedDiscovery.ForeignPrefixTest.intermediate_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.ForeignPrefixTest.bounded_prefix_forces_short' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GovernedDiscovery.ForeignPrefixTest.contained_iff_short_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+5a0b5399f9fd898444ab15127aad47d696145e7a156153611c08187a038e262a LacunaryComposition.lean
+compile LacunaryComposition studies/discovery-vi/lean/LacunaryComposition.lean
+'GovernedDiscovery.LacunaryComposition.polynomial_residues' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.LacunaryComposition.polynomial_expand_contract' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GovernedDiscovery.LacunaryComposition.eval_expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+a7f1be5d407910871a5a4a6ac67f2526e1cbcc400e523044bd1a8bbd619e215b SharpArity.lean
+compile SharpArity studies/governed-discovery/lean/SharpArity.lean
+'GeneralizedParity.integral_repunit_support_iff_primePower_arity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GeneralizedParity.mixed_arity_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedParity.mixed_arity_before_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedParity.repunit_support_iff_primePower_arity' depends on axioms: [propext, Classical.choice, Quot.sound]
+201b7a93e596977f68780e93ff197b2389a7d0d009244c43d1f7d65342bc3a0d A186997DyadicResolution.lean
+compile A186997DyadicResolution studies/discovery-vi/lean/A186997DyadicResolution.lean
+'GovernedDiscovery.A186997.TailOrders.raw_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.A186997.TailOrders.source_dyadic_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.A186997.TailOrders.source_dyadic_digits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.A186997.TailOrders.source_exists_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+94acd9ba5275296ca34cb3f4e150c7ff2fb13df089f7a3d8fcd704c0fe75bf84 ReflectedCatalan.lean
+compile ReflectedCatalan studies/discovery-v/catalog/lean/ReflectedCatalan.lean
+'GovernedDiscovery.ReflectedSource.a368633_catalan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.ReflectedSource.a368633_shifted_catalan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.ReflectedSource.a368634_shifted_catalan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.ReflectedSource.a369083_shifted_catalan' depends on axioms: [propext, Classical.choice, Quot.sound]
+97f85dc95e7a9b5bbabb7a25fa0d02cd66aa369b0ee5f3ba31662e4e40b5f088 ReflectedExistence.lean
+compile ReflectedExistence studies/discovery-v/catalog/lean/ReflectedExistence.lean
+'GovernedDiscovery.ReflectedSource.existsUnique_strictly_causal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GovernedDiscovery.ReflectedSource.existsUnique_relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.ReflectedSource.a368633_existsUnique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.ReflectedSource.a368634_existsUnique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.ReflectedSource.a369083_existsUnique' depends on axioms: [propext, Classical.choice, Quot.sound]
+9ba6a0a0c304f2902abf35fcbcf02d7edbd821796ccd39b3444bf223aacd2d07 CartierStateBound.lean
+compile CartierStateBound studies/discovery-vi/lean/CartierStateBound.lean
+'GovernedDiscovery.MultivariateCartier.box_state_card_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+4a929e08543c344bf652157c2913faee000d9a2d24af4744e1d6b6ed263da2d2 RepunitDegreeDescent.lean
+compile RepunitDegreeDescent studies/discovery-vi/lean/RepunitDegreeDescent.lean
+'GovernedDiscovery.RepunitDegreeDescent.degree_eq_of_unbounded_thin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+a22de59a9ba6a7088104f1b8075c896853890f813152da873d27a41b2ce3b91e CompositeSupport.lean
+compile CompositeSupport studies/governed-discovery/lean/CompositeSupport.lean
+'GovernedDiscovery.gap_successor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.gap_iff_prime_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.integral_composite_support_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+5a17330ecd963743e175a44e7d3f5235732f8ef6deb404c69e591ecbffe0692d A186997PrimeCounterexamples.lean
+compile A186997PrimeCounterexamples studies/discovery-vi/lean/A186997PrimeCounterexamples.lean
+'GovernedDiscovery.A186997.TailOrders.three_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.A186997.TailOrders.five_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.A186997.TailOrders.cutoff_one_counterexample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+3e92c12c83ba99c2e693f3a9bf61376253f1673aee4c329399f3039021524c52 ReflectedSquareZero.lean
+compile ReflectedSquareZero studies/discovery-vi/lean/ReflectedSquareZero.lean
+f7c0e273aeed746a238b59178f67f1791a14ddd47d97fa291eed54027f843459 SourceCoefficientMachine.lean
+compile SourceCoefficientMachine studies/discovery-vi/lean/SourceCoefficientMachine.lean
+'GovernedDiscovery.SourceCoefficientMachine.map_solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.SourceCoefficientMachine.source_rational' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.SourceCoefficientMachine.source_coefficients' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GovernedDiscovery.SourceCoefficientMachine.source_dfa' depends on axioms: [propext, Classical.choice, Quot.sound]
+7acabf0ca0e889bb00903b28a2d2acc8a7d0240dca645ae7baa759c0305a638a PrimeRepunitRigidity.lean
+compile PrimeRepunitRigidity studies/discovery-vi/lean/PrimeRepunitRigidity.lean
+'GovernedDiscovery.PrimeRepunitRigidity.binomial_amplitudes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.PrimeRepunitRigidity.unbounded_thin_iff_binomial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GovernedDiscovery.PrimeRepunitRigidity.no_holes_and_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+46e037c6db03376ec90be9ca4c1ef09fc33e4fbf946b7899dc153dca38e2e352 WeightedRepunit.lean
+compile WeightedRepunit studies/discovery-v/lean/WeightedRepunit.lean
+'GovernedDiscovery.WeightedRepunit.source_support_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.WeightedRepunit.exists_unique_weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.WeightedRepunit.composite_twelve_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.WeightedRepunit.weighted_support_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+addb186fa74ed55fe98eb63e486455dee1cc0915404f28cc9219e7f7385ccc0a ReflectedCentralResidues.lean
+compile ReflectedCentralResidues studies/discovery-vi/lean/ReflectedCentralResidues.lean
+'GovernedDiscovery.ReflectedSquareZero.positive_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.ReflectedSquareZero.positive_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+f7886c04182e292cedb7e135ab09a486934f6ce997f3b913be4664933c1e5d94 ForeignSourcePrefix.lean
+compile ForeignSourcePrefix studies/discovery-vi/lean/ForeignSourcePrefix.lean
+'GovernedDiscovery.ForeignSourcePrefix.guard_covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.ForeignSourcePrefix.source_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+b7b1e07a4f31415cf6f1836dcb0b706f5f86344747b59d4115a3818c4e079d50 AutomaticRepunitRadix.lean
+compile AutomaticRepunitRadix studies/discovery-vi/lean/AutomaticRepunitRadix.lean
+'GovernedDiscovery.AutomaticRepunitRadix.foreign_support_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GovernedDiscovery.AutomaticRepunitRadix.radix_forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.AutomaticRepunitRadix.driver_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+0834746fd31b644bb22fbc7fc2ff2b29bc2bf75c82f8e4fe59eeaf1912b2ca09 WeightedSubstitution.lean
+compile WeightedSubstitution studies/discovery-v/lean/WeightedSubstitution.lean
+'GovernedDiscovery.WeightedRepunit.bounded_polynomial_support_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+cc357abedc4f8db62d8253f0eed5a87452d25a1d7b4cdcd4b4d6e929d49e93f2 ReflectedPrimaryLifts.lean
+compile ReflectedPrimaryLifts studies/discovery-vi/lean/ReflectedPrimaryLifts.lean
+'GovernedDiscovery.ReflectedSquareZero.square_modulus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.ReflectedSquareZero.a368635_existsUnique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.ReflectedSquareZero.a368633_mod36' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.ReflectedSquareZero.a368634_mod16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.ReflectedSquareZero.a369083_mod9' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.ReflectedSquareZero.a368635_mod100' depends on axioms: [propext, Classical.choice, Quot.sound]
+dc5cfede10f1763b13ed8b9c3b6128716b9e286fa03cb873053632c26a6a5c0c FiniteSourceCutoff.lean
+compile FiniteSourceCutoff studies/discovery-vi/lean/FiniteSourceCutoff.lean
+'GovernedDiscovery.FiniteSourceCutoff.canonical_finite_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.FiniteSourceCutoff.source_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+8f9a19be64340611f1c5026ffa06e31145a178a699ba0f6a5765bbf4d2c3296b SourceRepunitClassification.lean
+compile SourceRepunitClassification studies/discovery-vi/lean/SourceRepunitClassification.lean
+'GovernedDiscovery.SourceRepunitClassification.no_holes_and_values' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GovernedDiscovery.SourceRepunitClassification.foreign_source_cutoff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GovernedDiscovery.SourceRepunitClassification.source_radix_forced' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GovernedDiscovery.SourceRepunitClassification.unbounded_thin_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+d4cde90b4d8af7c8384293047f0d367e196ffb29a125f8b4bb8377bd5497deb0 NonunitBinomialSupport.lean
+compile NonunitBinomialSupport studies/discovery-v/lean/NonunitBinomialSupport.lean
+'GovernedDiscovery.NonunitBinomial.existsUnique_binomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.NonunitBinomial.slope_two_mod_twenty_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.NonunitBinomial.cancel_slope' depends on axioms: [propext, Quot.sound]
+'GovernedDiscovery.NonunitBinomial.quotient_one_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.NonunitBinomial.arbitrary_slope_support_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ab92638ae2122b9f4f3e21a0e8133a64822e089e08985c75ab8dea5c9efd2880 ReflectedOptimalModulus.lean
+compile ReflectedOptimalModulus studies/discovery-vi/lean/ReflectedOptimalModulus.lean
+'GovernedDiscovery.ReflectedSquareZero.first_obstructions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.ReflectedSquareZero.pattern_iff_square_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GovernedDiscovery.ReflectedSquareZero.modulus_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+a4d0682f9c88680f24e8d67f71499717ac5dec42a0e3d35c0db9490b8c1ab7eb NonunitPolynomialSupport.lean
+compile NonunitPolynomialSupport studies/discovery-v/lean/NonunitPolynomialSupport.lean
+'GovernedDiscovery.NonunitPolynomial.factor_solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.NonunitPolynomial.all_bounded_drivers_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+40d1d0b8ed8ef028a844eb426e59210b11f6f4476b4fe765bfe317fee04ecf56 FiniteDriverAllSlopes.lean
+compile FiniteDriverAllSlopes studies/discovery-vi/lean/FiniteDriverAllSlopes.lean
+'GovernedDiscovery.FiniteDriver.finite_iff_all_slopes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.FiniteDriver.finite_iff_bounded_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+62e469442bca132664f09f51aa48afccf01afc6a1f2b0a07f66a73425665733e FiniteDriverDecision.lean
+compile FiniteDriverDecision studies/discovery-vi/lean/FiniteDriverDecision.lean
+'GovernedDiscovery.FiniteDriver.decision_examples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.FiniteDriver.finiteSupportB_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+3388ec46dd3421b7e8b064f6b3216f3e1bb23090d8108e511cf350ab8fffac3c PrimeSupportWitness.lean
+compile PrimeSupportWitness studies/discovery-vi/lean/PrimeSupportWitness.lean
+'GovernedDiscovery.PrimeSupportWitness.exists_prime_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+bcad41e7dfcea69f529d115a0cc5de4a07ab8ae7a5c906fd5a824865cc41533a CompositeRepunitNoHoles.lean
+compile CompositeRepunitNoHoles studies/discovery-vi/lean/CompositeRepunitNoHoles.lean
+'GovernedDiscovery.CompositeRepunitNoHoles.full_support_and_residues' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GovernedDiscovery.CompositeRepunitNoHoles.thin_unbounded_iff_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+1614d5db2f02cee040e8318b0c53efb2c889e94f3bc67f01074b408fcaa235d5 PrescribedSupportPrefix.lean
+compile PrescribedSupportPrefix studies/discovery-vi/lean/PrescribedSupportPrefix.lean
+'GovernedDiscovery.PrescribedSupportPrefix.prescribed_support_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GovernedDiscovery.PrescribedSupportPrefix.compatible_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.PrescribedSupportPrefix.thin_iff_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.PrescribedSupportPrefix.exact_iff_finite_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+7ece67c5e093240895dc19cadbcf430bbb07f2166289ad0e65a4c8735087ca52 PurePrefix.lean
+compile PurePrefix studies/discovery-vi/lean/PurePrefix.lean
+'GovernedDiscovery.PrescribedSupportPrefix.exact_iff_only_coefficients' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+A186997Arithmetic | GovernedDiscovery.A186997.cat_nz | #[propext, Classical.choice, Quot.sound]
+A186997Arithmetic | GovernedDiscovery.A186997.cat_nz._proof_1_1 | #[propext, Classical.choice, Quot.sound]
+A186997Arithmetic | GovernedDiscovery.A186997.cat_nz._proof_1_2 | #[propext, Quot.sound]
+A186997Arithmetic | GovernedDiscovery.A186997.cat_val | #[propext, Classical.choice, Quot.sound]
+A186997Arithmetic | GovernedDiscovery.A186997.cat_val._proof_1_1 | #[propext, Classical.choice, Quot.sound]
+A186997Arithmetic | GovernedDiscovery.A186997.cat_val._proof_1_2 | #[propext, Classical.choice, Quot.sound]
+A186997Arithmetic | GovernedDiscovery.A186997.even_degree_tail | #[propext, Classical.choice, Quot.sound]
+A186997Arithmetic | GovernedDiscovery.A186997.even_degree_tail._proof_1_1 | #[propext, Quot.sound]
+A186997Arithmetic | GovernedDiscovery.A186997.even_degree_tail._proof_1_2 | #[propext, Classical.choice, Quot.sound]
+A186997Arithmetic | GovernedDiscovery.A186997.even_degree_tail._proof_1_3 | #[propext, Classical.choice, Quot.sound]
+A186997Arithmetic | GovernedDiscovery.A186997.even_leading | #[propext, Classical.choice, Quot.sound]
+A186997Arithmetic | GovernedDiscovery.A186997.even_leading._proof_1_1 | #[propext, Classical.choice, Quot.sound]
+A186997Arithmetic | GovernedDiscovery.A186997.even_leading._proof_1_2 | #[propext, Classical.choice, Quot.sound]
+A186997Arithmetic | GovernedDiscovery.A186997.even_u_high | #[propext, Classical.choice, Quot.sound]
+A186997Arithmetic | GovernedDiscovery.A186997.even_u_high._proof_1_1 | #[propext, Classical.choice, Quot.sound]
+A186997Arithmetic | GovernedDiscovery.A186997.int_dvd_pow_iff | #[propext, Classical.choice, Quot.sound]
+A186997Arithmetic | GovernedDiscovery.A186997.odd_degree_tail | #[propext, Classical.choice, Quot.sound]
+A186997Arithmetic | GovernedDiscovery.A186997.odd_degree_tail._proof_1_1 | #[propext, Quot.sound]
+A186997Arithmetic | GovernedDiscovery.A186997.odd_degree_tail._proof_1_2 | #[propext, Classical.choice, Quot.sound]
+A186997Arithmetic | GovernedDiscovery.A186997.odd_degree_tail._proof_1_3 | #[propext, Classical.choice, Quot.sound]
+A186997Arithmetic | GovernedDiscovery.A186997.odd_degree_tail._proof_1_4 | #[propext, Classical.choice, Quot.sound]
+A186997Arithmetic | GovernedDiscovery.A186997.odd_leading | #[propext, Classical.choice, Quot.sound]
+A186997Arithmetic | GovernedDiscovery.A186997.odd_leading._proof_1_1 | #[propext, Classical.choice, Quot.sound]
+A186997Arithmetic | GovernedDiscovery.A186997.odd_leading._proof_1_2 | #[propext, Classical.choice, Quot.sound]
+A186997Arithmetic | GovernedDiscovery.A186997.odd_u_high | #[propext, Classical.choice, Quot.sound]
+A186997Arithmetic | GovernedDiscovery.A186997.odd_u_high._proof_1_2 | #[propext, Classical.choice, Quot.sound]
+A186997Arithmetic | GovernedDiscovery.A186997.ones_double_plus_one | #[propext, Classical.choice, Quot.sound]
+A186997Arithmetic | GovernedDiscovery.A186997.ones_double_plus_one._proof_1_1 | #[propext, Classical.choice, Quot.sound]
+A186997Arithmetic | GovernedDiscovery.A186997.ones_succ | #[propext, Classical.choice, Quot.sound]
+A186997Arithmetic | GovernedDiscovery.A186997.ones_succ._proof_1_1 | #[propext, Classical.choice, Quot.sound]
+A186997Arithmetic | GovernedDiscovery.A186997.ones_succ._proof_1_2 | #[propext, Classical.choice, Quot.sound]
+A186997Arithmetic | GovernedDiscovery.A186997.v_odd | #[propext, Classical.choice, Quot.sound]
+A186997Arithmetic | GovernedDiscovery.A186997.v_odd._proof_1_1 | #[propext, Quot.sound]
+A186997Arithmetic | GovernedDiscovery.Hanna.ones.eq_1 | #[propext, Classical.choice, Quot.sound]
+A186997Arithmetic | _private.A186997Arithmetic.0.GovernedDiscovery.A186997.divisibility_pair | #[propext, Classical.choice, Quot.sound]
+A186997Arithmetic | _private.A186997Arithmetic.0.GovernedDiscovery.A186997.divisibility_pair._proof_1_1 | #[propext, Classical.choice, Quot.sound]
+A186997Arithmetic | _private.A186997Arithmetic.0.GovernedDiscovery.A186997.tail_order | #[propext, Classical.choice, Quot.sound]
+A186997Arithmetic | _private.A186997Arithmetic.0.GovernedDiscovery.A186997.tail_order._proof_1_1 | #[propext, Quot.sound]
+A186997Arithmetic | _private.A186997Arithmetic.0.GovernedDiscovery.A186997.tail_order._proof_1_2 | #[propext, Classical.choice, Quot.sound]
+A186997Arithmetic | _private.A186997Arithmetic.0.GovernedDiscovery.A186997.tail_order._proof_1_3 | #[propext, Classical.choice, Quot.sound]
+A186997Arithmetic | _private.A186997Arithmetic.0.GovernedDiscovery.A186997.v_twice | #[propext, Classical.choice, Quot.sound]
+A186997Arithmetic | _private.A186997Arithmetic.0.GovernedDiscovery.A186997.v_twice._proof_1_1 | #[propext, Quot.sound]
+A186997Arithmetic | _private.A186997Arithmetic.0.GovernedDiscovery.A186997.weighted_val | #[propext, Classical.choice, Quot.sound]
+A186997Arithmetic | _private.A186997Arithmetic.0.GovernedDiscovery.A186997.weighted_val._proof_1_1 | #[propext, Quot.sound]
+A186997Ballot | GovernedDiscovery.A186997.Signed.catalan_power_ballot | #[propext, Classical.choice, Quot.sound]
+A186997Ballot | GovernedDiscovery.A186997.Signed.catalan_power_ballot._proof_1_1 | #[propext, Quot.sound]
+A186997Ballot | GovernedDiscovery.A186997.Signed.catalan_power_ballot._proof_1_2 | #[propext, Quot.sound]
+A186997Ballot | GovernedDiscovery.A186997.Signed.catalan_power_difference | #[propext, Classical.choice, Quot.sound]
+A186997Ballot | GovernedDiscovery.A186997.Signed.catalan_power_difference._proof_1_1 | #[propext, Quot.sound]
+A186997Ballot | GovernedDiscovery.A186997.Signed.catalan_power_difference._proof_1_2 | #[propext, Quot.sound]
+A186997Ballot | GovernedDiscovery.A186997.Signed.catalan_power_difference._proof_1_3 | #[propext, Classical.choice, Quot.sound]
+A186997Ballot | GovernedDiscovery.A186997.Signed.catalan_power_difference._proof_1_4 | #[propext, Classical.choice, Quot.sound]
+A186997Ballot | GovernedDiscovery.A186997.Signed.catalan_power_marked | #[propext, Classical.choice, Quot.sound]
+A186997Ballot | GovernedDiscovery.A186997.Signed.catalan_power_marked._proof_1_1 | #[propext, Quot.sound]
+A186997Ballot | GovernedDiscovery.A186997.Signed.catalan_power_marked._proof_1_2 | #[propext, Quot.sound]
+A186997Ballot | _private.A186997Ballot.0.GovernedDiscovery.A186997.Signed.ballot_step | #[propext, Classical.choice, Quot.sound]
+A186997Dominance | GovernedDiscovery.A186997.exact_dvd_valuation | #[propext, Classical.choice, Quot.sound]
+A186997Dominance | GovernedDiscovery.A186997.exact_two_adic_dominance | #[propext, Classical.choice, Quot.sound]
+A186997Dominance | GovernedDiscovery.A186997.exact_two_adic_dominance._proof_1_1 | #[propext, Quot.sound]
+A186997Dominance | GovernedDiscovery.A186997.exact_two_adic_dominance._proof_1_2 | #[propext, Quot.sound]
+A186997Dominance | GovernedDiscovery.A186997.finite_difference_valuation | #[propext, Classical.choice, Quot.sound]
+A186997Dominance | GovernedDiscovery.A186997.range_difference_valuation | #[propext, Classical.choice, Quot.sound]
+A186997Dominance | GovernedDiscovery.A186997.range_difference_valuation._proof_1_1 | #[propext, Quot.sound]
+A186997Dominance | GovernedDiscovery.A186997.range_difference_valuation._proof_1_2 | #[propext, Quot.sound]
+A186997DyadicPivot | GovernedDiscovery.A186997.TailOrders.dyadic_strict | #[propext, Classical.choice, Quot.sound]
+A186997DyadicPivot | GovernedDiscovery.A186997.TailOrders.dyadic_strict._proof_1_1 | #[propext, Classical.choice, Quot.sound]
+A186997DyadicPivot | GovernedDiscovery.A186997.TailOrders.dyadic_strict._proof_1_2 | #[propext, Classical.choice, Quot.sound]
+A186997DyadicPivot | GovernedDiscovery.A186997.TailOrders.dyadic_strict._proof_1_3 | #[propext, Classical.choice, Quot.sound]
+A186997DyadicPivot | GovernedDiscovery.A186997.TailOrders.dyadic_strict._proof_1_4 | #[propext, Classical.choice, Quot.sound]
+A186997DyadicPivot | _private.A186997DyadicPivot.0.GovernedDiscovery.A186997.TailOrders.consecutive | #[propext, Classical.choice, Quot.sound]
+A186997DyadicPivot | _private.A186997DyadicPivot.0.GovernedDiscovery.A186997.TailOrders.consecutive._proof_1_1 | #[propext, Quot.sound]
+A186997DyadicPivot | _private.A186997DyadicPivot.0.GovernedDiscovery.A186997.TailOrders.consecutive._proof_1_2 | #[propext, Classical.choice, Quot.sound]
+A186997DyadicPivot | _private.A186997DyadicPivot.0.GovernedDiscovery.A186997.TailOrders.consecutive._proof_1_3 | #[propext, Quot.sound]
+A186997DyadicPivot | _private.A186997DyadicPivot.0.GovernedDiscovery.A186997.TailOrders.consecutive._proof_1_4 | #[propext, Quot.sound]
+A186997DyadicPivot | _private.A186997DyadicPivot.0.GovernedDiscovery.A186997.TailOrders.consecutive._proof_1_5 | #[propext, Classical.choice, Quot.sound]
+A186997DyadicPivot | _private.A186997DyadicPivot.0.GovernedDiscovery.A186997.TailOrders.increasing | #[propext, Classical.choice, Quot.sound]
+A186997DyadicPivot | _private.A186997DyadicPivot.0.GovernedDiscovery.A186997.TailOrders.increasing._proof_1_1 | #[propext, Classical.choice, Quot.sound]
+A186997DyadicPivot | _private.A186997DyadicPivot.0.GovernedDiscovery.A186997.TailOrders.increasing._proof_1_2 | #[propext, Classical.choice, Quot.sound]
+A186997DyadicPivot | _private.A186997DyadicPivot.0.GovernedDiscovery.A186997.TailOrders.increasing._proof_1_3 | #[propext, Classical.choice, Quot.sound]
+A186997DyadicPivot | _private.A186997DyadicPivot.0.GovernedDiscovery.A186997.TailOrders.ones_after_pow | #[propext, Classical.choice, Quot.sound]
+A186997DyadicPivot | _private.A186997DyadicPivot.0.GovernedDiscovery.A186997.TailOrders.ones_pow | #[propext, Classical.choice, Quot.sound]
+A186997DyadicPivot | _private.A186997DyadicPivot.0.GovernedDiscovery.A186997.TailOrders.strict_after_two | #[propext, Classical.choice, Quot.sound]
+A186997DyadicPivot | _private.A186997DyadicPivot.0.GovernedDiscovery.A186997.TailOrders.strict_after_two._proof_1_1 | #[propext, Quot.sound]
+A186997DyadicPivot | _private.A186997DyadicPivot.0.GovernedDiscovery.A186997.TailOrders.strict_after_two._proof_1_2 | #[propext, Classical.choice, Quot.sound]
+A186997DyadicPivot | _private.A186997DyadicPivot.0.GovernedDiscovery.A186997.TailOrders.strict_after_two._proof_1_3 | #[propext, Classical.choice, Quot.sound]
+A186997DyadicPivot | _private.A186997DyadicPivot.0.GovernedDiscovery.A186997.TailOrders.strict_after_two._proof_1_4 | #[propext, Classical.choice, Quot.sound]
+A186997DyadicPivot | _private.A186997DyadicPivot.0.GovernedDiscovery.A186997.TailOrders.strict_after_two._proof_1_5 | #[propext, Classical.choice, Quot.sound]
+A186997DyadicPivot | _private.A186997DyadicPivot.0.GovernedDiscovery.A186997.TailOrders.strict_after_two._proof_1_6 | #[propext, Classical.choice, Quot.sound]
+A186997DyadicPivot | _private.A186997DyadicPivot.0.GovernedDiscovery.A186997.TailOrders.strict_after_two._proof_1_7 | #[propext, Classical.choice, Quot.sound]
+A186997DyadicPivot | _private.A186997DyadicPivot.0.GovernedDiscovery.A186997.TailOrders.strict_after_two._proof_1_8 | #[propext, Classical.choice, Quot.sound]
+A186997DyadicResolution | GovernedDiscovery.A186997.TailOrders.orderAt.eq_1 | #[propext, Classical.choice, Quot.sound]
+A186997DyadicResolution | GovernedDiscovery.A186997.TailOrders.raw_endpoint | #[propext, Classical.choice, Quot.sound]
+A186997DyadicResolution | GovernedDiscovery.A186997.TailOrders.raw_endpoint._proof_1_1 | #[propext, Classical.choice, Quot.sound]
+A186997DyadicResolution | GovernedDiscovery.A186997.TailOrders.source_dyadic_digits | #[propext, Classical.choice, Quot.sound]
+A186997DyadicResolution | GovernedDiscovery.A186997.TailOrders.source_dyadic_order | #[propext, Classical.choice, Quot.sound]
+A186997DyadicResolution | GovernedDiscovery.A186997.TailOrders.source_dyadic_order._proof_1_1 | #[propext, Quot.sound]
+A186997DyadicResolution | GovernedDiscovery.A186997.TailOrders.source_dyadic_order._proof_1_10 | #[propext, Classical.choice, Quot.sound]
+A186997DyadicResolution | GovernedDiscovery.A186997.TailOrders.source_dyadic_order._proof_1_12 | #[propext, Classical.choice, Quot.sound]
+A186997DyadicResolution | GovernedDiscovery.A186997.TailOrders.source_dyadic_order._proof_1_13 | #[propext, Classical.choice, Quot.sound]
+A186997DyadicResolution | GovernedDiscovery.A186997.TailOrders.source_dyadic_order._proof_1_14 | #[propext, Classical.choice, Quot.sound]
+A186997DyadicResolution | GovernedDiscovery.A186997.TailOrders.source_dyadic_order._proof_1_16 | #[propext, Classical.choice, Quot.sound]
+A186997DyadicResolution | GovernedDiscovery.A186997.TailOrders.source_dyadic_order._proof_1_17 | #[propext, Classical.choice, Quot.sound]
+A186997DyadicResolution | GovernedDiscovery.A186997.TailOrders.source_dyadic_order._proof_1_18 | #[propext, Classical.choice, Quot.sound]
+A186997DyadicResolution | GovernedDiscovery.A186997.TailOrders.source_dyadic_order._proof_1_19 | #[propext, Classical.choice, Quot.sound]
+A186997DyadicResolution | GovernedDiscovery.A186997.TailOrders.source_dyadic_order._proof_1_2 | #[propext, Quot.sound]
+A186997DyadicResolution | GovernedDiscovery.A186997.TailOrders.source_dyadic_order._proof_1_3 | #[propext, Quot.sound]
+A186997DyadicResolution | GovernedDiscovery.A186997.TailOrders.source_dyadic_order._proof_1_5 | #[propext, Quot.sound]
+A186997DyadicResolution | GovernedDiscovery.A186997.TailOrders.source_dyadic_order._proof_1_6 | #[propext, Classical.choice, Quot.sound]
+A186997DyadicResolution | GovernedDiscovery.A186997.TailOrders.source_dyadic_order._proof_1_7 | #[propext, Classical.choice, Quot.sound]
+A186997DyadicResolution | GovernedDiscovery.A186997.TailOrders.source_dyadic_order._proof_1_8 | #[propext, Classical.choice, Quot.sound]
+A186997DyadicResolution | GovernedDiscovery.A186997.TailOrders.source_dyadic_order._proof_1_9 | #[propext, Classical.choice, Quot.sound]
+A186997DyadicResolution | GovernedDiscovery.A186997.TailOrders.source_dyadic_order._simp_1_11 | #[propext]
+A186997DyadicResolution | GovernedDiscovery.A186997.TailOrders.source_dyadic_order._simp_1_15 | #[propext]
+A186997DyadicResolution | GovernedDiscovery.A186997.TailOrders.source_exists_unique | #[propext, Classical.choice, Quot.sound]
+A186997PrimeCounterexamples | GovernedDiscovery.A186997.TailOrders.cutoff_one_counterexample | #[propext, Classical.choice, Quot.sound]
+A186997PrimeCounterexamples | GovernedDiscovery.A186997.TailOrders.cutoff_one_counterexample._proof_1_1 | #[propext, Classical.choice, Quot.sound]
+A186997PrimeCounterexamples | GovernedDiscovery.A186997.TailOrders.five_counterexample | #[propext, Classical.choice, Quot.sound]
+A186997PrimeCounterexamples | GovernedDiscovery.A186997.TailOrders.five_counterexample._proof_1_1 | #[propext, Classical.choice, Quot.sound]
+A186997PrimeCounterexamples | GovernedDiscovery.A186997.TailOrders.three_counterexample | #[propext, Classical.choice, Quot.sound]
+A186997PrimeCounterexamples | GovernedDiscovery.A186997.TailOrders.three_counterexample._proof_1_1 | #[propext, Classical.choice, Quot.sound]
+A186997PrimeCounterexamples | _private.A186997PrimeCounterexamples.0.GovernedDiscovery.A186997.TailOrders.endpoint_numeric | #[propext, Classical.choice, Quot.sound]
+A186997PrimeCounterexamples | _private.A186997PrimeCounterexamples.0.GovernedDiscovery.A186997.TailOrders.endpoint_numeric._proof_1_1 | #[propext, Quot.sound]
+A186997PrimeCounterexamples | _private.A186997PrimeCounterexamples.0.GovernedDiscovery.A186997.TailOrders.k2_value | #[propext, Classical.choice, Quot.sound]
+A186997PrimeCounterexamples | _private.A186997PrimeCounterexamples.0.GovernedDiscovery.A186997.TailOrders.last_two | #[propext, Classical.choice, Quot.sound]
+A186997PrimeCounterexamples | _private.A186997PrimeCounterexamples.0.GovernedDiscovery.A186997.TailOrders.last_two._proof_1_10 | #[propext, Classical.choice, Quot.sound]
+A186997PrimeCounterexamples | _private.A186997PrimeCounterexamples.0.GovernedDiscovery.A186997.TailOrders.last_two._proof_1_6 | #[propext, Classical.choice, Quot.sound]
+A186997PrimeCounterexamples | _private.A186997PrimeCounterexamples.0.GovernedDiscovery.A186997.TailOrders.last_two._proof_1_7 | #[propext, Classical.choice, Quot.sound]
+A186997PrimeCounterexamples | _private.A186997PrimeCounterexamples.0.GovernedDiscovery.A186997.TailOrders.last_two._proof_1_8 | #[propext, Classical.choice, Quot.sound]
+A186997PrimeCounterexamples | _private.A186997PrimeCounterexamples.0.GovernedDiscovery.A186997.TailOrders.last_two._proof_1_9 | #[propext, Classical.choice, Quot.sound]
+A186997PrimeCounterexamples | _private.A186997PrimeCounterexamples.0.GovernedDiscovery.A186997.TailOrders.last_two._simp_1_1 | #[propext]
+A186997PrimeCounterexamples | _private.A186997PrimeCounterexamples.0.GovernedDiscovery.A186997.TailOrders.last_two._simp_1_2 | #[propext, Classical.choice, Quot.sound]
+A186997PrimeCounterexamples | _private.A186997PrimeCounterexamples.0.GovernedDiscovery.A186997.TailOrders.last_two._simp_1_3 | #[propext, Classical.choice, Quot.sound]
+A186997PrimeCounterexamples | _private.A186997PrimeCounterexamples.0.GovernedDiscovery.A186997.TailOrders.last_two._simp_1_4 | #[propext, Classical.choice, Quot.sound]
+A186997PrimeCounterexamples | _private.A186997PrimeCounterexamples.0.GovernedDiscovery.A186997.TailOrders.last_two._simp_1_5 | #[propext, Classical.choice, Quot.sound]
+A186997Series | GovernedDiscovery.A186997.H.eq_1 | #[propext, Classical.choice, Quot.sound]
+A186997Series | GovernedDiscovery.A186997.H_coeff | #[propext, Classical.choice, Quot.sound]
+A186997Series | GovernedDiscovery.A186997.H_constant | #[propext, Classical.choice, Quot.sound]
+A186997Series | GovernedDiscovery.A186997.H_eq | #[propext, Classical.choice, Quot.sound]
+A186997Series | GovernedDiscovery.A186997.H_one | #[propext, Classical.choice, Quot.sound]
+A186997Series | GovernedDiscovery.A186997.H_pow_coeff_one | #[propext, Classical.choice, Quot.sound]
+A186997Series | GovernedDiscovery.A186997.H_pow_coeff_zero | #[propext, Classical.choice, Quot.sound]
+A186997Series | GovernedDiscovery.A186997.X_mul_series | #[propext, Classical.choice, Quot.sound]
+A186997Series | GovernedDiscovery.A186997.coeff_decomposition | #[propext, Classical.choice, Quot.sound]
+A186997Series | GovernedDiscovery.A186997.coeff_u | #[propext, Classical.choice, Quot.sound]
+A186997Series | GovernedDiscovery.A186997.coeff_u_pow | #[propext, Classical.choice, Quot.sound]
+A186997Series | GovernedDiscovery.A186997.f.eq_1 | #[propext, Classical.choice, Quot.sound]
+A186997Series | GovernedDiscovery.A186997.f_quadratic | #[propext, Classical.choice, Quot.sound]
+A186997Series | GovernedDiscovery.A186997.f_quartic | #[propext, Classical.choice, Quot.sound]
+A186997Series | GovernedDiscovery.A186997.series.eq_1 | #[propext, Classical.choice, Quot.sound]
+A186997Series | GovernedDiscovery.A186997.series_eq | #[propext, Classical.choice, Quot.sound]
+A186997Series | GovernedDiscovery.A186997.series_unique | #[propext, Classical.choice, Quot.sound]
+A186997Series | GovernedDiscovery.A186997.u.eq_1 | #[propext, Classical.choice, Quot.sound]
+A186997Series | GovernedDiscovery.A186997.u_eq | #[propext, Classical.choice, Quot.sound]
+A186997Series | GovernedDiscovery.A186997.v.eq_1 | #[propext, Classical.choice, Quot.sound]
+A186997Series | GovernedDiscovery.A186997.v_eq | #[propext, Classical.choice, Quot.sound]
+A186997Series | _private.A186997Series.0.GovernedDiscovery.A186997.coeff_u_pow_zero | #[propext, Classical.choice, Quot.sound]
+A186997Series | _private.A186997Series.0.GovernedDiscovery.A186997.coeff_v | #[propext, Classical.choice, Quot.sound]
+A186997Series | _private.A186997Series.0.GovernedDiscovery.A186997.coeff_v._proof_1_2 | #[propext, Quot.sound]
+A186997Series | _private.A186997Series.0.GovernedDiscovery.A186997.coeff_v._proof_1_3 | #[propext, Quot.sound]
+A186997Series | _private.A186997Series.0.GovernedDiscovery.A186997.u_substitutable | #[propext, Classical.choice, Quot.sound]
+A186997TailOrders | GovernedDiscovery.A186997.TailOrders.adjacent | #[propext, Classical.choice, Quot.sound]
+A186997TailOrders | GovernedDiscovery.A186997.TailOrders.adjacent._proof_1_1 | #[propext, Quot.sound]
+A186997TailOrders | GovernedDiscovery.A186997.TailOrders.adjacent._proof_1_2 | #[propext, Classical.choice, Quot.sound]
+A186997TailOrders | GovernedDiscovery.A186997.TailOrders.adjacent._proof_1_3 | #[propext, Classical.choice, Quot.sound]
+A186997TailOrders | GovernedDiscovery.A186997.TailOrders.adjacent._proof_1_4 | #[propext, Classical.choice, Quot.sound]
+A186997TailOrders | GovernedDiscovery.A186997.TailOrders.adjacent._proof_1_5 | #[propext, Classical.choice, Quot.sound]
+A186997TailOrders | GovernedDiscovery.A186997.TailOrders.adjacent._proof_1_6 | #[propext, Classical.choice, Quot.sound]
+A186997TailOrders | GovernedDiscovery.A186997.TailOrders.order_digits | #[propext, Classical.choice, Quot.sound]
+A186997TailOrders | GovernedDiscovery.A186997.TailOrders.order_digits._proof_1_1 | #[propext, Quot.sound]
+A186997TailOrders | GovernedDiscovery.A186997.TailOrders.order_digits._proof_1_2 | #[propext, Classical.choice, Quot.sound]
+A186997TailOrders | GovernedDiscovery.A186997.TailOrders.order_digits._proof_1_3 | #[propext, Classical.choice, Quot.sound]
+A186997TailOrders | GovernedDiscovery.A186997.TailOrders.term.eq_1 | #[propext, Classical.choice, Quot.sound]
+A186997TailOrders | GovernedDiscovery.A186997.TailOrders.term_ne_zero | #[propext, Classical.choice, Quot.sound]
+A186997TailOrders | GovernedDiscovery.A186997.TailOrders.term_order | #[propext, Classical.choice, Quot.sound]
+A186997TailOrders | GovernedDiscovery.A186997.TailOrders.term_order._proof_1_1 | #[propext, Classical.choice, Quot.sound]
+A186997TailOrders | GovernedDiscovery.A186997.TailOrders.term_order._proof_1_2 | #[propext, Classical.choice, Quot.sound]
+A186997TailOrders | GovernedDiscovery.A186997.TailOrders.term_order._proof_1_3 | #[propext, Classical.choice, Quot.sound]
+A186997TailOrders | GovernedDiscovery.A186997.TailOrders.term_order._proof_1_4 | #[propext, Classical.choice, Quot.sound]
+A186997TailOrders | GovernedDiscovery.A186997.TailOrders.term_order._proof_1_5 | #[propext, Classical.choice, Quot.sound]
+A186997TailOrders | GovernedDiscovery.A186997.TailOrders.term_order._proof_1_6 | #[propext, Classical.choice, Quot.sound]
+A186997TailOrders | GovernedDiscovery.A186997.TailOrders.term_order._proof_1_7 | #[propext, Classical.choice, Quot.sound]
+A186997TailOrders | GovernedDiscovery.A186997.TailOrders.term_order._proof_1_8 | #[propext, Classical.choice, Quot.sound]
+A186997TailOrders | GovernedDiscovery.A186997.TailOrders.term_order._proof_1_9 | #[propext, Classical.choice, Quot.sound]
+A186997TailOrders | _private.A186997TailOrders.0.GovernedDiscovery.A186997.TailOrders.coeff_power_nz | #[propext, Classical.choice, Quot.sound]
+A186997TailOrders | _private.A186997TailOrders.0.GovernedDiscovery.A186997.TailOrders.coeff_power_nz._proof_1_1 | #[propext, Classical.choice, Quot.sound]
+A186997TailOrders | _private.A186997TailOrders.0.GovernedDiscovery.A186997.TailOrders.coeff_power_nz._proof_1_2 | #[propext, Classical.choice, Quot.sound]
+A186997TailOrders | _private.A186997TailOrders.0.GovernedDiscovery.A186997.TailOrders.digit_parity | #[propext, Classical.choice, Quot.sound]
+A186997TailOrders | _private.A186997TailOrders.0.GovernedDiscovery.A186997.TailOrders.digit_parity._proof_1_1 | #[propext, Quot.sound]
+A186997TailOrders | _private.A186997TailOrders.0.GovernedDiscovery.A186997.TailOrders.shift | #[propext, Classical.choice, Quot.sound]
+AutomaticRepunitRadix | GovernedDiscovery.AutomaticRepunitRadix.driver_iff | #[propext, Classical.choice, Quot.sound]
+AutomaticRepunitRadix | GovernedDiscovery.AutomaticRepunitRadix.foreign_support_bound | #[propext, Classical.choice, Quot.sound]
+AutomaticRepunitRadix | GovernedDiscovery.AutomaticRepunitRadix.radix_forced | #[propext, Classical.choice, Quot.sound]
+AutomaticRepunitRadix | _private.AutomaticRepunitRadix.0.GovernedDiscovery.AutomaticRepunitRadix.canonical_accept | #[propext, Quot.sound]
+AutomaticRepunitRadix | _private.AutomaticRepunitRadix.0.GovernedDiscovery.AutomaticRepunitRadix.projection | #[]
+AutomaticRepunitRadix | _private.AutomaticRepunitRadix.0.GovernedDiscovery.AutomaticRepunitRadix.spelling | #[propext, Classical.choice, Quot.sound]
+AutomaticRepunitRadix | _private.AutomaticRepunitRadix.0.GovernedDiscovery.AutomaticRepunitRadix.value_eq | #[propext]
+BivariateSourceDiagonal | GovernedDiscovery.BivariateSource.at_row | #[propext, Classical.choice, Quot.sound]
+BivariateSourceDiagonal | GovernedDiscovery.BivariateSource.constRow.eq_1 | #[propext, Classical.choice, Quot.sound]
+BivariateSourceDiagonal | GovernedDiscovery.BivariateSource.diagonal_value | #[propext, Classical.choice, Quot.sound]
+BivariateSourceDiagonal | GovernedDiscovery.BivariateSource.rational_source | #[propext, Classical.choice, Quot.sound]
+BivariateSourceDiagonal | GovernedDiscovery.BivariateSource.rational_source._simp_1_1 | #[]
+BivariateSourceDiagonal | GovernedDiscovery.BivariateSource.rational_source._simp_1_3 | #[propext]
+BivariateSourceDiagonal | GovernedDiscovery.BivariateSource.rows._proof_1 | #[propext]
+BivariateSourceDiagonal | GovernedDiscovery.BivariateSource.rows_mul | #[propext, Classical.choice, Quot.sound]
+BivariateSourceDiagonal | GovernedDiscovery.BivariateSource.rows_shift | #[propext, Classical.choice, Quot.sound]
+BivariateSourceDiagonal | GovernedDiscovery.BivariateSource.rows_shift._simp_1_1 | #[propext, Classical.choice, Quot.sound]
+BivariateSourceDiagonal | GovernedDiscovery.BivariateSource.rows_shift._simp_1_2 | #[propext]
+BivariateSourceDiagonal | _private.BivariateSourceDiagonal.0.GovernedDiscovery.BivariateSource.embed_coe | #[propext, Classical.choice, Quot.sound]
+BivariateSourceDiagonal | _private.BivariateSourceDiagonal.0.GovernedDiscovery.BivariateSource.embed_row | #[propext, Classical.choice, Quot.sound]
+BivariateSourceDiagonal | _private.BivariateSourceDiagonal.0.GovernedDiscovery.BivariateSource.rows_C | #[propext, Classical.choice, Quot.sound]
+BivariateSourceDiagonal | _private.BivariateSourceDiagonal.0.GovernedDiscovery.BivariateSource.rows_one | #[propext, Classical.choice, Quot.sound]
+BivariateSourceDiagonal | _private.BivariateSourceDiagonal.0.GovernedDiscovery.BivariateSource.rows_ypow | #[propext, Classical.choice, Quot.sound]
+BivariateSourceDiagonal | _private.BivariateSourceDiagonal.0.GovernedDiscovery.BivariateSource.rows_ypow._simp_1_1 | #[propext, Classical.choice, Quot.sound]
+BoundedDFAComparison | GovernedDiscovery.BoundedDFAComparison.accepts_eq_iff_bounded | #[propext, Classical.choice, Quot.sound]
+BoundedDFAComparison | GovernedDiscovery.BoundedDFAComparison.accepts_eq_iff_bounded._simp_1_1 | #[propext]
+BoundedDFAComparison | GovernedDiscovery.BoundedDFAComparison.counterexample.eq_1 | #[propext, Classical.choice, Quot.sound]
+BoundedDFAComparison | GovernedDiscovery.BoundedDFAComparison.counterexample_none_iff | #[propext, Classical.choice, Quot.sound]
+BoundedDFAComparison | GovernedDiscovery.BoundedDFAComparison.counterexample_none_iff._simp_1_2 | #[propext, Classical.choice, Quot.sound]
+BoundedDFAComparison | GovernedDiscovery.BoundedDFAComparison.counterexample_none_iff._simp_1_3 | #[propext]
+BoundedDFAComparison | GovernedDiscovery.BoundedDFAComparison.counterexample_some_sound | #[propext, Classical.choice, Quot.sound]
+BoundedDFAComparison | GovernedDiscovery.BoundedDFAComparison.mem_wordsBelow | #[propext, Classical.choice, Quot.sound]
+BoundedDFAComparison | GovernedDiscovery.BoundedDFAComparison.short_representative | #[propext, Classical.choice, Quot.sound]
+BoundedDFAComparison | GovernedDiscovery.BoundedDFAComparison.short_representative._proof_1_1 | #[propext, Classical.choice, Quot.sound]
+BoundedDFAComparison | GovernedDiscovery.BoundedDFAComparison.short_representative._proof_1_2 | #[propext, Classical.choice, Quot.sound]
+BoundedDFAComparison | GovernedDiscovery.BoundedDFAComparison.wordsBelow.eq_1 | #[]
+BoundedDFAComparison | GovernedDiscovery.BoundedDFAComparison.wordsBelow.eq_2 | #[]
+BoundedDFAComparison | GovernedDiscovery.BoundedDFAComparison.wordsBelow.eq_def | #[]
+BoundedDFAComparison | _private.BoundedDFAComparison.0.GovernedDiscovery.BoundedDFAComparison.eval_pair | #[]
+BoundedDFAComparison | _private.BoundedDFAComparison.0.GovernedDiscovery.BoundedDFAComparison.wordsBelow.match_1.eq_1 | #[]
+BoundedDFAComparison | _private.BoundedDFAComparison.0.GovernedDiscovery.BoundedDFAComparison.wordsBelow.match_1.eq_2 | #[]
+BoundedMultiplierGap | GovernedDiscovery.PolynomialRigidity.degree_bounded_iff_gap | #[propext, Classical.choice, Quot.sound]
+BoundedMultiplierGap | GovernedDiscovery.PolynomialRigidity.degree_bounded_iff_gap._proof_1_1 | #[propext, Classical.choice, Quot.sound]
+BoundedMultiplierGap | GovernedDiscovery.PolynomialRigidity.degree_bounded_iff_gap._proof_1_2 | #[propext, Classical.choice, Quot.sound]
+BoundedMultiplierGap | GovernedDiscovery.PolynomialRigidity.degree_bounded_iff_gap._proof_1_3 | #[propext, Classical.choice, Quot.sound]
+BoundedMultiplierGap | GovernedDiscovery.PolynomialRigidity.degree_bounded_iff_gap._proof_1_4 | #[propext, Classical.choice, Quot.sound]
+BoundedMultiplierGap | GovernedDiscovery.PolynomialRigidity.degree_bounded_iff_gap._proof_1_5 | #[propext, Classical.choice, Quot.sound]
+BoundedMultiplierGap | GovernedDiscovery.PolynomialRigidity.degree_bounded_iff_gap._proof_1_6 | #[propext, Classical.choice, Quot.sound]
+BoundedMultiplierGap | GovernedDiscovery.PolynomialRigidity.degree_bounded_iff_gap._proof_1_7 | #[propext, Classical.choice, Quot.sound]
+CartierDigitMachine | GovernedDiscovery.MultivariateCartier.diagonalExponent._proof_1 | #[propext, Classical.choice, Quot.sound]
+CartierDigitMachine | GovernedDiscovery.MultivariateCartier.diagonalExponent_apply | #[propext, Classical.choice, Quot.sound]
+CartierDigitMachine | GovernedDiscovery.MultivariateCartier.diagonalExponent_step | #[propext, Classical.choice, Quot.sound]
+CartierDigitMachine | GovernedDiscovery.MultivariateCartier.diagonalExponent_step._proof_1_1 | #[propext, Quot.sound]
+CartierDigitMachine | GovernedDiscovery.MultivariateCartier.diagonalExponent_zero | #[propext, Classical.choice, Quot.sound]
+CartierDigitMachine | GovernedDiscovery.MultivariateCartier.digits._proof_1 | #[propext, Classical.choice, Quot.sound]
+CartierDigitMachine | GovernedDiscovery.MultivariateCartier.digits.eq_1 | #[propext, Classical.choice, Quot.sound]
+CartierDigitMachine | GovernedDiscovery.MultivariateCartier.digits_value | #[propext, Classical.choice, Quot.sound]
+CartierDigitMachine | GovernedDiscovery.MultivariateCartier.word_correct | #[propext, Classical.choice, Quot.sound]
+CartierPrimePower | GovernedDiscovery.MultivariateCartier.frobenius_denominator | #[propext, Classical.choice, Quot.sound]
+CartierPrimePower | GovernedDiscovery.MultivariateCartier.power_lift | #[propext, Classical.choice, Quot.sound]
+CartierPrimePower | GovernedDiscovery.MultivariateCartier.power_lift._proof_1_1 | #[propext, Quot.sound]
+CartierPrimePower | GovernedDiscovery.MultivariateCartier.prime_power_transition | #[propext, Classical.choice, Quot.sound]
+CartierPrimePower | _private.CartierPrimePower.0.GovernedDiscovery.MultivariateCartier.integral_seed | #[propext, Classical.choice, Quot.sound]
+CartierPrimePower | _private.CartierPrimePower.0.GovernedDiscovery.MultivariateCartier.raise_congruence | #[propext, Classical.choice, Quot.sound]
+CartierPrimePower | _private.CartierPrimePower.0.GovernedDiscovery.MultivariateCartier.raise_congruence._proof_1_1 | #[propext, Quot.sound]
+CartierStateBound | GovernedDiscovery.MultivariateCartier.box_state_card_le | #[propext, Classical.choice, Quot.sound]
+CompositeRepunitNoHoles | GovernedDiscovery.CompositeRepunitNoHoles.full_support_and_residues | #[propext, Classical.choice, Quot.sound]
+CompositeRepunitNoHoles | GovernedDiscovery.CompositeRepunitNoHoles.full_support_and_residues._proof_1_1 | #[propext, Classical.choice, Quot.sound]
+CompositeRepunitNoHoles | GovernedDiscovery.CompositeRepunitNoHoles.full_support_and_residues._proof_1_2 | #[propext, Classical.choice, Quot.sound]
+CompositeRepunitNoHoles | GovernedDiscovery.CompositeRepunitNoHoles.thin_unbounded_iff_exact | #[propext, Classical.choice, Quot.sound]
+CompositeSupport | GovernedDiscovery.coeff_one_plus_X_pow | #[propext, Classical.choice, Quot.sound]
+CompositeSupport | GovernedDiscovery.composite_support_iff | #[propext, Classical.choice, Quot.sound]
+CompositeSupport | GovernedDiscovery.composite_support_iff._proof_1_1 | #[propext, Quot.sound]
+CompositeSupport | GovernedDiscovery.composite_support_iff._proof_1_2 | #[propext, Quot.sound]
+CompositeSupport | GovernedDiscovery.composite_support_iff._proof_1_3 | #[propext, Classical.choice, Quot.sound]
+CompositeSupport | GovernedDiscovery.gap_iff_prime_power | #[propext, Classical.choice, Quot.sound]
+CompositeSupport | GovernedDiscovery.gap_iff_prime_power._proof_1_1 | #[propext, Quot.sound]
+CompositeSupport | GovernedDiscovery.gap_iff_prime_power._proof_1_2 | #[propext, Classical.choice, Quot.sound]
+CompositeSupport | GovernedDiscovery.gap_iff_prime_power._proof_1_3 | #[propext, Classical.choice, Quot.sound]
+CompositeSupport | GovernedDiscovery.gap_iff_prime_power._proof_1_4 | #[propext, Classical.choice, Quot.sound]
+CompositeSupport | GovernedDiscovery.gap_iff_prime_power._proof_1_5 | #[propext, Classical.choice, Quot.sound]
+CompositeSupport | GovernedDiscovery.gap_iff_prime_power._proof_1_6 | #[propext, Classical.choice, Quot.sound]
+CompositeSupport | GovernedDiscovery.gap_successor | #[propext, Classical.choice, Quot.sound]
+CompositeSupport | GovernedDiscovery.gap_successor._proof_1_1 | #[propext, Quot.sound]
+CompositeSupport | GovernedDiscovery.integral_composite_support_iff | #[propext, Classical.choice, Quot.sound]
+CompositeSupport | GovernedDiscovery.integral_composite_support_iff._simp_1_1 | #[propext, Classical.choice, Quot.sound]
+CompositeSupport | GovernedDiscovery.prefix_iff_binomial | #[propext, Classical.choice, Quot.sound]
+CompositeSupport | GovernedDiscovery.prefix_iff_binomial._proof_1_1 | #[propext, Quot.sound]
+CompositeSupport | GovernedDiscovery.prefix_iff_binomial._proof_1_2 | #[propext, Quot.sound]
+CompositeSupport | GovernedDiscovery.prefix_iff_binomial._proof_1_3 | #[propext, Quot.sound]
+CompositeSupport | GovernedDiscovery.prefix_iff_binomial._proof_1_4 | #[propext, Quot.sound]
+CompositeSupport | _private.CompositeSupport.0.GovernedDiscovery.coeffs_start | #[propext, Classical.choice, Quot.sound]
+CompositeSupport | _private.CompositeSupport.0.GovernedDiscovery.no_repunit_in_gap | #[propext, Classical.choice, Quot.sound]
+CompositeSupport | _private.CompositeSupport.0.GovernedDiscovery.no_repunit_in_gap._proof_1_1 | #[propext, Quot.sound]
+CompositeSupport | _private.CompositeSupport.0.GovernedDiscovery.power_local | #[propext, Classical.choice, Quot.sound]
+FiniteCartierMachine | GovernedDiscovery.MultivariateCartier.boxStep_value | #[propext, Classical.choice, Quot.sound]
+FiniteCartierMachine | GovernedDiscovery.MultivariateCartier.boxStep_value._proof_1_1 | #[propext, Classical.choice, Quot.sound]
+FiniteCartierMachine | GovernedDiscovery.MultivariateCartier.digits.congr_simp | #[propext, Classical.choice, Quot.sound]
+FiniteCartierMachine | GovernedDiscovery.MultivariateCartier.finite_rational_diagonal | #[propext, Classical.choice, Quot.sound]
+FiniteCartierMachine | GovernedDiscovery.MultivariateCartier.finite_rational_diagonal._proof_1_1 | #[propext, Classical.choice, Quot.sound]
+FiniteCartierMachine | GovernedDiscovery.MultivariateCartier.finite_rational_diagonal_nat | #[propext, Classical.choice, Quot.sound]
+FiniteCartierMachine | _private.FiniteCartierMachine.0.GovernedDiscovery.MultivariateCartier.bounded_of_degree | #[propext, Classical.choice, Quot.sound]
+FiniteCartierMachine | _private.FiniteCartierMachine.0.GovernedDiscovery.MultivariateCartier.trunc_bounded | #[propext, Classical.choice, Quot.sound]
+FiniteDriverAllSlopes | GovernedDiscovery.FiniteDriver.finite_iff_all_slopes | #[propext, Classical.choice, Quot.sound]
+FiniteDriverAllSlopes | GovernedDiscovery.FiniteDriver.finite_iff_all_slopes._proof_1_1 | #[propext, Quot.sound]
+FiniteDriverAllSlopes | GovernedDiscovery.FiniteDriver.finite_iff_bounded_test | #[propext, Classical.choice, Quot.sound]
+FiniteDriverAllSlopes | GovernedDiscovery.FiniteDriver.finite_iff_bounded_test._proof_1_1 | #[propext, Classical.choice, Quot.sound]
+FiniteDriverAllSlopes | _private.FiniteDriverAllSlopes.0.GovernedDiscovery.FiniteDriver.map_equation | #[propext, Classical.choice, Quot.sound]
+FiniteDriverCore | GovernedDiscovery.FiniteDriver.approx.eq_1 | #[propext, Classical.choice, Quot.sound]
+FiniteDriverCore | GovernedDiscovery.FiniteDriver.approx.eq_2 | #[propext, Classical.choice, Quot.sound]
+FiniteDriverCore | GovernedDiscovery.FiniteDriver.approx.eq_def | #[propext, Classical.choice, Quot.sound]
+FiniteDriverCore | GovernedDiscovery.FiniteDriver.coe_comp | #[propext, Classical.choice, Quot.sound]
+FiniteDriverCore | GovernedDiscovery.FiniteDriver.domain_obstruction | #[propext, Classical.choice, Quot.sound]
+FiniteDriverCore | GovernedDiscovery.FiniteDriver.domain_obstruction._proof_1_2 | #[propext, Classical.choice, Quot.sound]
+FiniteDriverCore | GovernedDiscovery.FiniteDriver.domain_obstruction._simp_1_1 | #[propext, Classical.choice, Quot.sound]
+FiniteDriverCore | GovernedDiscovery.FiniteDriver.error_divides | #[propext, Classical.choice, Quot.sound]
+FiniteDriverCore | GovernedDiscovery.FiniteDriver.finite_of_nilpotent_factor | #[propext, Classical.choice, Quot.sound]
+FiniteDriverCore | GovernedDiscovery.FiniteDriver.polynomial_iff_eventually_zero | #[propext, Classical.choice, Quot.sound]
+FiniteDriverCore | GovernedDiscovery.FiniteDriver.polynomial_iff_eventually_zero._proof_1_1 | #[propext, Quot.sound]
+FiniteDriverCore | GovernedDiscovery.FiniteDriver.polynomial_source | #[propext, Classical.choice, Quot.sound]
+FiniteDriverCore | _private.FiniteDriverCore.0.GovernedDiscovery.FiniteDriver.approx.match_1.eq_1 | #[]
+FiniteDriverCore | _private.FiniteDriverCore.0.GovernedDiscovery.FiniteDriver.approx.match_1.eq_2 | #[]
+FiniteDriverDecision | GovernedDiscovery.FiniteDriver.decision_examples | #[propext, Classical.choice, Quot.sound]
+FiniteDriverDecision | GovernedDiscovery.FiniteDriver.finiteSupportB.eq_1 | #[propext, Classical.choice, Quot.sound]
+FiniteDriverDecision | GovernedDiscovery.FiniteDriver.finiteSupportB_iff | #[propext, Classical.choice, Quot.sound]
+FiniteDriverDecision | GovernedDiscovery.FiniteDriver.finiteSupportB_iff._proof_1_5 | #[propext, Classical.choice, Quot.sound]
+FiniteDriverDecision | GovernedDiscovery.FiniteDriver.finiteSupportB_iff._simp_1_2 | #[propext, Quot.sound]
+FiniteDriverDecision | GovernedDiscovery.FiniteDriver.finiteSupportB_iff._simp_1_3 | #[propext, Quot.sound]
+FiniteDriverDecision | GovernedDiscovery.FiniteDriver.finiteSupportB_iff._simp_1_4 | #[propext, Classical.choice, Quot.sound]
+FiniteDriverModular | GovernedDiscovery.FiniteDriver.prime_power_approx | #[propext, Classical.choice, Quot.sound]
+FiniteDriverModular | GovernedDiscovery.FiniteDriver.reduction_val | #[propext, Classical.choice, Quot.sound]
+FiniteDriverModular | GovernedDiscovery.FiniteDriver.unit_finite_iff | #[propext, Classical.choice, Quot.sound]
+FiniteDriverModular | GovernedDiscovery.FiniteDriver.unit_finite_iff._proof_1_1 | #[propext, Classical.choice, Quot.sound]
+FiniteDriverModular | _private.FiniteDriverModular.0.GovernedDiscovery.FiniteDriver.finite_driver_factor | #[propext, Classical.choice, Quot.sound]
+FiniteDriverModular | _private.FiniteDriverModular.0.GovernedDiscovery.FiniteDriver.finite_driver_factor._proof_1_1 | #[propext, Quot.sound]
+FiniteDriverModular | _private.FiniteDriverModular.0.GovernedDiscovery.FiniteDriver.overlap | #[propext, Classical.choice, Quot.sound]
+FinitePolynomialBox | GovernedDiscovery.FinitePolynomialBox.coefficientTable.eq_1 | #[propext, Classical.choice, Quot.sound]
+FinitePolynomialBox | GovernedDiscovery.FinitePolynomialBox.coefficientTable_injective | #[propext, Classical.choice, Quot.sound]
+FinitePolynomialBox | GovernedDiscovery.FinitePolynomialBox.instFiniteSubtypeMvPolynomialFinOfNatNatBounded | #[propext, Classical.choice, Quot.sound]
+FinitePolynomialBox | _private.FinitePolynomialBox.0.GovernedDiscovery.FinitePolynomialBox.index._proof_1 | #[propext, Classical.choice, Quot.sound]
+FinitePolynomialBox | _private.FinitePolynomialBox.0.GovernedDiscovery.FinitePolynomialBox.index.eq_1 | #[propext, Classical.choice, Quot.sound]
+FiniteSourceCutoff | GovernedDiscovery.FiniteSourceCutoff.canonical_finite_bound | #[propext, Classical.choice, Quot.sound]
+FiniteSourceCutoff | GovernedDiscovery.FiniteSourceCutoff.canonical_finite_bound._proof_1_1 | #[propext, Classical.choice, Quot.sound]
+FiniteSourceCutoff | GovernedDiscovery.FiniteSourceCutoff.grow | #[propext, Classical.choice, Quot.sound]
+FiniteSourceCutoff | GovernedDiscovery.FiniteSourceCutoff.grow._proof_1_1 | #[propext, Classical.choice, Quot.sound]
+FiniteSourceCutoff | GovernedDiscovery.FiniteSourceCutoff.grow._proof_1_2 | #[propext, Classical.choice, Quot.sound]
+FiniteSourceCutoff | GovernedDiscovery.FiniteSourceCutoff.grow._proof_1_3 | #[propext, Classical.choice, Quot.sound]
+FiniteSourceCutoff | GovernedDiscovery.FiniteSourceCutoff.source_cutoff | #[propext, Classical.choice, Quot.sound]
+FiniteSourceCutoff | GovernedDiscovery.FiniteSourceCutoff.source_cutoff._proof_1_1 | #[propext, Classical.choice, Quot.sound]
+FiniteSourceCutoff | _private.FiniteSourceCutoff.0.GovernedDiscovery.FiniteSourceCutoff.numerical | #[propext]
+ForeignBaseBound | GovernedDiscovery.ForeignBase.foreign_length_bound | #[propext, Classical.choice, Quot.sound]
+ForeignBaseBound | GovernedDiscovery.ForeignBase.foreign_length_bound._proof_1_1 | #[propext, Classical.choice, Quot.sound]
+ForeignBaseBound | GovernedDiscovery.ForeignBase.foreign_length_bound._proof_1_2 | #[propext, Classical.choice, Quot.sound]
+ForeignBaseBound | GovernedDiscovery.ForeignBase.foreign_length_bound._proof_1_3 | #[propext, Classical.choice, Quot.sound]
+ForeignBaseBound | GovernedDiscovery.ForeignBase.value.eq_1 | #[]
+ForeignBaseBound | GovernedDiscovery.ForeignBase.value.eq_2 | #[]
+ForeignBaseBound | GovernedDiscovery.ForeignBase.value.eq_def | #[]
+ForeignBaseBound | GovernedDiscovery.ForeignBase.value_append | #[propext]
+ForeignBaseBound | GovernedDiscovery.ForeignBase.value_lt | #[propext, Classical.choice, Quot.sound]
+ForeignBaseBound | GovernedDiscovery.ForeignBase.value_lt._proof_1_4 | #[propext, Quot.sound]
+ForeignBaseBound | GovernedDiscovery.ForeignBase.value_lt._proof_1_5 | #[propext, Quot.sound]
+ForeignBaseBound | _private.ForeignBaseBound.0.GovernedDiscovery.ForeignBase.index_mono | #[propext, Quot.sound]
+ForeignBaseBound | _private.ForeignBaseBound.0.GovernedDiscovery.ForeignBase.index_mono._proof_1_1 | #[propext, Quot.sound]
+ForeignBaseBound | _private.ForeignBaseBound.0.GovernedDiscovery.ForeignBase.shorter | #[propext, Classical.choice, Quot.sound]
+ForeignBaseBound | _private.ForeignBaseBound.0.GovernedDiscovery.ForeignBase.shorter._proof_1_1 | #[propext, Quot.sound]
+ForeignBaseBound | _private.ForeignBaseBound.0.GovernedDiscovery.ForeignBase.shorter._proof_1_2 | #[propext, Quot.sound]
+ForeignBaseBound | _private.ForeignBaseBound.0.GovernedDiscovery.ForeignBase.value.match_1.eq_1 | #[]
+ForeignBaseBound | _private.ForeignBaseBound.0.GovernedDiscovery.ForeignBase.value.match_1.eq_2 | #[]
+ForeignPrefixTest | GovernedDiscovery.ForeignPrefixTest.bounded_prefix_forces_short | #[propext, Classical.choice, Quot.sound]
+ForeignPrefixTest | GovernedDiscovery.ForeignPrefixTest.bounded_prefix_forces_short._proof_1_1 | #[propext, Classical.choice, Quot.sound]
+ForeignPrefixTest | GovernedDiscovery.ForeignPrefixTest.bounded_prefix_forces_short._proof_1_2 | #[propext, Classical.choice, Quot.sound]
+ForeignPrefixTest | GovernedDiscovery.ForeignPrefixTest.bounded_prefix_forces_short._proof_1_3 | #[propext, Classical.choice, Quot.sound]
+ForeignPrefixTest | GovernedDiscovery.ForeignPrefixTest.bounded_prefix_forces_short._proof_1_4 | #[propext, Classical.choice, Quot.sound]
+ForeignPrefixTest | GovernedDiscovery.ForeignPrefixTest.bounded_prefix_forces_short._proof_1_5 | #[propext, Classical.choice, Quot.sound]
+ForeignPrefixTest | GovernedDiscovery.ForeignPrefixTest.bounded_prefix_forces_short._proof_1_6 | #[propext, Classical.choice, Quot.sound]
+ForeignPrefixTest | GovernedDiscovery.ForeignPrefixTest.contained_iff_short_test | #[propext, Classical.choice, Quot.sound]
+ForeignPrefixTest | GovernedDiscovery.ForeignPrefixTest.contained_iff_short_test._proof_1_1 | #[propext, Classical.choice, Quot.sound]
+ForeignPrefixTest | GovernedDiscovery.ForeignPrefixTest.intermediate_word | #[propext, Classical.choice, Quot.sound]
+ForeignPrefixTest | GovernedDiscovery.ForeignPrefixTest.intermediate_word._proof_1_1 | #[propext, Classical.choice, Quot.sound]
+ForeignPrefixTest | GovernedDiscovery.ForeignPrefixTest.intermediate_word._proof_1_2 | #[propext, Classical.choice, Quot.sound]
+ForeignPrefixTest | GovernedDiscovery.ForeignPrefixTest.intermediate_word._unary | #[propext, Classical.choice, Quot.sound]
+ForeignPrefixTest | _private.ForeignPrefixTest.0.GovernedDiscovery.ForeignPrefixTest.indices_increase | #[propext, Quot.sound]
+ForeignPrefixTest | _private.ForeignPrefixTest.0.GovernedDiscovery.ForeignPrefixTest.indices_increase._proof_1_1 | #[propext, Quot.sound]
+ForeignPrefixTest | _private.ForeignPrefixTest.0.GovernedDiscovery.ForeignPrefixTest.shorter_value | #[propext, Classical.choice, Quot.sound]
+ForeignPrefixTest | _private.ForeignPrefixTest.0.GovernedDiscovery.ForeignPrefixTest.shorter_value._proof_1_1 | #[propext, Quot.sound]
+ForeignPrefixTest | _private.ForeignPrefixTest.0.GovernedDiscovery.ForeignPrefixTest.shorter_value._proof_1_2 | #[propext, Quot.sound]
+ForeignSourcePrefix | GovernedDiscovery.ForeignSourcePrefix.guard_canonical | #[propext, Quot.sound]
+ForeignSourcePrefix | GovernedDiscovery.ForeignSourcePrefix.guard_covers | #[propext, Classical.choice, Quot.sound]
+ForeignSourcePrefix | GovernedDiscovery.ForeignSourcePrefix.source_prefix | #[propext, Classical.choice, Quot.sound]
+ForeignSourcePrefix | GovernedDiscovery.ForeignSourcePrefix.source_prefix._proof_1_1 | #[propext, Classical.choice, Quot.sound]
+ForeignSourcePrefix | _private.ForeignSourcePrefix.0.GovernedDiscovery.ForeignSourcePrefix.inter_accept | #[propext, Classical.choice, Quot.sound]
+ForeignSourcePrefix | _private.ForeignSourcePrefix.0.GovernedDiscovery.ForeignSourcePrefix.numerical | #[propext]
+FrobeniusOverRing | GeneralizedParity.integral_primePower_iff_residues | #[propext, Classical.choice, Quot.sound]
+FrobeniusOverRing | GeneralizedParity.primePower_coeff | #[propext, Classical.choice, Quot.sound]
+FrobeniusOverRing | GeneralizedParity.primePower_eq_map_expand | #[propext, Classical.choice, Quot.sound]
+FrobeniusOverRing | GeneralizedParity.ring_equation_iff_recurrence | #[propext, Classical.choice, Quot.sound]
+FrobeniusOverRing | GeneralizedParity.ring_equation_iff_residues | #[propext, Classical.choice, Quot.sound]
+FrobeniusOverRing | GeneralizedParity.ring_equation_iff_twisted | #[propext, Classical.choice, Quot.sound]
+FrobeniusOverRing | GeneralizedParity.ring_equation_iff_twisted._simp_1_1 | #[propext]
+FrobeniusOverRing | GeneralizedParity.ring_equation_orbit | #[propext, Classical.choice, Quot.sound]
+FrobeniusOverRing | GeneralizedParity.ring_support_iff_power | #[propext, Classical.choice, Quot.sound]
+HannaCoefficientValuation | GovernedDiscovery.Hanna.central_valuation | #[propext, Classical.choice, Quot.sound]
+HannaCoefficientValuation | GovernedDiscovery.Hanna.central_valuation._proof_1_1 | #[propext, Classical.choice, Quot.sound]
+HannaCoefficientValuation | GovernedDiscovery.Hanna.central_valuation._proof_1_2 | #[propext, Classical.choice, Quot.sound]
+HannaCoefficientValuation | GovernedDiscovery.Hanna.choose_add | #[propext, Classical.choice, Quot.sound]
+HannaCoefficientValuation | GovernedDiscovery.Hanna.choose_add._proof_1_1 | #[propext, Classical.choice, Quot.sound]
+HannaCoefficientValuation | GovernedDiscovery.Hanna.choose_add._proof_1_2 | #[propext, Classical.choice, Quot.sound]
+HannaCoefficientValuation | GovernedDiscovery.Hanna.marked_coefficient_bound | #[propext, Classical.choice, Quot.sound]
+HannaCoefficientValuation | GovernedDiscovery.Hanna.marked_coefficient_bound._proof_1_1 | #[propext, Quot.sound]
+HannaCoefficientValuation | GovernedDiscovery.Hanna.marked_coefficient_bound._proof_1_2 | #[propext, Quot.sound]
+HannaCoefficientValuation | GovernedDiscovery.Hanna.marked_coefficient_bound._proof_1_3 | #[propext, Quot.sound]
+HannaCoefficientValuation | GovernedDiscovery.Hanna.marked_coefficient_bound._proof_1_4 | #[propext, Classical.choice, Quot.sound]
+HannaCoefficientValuation | GovernedDiscovery.Hanna.marked_coefficient_bound._proof_1_5 | #[propext, Classical.choice, Quot.sound]
+HannaCoefficientValuation | GovernedDiscovery.Hanna.marked_numerator_bound | #[propext, Classical.choice, Quot.sound]
+HannaCoefficientValuation | GovernedDiscovery.Hanna.marked_numerator_bound._proof_1_1 | #[propext, Quot.sound]
+HannaCoefficientValuation | GovernedDiscovery.Hanna.marked_numerator_bound._proof_1_2 | #[propext, Quot.sound]
+HannaCoefficientValuation | GovernedDiscovery.Hanna.marked_numerator_bound._proof_1_3 | #[propext, Classical.choice, Quot.sound]
+HannaCoefficientValuation | GovernedDiscovery.Hanna.ones_add_le | #[propext, Classical.choice, Quot.sound]
+HannaCoefficientValuation | GovernedDiscovery.Hanna.ones_add_le._proof_1_1 | #[propext, Classical.choice, Quot.sound]
+HannaCoefficientValuation | GovernedDiscovery.Hanna.ones_double | #[propext, Classical.choice, Quot.sound]
+HannaCoefficientValuation | GovernedDiscovery.Hanna.ones_double._proof_1_1 | #[propext, Quot.sound]
+HannaCoefficientValuation | GovernedDiscovery.Hanna.shifted_choose_bound | #[propext, Classical.choice, Quot.sound]
+HannaCoefficientValuation | GovernedDiscovery.Hanna.shifted_choose_bound._proof_1_1 | #[propext, Classical.choice, Quot.sound]
+HannaCoefficientValuation | GovernedDiscovery.Hanna.shifted_choose_bound._proof_1_2 | #[propext, Classical.choice, Quot.sound]
+HannaCoefficientValuation | GovernedDiscovery.Hanna.shifted_choose_bound._proof_1_3 | #[propext, Classical.choice, Quot.sound]
+HannaCoefficientValuation | GovernedDiscovery.Hanna.v_factorial | #[propext, Classical.choice, Quot.sound]
+HannaCoefficientValuation | GovernedDiscovery.Hanna.v_factorial._proof_1_1 | #[propext, Classical.choice, Quot.sound]
+HannaCoefficientValuation | GovernedDiscovery.Hanna.v_mul | #[propext, Classical.choice, Quot.sound]
+HannaCoefficientValuation | GovernedDiscovery.Hanna.v_pow_two | #[propext, Classical.choice, Quot.sound]
+HannaCoefficientValuation | GovernedDiscovery.Hanna.v₂.eq_1 | #[propext, Classical.choice, Quot.sound]
+HannaCoefficientValuation | _private.HannaCoefficientValuation.0.GovernedDiscovery.Hanna.factorial_step | #[propext, Classical.choice, Quot.sound]
+HannaCoefficientValuation | _private.HannaCoefficientValuation.0.GovernedDiscovery.Hanna.factorial_step._proof_1_1 | #[propext, Classical.choice, Quot.sound]
+ImplicitDiagonal | GovernedDiscovery.ImplicitDiagonal.eval_coeff | #[propext, Classical.choice, Quot.sound]
+ImplicitDiagonal | GovernedDiscovery.ImplicitDiagonal.eval_coeff._proof_1_4 | #[propext, Quot.sound]
+ImplicitDiagonal | GovernedDiscovery.ImplicitDiagonal.power_coeff | #[propext, Classical.choice, Quot.sound]
+ImplicitDiagonal | GovernedDiscovery.ImplicitDiagonal.row.eq_1 | #[propext, Classical.choice, Quot.sound]
+ImplicitDiagonal | GovernedDiscovery.ImplicitDiagonal.row.eq_2 | #[propext, Classical.choice, Quot.sound]
+ImplicitDiagonal | GovernedDiscovery.ImplicitDiagonal.source_diagonal | #[propext, Classical.choice, Quot.sound]
+ImplicitDiagonal | _private.ImplicitDiagonal.0.GovernedDiscovery.ImplicitDiagonal.mult_row | #[propext, Classical.choice, Quot.sound]
+ImplicitDiagonal | _private.ImplicitDiagonal.0.GovernedDiscovery.ImplicitDiagonal.row.match_1.eq_1 | #[]
+ImplicitDiagonal | _private.ImplicitDiagonal.0.GovernedDiscovery.ImplicitDiagonal.row.match_1.eq_2 | #[]
+ImplicitDiagonal | _private.ImplicitDiagonal.0.GovernedDiscovery.ImplicitDiagonal.zero_on_diagonal | #[propext, Classical.choice, Quot.sound]
+ImplicitDiagonal | _private.ImplicitDiagonal.0.GovernedDiscovery.ImplicitDiagonal.zero_on_diagonal._proof_1_1 | #[propext, Classical.choice, Quot.sound]
+LacunaryComposition | GovernedDiscovery.LacunaryComposition.eval_expand | #[propext, Classical.choice, Quot.sound]
+LacunaryComposition | GovernedDiscovery.LacunaryComposition.field_power_expand | #[propext, Classical.choice, Quot.sound]
+LacunaryComposition | GovernedDiscovery.LacunaryComposition.polynomial_expand_contract | #[propext, Classical.choice, Quot.sound]
+LacunaryComposition | GovernedDiscovery.LacunaryComposition.polynomial_residues | #[propext, Classical.choice, Quot.sound]
+LacunaryComposition | GovernedDiscovery.LacunaryComposition.polynomial_residues._proof_1_1 | #[propext, Classical.choice, Quot.sound]
+LacunaryComposition | GovernedDiscovery.LacunaryComposition.polynomial_residues._proof_1_2 | #[propext, Classical.choice, Quot.sound]
+MixedCRT | GovernedDiscovery.MixedCRT.coeff_nonzero_iff | #[propext, Classical.choice, Quot.sound]
+MixedCRT | GovernedDiscovery.MixedCRT.exceptions.eq_1 | #[propext, Classical.choice, Quot.sound]
+MixedCRT | GovernedDiscovery.MixedCRT.mem_exceptions | #[propext, Classical.choice, Quot.sound]
+MixedCRT | GovernedDiscovery.MixedCRT.mem_exceptions._simp_1_2 | #[propext, Classical.choice, Quot.sound]
+MixedCRT | GovernedDiscovery.MixedCRT.nonzero_iff_component | #[propext, Classical.choice, Quot.sound]
+MixedCRT | GovernedDiscovery.MixedCRT.reduction._proof_1 | #[propext, Classical.choice, Quot.sound]
+MixedCRT | GovernedDiscovery.MixedCRT.support_all_bounded | #[propext, Classical.choice, Quot.sound]
+MixedCRT | GovernedDiscovery.MixedCRT.support_eq_union_exceptions | #[propext, Classical.choice, Quot.sound]
+MixedCRT | GovernedDiscovery.MixedCRT.target_iff | #[propext, Classical.choice, Quot.sound]
+MultivariateCartier | GovernedDiscovery.MultivariateCartier.coeff_section | #[propext, Classical.choice, Quot.sound]
+MultivariateCartier | GovernedDiscovery.MultivariateCartier.rational_transition | #[propext, Classical.choice, Quot.sound]
+MultivariateCartier | GovernedDiscovery.MultivariateCartier.rational_transition._proof_1_1 | #[propext, Quot.sound]
+MultivariateCartier | GovernedDiscovery.MultivariateCartier.section_mul_expand | #[propext, Classical.choice, Quot.sound]
+MultivariateCartier | _private.MultivariateCartier.0.GovernedDiscovery.MultivariateCartier.extract_pair | #[propext, Classical.choice, Quot.sound]
+MultivariateCartier | _private.MultivariateCartier.0.GovernedDiscovery.MultivariateCartier.extract_pair._proof_1_1 | #[propext, Classical.choice, Quot.sound]
+MultivariateCartier | _private.MultivariateCartier.0.GovernedDiscovery.MultivariateCartier.scale_injective | #[propext, Classical.choice, Quot.sound]
+NonunitBinomialSupport | GovernedDiscovery.NonunitBinomial.arbitrary_slope_support_iff | #[propext, Classical.choice, Quot.sound]
+NonunitBinomialSupport | GovernedDiscovery.NonunitBinomial.arbitrary_slope_support_iff._proof_1_1 | #[propext, Quot.sound]
+NonunitBinomialSupport | GovernedDiscovery.NonunitBinomial.arbitrary_slope_support_iff._proof_1_2 | #[propext, Quot.sound]
+NonunitBinomialSupport | GovernedDiscovery.NonunitBinomial.arbitrary_slope_support_iff._proof_1_4 | #[propext, Quot.sound]
+NonunitBinomialSupport | GovernedDiscovery.NonunitBinomial.arbitrary_slope_support_iff._simp_1_3 | #[propext, Classical.choice, Quot.sound]
+NonunitBinomialSupport | GovernedDiscovery.NonunitBinomial.cancel_slope | #[propext, Quot.sound]
+NonunitBinomialSupport | GovernedDiscovery.NonunitBinomial.existsUnique_binomial | #[propext, Classical.choice, Quot.sound]
+NonunitBinomialSupport | GovernedDiscovery.NonunitBinomial.quotient_one_zero | #[propext, Classical.choice, Quot.sound]
+NonunitBinomialSupport | GovernedDiscovery.NonunitBinomial.slope_two_mod_twenty_four | #[propext, Classical.choice, Quot.sound]
+NonunitBinomialSupport | _private.NonunitBinomialSupport.0.GovernedDiscovery.NonunitBinomial.binomial_unique | #[propext, Classical.choice, Quot.sound]
+NonunitBinomialSupport | _private.NonunitBinomialSupport.0.GovernedDiscovery.NonunitBinomial.expand_support | #[propext, Classical.choice, Quot.sound]
+NonunitBinomialSupport | _private.NonunitBinomialSupport.0.GovernedDiscovery.NonunitBinomial.index_cancel | #[]
+NonunitBinomialSupport | _private.NonunitBinomialSupport.0.GovernedDiscovery.NonunitBinomial.liftSeries.eq_1 | #[propext, Classical.choice, Quot.sound]
+NonunitBinomialSupport | _private.NonunitBinomialSupport.0.GovernedDiscovery.NonunitBinomial.lift_coeff | #[propext, Classical.choice, Quot.sound]
+NonunitBinomialSupport | _private.NonunitBinomialSupport.0.GovernedDiscovery.NonunitBinomial.model_fixed | #[propext, Classical.choice, Quot.sound]
+NonunitPolynomialSupport | GovernedDiscovery.NonunitPolynomial.all_bounded_drivers_iff | #[propext, Classical.choice, Quot.sound]
+NonunitPolynomialSupport | GovernedDiscovery.NonunitPolynomial.all_bounded_drivers_iff._proof_1_1 | #[propext, Classical.choice, Quot.sound]
+NonunitPolynomialSupport | GovernedDiscovery.NonunitPolynomial.all_bounded_drivers_iff._proof_1_2 | #[propext, Classical.choice, Quot.sound]
+NonunitPolynomialSupport | GovernedDiscovery.NonunitPolynomial.all_bounded_drivers_iff._proof_1_3 | #[propext, Classical.choice, Quot.sound]
+NonunitPolynomialSupport | GovernedDiscovery.NonunitPolynomial.all_bounded_drivers_iff._proof_1_4 | #[propext, Classical.choice, Quot.sound]
+NonunitPolynomialSupport | GovernedDiscovery.NonunitPolynomial.factor_solution | #[propext, Classical.choice, Quot.sound]
+NonunitPolynomialSupport | GovernedDiscovery.NonunitPolynomial.normalized.eq_1 | #[propext, Classical.choice, Quot.sound]
+NonunitPolynomialSupport | GovernedDiscovery.NonunitPolynomial.normalized_degree | #[propext, Classical.choice, Quot.sound]
+NonunitPolynomialSupport | GovernedDiscovery.NonunitPolynomial.normalized_degree._proof_1_1 | #[propext, Classical.choice, Quot.sound]
+NonunitPolynomialSupport | GovernedDiscovery.NonunitPolynomial.normalized_succ | #[propext, Classical.choice, Quot.sound]
+NonunitPolynomialSupport | GovernedDiscovery.NonunitPolynomial.normalized_zero | #[propext, Classical.choice, Quot.sound]
+NonunitPolynomialSupport | _private.NonunitPolynomialSupport.0.GovernedDiscovery.NonunitPolynomial.map_pointed | #[propext, Classical.choice, Quot.sound]
+NonunitPolynomialSupport | _private.NonunitPolynomialSupport.0.GovernedDiscovery.NonunitPolynomial.shape_iff | #[propext, Classical.choice, Quot.sound]
+NonunitPolynomialSupport | _private.NonunitPolynomialSupport.0.GovernedDiscovery.NonunitPolynomial.shape_iff._proof_1_1 | #[propext, Classical.choice, Quot.sound]
+NonunitPolynomialSupport | _private.NonunitPolynomialSupport.0.GovernedDiscovery.NonunitPolynomial.shape_iff._proof_1_2 | #[propext, Classical.choice, Quot.sound]
+PointedCoefficients | GeneralizedParity.coeff_ne_zero_iff | #[propext, Classical.choice, Quot.sound]
+PointedCoefficients | GeneralizedParity.coeff_one_iff | #[propext, Classical.choice, Quot.sound]
+PointedCoefficients | GeneralizedParity.coeff_one_iff_binary | #[propext, Classical.choice, Quot.sound]
+PointedCoefficients | GeneralizedParity.coeff_values | #[propext]
+PointedCoefficients | GeneralizedParity.index_iff_power | #[propext, Classical.choice, Quot.sound]
+PointedCoefficients | GeneralizedParity.index_iff_power._proof_1_1 | #[propext, Quot.sound]
+PointedCoefficients | GeneralizedParity.index_iff_power._proof_1_2 | #[propext, Quot.sound]
+PointedCoefficients | GeneralizedParity.index_iff_power._proof_1_3 | #[propext, Quot.sound]
+PointedCoefficients | GeneralizedParity.index_iff_power._proof_1_4 | #[propext, Quot.sound]
+PointedCoefficients | GeneralizedParity.index_succ_iff | #[propext]
+PointedCoefficients | GeneralizedParity.recurrence_of_coeff_values | #[propext, Classical.choice, Quot.sound]
+PointedCoefficients | GeneralizedParity.repunitIndex.eq_1 | #[]
+PointedCoefficients | GeneralizedParity.repunitIndex.eq_2 | #[]
+PointedCoefficients | GeneralizedParity.repunitIndex.eq_def | #[]
+PointedCoefficients | GeneralizedParity.repunitIndex_binary | #[propext, Classical.choice, Quot.sound]
+PointedCoefficients | GeneralizedParity.repunitIndex_eq_sum | #[propext, Quot.sound]
+PointedCoefficients | GeneralizedParity.repunitIndex_mul_add_one | #[propext, Classical.choice, Quot.sound]
+PointedCoefficients | GeneralizedParity.repunitIndex_mul_add_one._proof_1_4 | #[propext, Quot.sound]
+PointedCoefficients | GeneralizedParity.repunitIndex_mul_add_one._proof_1_5 | #[propext, Classical.choice, Quot.sound]
+PointedCoefficients | GeneralizedParity.repunitIndex_succ_add | #[propext, Quot.sound]
+PointedCoefficients | GeneralizedParity.repunitIndex_succ_add._proof_1_4 | #[propext, Quot.sound]
+PointedCoefficients | _private.PointedCoefficients.0.GeneralizedParity.repunitIndex.match_1.eq_1 | #[]
+PointedCoefficients | _private.PointedCoefficients.0.GeneralizedParity.repunitIndex.match_1.eq_2 | #[]
+PointedPolynomialExistence | GovernedDiscovery.PolynomialRigidity.approximation.eq_1 | #[propext, Classical.choice, Quot.sound]
+PointedPolynomialExistence | GovernedDiscovery.PolynomialRigidity.approximation.eq_2 | #[propext, Classical.choice, Quot.sound]
+PointedPolynomialExistence | GovernedDiscovery.PolynomialRigidity.approximation.eq_def | #[propext, Classical.choice, Quot.sound]
+PointedPolynomialExistence | GovernedDiscovery.PolynomialRigidity.approximation_step | #[propext, Classical.choice, Quot.sound]
+PointedPolynomialExistence | GovernedDiscovery.PolynomialRigidity.coefficient_stable | #[propext, Classical.choice, Quot.sound]
+PointedPolynomialExistence | GovernedDiscovery.PolynomialRigidity.coefficient_stable._proof_1_1 | #[propext, Quot.sound]
+PointedPolynomialExistence | GovernedDiscovery.PolynomialRigidity.existsUnique_at_one | #[propext, Classical.choice, Quot.sound]
+PointedPolynomialExistence | GovernedDiscovery.PolynomialRigidity.existsUnique_pointed | #[propext, Classical.choice, Quot.sound]
+PointedPolynomialExistence | GovernedDiscovery.PolynomialRigidity.gains_one | #[propext, Classical.choice, Quot.sound]
+PointedPolynomialExistence | GovernedDiscovery.PolynomialRigidity.solution.eq_1 | #[propext, Classical.choice, Quot.sound]
+PointedPolynomialExistence | GovernedDiscovery.PolynomialRigidity.solution_accuracy | #[propext, Classical.choice, Quot.sound]
+PointedPolynomialExistence | GovernedDiscovery.PolynomialRigidity.solution_accuracy._proof_1_2 | #[propext, Quot.sound]
+PointedPolynomialExistence | GovernedDiscovery.PolynomialRigidity.solution_equation | #[propext, Classical.choice, Quot.sound]
+PointedPolynomialExistence | GovernedDiscovery.PolynomialRigidity.solution_equation._proof_1_1 | #[propext, Quot.sound]
+PointedPolynomialExistence | GovernedDiscovery.PolynomialRigidity.solution_unique | #[propext, Classical.choice, Quot.sound]
+PointedPolynomialExistence | _private.PointedPolynomialExistence.0.GovernedDiscovery.PolynomialRigidity.approximation.match_1.eq_1 | #[]
+PointedPolynomialExistence | _private.PointedPolynomialExistence.0.GovernedDiscovery.PolynomialRigidity.approximation.match_1.eq_2 | #[]
+PolynomialMapCertificate | GovernedDiscovery.PolynomialMapCertificate.certify_difference | #[propext, Classical.choice, Quot.sound]
+PolynomialMapCertificate | GovernedDiscovery.PolynomialMapCertificate.coeff_ofList | #[propext, Classical.choice, Quot.sound]
+PolynomialMapCertificate | GovernedDiscovery.PolynomialMapCertificate.ofList.eq_1 | #[propext, Classical.choice, Quot.sound]
+PolynomialMapCertificate | GovernedDiscovery.PolynomialMapCertificate.ofList.eq_2 | #[propext, Classical.choice, Quot.sound]
+PolynomialMapCertificate | GovernedDiscovery.PolynomialMapCertificate.ofList.eq_def | #[propext, Classical.choice, Quot.sound]
+PolynomialMapCertificate | _private.PolynomialMapCertificate.0.GovernedDiscovery.PolynomialMapCertificate.ofList.match_1.eq_1 | #[]
+PolynomialMapCertificate | _private.PolynomialMapCertificate.0.GovernedDiscovery.PolynomialMapCertificate.ofList.match_1.eq_2 | #[]
+PolynomialRigidity | GovernedDiscovery.PolynomialRigidity.detects_multipliers_iff_regular | #[propext, Classical.choice, Quot.sound]
+PolynomialRigidity | GovernedDiscovery.PolynomialRigidity.detects_multipliers_iff_regular._proof_1_1 | #[propext, Quot.sound]
+PolynomialRigidity | GovernedDiscovery.PolynomialRigidity.first_difference_general | #[propext, Classical.choice, Quot.sound]
+PolynomialRigidity | GovernedDiscovery.PolynomialRigidity.first_difference_general._proof_1_1 | #[propext, Quot.sound]
+PolynomialRigidity | GovernedDiscovery.PolynomialRigidity.first_discrepancy | #[propext, Classical.choice, Quot.sound]
+PolynomialRigidity | GovernedDiscovery.PolynomialRigidity.first_discrepancy_at_one | #[propext, Classical.choice, Quot.sound]
+PolynomialRigidity | GovernedDiscovery.PolynomialRigidity.first_discrepancy_at_one._simp_1_1 | #[propext]
+PolynomialRigidity | GovernedDiscovery.PolynomialRigidity.prefix_iff | #[propext, Classical.choice, Quot.sound]
+PolynomialRigidity | GovernedDiscovery.PolynomialRigidity.prefix_iff_of_regular | #[propext, Classical.choice, Quot.sound]
+PolynomialRigidity | GovernedDiscovery.PolynomialRigidity.prefix_iff_of_regular._proof_1_1 | #[propext, Quot.sound]
+PolynomialRigidity | GovernedDiscovery.PolynomialRigidity.prefix_iff_of_regular._proof_1_2 | #[propext, Quot.sound]
+PolynomialRigidity | GovernedDiscovery.PolynomialRigidity.prefix_iff_of_regular._proof_1_3 | #[propext, Quot.sound]
+PolynomialRigidity | GovernedDiscovery.PolynomialRigidity.prefix_iff_of_unit | #[propext, Classical.choice, Quot.sound]
+PolynomialRigidity | GovernedDiscovery.PolynomialRigidity.rigidity_at_one | #[propext, Classical.choice, Quot.sound]
+PolynomialRigidity | GovernedDiscovery.PolynomialRigidity.rigidity_iff_of_unit | #[propext, Classical.choice, Quot.sound]
+PolynomialRigidity | GovernedDiscovery.PolynomialRigidity.rigidity_iff_of_unit._proof_1_1 | #[propext, Quot.sound]
+PolynomialRigidity | GovernedDiscovery.PolynomialRigidity.translate_fixed | #[propext, Classical.choice, Quot.sound]
+PolynomialRigidity | _private.PolynomialRigidity.0.GovernedDiscovery.PolynomialRigidity.constant_eval | #[propext, Classical.choice, Quot.sound]
+PolynomialRigidity | _private.PolynomialRigidity.0.GovernedDiscovery.PolynomialRigidity.eval_difference_dvd | #[propext, Classical.choice, Quot.sound]
+PolynomialRigidity | _private.PolynomialRigidity.0.GovernedDiscovery.PolynomialRigidity.solve_difference | #[propext, Classical.choice, Quot.sound]
+PolynomialRigidity | _private.PolynomialRigidity.0.GovernedDiscovery.PolynomialRigidity.solve_difference._proof_1_1 | #[propext, Quot.sound]
+PolynomialRigidity | _private.PolynomialRigidity.0.GovernedDiscovery.PolynomialRigidity.solve_difference._proof_1_2 | #[propext, Quot.sound]
+PrescribedCorrection | GeneralizedParity.existsUnique_prescribed_correction | #[propext, Classical.choice, Quot.sound]
+PrescribedCorrection | GeneralizedParity.existsUnique_with_offset | #[propext, Classical.choice, Quot.sound]
+PrescribedCorrection | _private.PrescribedCorrection.0.GeneralizedParity.coefficientWithCorrection._proof_1 | #[propext, Classical.choice, Quot.sound]
+PrescribedCorrection | _private.PrescribedCorrection.0.GeneralizedParity.coefficientWithCorrection.eq_1 | #[propext, Classical.choice, Quot.sound]
+PrescribedCorrection | _private.PrescribedCorrection.0.GeneralizedParity.coefficientWithCorrection.eq_2 | #[propext, Classical.choice, Quot.sound]
+PrescribedCorrection | _private.PrescribedCorrection.0.GeneralizedParity.coefficientWithCorrection.eq_def | #[propext, Classical.choice, Quot.sound]
+PrescribedCorrection | _private.PrescribedCorrection.0.GeneralizedParity.coefficientWithCorrection.match_1._arg_pusher | #[]
+PrescribedCorrection | _private.PrescribedCorrection.0.GeneralizedParity.coefficientWithCorrection.match_1.eq_1 | #[]
+PrescribedCorrection | _private.PrescribedCorrection.0.GeneralizedParity.coefficientWithCorrection.match_1.eq_2 | #[]
+PrescribedCorrection | _private.PrescribedCorrection.0.GeneralizedParity.power_coefficient_local | #[propext, Classical.choice, Quot.sound]
+PrescribedCorrection | _private.PrescribedCorrection.0.GeneralizedParity.prescribed_equation_iff | #[propext, Classical.choice, Quot.sound]
+PrescribedCorrection | _private.PrescribedCorrection.0.GeneralizedParity.prescribed_equation_iff._simp_1_1 | #[propext]
+PrescribedSupportPrefix | GovernedDiscovery.PrescribedSupportPrefix.compatible_prefix | #[propext, Classical.choice, Quot.sound]
+PrescribedSupportPrefix | GovernedDiscovery.PrescribedSupportPrefix.exact_iff_finite_test | #[propext, Classical.choice, Quot.sound]
+PrescribedSupportPrefix | GovernedDiscovery.PrescribedSupportPrefix.prescribed_support_iff | #[propext, Classical.choice, Quot.sound]
+PrescribedSupportPrefix | GovernedDiscovery.PrescribedSupportPrefix.thin_iff_prefix | #[propext, Classical.choice, Quot.sound]
+PrescribedSupportPrefix | _private.PrescribedSupportPrefix.0.GovernedDiscovery.PrescribedSupportPrefix.primary_prefix | #[propext, Classical.choice, Quot.sound]
+PrescribedSupportPrefix | _private.PrescribedSupportPrefix.0.GovernedDiscovery.PrescribedSupportPrefix.primary_prefix._proof_1_1 | #[propext, Quot.sound]
+PrescribedSupportPrefix | _private.PrescribedSupportPrefix.0.GovernedDiscovery.PrescribedSupportPrefix.primary_prefix._proof_1_2 | #[propext, Classical.choice, Quot.sound]
+PrescribedSupportPrefix | _private.PrescribedSupportPrefix.0.GovernedDiscovery.PrescribedSupportPrefix.primary_prefix._proof_1_3 | #[propext, Classical.choice, Quot.sound]
+PrescribedSupportPrefix | _private.PrescribedSupportPrefix.0.GovernedDiscovery.PrescribedSupportPrefix.short_accepted | #[propext, Classical.choice, Quot.sound]
+PrescribedSupportPrefix | _private.PrescribedSupportPrefix.0.GovernedDiscovery.PrescribedSupportPrefix.spelling | #[propext, Classical.choice, Quot.sound]
+PrescribedSupportPrefix | _private.PrescribedSupportPrefix.0.GovernedDiscovery.PrescribedSupportPrefix.value_eq_digits | #[propext]
+PrimeFrobenius | GeneralizedParity.coeff_reduceSeries | #[propext, Classical.choice, Quot.sound]
+PrimeFrobenius | GeneralizedParity.integral_correction_iff | #[propext, Classical.choice, Quot.sound]
+PrimeFrobenius | GeneralizedParity.integral_pow_coeff | #[propext, Classical.choice, Quot.sound]
+PrimeFrobenius | GeneralizedParity.prime_equation_iff_lift | #[propext, Classical.choice, Quot.sound]
+PrimeFrobenius | GeneralizedParity.prime_equation_iff_reduced | #[propext, Classical.choice, Quot.sound]
+PrimeFrobenius | GeneralizedParity.prime_equation_iff_residues | #[propext, Classical.choice, Quot.sound]
+PrimeFrobenius | GeneralizedParity.prime_nondivisibility_iff_power | #[propext, Classical.choice, Quot.sound]
+PrimeFrobenius | GeneralizedParity.prime_pow_eq_expand | #[propext, Classical.choice, Quot.sound]
+PrimeFrobenius | GeneralizedParity.prime_pow_eq_subst | #[propext, Classical.choice, Quot.sound]
+PrimeFrobenius | GeneralizedParity.reduceSeries.eq_1 | #[propext, Classical.choice, Quot.sound]
+PrimeFrobenius | GeneralizedParity.reduced_equation_iff_recurrence | #[propext, Classical.choice, Quot.sound]
+PrimeFrobenius | GeneralizedParity.reduced_equation_iff_recurrence._simp_1_1 | #[propext]
+PrimeFrobenius | GeneralizedParity.repunitLift.eq_1 | #[propext, Classical.choice, Quot.sound]
+PrimeRepunitRigidity | GovernedDiscovery.PrimeRepunitRigidity.binomial_amplitudes | #[propext, Classical.choice, Quot.sound]
+PrimeRepunitRigidity | GovernedDiscovery.PrimeRepunitRigidity.binomial_amplitudes._proof_1_1 | #[propext, Quot.sound]
+PrimeRepunitRigidity | GovernedDiscovery.PrimeRepunitRigidity.binomial_amplitudes._proof_1_2 | #[propext, Quot.sound]
+PrimeRepunitRigidity | GovernedDiscovery.PrimeRepunitRigidity.no_holes_and_values | #[propext, Classical.choice, Quot.sound]
+PrimeRepunitRigidity | GovernedDiscovery.PrimeRepunitRigidity.unbounded_thin_iff_binomial | #[propext, Classical.choice, Quot.sound]
+PrimeRepunitRigidity | _private.PrimeRepunitRigidity.0.GovernedDiscovery.PrimeRepunitRigidity.shape | #[propext, Classical.choice, Quot.sound]
+PrimeRepunitRigidity | _private.PrimeRepunitRigidity.0.GovernedDiscovery.PrimeRepunitRigidity.shape._proof_1_1 | #[propext, Quot.sound]
+PrimeRepunitRigidity | _private.PrimeRepunitRigidity.0.GovernedDiscovery.PrimeRepunitRigidity.shape._proof_1_2 | #[propext, Classical.choice, Quot.sound]
+PrimeRepunitRigidity | _private.PrimeRepunitRigidity.0.GovernedDiscovery.PrimeRepunitRigidity.shape._proof_1_3 | #[propext, Classical.choice, Quot.sound]
+PrimeRepunitRigidity | _private.PrimeRepunitRigidity.0.GovernedDiscovery.PrimeRepunitRigidity.shape._proof_1_4 | #[propext, Classical.choice, Quot.sound]
+PrimeSupportWitness | GovernedDiscovery.PrimeSupportWitness.exists_prime_witness | #[propext, Classical.choice, Quot.sound]
+PrimeSupportWitness | GovernedDiscovery.PrimeSupportWitness.exists_prime_witness._proof_1_1 | #[propext, Classical.choice, Quot.sound]
+PrimeSupportWitness | GovernedDiscovery.PrimeSupportWitness.unbounded_iff_not_polynomial | #[propext, Classical.choice, Quot.sound]
+PrimeSupportWitness | GovernedDiscovery.PrimeSupportWitness.unbounded_iff_not_polynomial._simp_1_2 | #[propext]
+PrimeSupportWitness | GovernedDiscovery.PrimeSupportWitness.unbounded_iff_not_polynomial._simp_1_3 | #[propext, Classical.choice, Quot.sound]
+PrimeSupportWitness | GovernedDiscovery.PrimeSupportWitness.unbounded_iff_not_polynomial._simp_1_4 | #[propext]
+PrimeSupportWitness | GovernedDiscovery.SparseTail.Unbounded.eq_1 | #[propext, Classical.choice, Quot.sound]
+PrimeSupportWitness | _private.PrimeSupportWitness.0.GovernedDiscovery.PrimeSupportWitness.map_equation | #[propext, Classical.choice, Quot.sound]
+PurePrefix | GovernedDiscovery.PrescribedSupportPrefix.exact_iff_only_coefficients | #[propext, Classical.choice, Quot.sound]
+PurePrefix | GovernedDiscovery.PrescribedSupportPrefix.exact_iff_only_coefficients._proof_1_1 | #[propext, Classical.choice, Quot.sound]
+PurePrefix | GovernedDiscovery.PrescribedSupportPrefix.exact_iff_only_coefficients._proof_1_2 | #[propext, Classical.choice, Quot.sound]
+PurePrefix | GovernedDiscovery.PrescribedSupportPrefix.finite_cutoff | #[propext, Classical.choice, Quot.sound]
+PurePrefix | _private.PurePrefix.0.GovernedDiscovery.PrescribedSupportPrefix.finite_primary | #[propext, Classical.choice, Quot.sound]
+PurePrefix | _private.PurePrefix.0.GovernedDiscovery.PrescribedSupportPrefix.finite_primary._proof_1_1 | #[propext, Quot.sound]
+PurePrefix | _private.PurePrefix.0.GovernedDiscovery.PrescribedSupportPrefix.finite_primary._proof_1_2 | #[propext, Classical.choice, Quot.sound]
+PurePrefix | _private.PurePrefix.0.GovernedDiscovery.PrescribedSupportPrefix.nearby | #[propext, Classical.choice, Quot.sound]
+PurePrefix | _private.PurePrefix.0.GovernedDiscovery.PrescribedSupportPrefix.nearby._proof_1_1 | #[propext, Quot.sound]
+PurePrefix | _private.PurePrefix.0.GovernedDiscovery.PrescribedSupportPrefix.nearby._proof_1_2 | #[propext, Quot.sound]
+PurePrefix | _private.PurePrefix.0.GovernedDiscovery.PrescribedSupportPrefix.nearby._proof_1_3 | #[propext, Classical.choice, Quot.sound]
+ReflectedCatalan | GovernedDiscovery.ReflectedSource.a368633_catalan | #[propext, Classical.choice, Quot.sound]
+ReflectedCatalan | GovernedDiscovery.ReflectedSource.a368633_shifted_catalan | #[propext, Classical.choice, Quot.sound]
+ReflectedCatalan | GovernedDiscovery.ReflectedSource.a368634_shifted_catalan | #[propext, Classical.choice, Quot.sound]
+ReflectedCatalan | GovernedDiscovery.ReflectedSource.a369083_shifted_catalan | #[propext, Classical.choice, Quot.sound]
+ReflectedCatalan | GovernedDiscovery.ReflectedSource.catalanOver.eq_1 | #[propext, Classical.choice, Quot.sound]
+ReflectedCatalan | GovernedDiscovery.ReflectedSource.catalanOver_coeff | #[propext, Classical.choice, Quot.sound]
+ReflectedCatalan | GovernedDiscovery.ReflectedSource.catalanOver_equation | #[propext, Classical.choice, Quot.sound]
+ReflectedCatalan | GovernedDiscovery.ReflectedSource.ordinary_unique | #[propext, Classical.choice, Quot.sound]
+ReflectedCatalan | GovernedDiscovery.ReflectedSource.shifted_coeff | #[propext, Classical.choice, Quot.sound]
+ReflectedCentralResidues | GovernedDiscovery.ReflectedSquareZero.centralOver.eq_1 | #[propext, Classical.choice, Quot.sound]
+ReflectedCentralResidues | GovernedDiscovery.ReflectedSquareZero.central_coeff | #[propext, Classical.choice, Quot.sound]
+ReflectedCentralResidues | GovernedDiscovery.ReflectedSquareZero.central_inverse | #[propext, Classical.choice, Quot.sound]
+ReflectedCentralResidues | GovernedDiscovery.ReflectedSquareZero.coeff_double_even | #[propext, Classical.choice, Quot.sound]
+ReflectedCentralResidues | GovernedDiscovery.ReflectedSquareZero.coeff_double_odd | #[propext, Classical.choice, Quot.sound]
+ReflectedCentralResidues | GovernedDiscovery.ReflectedSquareZero.coeff_double_odd._proof_1_1 | #[propext, Quot.sound]
+ReflectedCentralResidues | GovernedDiscovery.ReflectedSquareZero.doubleSeries._proof_1 | #[]
+ReflectedCentralResidues | GovernedDiscovery.ReflectedSquareZero.positive_even | #[propext, Classical.choice, Quot.sound]
+ReflectedCentralResidues | GovernedDiscovery.ReflectedSquareZero.positive_even._proof_1_1 | #[propext, Quot.sound]
+ReflectedCentralResidues | GovernedDiscovery.ReflectedSquareZero.positive_even._proof_1_2 | #[propext, Quot.sound]
+ReflectedCentralResidues | GovernedDiscovery.ReflectedSquareZero.positive_odd | #[propext, Classical.choice, Quot.sound]
+ReflectedCentralResidues | GovernedDiscovery.ReflectedSquareZero.positive_odd._proof_1_1 | #[propext, Quot.sound]
+ReflectedCentralResidues | GovernedDiscovery.ReflectedSquareZero.positive_odd._proof_1_2 | #[propext, Quot.sound]
+ReflectedCentralResidues | GovernedDiscovery.ReflectedSquareZero.positive_odd._proof_1_3 | #[propext, Quot.sound]
+ReflectedCentralResidues | GovernedDiscovery.ReflectedSquareZero.reflected_series | #[propext, Classical.choice, Quot.sound]
+ReflectedExistence | GovernedDiscovery.ReflectedSource.a368633_existsUnique | #[propext, Classical.choice, Quot.sound]
+ReflectedExistence | GovernedDiscovery.ReflectedSource.a368633_existsUnique._simp_1_1 | #[propext, Classical.choice, Quot.sound]
+ReflectedExistence | GovernedDiscovery.ReflectedSource.a368633_relation_iff | #[propext, Classical.choice, Quot.sound]
+ReflectedExistence | GovernedDiscovery.ReflectedSource.a368634_existsUnique | #[propext, Classical.choice, Quot.sound]
+ReflectedExistence | GovernedDiscovery.ReflectedSource.a368634_existsUnique._simp_1_1 | #[propext, Classical.choice, Quot.sound]
+ReflectedExistence | GovernedDiscovery.ReflectedSource.a368634_relation_iff | #[propext, Classical.choice, Quot.sound]
+ReflectedExistence | GovernedDiscovery.ReflectedSource.a369083_existsUnique | #[propext, Classical.choice, Quot.sound]
+ReflectedExistence | GovernedDiscovery.ReflectedSource.a369083_existsUnique._simp_1_1 | #[propext, Classical.choice, Quot.sound]
+ReflectedExistence | GovernedDiscovery.ReflectedSource.a369083_relation_iff | #[propext, Classical.choice, Quot.sound]
+ReflectedExistence | GovernedDiscovery.ReflectedSource.existsUnique_relation | #[propext, Classical.choice, Quot.sound]
+ReflectedExistence | GovernedDiscovery.ReflectedSource.existsUnique_relation._proof_1_2 | #[propext, Quot.sound]
+ReflectedExistence | GovernedDiscovery.ReflectedSource.existsUnique_relation._proof_1_3 | #[propext, Classical.choice, Quot.sound]
+ReflectedExistence | GovernedDiscovery.ReflectedSource.existsUnique_strictly_causal | #[propext, Classical.choice, Quot.sound]
+ReflectedExistence | _private.ReflectedExistence.0.GovernedDiscovery.ReflectedSource.agree_mul | #[propext, Classical.choice, Quot.sound]
+ReflectedExistence | _private.ReflectedExistence.0.GovernedDiscovery.ReflectedSource.agree_mul._proof_1_1 | #[propext, Quot.sound]
+ReflectedExistence | _private.ReflectedExistence.0.GovernedDiscovery.ReflectedSource.agree_mul._proof_1_2 | #[propext, Quot.sound]
+ReflectedExistence | _private.ReflectedExistence.0.GovernedDiscovery.ReflectedSource.causalCoefficient._proof_1 | #[]
+ReflectedExistence | _private.ReflectedExistence.0.GovernedDiscovery.ReflectedSource.causalCoefficient.eq_1 | #[propext, Classical.choice, Quot.sound]
+ReflectedExistence | _private.ReflectedExistence.0.GovernedDiscovery.ReflectedSource.causalCoefficient.eq_def | #[propext, Classical.choice, Quot.sound]
+ReflectedExistence | _private.ReflectedExistence.0.GovernedDiscovery.ReflectedSource.reflectedMap.eq_1 | #[propext, Classical.choice, Quot.sound]
+ReflectedOptimalModulus | GovernedDiscovery.ReflectedSquareZero.first_obstructions | #[propext, Classical.choice, Quot.sound]
+ReflectedOptimalModulus | GovernedDiscovery.ReflectedSquareZero.modulus_iff | #[propext, Classical.choice, Quot.sound]
+ReflectedOptimalModulus | GovernedDiscovery.ReflectedSquareZero.modulus_iff._simp_1_1 | #[propext]
+ReflectedOptimalModulus | GovernedDiscovery.ReflectedSquareZero.pattern_iff_square_zero | #[propext, Classical.choice, Quot.sound]
+ReflectedOptimalModulus | _private.ReflectedOptimalModulus.0.GovernedDiscovery.ReflectedSquareZero.conv | #[propext, Classical.choice, Quot.sound]
+ReflectedOptimalModulus | _private.ReflectedOptimalModulus.0.GovernedDiscovery.ReflectedSquareZero.recurrence | #[propext, Classical.choice, Quot.sound]
+ReflectedPrimaryLifts | GovernedDiscovery.ReflectedSquareZero.a368633_mod36 | #[propext, Classical.choice, Quot.sound]
+ReflectedPrimaryLifts | GovernedDiscovery.ReflectedSquareZero.a368634_mod16 | #[propext, Classical.choice, Quot.sound]
+ReflectedPrimaryLifts | GovernedDiscovery.ReflectedSquareZero.a368635_existsUnique | #[propext, Classical.choice, Quot.sound]
+ReflectedPrimaryLifts | GovernedDiscovery.ReflectedSquareZero.a368635_mod100 | #[propext, Classical.choice, Quot.sound]
+ReflectedPrimaryLifts | GovernedDiscovery.ReflectedSquareZero.a368635_relation_iff | #[propext, Classical.choice, Quot.sound]
+ReflectedPrimaryLifts | GovernedDiscovery.ReflectedSquareZero.a369083_mod9 | #[propext, Classical.choice, Quot.sound]
+ReflectedPrimaryLifts | GovernedDiscovery.ReflectedSquareZero.initial | #[propext, Classical.choice, Quot.sound]
+ReflectedPrimaryLifts | GovernedDiscovery.ReflectedSquareZero.square_modulus | #[propext, Classical.choice, Quot.sound]
+ReflectedPrimaryLifts | GovernedDiscovery.ReflectedSquareZero.square_modulus._simp_1_1 | #[propext]
+ReflectedSource | GovernedDiscovery.ReflectedSource.a368633_mod_four | #[propext, Classical.choice, Quot.sound]
+ReflectedSource | GovernedDiscovery.ReflectedSource.a368633_mod_six | #[propext, Classical.choice, Quot.sound]
+ReflectedSource | GovernedDiscovery.ReflectedSource.a368633_relation | #[propext, Classical.choice, Quot.sound]
+ReflectedSource | GovernedDiscovery.ReflectedSource.a368634_mod_four | #[propext, Classical.choice, Quot.sound]
+ReflectedSource | GovernedDiscovery.ReflectedSource.a368634_relation | #[propext, Classical.choice, Quot.sound]
+ReflectedSource | GovernedDiscovery.ReflectedSource.a368634_relation._proof_1_1 | #[propext, Quot.sound]
+ReflectedSource | GovernedDiscovery.ReflectedSource.a369083_mod_three | #[propext, Classical.choice, Quot.sound]
+ReflectedSource | GovernedDiscovery.ReflectedSource.a369083_relation | #[propext, Classical.choice, Quot.sound]
+ReflectedSource | GovernedDiscovery.ReflectedSource.a369083_relation._proof_1_1 | #[propext, Quot.sound]
+ReflectedSource | GovernedDiscovery.ReflectedSource.evenPart.eq_1 | #[propext, Classical.choice, Quot.sound]
+ReflectedSource | GovernedDiscovery.ReflectedSource.even_identity | #[propext, Classical.choice, Quot.sound]
+ReflectedSource | GovernedDiscovery.ReflectedSource.even_identity._proof_1_1 | #[propext, Quot.sound]
+ReflectedSource | GovernedDiscovery.ReflectedSource.oddPart.eq_1 | #[propext, Classical.choice, Quot.sound]
+ReflectedSource | GovernedDiscovery.ReflectedSource.ordinary_equation | #[propext, Classical.choice, Quot.sound]
+ReflectedSource | GovernedDiscovery.ReflectedSource.reflect_even | #[propext, Classical.choice, Quot.sound]
+ReflectedSource | GovernedDiscovery.ReflectedSource.reflect_odd | #[propext, Classical.choice, Quot.sound]
+ReflectedSource | GovernedDiscovery.ReflectedSource.reflected_parts | #[propext, Classical.choice, Quot.sound]
+ReflectedSource | GovernedDiscovery.ReflectedSource.shifted_solution | #[propext, Classical.choice, Quot.sound]
+ReflectedSource | GovernedDiscovery.ReflectedSource.sum_parts | #[propext, Classical.choice, Quot.sound]
+ReflectedSquareZero | GovernedDiscovery.ReflectedSquareZero.odd_identity | #[propext, Classical.choice, Quot.sound]
+ReflectedSquareZero | GovernedDiscovery.ReflectedSquareZero.reflected_first_order | #[propext, Classical.choice, Quot.sound]
+ReflectedSquareZero | GovernedDiscovery.ReflectedSquareZero.square_zero_components | #[propext, Classical.choice, Quot.sound]
+ReflectedSquareZero | _private.ReflectedSquareZero.0.GovernedDiscovery.ReflectedSquareZero.vanish | #[propext, Classical.choice, Quot.sound]
+RepunitDegreeDescent | GovernedDiscovery.RepunitDegreeDescent.degree_eq_of_unbounded_thin | #[propext, Classical.choice, Quot.sound]
+RepunitDegreeDescent | _private.RepunitDegreeDescent.0.GovernedDiscovery.RepunitDegreeDescent.degree_sequence | #[propext, Quot.sound]
+RepunitDegreeDescent | _private.RepunitDegreeDescent.0.GovernedDiscovery.RepunitDegreeDescent.degree_sequence._proof_1_1 | #[propext, Quot.sound]
+RepunitDegreeDescent | _private.RepunitDegreeDescent.0.GovernedDiscovery.RepunitDegreeDescent.degree_sequence._proof_1_2 | #[propext, Quot.sound]
+RepunitDegreeDescent | _private.RepunitDegreeDescent.0.GovernedDiscovery.RepunitDegreeDescent.next_state | #[propext, Classical.choice, Quot.sound]
+RepunitDegreeDescent | _private.RepunitDegreeDescent.0.GovernedDiscovery.RepunitDegreeDescent.next_state._proof_1 | #[propext, Quot.sound]
+RepunitDegreeDescent | _private.RepunitDegreeDescent.0.GovernedDiscovery.RepunitDegreeDescent.next_state._proof_1_1 | #[propext, Quot.sound]
+RepunitDegreeDescent | _private.RepunitDegreeDescent.0.GovernedDiscovery.RepunitDegreeDescent.next_state._proof_1_2 | #[propext, Classical.choice, Quot.sound]
+RepunitDegreeDescent | _private.RepunitDegreeDescent.0.GovernedDiscovery.RepunitDegreeDescent.next_state._proof_1_3 | #[propext, Classical.choice, Quot.sound]
+RepunitDegreeDescent | _private.RepunitDegreeDescent.0.GovernedDiscovery.RepunitDegreeDescent.nonconstant_of_unbounded | #[propext, Classical.choice, Quot.sound]
+RepunitGapObstruction | GovernedDiscovery.RepunitGap.gap_ratio_dvd | #[propext, Quot.sound]
+RepunitGapObstruction | GovernedDiscovery.RepunitGap.gap_ratio_dvd._proof_1_1 | #[propext, Quot.sound]
+RepunitGapObstruction | GovernedDiscovery.RepunitGap.gap_ratio_dvd._proof_1_2 | #[propext, Quot.sound]
+RepunitGapObstruction | GovernedDiscovery.RepunitGap.gap_ratio_dvd._proof_1_3 | #[propext, Quot.sound]
+RepunitGapObstruction | GovernedDiscovery.RepunitGap.gap_ratio_dvd._proof_1_4 | #[propext, Quot.sound]
+RepunitGapObstruction | GovernedDiscovery.RepunitGap.gap_ratio_dvd._proof_1_5 | #[propext, Quot.sound]
+RepunitGapObstruction | GovernedDiscovery.RepunitGap.prime_base_forced | #[propext, Classical.choice, Quot.sound]
+RepunitGapObstruction | GovernedDiscovery.RepunitGap.prime_base_forced._proof_1_1 | #[propext, Quot.sound]
+RepunitGapObstruction | GovernedDiscovery.RepunitGap.repunit_add | #[propext, Quot.sound]
+RepunitNumeralDFA | GovernedDiscovery.RepunitNumeralDFA.Phase.dead.sizeOf_spec | #[]
+RepunitNumeralDFA | GovernedDiscovery.RepunitNumeralDFA.Phase.done.sizeOf_spec | #[]
+RepunitNumeralDFA | GovernedDiscovery.RepunitNumeralDFA.Phase.gap.inj | #[]
+RepunitNumeralDFA | GovernedDiscovery.RepunitNumeralDFA.Phase.gap.injEq | #[propext]
+RepunitNumeralDFA | GovernedDiscovery.RepunitNumeralDFA.Phase.gap.sizeOf_spec | #[]
+RepunitNumeralDFA | GovernedDiscovery.RepunitNumeralDFA.Phase.start.sizeOf_spec | #[]
+RepunitNumeralDFA | GovernedDiscovery.RepunitNumeralDFA.accepting._sparseCasesOn_1.else_eq | #[propext]
+RepunitNumeralDFA | GovernedDiscovery.RepunitNumeralDFA.accepting.eq_1 | #[propext]
+RepunitNumeralDFA | GovernedDiscovery.RepunitNumeralDFA.accepting.eq_2 | #[propext]
+RepunitNumeralDFA | GovernedDiscovery.RepunitNumeralDFA.accepting.eq_3 | #[propext]
+RepunitNumeralDFA | GovernedDiscovery.RepunitNumeralDFA.accepts_iff | #[propext, Classical.choice, Quot.sound]
+RepunitNumeralDFA | GovernedDiscovery.RepunitNumeralDFA.card_phase | #[propext, Classical.choice, Quot.sound]
+RepunitNumeralDFA | GovernedDiscovery.RepunitNumeralDFA.instDecidableEqPhase.decEq._proof_1 | #[]
+RepunitNumeralDFA | GovernedDiscovery.RepunitNumeralDFA.instDecidableEqPhase.decEq._proof_10 | #[]
+RepunitNumeralDFA | GovernedDiscovery.RepunitNumeralDFA.instDecidableEqPhase.decEq._proof_11 | #[]
+RepunitNumeralDFA | GovernedDiscovery.RepunitNumeralDFA.instDecidableEqPhase.decEq._proof_12 | #[]
+RepunitNumeralDFA | GovernedDiscovery.RepunitNumeralDFA.instDecidableEqPhase.decEq._proof_13 | #[]
+RepunitNumeralDFA | GovernedDiscovery.RepunitNumeralDFA.instDecidableEqPhase.decEq._proof_14 | #[]
+RepunitNumeralDFA | GovernedDiscovery.RepunitNumeralDFA.instDecidableEqPhase.decEq._proof_15 | #[]
+RepunitNumeralDFA | GovernedDiscovery.RepunitNumeralDFA.instDecidableEqPhase.decEq._proof_16 | #[]
+RepunitNumeralDFA | GovernedDiscovery.RepunitNumeralDFA.instDecidableEqPhase.decEq._proof_17 | #[]
+RepunitNumeralDFA | GovernedDiscovery.RepunitNumeralDFA.instDecidableEqPhase.decEq._proof_2 | #[]
+RepunitNumeralDFA | GovernedDiscovery.RepunitNumeralDFA.instDecidableEqPhase.decEq._proof_3 | #[]
+RepunitNumeralDFA | GovernedDiscovery.RepunitNumeralDFA.instDecidableEqPhase.decEq._proof_4 | #[]
+RepunitNumeralDFA | GovernedDiscovery.RepunitNumeralDFA.instDecidableEqPhase.decEq._proof_5 | #[]
+RepunitNumeralDFA | GovernedDiscovery.RepunitNumeralDFA.instDecidableEqPhase.decEq._proof_6 | #[]
+RepunitNumeralDFA | GovernedDiscovery.RepunitNumeralDFA.instDecidableEqPhase.decEq._proof_7 | #[]
+RepunitNumeralDFA | GovernedDiscovery.RepunitNumeralDFA.instDecidableEqPhase.decEq._proof_8 | #[]
+RepunitNumeralDFA | GovernedDiscovery.RepunitNumeralDFA.instDecidableEqPhase.decEq._proof_9 | #[]
+RepunitNumeralDFA | GovernedDiscovery.RepunitNumeralDFA.step._proof_1 | #[propext, Quot.sound]
+RepunitNumeralDFA | GovernedDiscovery.RepunitNumeralDFA.step._proof_3 | #[propext, Quot.sound]
+RepunitNumeralDFA | GovernedDiscovery.RepunitNumeralDFA.step.eq_1 | #[propext, Quot.sound]
+RepunitNumeralDFA | GovernedDiscovery.RepunitNumeralDFA.step.eq_2 | #[propext, Quot.sound]
+RepunitNumeralDFA | GovernedDiscovery.RepunitNumeralDFA.step.eq_3 | #[propext, Quot.sound]
+RepunitNumeralDFA | GovernedDiscovery.RepunitNumeralDFA.step.eq_4 | #[propext, Quot.sound]
+RepunitNumeralDFA | _private.RepunitNumeralDFA.0.GovernedDiscovery.RepunitNumeralDFA.accepting.match_1.eq_1 | #[propext]
+RepunitNumeralDFA | _private.RepunitNumeralDFA.0.GovernedDiscovery.RepunitNumeralDFA.accepting.match_1.eq_2 | #[propext]
+RepunitNumeralDFA | _private.RepunitNumeralDFA.0.GovernedDiscovery.RepunitNumeralDFA.accepting.match_1.eq_3 | #[propext]
+RepunitNumeralDFA | _private.RepunitNumeralDFA.0.GovernedDiscovery.RepunitNumeralDFA.digit_uniq | #[propext]
+RepunitNumeralDFA | _private.RepunitNumeralDFA.0.GovernedDiscovery.RepunitNumeralDFA.digit_zero | #[propext, Quot.sound]
+RepunitNumeralDFA | _private.RepunitNumeralDFA.0.GovernedDiscovery.RepunitNumeralDFA.digit_zero._proof_1_1 | #[propext, Quot.sound]
+RepunitNumeralDFA | _private.RepunitNumeralDFA.0.GovernedDiscovery.RepunitNumeralDFA.empty_correct | #[propext, Classical.choice, Quot.sound]
+RepunitNumeralDFA | _private.RepunitNumeralDFA.0.GovernedDiscovery.RepunitNumeralDFA.equivalence._proof_1 | #[]
+RepunitNumeralDFA | _private.RepunitNumeralDFA.0.GovernedDiscovery.RepunitNumeralDFA.equivalence._proof_2 | #[]
+RepunitNumeralDFA | _private.RepunitNumeralDFA.0.GovernedDiscovery.RepunitNumeralDFA.gap_digit | #[propext, Quot.sound]
+RepunitNumeralDFA | _private.RepunitNumeralDFA.0.GovernedDiscovery.RepunitNumeralDFA.gap_digit._proof_1 | #[propext, Quot.sound]
+RepunitNumeralDFA | _private.RepunitNumeralDFA.0.GovernedDiscovery.RepunitNumeralDFA.gap_digit._proof_1_1 | #[propext, Quot.sound]
+RepunitNumeralDFA | _private.RepunitNumeralDFA.0.GovernedDiscovery.RepunitNumeralDFA.gap_digit._proof_1_2 | #[propext, Quot.sound]
+RepunitNumeralDFA | _private.RepunitNumeralDFA.0.GovernedDiscovery.RepunitNumeralDFA.gap_zero | #[propext, Quot.sound]
+RepunitNumeralDFA | _private.RepunitNumeralDFA.0.GovernedDiscovery.RepunitNumeralDFA.sem.eq_1 | #[propext]
+RepunitNumeralDFA | _private.RepunitNumeralDFA.0.GovernedDiscovery.RepunitNumeralDFA.sem.eq_2 | #[propext]
+RepunitNumeralDFA | _private.RepunitNumeralDFA.0.GovernedDiscovery.RepunitNumeralDFA.sem.eq_3 | #[propext]
+RepunitNumeralDFA | _private.RepunitNumeralDFA.0.GovernedDiscovery.RepunitNumeralDFA.sem.eq_4 | #[propext]
+RepunitNumeralDFA | _private.RepunitNumeralDFA.0.GovernedDiscovery.RepunitNumeralDFA.sem.match_1.eq_1 | #[]
+RepunitNumeralDFA | _private.RepunitNumeralDFA.0.GovernedDiscovery.RepunitNumeralDFA.sem.match_1.eq_2 | #[]
+RepunitNumeralDFA | _private.RepunitNumeralDFA.0.GovernedDiscovery.RepunitNumeralDFA.sem.match_1.eq_3 | #[]
+RepunitNumeralDFA | _private.RepunitNumeralDFA.0.GovernedDiscovery.RepunitNumeralDFA.sem.match_1.eq_4 | #[]
+RepunitNumeralDFA | _private.RepunitNumeralDFA.0.GovernedDiscovery.RepunitNumeralDFA.start_digit | #[propext, Quot.sound]
+RepunitNumeralDFA | _private.RepunitNumeralDFA.0.GovernedDiscovery.RepunitNumeralDFA.start_digit._proof_1_1 | #[propext, Quot.sound]
+RepunitNumeralDFA | _private.RepunitNumeralDFA.0.GovernedDiscovery.RepunitNumeralDFA.step.match_1.eq_1 | #[]
+RepunitNumeralDFA | _private.RepunitNumeralDFA.0.GovernedDiscovery.RepunitNumeralDFA.step.match_1.eq_2 | #[]
+RepunitNumeralDFA | _private.RepunitNumeralDFA.0.GovernedDiscovery.RepunitNumeralDFA.step.match_1.eq_3 | #[]
+RepunitNumeralDFA | _private.RepunitNumeralDFA.0.GovernedDiscovery.RepunitNumeralDFA.step.match_1.eq_4 | #[]
+RepunitNumeralDFA | _private.RepunitNumeralDFA.0.GovernedDiscovery.RepunitNumeralDFA.step_correct | #[propext, Quot.sound]
+SharpArity | GeneralizedParity.integral_repunit_support_iff_primePower_arity | #[propext, Classical.choice, Quot.sound]
+SharpArity | GeneralizedParity.integral_repunit_support_iff_primePower_arity._simp_1_1 | #[propext, Classical.choice, Quot.sound]
+SharpArity | GeneralizedParity.mixed_arity_before_obstruction | #[propext, Classical.choice, Quot.sound]
+SharpArity | GeneralizedParity.mixed_arity_obstruction | #[propext, Classical.choice, Quot.sound]
+SharpArity | GeneralizedParity.repunit_support_iff_primePower_arity | #[propext, Classical.choice, Quot.sound]
+SharpArity | GeneralizedParity.repunit_support_iff_primePower_arity._proof_1_1 | #[propext, Quot.sound]
+SharpArity | GeneralizedParity.repunit_support_iff_primePower_arity._proof_1_2 | #[propext, Quot.sound]
+SharpArity | GeneralizedParity.repunit_support_iff_primePower_arity._proof_1_3 | #[propext, Quot.sound]
+SharpArity | _private.SharpArity.0.GeneralizedParity.pointed_coeff_succ | #[propext, Classical.choice, Quot.sound]
+SharpArity | _private.SharpArity.0.GeneralizedParity.pointed_coeff_succ._simp_1_1 | #[propext]
+SharpArity | _private.SharpArity.0.GeneralizedParity.repunit_gap | #[propext, Classical.choice, Quot.sound]
+SharpArity | _private.SharpArity.0.GeneralizedParity.repunit_gap._proof_1_1 | #[propext, Quot.sound]
+SharpArity | _private.SharpArity.0.GeneralizedParity.repunit_gap._proof_1_2 | #[propext, Quot.sound]
+SharpArity | _private.SharpArity.0.GeneralizedParity.repunit_gap._proof_1_3 | #[propext, Quot.sound]
+SourceCoefficientMachine | GovernedDiscovery.BivariateSource.denominator.eq_1 | #[propext, Classical.choice, Quot.sound]
+SourceCoefficientMachine | GovernedDiscovery.BivariateSource.embedY.eq_1 | #[propext, Classical.choice, Quot.sound]
+SourceCoefficientMachine | GovernedDiscovery.BivariateSource.numerator.eq_1 | #[propext, Classical.choice, Quot.sound]
+SourceCoefficientMachine | GovernedDiscovery.SourceCoefficientMachine.map_solution | #[propext, Classical.choice, Quot.sound]
+SourceCoefficientMachine | GovernedDiscovery.SourceCoefficientMachine.source_coefficients | #[propext, Classical.choice, Quot.sound]
+SourceCoefficientMachine | GovernedDiscovery.SourceCoefficientMachine.source_dfa | #[propext, Classical.choice, Quot.sound]
+SourceCoefficientMachine | GovernedDiscovery.SourceCoefficientMachine.source_rational | #[propext, Classical.choice, Quot.sound]
+SourceCoefficientMachine | _private.SourceCoefficientMachine.0.GovernedDiscovery.SourceCoefficientMachine.denominator_constant | #[propext, Classical.choice, Quot.sound]
+SourceCoefficientMachine | _private.SourceCoefficientMachine.0.GovernedDiscovery.SourceCoefficientMachine.map_bivariate_poly | #[propext, Classical.choice, Quot.sound]
+SourceCoefficientMachine | _private.SourceCoefficientMachine.0.GovernedDiscovery.SourceCoefficientMachine.map_denominator | #[propext, Classical.choice, Quot.sound]
+SourceCoefficientMachine | _private.SourceCoefficientMachine.0.GovernedDiscovery.SourceCoefficientMachine.map_embed | #[propext, Classical.choice, Quot.sound]
+SourceCoefficientMachine | _private.SourceCoefficientMachine.0.GovernedDiscovery.SourceCoefficientMachine.map_numerator | #[propext, Classical.choice, Quot.sound]
+SourceRepunitClassification | GovernedDiscovery.SourceRepunitClassification.foreign_source_cutoff | #[propext, Classical.choice, Quot.sound]
+SourceRepunitClassification | GovernedDiscovery.SourceRepunitClassification.no_holes_and_values | #[propext, Classical.choice, Quot.sound]
+SourceRepunitClassification | GovernedDiscovery.SourceRepunitClassification.source_radix_forced | #[propext, Classical.choice, Quot.sound]
+SourceRepunitClassification | GovernedDiscovery.SourceRepunitClassification.unbounded_thin_iff | #[propext, Classical.choice, Quot.sound]
+SparseRepunitTail | GovernedDiscovery.SparseTail.coeff_tail_of_pos | #[propext, Classical.choice, Quot.sound]
+SparseRepunitTail | GovernedDiscovery.SparseTail.coeff_zero_tail | #[propext, Classical.choice, Quot.sound]
+SparseRepunitTail | GovernedDiscovery.SparseTail.decompose | #[propext, Classical.choice, Quot.sound]
+SparseRepunitTail | GovernedDiscovery.SparseTail.decompose._proof_1 | #[propext, Quot.sound]
+SparseRepunitTail | GovernedDiscovery.SparseTail.decompose._proof_1_1 | #[propext, Quot.sound]
+SparseRepunitTail | GovernedDiscovery.SparseTail.tail.eq_1 | #[propext, Classical.choice, Quot.sound]
+SparseRepunitTail | GovernedDiscovery.SparseTail.tail_thin | #[propext, Classical.choice, Quot.sound]
+SparseRepunitTail | GovernedDiscovery.SparseTail.tail_thin._proof_1_1 | #[propext, Quot.sound]
+SparseRepunitTail | GovernedDiscovery.SparseTail.tail_thin._proof_1_2 | #[propext, Quot.sound]
+SparseRepunitTail | GovernedDiscovery.SparseTail.tail_thin._proof_1_3 | #[propext, Quot.sound]
+SparseRepunitTail | GovernedDiscovery.SparseTail.tail_unbounded | #[propext, Classical.choice, Quot.sound]
+SparseRepunitTail | GovernedDiscovery.SparseTail.tail_unbounded._proof_1_1 | #[propext, Quot.sound]
+SparseRepunitTail | GovernedDiscovery.SparseTail.tail_unbounded._proof_1_2 | #[propext, Quot.sound]
+SparseRepunitTail | GovernedDiscovery.SparseTail.unbounded_of_exact | #[propext, Classical.choice, Quot.sound]
+SparseRepunitTail | _private.SparseRepunitTail.0.GovernedDiscovery.SparseTail.index_lower | #[propext, Quot.sound]
+SparseRepunitTail | _private.SparseRepunitTail.0.GovernedDiscovery.SparseTail.index_lower._proof_1_1 | #[propext, Quot.sound]
+TwistedCoefficients | GeneralizedParity.iterateCoefficient.eq_1 | #[]
+TwistedCoefficients | GeneralizedParity.iterateCoefficient.eq_2 | #[]
+TwistedCoefficients | GeneralizedParity.iterateCoefficient.eq_def | #[]
+TwistedCoefficients | GeneralizedParity.twisted_coeff_values | #[propext]
+TwistedCoefficients | GeneralizedParity.twisted_orbit_at | #[propext]
+TwistedCoefficients | GeneralizedParity.twisted_step_iff | #[propext, Classical.choice, Quot.sound]
+TwistedCoefficients | GeneralizedParity.twisted_support_iff | #[propext, Classical.choice, Quot.sound]
+TwistedCoefficients | GeneralizedParity.twisted_zero_off | #[propext]
+TwistedCoefficients | _private.TwistedCoefficients.0.GeneralizedParity.iterateCoefficient.match_1.eq_1 | #[]
+TwistedCoefficients | _private.TwistedCoefficients.0.GeneralizedParity.iterateCoefficient.match_1.eq_2 | #[]
+WeightedRepunit | GovernedDiscovery.WeightedRepunit.composite_twelve_example | #[propext, Classical.choice, Quot.sound]
+WeightedRepunit | GovernedDiscovery.WeightedRepunit.exists_unique_weighted | #[propext, Classical.choice, Quot.sound]
+WeightedRepunit | GovernedDiscovery.WeightedRepunit.source_support_iff | #[propext, Classical.choice, Quot.sound]
+WeightedRepunit | GovernedDiscovery.WeightedRepunit.source_support_iff._simp_1_2 | #[propext]
+WeightedRepunit | GovernedDiscovery.WeightedRepunit.source_support_iff._simp_1_3 | #[propext]
+WeightedRepunit | GovernedDiscovery.WeightedRepunit.source_support_iff._simp_1_4 | #[propext, Classical.choice, Quot.sound]
+WeightedRepunit | GovernedDiscovery.WeightedRepunit.weighted_support_iff | #[propext, Classical.choice, Quot.sound]
+WeightedRepunit | GovernedDiscovery.WeightedRepunit.weighted_support_iff._proof_1_1 | #[propext, Quot.sound]
+WeightedRepunit | GovernedDiscovery.WeightedRepunit.weighted_support_iff._proof_1_2 | #[propext, Quot.sound]
+WeightedRepunit | GovernedDiscovery.WeightedRepunit.weighted_support_iff._proof_1_3 | #[propext, Quot.sound]
+WeightedRepunit | _private.WeightedRepunit.0.GovernedDiscovery.WeightedRepunit.length_bound | #[propext, Quot.sound]
+WeightedRepunit | _private.WeightedRepunit.0.GovernedDiscovery.WeightedRepunit.length_bound._proof_1_1 | #[propext, Quot.sound]
+WeightedRepunit | _private.WeightedRepunit.0.GovernedDiscovery.WeightedRepunit.reduced.eq_1 | #[propext, Classical.choice, Quot.sound]
+WeightedRepunit | _private.WeightedRepunit.0.GovernedDiscovery.WeightedRepunit.reduced_eq | #[propext, Classical.choice, Quot.sound]
+WeightedRepunit | _private.WeightedRepunit.0.GovernedDiscovery.WeightedRepunit.reduced_zero | #[propext, Classical.choice, Quot.sound]
+WeightedRepunit | _private.WeightedRepunit.0.GovernedDiscovery.WeightedRepunit.rescaled_eq | #[propext, Classical.choice, Quot.sound]
+WeightedRepunit | _private.WeightedRepunit.0.GovernedDiscovery.WeightedRepunit.step | #[propext, Classical.choice, Quot.sound]
+WeightedRepunit | _private.WeightedRepunit.0.GovernedDiscovery.WeightedRepunit.weighted_unique | #[propext, Classical.choice, Quot.sound]
+WeightedRepunit | _private.WeightedRepunit.0.GovernedDiscovery.WeightedRepunit.within_gap | #[propext, Classical.choice, Quot.sound]
+WeightedRepunit | _private.WeightedRepunit.0.GovernedDiscovery.WeightedRepunit.within_gap._proof_1_1 | #[propext, Classical.choice, Quot.sound]
+WeightedSubstitution | GovernedDiscovery.WeightedRepunit.bounded_polynomial_support_iff | #[propext, Classical.choice, Quot.sound]
+WeightedSubstitution | GovernedDiscovery.WeightedRepunit.bounded_polynomial_support_iff._proof_1_1 | #[propext, Classical.choice, Quot.sound]
+WeightedSubstitution | GovernedDiscovery.WeightedRepunit.bounded_polynomial_support_iff._proof_1_2 | #[propext, Classical.choice, Quot.sound]
+WeightedSubstitution | GovernedDiscovery.WeightedRepunit.bounded_polynomial_support_iff._proof_1_3 | #[propext, Classical.choice, Quot.sound]
+WeightedSubstitution | GovernedDiscovery.WeightedRepunit.bounded_polynomial_support_iff._proof_1_4 | #[propext, Classical.choice, Quot.sound]
+WeightedSubstitution | _private.WeightedSubstitution.0.GovernedDiscovery.WeightedRepunit.dilated_support | #[propext, Classical.choice, Quot.sound]
+WeightedSubstitution | _private.WeightedSubstitution.0.GovernedDiscovery.WeightedRepunit.expanded_fixed | #[propext, Classical.choice, Quot.sound]
+WeightedSubstitution | _private.WeightedSubstitution.0.GovernedDiscovery.WeightedRepunit.index_cancel | #[]
+Transitive axiom allowlist passed for 867 project theorems.
+replaying HannaCoefficientValuation
+replaying A186997Series
+replaying A186997Dominance
+replaying BoundedDFAComparison
+replaying PolynomialRigidity
+replaying MultivariateCartier
+replaying FinitePolynomialBox
+replaying FiniteDriverCore
+replaying MixedCRT
+replaying PointedCoefficients
+replaying PrescribedCorrection
+replaying A186997Arithmetic
+replaying A186997Ballot
+replaying BoundedMultiplierGap
+replaying PointedPolynomialExistence
+replaying CartierPrimePower
+replaying FiniteDriverModular
+replaying PrimeFrobenius
+replaying RepunitGapObstruction
+replaying RepunitNumeralDFA
+replaying SparseRepunitTail
+replaying TwistedCoefficients
+replaying A186997TailOrders
+replaying ImplicitDiagonal
+replaying PolynomialMapCertificate
+replaying CartierDigitMachine
+replaying ForeignBaseBound
+replaying FrobeniusOverRing
+replaying A186997DyadicPivot
+replaying BivariateSourceDiagonal
+replaying ReflectedSource
+replaying FiniteCartierMachine
+replaying ForeignPrefixTest
+replaying LacunaryComposition
+replaying SharpArity
+replaying A186997DyadicResolution
+replaying ReflectedCatalan
+replaying ReflectedExistence
+replaying CartierStateBound
+replaying RepunitDegreeDescent
+replaying CompositeSupport
+replaying A186997PrimeCounterexamples
+replaying ReflectedSquareZero
+replaying SourceCoefficientMachine
+replaying PrimeRepunitRigidity
+replaying WeightedRepunit
+replaying ReflectedCentralResidues
+replaying ForeignSourcePrefix
+replaying AutomaticRepunitRadix
+replaying WeightedSubstitution
+replaying ReflectedPrimaryLifts
+replaying FiniteSourceCutoff
+replaying SourceRepunitClassification
+replaying NonunitBinomialSupport
+replaying ReflectedOptimalModulus
+replaying NonunitPolynomialSupport
+replaying FiniteDriverAllSlopes
+replaying FiniteDriverDecision
+replaying PrimeSupportWitness
+replaying CompositeRepunitNoHoles
+replaying PrescribedSupportPrefix
+replaying PurePrefix
+PASS | 62 modules independently replayed
+Finished UTC 2026-11-28T03:44:43+00:00 clean detached checkout f71ced2aa83a14ef4ab9f4292b37ba172761e9e8

@@ -1,0 +1,45 @@
+{
+  "claims": [
+    {
+      "asserted": {
+        "formal_verification": "MODEL_PROOF_VERIFIED",
+        "mathematical_validity": "REFUTED",
+        "qualified_public_release_eligible": false,
+        "semantic_correspondence": "MISMATCH",
+        "source_result_formally_verified": false
+      },
+      "destination": "research release candidate",
+      "id": "blind.A826340.source-equality",
+      "model_proposition": "The normalized fixed point of the secondary [1,0,0,1] polynomial equals the [1,0,0,1] target over ZMod 8.",
+      "proposition": "The sequence defined by the A826340 held-out name field equals the coefficients of the unique zero-constant T=x(1+T^3) modulo 8 in all degrees.",
+      "receipts": [
+        "math",
+        "model-proof",
+        "semantic",
+        "independent-model-replay"
+      ],
+      "revision": "vi-holdout-input-e66891001de6"
+    },
+    {
+      "asserted": {
+        "historical_originality": "PRIOR_RESULT",
+        "human_mathematical_review": "PENDING",
+        "qualified_public_release_eligible": false,
+        "source_result_formally_verified": true
+      },
+      "destination": "discovery-vi-qualified-release",
+      "id": "known.A368635.parity",
+      "model_proposition": null,
+      "proposition": "For every n\u22650 the normalized A368635 coefficient is odd exactly when n+1 is a power of two.",
+      "receipts": [
+        "hanna-math",
+        "hanna-semantics",
+        "hanna-formal",
+        "hanna-repeat",
+        "hanna-prior"
+      ],
+      "revision": "public-1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d"
+    }
+  ],
+  "schema_version": 1
+}

@@ -1,0 +1,5 @@
+Normalized evidence, derived by registry.py from studies/discovery-vi/dossiers/limits/verification/limitations-replay.txt
+Original SHA-256 51879b281d7bf4195a1e08b7a9dc34f3928adf8b3b24b0527c05c7a19843dc7a
+replaying RepunitPrefixLimits
+replaying MixedRepunitSupport
+PASS | 2 modules independently replayed

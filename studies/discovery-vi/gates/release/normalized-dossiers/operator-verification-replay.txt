@@ -1,0 +1,13 @@
+Normalized evidence, derived by registry.py from studies/discovery-vi/blind/operator/research/verification.txt
+Original SHA-256 ed4aea078c24154528d522279702869173223261b244e74e10c0ac7a52e799d7
+replaying PolynomialRigidity
+replaying PointedPolynomialExistence
+replaying PolynomialMapCertificate
+replaying ReflectedSource
+replaying ReflectedCatalan
+replaying ReflectedSquareZero
+replaying ReflectedCentralResidues
+replaying ReflectedExistence
+replaying ReflectedPrimaryLifts
+replaying ReflectedOptimalModulus
+PASS | 10 modules independently replayed

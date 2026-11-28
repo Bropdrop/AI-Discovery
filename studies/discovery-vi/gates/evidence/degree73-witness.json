@@ -1,0 +1,9 @@
+{
+  "scope": "source",
+  "case": "A826340",
+  "domain": "n >= 0, integer coefficients compared modulo 8",
+  "definition": "For n>0 the source equals the shifted ternary Fuss coefficient b(n) plus the indicator of n=73; a(0)=0.",
+  "target": "The normalized zero-constant solution T=x(1+T^3). Its coefficients are b(1+3j)=binomial(3j,j)/(2j+1), zero at other positive indices.",
+  "proof": "At every n<73 the indicator vanishes; at n=73 it equals one. Hence [x^73](A-T)=1 modulo 8, disproving A=T.",
+  "formal_boundary": "The displayed F-field for the secondary equation is wrong at degree 73. The generated model certificate compares the polynomial [1,0,0,1] with itself over ZMod 8."
+}

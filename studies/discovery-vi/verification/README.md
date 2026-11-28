@@ -24,3 +24,9 @@ To check the blind input commitments, replay the frozen scanner, reproduce both 
 ```sh
 python3 -I -B studies/discovery-vi/verification/verify_companions.py
 ```
+
+A separate verifier repeated the closure of six named declarations’ modules from another clean anonymous checkout of the same frozen commit. The closure contained 62 modules and 867 theorem declarations. For the same selection, append the following arguments to the full verifier command. [Dated second replay](named-claims-second-replay.txt) · [Named-source hashes](named-claims-second-sources.json)
+
+```text
+--only A186997PrimeCounterexamples PrescribedSupportPrefix PurePrefix ReflectedOptimalModulus ReflectedPrimaryLifts RepunitNumeralDFA
+```

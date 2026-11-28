@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "release_stage": "Owner-directed public review draft",
+  "repository": "https://github.com/Bropdrop/AI-Discovery",
+  "draft_branch": "research/governed-discovery-v0.4.0-rc.1",
+  "research_source_revision": "f71ced2aa83a14ef4ab9f4292b37ba172761e9e8",
+  "owner_instruction_as_reported_in_this_research_workflow": "Stage and publish the owner-controlled draft branch for review. This is distinct from formally submitting or publishing the result elsewhere.",
+  "authority_evidence_level": "Workflow-level direction and publicly visible owner branch. There is no separately authenticated per-claim owner receipt for external release in this evidence ledger.",
+  "formal_gate_destination": "discovery-vi-qualified-release",
+  "per_claim_external_release_authorization": "NOT_GRANTED",
+  "human_mathematical_review": "PENDING"
+}

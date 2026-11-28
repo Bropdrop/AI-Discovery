@@ -1,0 +1,8 @@
+Normalized evidence, derived by registry.py from studies/discovery-vi/dossiers/mixed/verification/replay.txt
+Original SHA-256 a43b4f51716d013d006d86121ccf17fb5410205d09799a7a3280a6ee48f1d4ad
+replaying MixedCRT
+replaying BoundedDFAComparison
+replaying FiniteExceptionDFA
+replaying ReachableStateBound
+replaying CanonicalMixedDecision
+PASS | 5 modules independently replayed

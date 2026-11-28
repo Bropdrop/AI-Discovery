@@ -1,0 +1,6 @@
+Normalized evidence, derived by registry.py from studies/discovery-vi/dossiers/prefix/verification/combined-replay.txt
+Original SHA-256 9c47a51954276e136d093ba312bc14a963d363e3b020ed7e7e49f2e3a4b72c91
+replaying PrescribedSupportPrefix
+replaying FiniteSourceCutoff
+replaying PurePrefix
+PASS | 3 modules independently replayed

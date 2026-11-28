@@ -1,0 +1,9 @@
+{
+  "topic": "Hanna A368635, previously published parity proofs",
+  "statement": "A(x)=1+3xA(x)^2\u22122xA(\u2212x)^2, a(0)=1. The release contains the source equivalence and the resulting parity theorem in OEISFamily.lean.",
+  "defining_source": "https://oeis.org/A368635",
+  "earlier_lean_commit": "https://github.com/VictorLiwentao/lean-oeis-proofs/commit/9d4a205da2a4094800f9c600a7b0b5223eda51ce",
+  "archived_review": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/research/hanna.md",
+  "baseline_replay": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/verification/iii/full-replay.txt",
+  "independent_review": "Discovery IV source-to-theorem audit, baseline 1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d"
+}

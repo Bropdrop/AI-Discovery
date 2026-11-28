@@ -1,0 +1,4 @@
+Normalized evidence, derived by registry.py from studies/discovery-vi/dossiers/descent/verification/foreign-prefix-replay.txt
+Original SHA-256 9e0946ef7d26d5d4a5e78a1470747696bb0a1366aabedecd250a1370602af77f
+replaying ForeignPrefixTest
+PASS | 1 modules independently replayed
