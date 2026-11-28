@@ -1,0 +1,37 @@
+{
+  "anonymous_https": true,
+  "checked_utc": "2026-11-28T01:53:36+00:00",
+  "packaging_commit": "4814b5dd3695853711bb928e9b142ecc874c1066",
+  "downloads": [
+    {
+      "url": "https://raw.githubusercontent.com/Bropdrop/AI-Discovery/4814b5dd3695853711bb928e9b142ecc874c1066/releases/v0.2.0-rc.1/AI-Discovery-v0.2.0-rc.1.zip",
+      "bytes": 2489333,
+      "sha256": "2d0391b5f6c611881f27190766a0646a487665515c486ab8a0395385b4277ed4"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Bropdrop/AI-Discovery/4814b5dd3695853711bb928e9b142ecc874c1066/releases/v0.2.0-rc.1/AI-Discovery-v0.2.0-rc.1.bundle",
+      "bytes": 2315256,
+      "sha256": "7a23d047f91d9c73b5bb1d2ebe479662e3c670c6c01470d4eee152abb2a36f1f"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Bropdrop/AI-Discovery/4814b5dd3695853711bb928e9b142ecc874c1066/releases/v0.2.0-rc.1/A186997-Lean-v0.2.0-rc.1.zip",
+      "bytes": 24958,
+      "sha256": "616836d14bc576943f73815be03b5b2f70bc4a7e0281374c9380238654b52af1"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Bropdrop/AI-Discovery/4814b5dd3695853711bb928e9b142ecc874c1066/releases/v0.2.0-rc.1/SOURCE_COMMIT",
+      "bytes": 41,
+      "sha256": "a94d10ab37174961c19a503f7fc4c0812bb23bda91726235d21fcf79a42fb235"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Bropdrop/AI-Discovery/4814b5dd3695853711bb928e9b142ecc874c1066/publications/a186997/a186997.pdf",
+      "bytes": 300966,
+      "sha256": "d8a61cd81def45be820869d20d0908397648e3969b9e6c1e3f24ade53654d5ab"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Bropdrop/AI-Discovery/4814b5dd3695853711bb928e9b142ecc874c1066/releases/v0.2.0-rc.1/ASSETS.sha256",
+      "bytes": 452,
+      "sha256": "076b57852787b55875b7e4c32a21e56530c96d72552c10735442decf289fab85"
+    }
+  ]
+}
