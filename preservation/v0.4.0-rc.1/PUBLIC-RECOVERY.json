@@ -1,0 +1,52 @@
+{
+  "assets": {
+    "AI-Discovery-Complete-v0.4.0-rc.1.bundle": {
+      "bytes": 24511055,
+      "sha256": "75f88ad2bbe504073d700ec6695a58a5b92a91ddfa62d783844ef6256b8c8872",
+      "url": "https://raw.githubusercontent.com/Bropdrop/AI-Discovery/877b00f21aedb18e43261aa2ca979c3d978c3666/releases/v0.4.0-rc.1/preservation/AI-Discovery-Complete-v0.4.0-rc.1.bundle"
+    },
+    "AI-Discovery-Full-Snapshot-v0.4.0-rc.1.zip": {
+      "bytes": 31693809,
+      "sha256": "3ec943081a3859821caeb6411d04cfaa9ba00ac035fd23b73d83f4998f55ed21",
+      "url": "https://raw.githubusercontent.com/Bropdrop/AI-Discovery/877b00f21aedb18e43261aa2ca979c3d978c3666/releases/v0.4.0-rc.1/preservation/AI-Discovery-Full-Snapshot-v0.4.0-rc.1.zip"
+    },
+    "Governed-Discovery-Review-v0.4.0-rc.1.zip": {
+      "bytes": 3966541,
+      "sha256": "b87801af0c96bd519d7b12ab1a72252c8b84d2dd092bdf23dabdb9c1fe8bfd5a",
+      "url": "https://raw.githubusercontent.com/Bropdrop/AI-Discovery/877b00f21aedb18e43261aa2ca979c3d978c3666/releases/v0.4.0-rc.1/preservation/Governed-Discovery-Review-v0.4.0-rc.1.zip"
+    },
+    "REVIEW-FILES.sha256": {
+      "bytes": 116626,
+      "sha256": "b5bd07cb8dd087f604a1ff79417ef5737cadfa69e7368ff5d74a775ab015b97f",
+      "url": "https://raw.githubusercontent.com/Bropdrop/AI-Discovery/877b00f21aedb18e43261aa2ca979c3d978c3666/releases/v0.4.0-rc.1/preservation/REVIEW-FILES.sha256"
+    },
+    "SHA256SUMS": {
+      "bytes": 576,
+      "sha256": "586363e46e22fea129eff30054ff161bce4662c93caa72b3037c681d06c2ac04",
+      "url": "https://raw.githubusercontent.com/Bropdrop/AI-Discovery/877b00f21aedb18e43261aa2ca979c3d978c3666/releases/v0.4.0-rc.1/preservation/SHA256SUMS"
+    },
+    "SOURCE-FILES.sha256": {
+      "bytes": 121426,
+      "sha256": "456fe0a95f0d4bee943269631c7a68386ef5d91470cf20399f4edff6cd4f848a",
+      "url": "https://raw.githubusercontent.com/Bropdrop/AI-Discovery/877b00f21aedb18e43261aa2ca979c3d978c3666/releases/v0.4.0-rc.1/preservation/SOURCE-FILES.sha256"
+    },
+    "SOURCE_COMMIT": {
+      "bytes": 41,
+      "sha256": "cab83fb2c0c562dc49e106e90e6ab49eb88b2e6a4e31fa015aa4887ae6cdcf7d",
+      "url": "https://raw.githubusercontent.com/Bropdrop/AI-Discovery/877b00f21aedb18e43261aa2ca979c3d978c3666/releases/v0.4.0-rc.1/preservation/SOURCE_COMMIT"
+    }
+  },
+  "complete_tree_files": 977,
+  "completed_utc": "2026-11-28T03:54:39+00:00",
+  "lightweight_files": 931,
+  "packaging_commit": "877b00f21aedb18e43261aa2ca979c3d978c3666",
+  "previous_paths_preserved": 966,
+  "previous_review_head": "d3a6e72aa5f7a902098380e59bae5f3737733d63",
+  "recovered_commit": "6e32164d250196d5267163ababf02c85a4f86f6e",
+  "recovered_commits": 28,
+  "recovered_tree": "129c2b90b336ef3fff4fec37f1b1bffaab8726e8",
+  "recovery": "Read-only credential-free HTTPS downloads. Bundle verified in an empty Git repository with no prerequisites, restored locally and checked with git fsck --full --strict. Both ZIPs verified against every selected Git blob and executable bit. No Lean compilation or additional experiments.",
+  "result": "PASS",
+  "started_utc": "2026-11-28T03:54:33+00:00",
+  "verified_proof_commit": "f71ced2aa83a14ef4ab9f4292b37ba172761e9e8"
+}
