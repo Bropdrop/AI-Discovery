@@ -1,0 +1,23 @@
+Official kit 6289b3b984d26df4885564eced98164cad388bd2
+Build completed successfully (4067 jobs).
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+7c61ae4c71461df2f658bf29d96d02458e5caab1f1e0c9390d0c6493cdc7147a  Rule30Submission.lean
+/tmp/r016current/Check.lean:124:17: warning: `Lean.Environment.replay` has been deprecated: Use `Lean.Kernel.Environment.replay` instead
+
+Note: The updated constant has a different type:
+  Std.HashMap Name ConstantInfo → Kernel.Environment → IO Kernel.Environment
+instead of
+  Std.HashMap Name ConstantInfo → Environment → IO Environment
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.replay` to `Kernel.Environment.replay x`).
+{"claim":"partial","declared":[{"kind":"theorem","name":"Rule30Submission.Tracking.forced_flip","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.Tracking.signature_flip","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.Filter.g.eq_1","standardAxioms":true}],"headlines":[{"axioms":["propext","Classical.choice","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.Tracking.signature_flip","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Classical.choice","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.Tracking.forced_flip","ok":true,"problems":[],"typeMatches":true}],"importsStatements":true,"module":"Rule30Submission","newAxioms":[],"official":[],"reasons":[],"replay":{"constants":16,"ok":true},"verdict":"pass","verifiedTargets":[]}
+Standalone kernel replay passed.
+Audit.lean:124:17: warning: `Lean.Environment.replay` has been deprecated: Use `Lean.Kernel.Environment.replay` instead
+
+Note: The updated constant has a different type:
+  Std.HashMap Name ConstantInfo → Kernel.Environment → IO Kernel.Environment
+instead of
+  Std.HashMap Name ConstantInfo → Environment → IO Environment
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.replay` to `Kernel.Environment.replay x`).
+All 16 local declarations passed transitive axiom audit. Union: #[propext, Classical.choice, Quot.sound]
