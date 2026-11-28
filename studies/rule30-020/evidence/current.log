@@ -1,0 +1,23 @@
+Official kit 6289b3b984d26df4885564eced98164cad388bd2
+Build completed successfully (4065 jobs).
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+acbf55584f2db0c78a7c28a11f3844037e631138fabb04a37eb0b56b0240457f  Rule30Submission.lean
+/tmp/r016current/Check.lean:124:17: warning: `Lean.Environment.replay` has been deprecated: Use `Lean.Kernel.Environment.replay` instead
+
+Note: The updated constant has a different type:
+  Std.HashMap Name ConstantInfo → Kernel.Environment → IO Kernel.Environment
+instead of
+  Std.HashMap Name ConstantInfo → Environment → IO Environment
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.replay` to `Kernel.Environment.replay x`).
+{"claim":"partial","declared":[{"kind":"theorem","name":"Rule30Submission.Bonds.ambiguity","standardAxioms":true},{"kind":"def","name":"Rule30Submission.Bonds.base","standardAxioms":true},{"kind":"def","name":"Rule30Submission.Bonds.bond","standardAxioms":true},{"kind":"def","name":"Rule30Submission.Bonds.decode","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.Bonds.fall","standardAxioms":true},{"kind":"def","name":"Rule30Submission.Bonds.masked","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.Bonds.next_bond","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.Bonds.no_two_periodic_bonds","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.Bonds.reconstruct","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.Bonds.bond.eq_1","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.Bonds.masked.eq_1","standardAxioms":true}],"headlines":[{"axioms":["propext"],"found":true,"kind":"theorem","name":"Rule30Submission.Bonds.fall","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.Bonds.reconstruct","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.Bonds.next_bond","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Classical.choice","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.Bonds.no_two_periodic_bonds","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext"],"found":true,"kind":"theorem","name":"Rule30Submission.Bonds.ambiguity","ok":true,"problems":[],"typeMatches":true}],"importsStatements":true,"module":"Rule30Submission","newAxioms":[],"official":[],"reasons":[],"replay":{"constants":37,"ok":true},"verdict":"pass","verifiedTargets":[]}
+Standalone kernel replay passed.
+Audit.lean:124:17: warning: `Lean.Environment.replay` has been deprecated: Use `Lean.Kernel.Environment.replay` instead
+
+Note: The updated constant has a different type:
+  Std.HashMap Name ConstantInfo → Kernel.Environment → IO Kernel.Environment
+instead of
+  Std.HashMap Name ConstantInfo → Environment → IO Environment
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.replay` to `Kernel.Environment.replay x`).
+All 37 local declarations passed transitive axiom audit. Union: #[propext, Classical.choice, Quot.sound]
