@@ -1,0 +1,10 @@
+test_nondyadic_falsifier (test_discovery.CandidateTests.test_nondyadic_falsifier) ... ok
+test_precision_exhaustion (test_discovery.CandidateTests.test_precision_exhaustion) ... ok
+test_reports_agree_with_frozen_sources (test_discovery.CandidateTests.test_reports_agree_with_frozen_sources) ... ok
+test_split_prime_and_tied_cancellation (test_discovery.CandidateTests.test_split_prime_and_tied_cancellation) ... ok
+test_zero_and_width_one (test_discovery.CandidateTests.test_zero_and_width_one) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.002s
+
+OK

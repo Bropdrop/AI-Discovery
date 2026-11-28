@@ -1,0 +1,32 @@
+Checked 2026-11-28 01:18:36 UTC
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+5087007a2b3815740e3e8d8afefd30447a36c6494bfecef1bd4e2da0993e79c2  HannaCoefficientValuation.lean
+'GovernedDiscovery.Hanna.central_valuation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.Hanna.shifted_choose_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.Hanna.marked_numerator_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.Hanna.marked_coefficient_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+cca9381b2250f28b969aeeefe528388db5f560a07a3c9c030d0eb909234c558e  A186997Series.lean
+'GovernedDiscovery.A186997.series_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.A186997.series_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.A186997.coeff_u' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.A186997.coeff_u_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.A186997.coeff_decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+a93425434e9667ce18895ba8e66600e1a68ba5b9d6e55f2a4bad3a742b4de79c  A186997LogDerivative.lean
+'GovernedDiscovery.A186997.log_derivative_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.A186997.exponent_dvd_weighted_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.A186997.coeff_one_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.A186997.initial_coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
+a0231b829f3f93af9817ece324e0fbf880332382e2c5a12379787f46325f9fb2  A186997Dominance.lean
+'GovernedDiscovery.A186997.exact_two_adic_dominance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.A186997.exact_dvd_valuation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.A186997.finite_difference_valuation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.A186997.range_difference_valuation' depends on axioms: [propext, Classical.choice, Quot.sound]
+0c0f0296a8d563d05b032b0b4745664da49f00761741a90a6ba1aaa444a1c13d  A186997Arithmetic.lean
+'GovernedDiscovery.A186997.even_degree_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.A186997.odd_degree_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+9d52ab15a8caf1b471823a7a499062de728cdc34fdbab00e4d4552248735c5c7  A186997Resolution.lean
+'GovernedDiscovery.A186997.source_coeff_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.A186997.odd_index_bala' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.A186997.even_index_bala' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.A186997.bala_resolution' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit status 0

@@ -1,0 +1,9 @@
+# Review provenance
+
+Bropdrop authorized publication of this research on a review branch on November 28, 2026 UTC. The mathematical sources identify their authors. The verification transcript records the compiler, pinned revisions, source digests, UTC start and completion times, and transitive axiom dependencies. This is an unsigned Git record. Historical attribution and eligibility for priority require evidence independent of a hash or a successful replay.
+
+Codex prepared this snapshot. The session identifies Codex and the GPT-6 family. Bropdrop reports selecting `gpt-6.2-astra` with `ultra` reasoning effort. The exact serving model and effort are user-reported. The session exposed no independent identifier for those two fields.
+
+The research baseline is `7d38016393726944be1b64dd9f435305437c3540`. All 24 baseline mathematical modules match their archived SHA-256 hashes. The version includes 37 additional modules, including earlier studies brought into the joint verification. Each theorem’s original statement and prior sources are credited in the study and registry. [Baseline manifest](studies/governed-discovery/governance/baseline-lean.sha256) · [Historical evidence](studies/governed-discovery/history/public-evidence.md) · [Formal verification](studies/governed-discovery/verification/iii/full-replay.txt)
+
+The Lean 4.33.1 compiler build is `819816b2e0a3bf405af45ae5c7af2491d8f5bee6`. The Mathlib revision is `0df444a360eaa60ab8c11dca51a86af692955474`. Source records and tables from the OEIS are credited to their contributors and the OEIS Foundation under CC BY-SA 4.0. Individual snapshots can have different dates. See the pinned source link accompanying each table or search. [Dependency pins](studies/governed-discovery/dependencies/pins.json) · [Hanna’s three series](studies/governed-discovery/sources/family.md) · [OEIS licensing](https://oeis.org/wiki/Legal_Documents)

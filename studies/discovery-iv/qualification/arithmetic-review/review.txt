@@ -1,0 +1,8 @@
+q 3 natural densities implied by the audited certificate, residues 0 through q-1: 1/2 1/4 1/4
+q 9 natural densities implied by the audited certificate, residues 0 through q-1: 1/6 1/12 1/12 1/6 1/12 1/12 1/6 1/12 1/12
+q 5 natural densities implied by the audited certificate, residues 0 through q-1: 19/60 41/240 41/240 41/240 41/240
+q 7 natural densities implied by the audited certificate, residues 0 through q-1: 1 0 0 0 0 0 0
+q 11 natural densities implied by the audited certificate, residues 0 through q-1: 1 0 0 0 0 0 0 0 0 0 0
+q 13 natural densities implied by the audited certificate, residues 0 through q-1: 1 0 0 0 0 0 0 0 0 0 0 0 0
+PASS exact source values and both correction formulas at 1044 indices, high index 8194
+PASS Cartier outputs agree with the independent positive source formula in 6264 checks

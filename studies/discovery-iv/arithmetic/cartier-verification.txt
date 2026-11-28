@@ -1,0 +1,7 @@
+mod 3: 15 states, [1, 4] terminal class sizes; gcd densities 1: 1/2, 3: 1/2
+mod 9: 174 states, [4, 36, 1] terminal class sizes; gcd densities 1: 1/2, 3: 1/3, 9: 1/6
+mod 5: 34 states, [8, 1] terminal class sizes; gcd densities 1: 41/60, 5: 19/60
+mod 7: 49 states, [1] terminal class sizes; gcd densities 7: 1
+mod 11: 137 states, [1] terminal class sizes; gcd densities 11: 1
+mod 13: 186 states, [1] terminal class sizes; gcd densities 13: 1
+PASS | all transitions, exact harmonic equations, and terminal scalar permutations; direct recurrence through degree 400.

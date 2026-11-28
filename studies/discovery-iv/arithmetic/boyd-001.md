@@ -1,0 +1,20 @@
+# BOYD-THEOREM-001: arity classification and its prefix extension
+
+**BOYD-THEOREM-001** is Bropdrop’s provisional internal identifier for the sharp prime-power arity classification. In a nonzero commutative ring of prime characteristic $p$, let $d\ge1$ and $B=1+xB^d$. Define $R_0=0$ and $R_{k+1}=dR_k+1$. The nonzero coefficients occur exactly at the indices $R_k$ **if and only if** $d=p^r$ for some $r\ge0$. The case $d=1$ gives every index. The repository records the original theorem under its existing Lean name. [SharpArity.lean](../../governed-discovery/lean/SharpArity.lean)
+
+The forward construction uses the Frobenius endomorphism. Iteration sends exponents to $p^r$ times their original values. In an arbitrary prime-characteristic ring it also raises coefficients to $p^r$; the fixed point has coefficients zero or one, which Frobenius fixes. For the converse write $d=p^r s$ with $p\nmid s$. If $s>1$, the coefficient at $1+p^r$ is $s$ in the prime subring, strictly between the first two positive repunits. Over $\mathbb Z/m\mathbb Z$, $m,d>1$, the stronger all-modulus result requires $m$ prime and $d$ a power of $m$. This relies on the classical gcd of an interior Pascal row. At $m=1$ every coefficient is zero, and at $d=1$ every coefficient of the unique solution is one for any $m>1$. [Frobenius over rings](../../governed-discovery/lean/FrobeniusOverRing.lean) · [Composite classification](../../governed-discovery/lean/CompositeSupport.lean)
+
+## The exact gcd of every initial block
+
+Let $b_n$ be the natural coefficients of $B=1+xB^d$ with $d\ge1$. For $N\ge1$ put $G_N=\gcd(b_2,\ldots,b_{N+1})$ and $L_N=\operatorname{lcm}(1,\ldots,N)$. Then
+$$
+ G_N=\frac{d}{\gcd(d,L_N)},\qquad
+ v_p(G_N)=\max\{0,v_p(d)-\lfloor\log_p N\rfloor\}.
+$$
+In particular a proposed composite modulus $m$ divides every coefficient of the block exactly when $m\mid d/\gcd(d,L_N)$. For $d=12$ the successive values for $N=1,2,3,4$ are $12,6,2,1$. Each loss of a prime factor is explained by the first inclusion of a new power of that prime. [Lean statement and proof](../lean/PrefixContent.lean) · [Independent finite comparisons](../qualification/adversarial.txt)
+
+For a proof, write $d=p^r s$ with $p\nmid s$, and fix $a\ge1$. Reduction of the integer recurrence modulo $p^a$ preserves its coefficients. The first nonzero coefficient after degree one occurs at degree $1+p^{\max(0,r+1-a)}$. The entire prefix through $b_{N+1}$ vanishes exactly when $N<p^{\max(0,r+1-a)}$. Equivalently $a\le r-\lfloor\log_p N\rfloor$. This determines the order of the gcd at every prime. As $v_p(L_N)=\lfloor\log_p N\rfloor$, unique factorization gives the integer equality. The Lean proof establishes that $G_N$ is nonzero. Starting the block at $b_1=1$ would give gcd one for every $N$. The empty block has gcd zero. [First surviving coefficient](../../governed-discovery/lean/MixedArityGap.lean)
+
+## Historical assessment
+
+Frobenius, Lucas’s congruence, Kummer’s carry theorem, and the Fuss–Catalan generating equation all predate this work. S. Ram recorded the full-row binomial gcd in 1909. Joris, Oestreicher and Steinig studied gcds of consecutive binomial coefficients in 1985. Kaplan and Levy considered symmetrically truncated rows in 2004. Gessel gives the implicit series and Lagrange coefficient formula; Stănică gives valuation and congruence results for generalized Catalan numbers. Over any modulus the first block of the implicit series vanishes precisely when the corresponding binomial prefix vanishes. This explains the connection with the classical binomial gcd problems. The investigation establishes this formal synthesis and the complete prefix formula. The historical search does not establish priority for either the prefix identity or the arity classification. [Ram citation and subsequent work](https://doi.org/10.1016/j.crma.2016.06.001) · [Joris, Oestreicher and Steinig](https://doi.org/10.1016/0022-314X(85)90013-7) · [Kaplan and Levy](https://math.colgate.edu/~integers/e14/e14.pdf) · [Gessel](https://doi.org/10.1016/j.jcta.2016.06.018) · [Stănică](https://doi.org/10.1016/S0022-314X(02)00125-7)

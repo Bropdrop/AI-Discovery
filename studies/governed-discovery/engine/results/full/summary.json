@@ -1,0 +1,46 @@
+{
+  "algebra_outcomes": {
+    "2": {
+      "branch_unresolved": 1,
+      "dilation": 7,
+      "exponent": 8,
+      "nonunit denominator": 9,
+      "nonvanishing certificate": 65,
+      "simple_root": 5,
+      "syntax": 696,
+      "zero identity": 10
+    },
+    "3": {
+      "dilation": 91,
+      "exponent": 8,
+      "nonunit denominator": 1,
+      "nonvanishing certificate": 62,
+      "syntax": 639
+    },
+    "5": {
+      "dilation": 93,
+      "exponent": 8,
+      "nonunit denominator": 1,
+      "nonvanishing certificate": 60,
+      "syntax": 639
+    }
+  },
+  "catalog_metadata_oeis": 18441,
+  "catalog_sha256": "ea45c5801cc49213881fffd8b3efe19c3620ae7d454a2750629463c5d9e51744",
+  "counts": {
+    "negative_offset_excluded": 5,
+    "primary_records_read": 18452,
+    "scaled_inverse_matches": 4,
+    "source_equations_harvested": 805
+  },
+  "declared_oeis_revision": "091a90f51479669655f4e46343867ea2abd5d4ff",
+  "distinct_oeis_rows": 18452,
+  "ids_with_equations": 349,
+  "ids_with_parsed_equations_or_inverse": 74,
+  "primes": [
+    2,
+    3,
+    5
+  ],
+  "records_sha256": "e71df6968941783601d6368d531d057a2f8d3c197e3321ff82a33cd0874b8bab"
+}

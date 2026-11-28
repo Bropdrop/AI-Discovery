@@ -1,0 +1,3 @@
+PASS 3360 direct formal composition orders; 1824 unit branches and 1536 singular branches.
+PASS 760 Catalan carry checks, including h = p^6 - 1, p in {3,5,7,11}.
+All earlier summands met the asserted uniform strict gap.

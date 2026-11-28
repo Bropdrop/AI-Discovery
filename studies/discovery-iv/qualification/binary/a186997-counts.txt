@@ -1,0 +1,11 @@
+Computed 513 coefficients directly from A = 1 + x A^3 + x^2 A^4.
+Initial coefficients: [1, 1, 4, 19, 104, 614, 3816, 24595]
+m=0, indices 1..1 (odd), 4..4 (even), counts (1,)
+m=1, indices 3..5 (odd), 6..8 (even), counts (1, 1)
+m=2, indices 7..13 (odd), 10..16 (even), counts (1, 2, 1)
+m=3, indices 15..29 (odd), 18..32 (even), counts (1, 3, 3, 1)
+m=4, indices 31..61 (odd), 34..64 (even), counts (1, 4, 6, 4, 1)
+m=5, indices 63..125 (odd), 66..128 (even), counts (1, 5, 10, 10, 5, 1)
+m=6, indices 127..253 (odd), 130..256 (even), counts (1, 6, 15, 20, 15, 6, 1)
+m=7, indices 255..509 (odd), 258..512 (even), counts (1, 7, 21, 35, 35, 21, 7, 1)
+All three histogram families and all available paired orders agree.

@@ -1,0 +1,80 @@
+{
+  "retrieved": "2026-11-28T01:36:55.634665+00:00",
+  "results": [
+    {
+      "api": "https://api.github.com/repos/GuillaumeBAUD-coder/open-math-agents/pulls/12484",
+      "html_url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/12484",
+      "number": 12484,
+      "title": "oeis-a368635",
+      "state": "closed",
+      "merged": true,
+      "merged_at": "2026-11-28T00:17:52Z",
+      "created_at": "2026-11-27T21:41:01Z",
+      "closed_at": "2026-11-28T00:17:52Z",
+      "updated_at": "2026-11-28T00:17:52Z",
+      "merge_commit_sha": "8b47bd08ee55e8dc8d4465721377f97e2c640736",
+      "author": "Bropdrop",
+      "head": "d750bb225e71a27f6e69870ce1aa0d5aa3096f6e"
+    },
+    {
+      "api": "https://api.github.com/repos/GuillaumeBAUD-coder/open-math-agents/pulls/15924",
+      "html_url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/15924",
+      "number": 15924,
+      "title": "oeis-a368635",
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "created_at": "2026-11-28T00:24:56Z",
+      "closed_at": null,
+      "updated_at": "2026-11-28T00:26:35Z",
+      "merge_commit_sha": "0eeced83236c51b5642ff2b07336a09c1c667fd9",
+      "author": "Bropdrop",
+      "head": "abe5555c9f19c3b852155c0c32a8862db3f0c86a"
+    },
+    {
+      "api": "https://api.github.com/repos/GuillaumeBAUD-coder/open-math-agents/pulls/8243",
+      "html_url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/8243",
+      "number": 8243,
+      "title": "oeis-a131935",
+      "state": "closed",
+      "merged": true,
+      "merged_at": "2026-11-27T21:51:57Z",
+      "created_at": "2026-11-27T15:54:45Z",
+      "closed_at": "2026-11-27T21:51:57Z",
+      "updated_at": "2026-11-27T21:51:57Z",
+      "merge_commit_sha": "d6c651346e12ab507c63f8afd44633d1da3d0d92",
+      "author": "ecirak42",
+      "head": "2c38972355e303ab48ef42cdfd7b202dc1c78715"
+    },
+    {
+      "api": "https://api.github.com/repos/GuillaumeBAUD-coder/open-math-agents/pulls/8448",
+      "html_url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/8448",
+      "number": 8448,
+      "title": "oeis-a267515",
+      "state": "closed",
+      "merged": true,
+      "merged_at": "2026-11-27T22:01:24Z",
+      "created_at": "2026-11-27T16:10:44Z",
+      "closed_at": "2026-11-27T22:01:24Z",
+      "updated_at": "2026-11-27T22:01:24Z",
+      "merge_commit_sha": "247650ef53754bf5313a657cd5ef6ce523aa1037",
+      "author": "eliayousf",
+      "head": "11f1526a60a0b75acabbdd1549ac4489987f25c4"
+    },
+    {
+      "api": "https://api.github.com/repos/GuillaumeBAUD-coder/open-math-agents/pulls/12928",
+      "html_url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/12928",
+      "number": 12928,
+      "title": "oeis-a389536",
+      "state": "closed",
+      "merged": true,
+      "merged_at": "2026-11-28T01:22:06Z",
+      "created_at": "2026-11-27T22:04:26Z",
+      "closed_at": "2026-11-28T01:22:06Z",
+      "updated_at": "2026-11-28T01:22:06Z",
+      "merge_commit_sha": "254e60c3c5e6a929c813d7ef830e67aaa80178b9",
+      "author": "Bropdrop",
+      "head": "3c4fa4ce361979ea9d851016628fa5796e7a11c7"
+    }
+  ]
+}

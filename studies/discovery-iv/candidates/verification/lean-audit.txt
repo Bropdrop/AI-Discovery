@@ -1,0 +1,6 @@
+Lean 4.33.1. Both modules compiled with -DwarningAsError=true.
+CentralGeometric.lean imports the Discovery IV modules UniqueMinimumValuation and WeightedPolynomial, and baseline HannaCoefficientValuation.
+CentralWidth.lean imports CentralGeometric and baseline A186997Arithmetic.
+'GovernedDiscovery.CentralGeometric.central_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.CentralGeometric.a402341' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.CentralGeometric.all_widths_iff' depends on axioms: [propext, Classical.choice, Quot.sound]

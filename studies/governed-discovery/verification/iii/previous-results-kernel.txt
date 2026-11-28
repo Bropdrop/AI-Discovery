@@ -1,0 +1,53 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+PriorA131935
+'GovernedDiscovery.Prior.A131935.solution' depends on axioms: [propext, Quot.sound]
+PriorA267515
+'GovernedDiscovery.Prior.A267515.disproof' depends on axioms: [propext, Classical.choice, Quot.sound]
+PriorA389536
+'GovernedDiscovery.Prior.A389536.solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+PriorA402459Reduction
+'A402459.le_repunit_of_digits' depends on axioms: [propext, Quot.sound]
+'A402459.repunit_succ' depends on axioms: [propext, Quot.sound]
+'A402459.shiftDigits_eq' depends on axioms: [propext, Quot.sound]
+'A402459.noDigitwiseSquareShift_of_lowerHalf' depends on axioms: [propext, Quot.sound]
+'A402459.noSquareShift_of_lowerHalf' depends on axioms: [propext, Quot.sound]
+PriorA402459UnitLifting
+'A402459.Local.unit_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A402459.Local.unitResidue_is_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A402459.Local.unitResidue_compatible' depends on axioms: [propext, Classical.choice, Quot.sound]
+PriorA402459LocalObstruction
+'A402459.Local.twice_repunit' depends on axioms: [propext, Quot.sound]
+'A402459.Local.repunit_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A402459.Local.square_gap_mod_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A402459.Local.square_gap_mod_nine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A402459.Local.shiftedRoot_is_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A402459.Local.shiftedRoot_compatible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A402459.Local.pair_for_even_valuation' depends on axioms: [propext, Classical.choice, Quot.sound]
+PriorA402459AllLengths
+'A402459.Local.all_lengths_locally_viable' depends on axioms: [propext, Classical.choice, Quot.sound]
+PriorA402459Family
+'A402459Divisors.every_family_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+PriorA402459UnitBranches
+'A402459.Local.same_sign_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A402459.Local.unitResidue_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A402459.Local.exactly_two_unit_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+PriorA402459ScaledBranches
+'A402459.Local.scaled_root_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A402459.Local.scaled_root_parameters_unique' depends on axioms: [propext]
+'A402459.Local.scaled_two_families' depends on axioms: [propext, Classical.choice, Quot.sound]
+PriorA402459TwoOnes
+PriorA402459SingleRunAux
+'A402459.Local.coprime_nat_factors_square' depends on axioms: [propext, Quot.sound]
+'A402459.Local.square_power_three_plus_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+PriorA402459SingleRun
+'A402459.Sparse.one_position_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A402459.Sparse.two_positions_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A402459.Sparse.three_ones_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A402459.Sparse.single_run_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+PriorA402459SingularCases
+'A402459.Local.zero_square_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A402459.Local.odd_order_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiled 14 modules.
+'GovernedDiscovery.Prior.A267515.disproof' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A402459.Sparse.single_run_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+Verified that all fourteen modules load into a single environment.

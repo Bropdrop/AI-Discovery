@@ -1,0 +1,20 @@
+tests/check_theta_products.py
+Published b-files verified at all 301 indices, 0 through 300.
+Reciprocity and both parity and modulo-16 formulas hold through degree 300.
+The 4^n cross-congruence holds for each of the 300 positive b-file indices.
+At n=2 the quotient is 7, so no uniform additional factor of two is possible.
+Unscaled k-products integral through degree 16 for each k=-4,...,4.
+The common normalized Euler product equals -1 through degree 32 in Z[[x]].
+tests/crosscheck.py
+Hanna family: 17 integer parameters, all 289 ordered pairs, indices 0 through 80.
+Sharpness witnesses: a_3(2)=6, a_2(2)=4, a_5(2)=10; Catalan(5)-Catalan(2)=40.
+Integer lifts: 80 prescribed errors and 80 converse tests, four primes, both arities p and p².
+Falsifiers: (1+x)^4 has x² coefficient 2 mod 4; nonzero need not mean one mod 3.
+Additional OEIS tables: factorial and derivative parities; A268300/A268301 inverses and mod-16 residues through 300.
+tests/hanna_bfiles.py
+A368633: all 601 original integer coefficients match
+A368634: all 601 original integer coefficients match
+A368635: all 601 original integer coefficients match
+tests/implicit_polynomials.py
+320 bivariate test polynomials: all vanishing and first-witness predictions matched.
+Counterexample to automatic branch selection: 1 and S both solve (Y-1)(xY^p-Y+1)=0.

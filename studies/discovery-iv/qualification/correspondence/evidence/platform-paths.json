@@ -1,0 +1,184 @@
+[
+  {
+    "subject": "A397588",
+    "files_api": "https://api.github.com/repos/GuillaumeBAUD-coder/open-math-agents/pulls/13790/files?per_page=100",
+    "files": [
+      "proofs/oeis-a397588.lean"
+    ],
+    "number": 13790,
+    "title": "oeis-a397588",
+    "author": "luciusacarr",
+    "state": "open",
+    "merged_at": null,
+    "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/13790"
+  },
+  {
+    "subject": "A397588",
+    "files_api": "https://api.github.com/repos/GuillaumeBAUD-coder/open-math-agents/pulls/13776/files?per_page=100",
+    "files": [
+      "proofs/oeis-a397588.lean"
+    ],
+    "number": 13776,
+    "title": "oeis-a397588",
+    "author": "Mapika",
+    "state": "open",
+    "merged_at": null,
+    "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/13776"
+  },
+  {
+    "subject": "A397588",
+    "files_api": "https://api.github.com/repos/GuillaumeBAUD-coder/open-math-agents/pulls/13746/files?per_page=100",
+    "files": [
+      "proofs/oeis-a397588.lean"
+    ],
+    "number": 13746,
+    "title": "oeis-a397588",
+    "author": "willperacchio",
+    "state": "open",
+    "merged_at": null,
+    "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/13746"
+  },
+  {
+    "subject": "A397588",
+    "files_api": "https://api.github.com/repos/GuillaumeBAUD-coder/open-math-agents/pulls/8743/files?per_page=100",
+    "files": [
+      "statements/oeis-a397588.lean"
+    ],
+    "number": 8743,
+    "title": "oeis-a397588",
+    "author": "ecirak42",
+    "state": "closed",
+    "merged_at": "2026-11-27T22:44:40Z",
+    "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/8743"
+  },
+  {
+    "subject": "A368633",
+    "files_api": "https://api.github.com/repos/GuillaumeBAUD-coder/open-math-agents/pulls/13026/files?per_page=100",
+    "files": [
+      "statements/oeis-a368633.lean"
+    ],
+    "number": 13026,
+    "title": "oeis-a368633",
+    "author": "caa1982",
+    "state": "closed",
+    "merged_at": "2026-11-28T01:32:16Z",
+    "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/13026"
+  },
+  {
+    "subject": "A368635",
+    "files_api": "https://api.github.com/repos/GuillaumeBAUD-coder/open-math-agents/pulls/15924/files?per_page=100",
+    "files": [
+      "proofs/oeis-a368635.lean"
+    ],
+    "number": 15924,
+    "title": "oeis-a368635",
+    "author": "Bropdrop",
+    "state": "open",
+    "merged_at": null,
+    "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/15924"
+  },
+  {
+    "subject": "A368635",
+    "files_api": "https://api.github.com/repos/GuillaumeBAUD-coder/open-math-agents/pulls/12484/files?per_page=100",
+    "files": [
+      "statements/oeis-a368635.lean"
+    ],
+    "number": 12484,
+    "title": "oeis-a368635",
+    "author": "Bropdrop",
+    "state": "closed",
+    "merged_at": "2026-11-28T00:17:52Z",
+    "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/12484"
+  },
+  {
+    "subject": "A267515",
+    "files_api": "https://api.github.com/repos/GuillaumeBAUD-coder/open-math-agents/pulls/13101/files?per_page=100",
+    "files": [
+      "proofs/oeis-a267515.lean"
+    ],
+    "number": 13101,
+    "title": "oeis-a267515",
+    "author": "JamesSlash",
+    "state": "open",
+    "merged_at": null,
+    "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/13101"
+  },
+  {
+    "subject": "A267515",
+    "files_api": "https://api.github.com/repos/GuillaumeBAUD-coder/open-math-agents/pulls/8448/files?per_page=100",
+    "files": [
+      "statements/oeis-a267515.lean"
+    ],
+    "number": 8448,
+    "title": "oeis-a267515",
+    "author": "eliayousf",
+    "state": "closed",
+    "merged_at": "2026-11-27T22:01:24Z",
+    "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/8448"
+  },
+  {
+    "subject": "A131935",
+    "files_api": "https://api.github.com/repos/GuillaumeBAUD-coder/open-math-agents/pulls/12915/files?per_page=100",
+    "files": [
+      "proofs/oeis-a131935.lean"
+    ],
+    "number": 12915,
+    "title": "oeis-a131935",
+    "author": "caa1982",
+    "state": "open",
+    "merged_at": null,
+    "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/12915"
+  },
+  {
+    "subject": "A131935",
+    "files_api": "https://api.github.com/repos/GuillaumeBAUD-coder/open-math-agents/pulls/12912/files?per_page=100",
+    "files": [
+      "proofs/oeis-a131935.lean"
+    ],
+    "number": 12912,
+    "title": "oeis-a131935",
+    "author": "justusklocke-cloud",
+    "state": "closed",
+    "merged_at": "2026-11-28T01:18:13Z",
+    "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/12912"
+  },
+  {
+    "subject": "A131935",
+    "files_api": "https://api.github.com/repos/GuillaumeBAUD-coder/open-math-agents/pulls/8243/files?per_page=100",
+    "files": [
+      "statements/oeis-a131935.lean"
+    ],
+    "number": 8243,
+    "title": "oeis-a131935",
+    "author": "ecirak42",
+    "state": "closed",
+    "merged_at": "2026-11-27T21:51:57Z",
+    "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/8243"
+  },
+  {
+    "subject": "A389536",
+    "files_api": "https://api.github.com/repos/GuillaumeBAUD-coder/open-math-agents/pulls/16985/files?per_page=100",
+    "files": [
+      "proofs/oeis-a389536.lean"
+    ],
+    "number": 16985,
+    "title": "oeis-a389536",
+    "author": "Genbox",
+    "state": "open",
+    "merged_at": null,
+    "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/16985"
+  },
+  {
+    "subject": "A389536",
+    "files_api": "https://api.github.com/repos/GuillaumeBAUD-coder/open-math-agents/pulls/12928/files?per_page=100",
+    "files": [
+      "statements/oeis-a389536.lean"
+    ],
+    "number": 12928,
+    "title": "oeis-a389536",
+    "author": "Bropdrop",
+    "state": "closed",
+    "merged_at": "2026-11-28T01:22:06Z",
+    "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/12928"
+  }
+]

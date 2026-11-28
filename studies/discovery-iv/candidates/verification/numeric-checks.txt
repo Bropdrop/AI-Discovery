@@ -1,0 +1,7 @@
+Geometric centers: 65 widths × 21 exponents by two independent formulas; gamma identity through width 64.
+A402435: both independent exact source recurrences agree through n=50; original triangle confirms every predicted valuation through n=2048.
+A363410: p=3, through n=300: 23 tied orders; maximum observed excess on a tie 1.
+A363410: p=11, through n=300: 185 tied orders; maximum observed excess on a tie 2.
+A363410: p=17, through n=300: 119 tied orders; maximum observed excess on a tie 1.
+A363410: p=19, through n=300: 107 tied orders; maximum observed excess on a tie 1.
+A363410: p=41, through n=300: 223 tied orders; maximum observed excess on a tie 1.

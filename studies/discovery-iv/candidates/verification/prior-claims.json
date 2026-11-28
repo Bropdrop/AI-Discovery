@@ -1,0 +1,32 @@
+{
+  "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/14038": {
+    "title": "oeis-a402341: Lean statement",
+    "created_at": "2026-11-27T23:11:23Z",
+    "head": "37b3e5c59ff25785e7663a2a23cdbf17db9094b6"
+  },
+  "https://github.com/ndesmo/leaning/pull/98": {
+    "title": "central-2adic: Lean proof of the full theorem (all q = 2^r, all even n)",
+    "created_at": "2026-11-27T23:10:36Z",
+    "head": "1bc85d8d817a26d9589a2a98b169c0fac40e076d"
+  },
+  "https://github.com/the-omega-institute/trureturing/pull/34439": {
+    "title": "math(combinatorics): prove Hussain's even-index A402341 valuation formula",
+    "created_at": "2026-11-26T09:32:02Z",
+    "head": "01776f1b119c47947bc61aba6402558a583d55a7"
+  },
+  "https://github.com/ndesmo/leaning/pull/72": {
+    "title": "P2 attack: proof of the A402341 conjecture for even n (#65)",
+    "created_at": "2026-11-27T17:54:30Z",
+    "head": "2083137b25dcf8d42705cc670947988ac9309125"
+  },
+  "https://github.com/dongxuelian2/oeis-papers/pull/31": {
+    "title": "Check A334958 table length and indices instead of silently truncating",
+    "created_at": "2026-11-12T11:44:28Z",
+    "head": "66fcff4a5a87b670d99cb1734da41b40e32a261d"
+  },
+  "https://github.com/dongxuelian2/oeis-papers/pull/23": {
+    "title": "Prove twenty OEIS problems across twenty-two entries",
+    "created_at": "2026-10-26T15:04:25Z",
+    "head": "ba0dc00c6a9ed72d1d4b1882d5425cd2ac2da670"
+  }
+}

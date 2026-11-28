@@ -1,0 +1,3 @@
+Direct integer composition: 48 parameter/series families and 2856 valuation predictions.
+Cases include negative scaling, two scale valuations, alternating outer coefficients, and all residue classes.
+Checked 40,050 marked digit-sum inequalities and the two exceptional cancellations.

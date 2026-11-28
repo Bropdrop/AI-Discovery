@@ -1,0 +1,54 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+AI-Discovery 1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+Compiling HannaCoefficientValuation from Lean source
+'GovernedDiscovery.Hanna.central_valuation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.Hanna.shifted_choose_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.Hanna.marked_numerator_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.Hanna.marked_coefficient_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling A186997Arithmetic from Lean source
+'GovernedDiscovery.A186997.even_degree_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.A186997.odd_degree_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling A186997Dominance from Lean source
+'GovernedDiscovery.A186997.exact_two_adic_dominance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.A186997.exact_dvd_valuation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.A186997.finite_difference_valuation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.A186997.range_difference_valuation' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling A186997LogDerivative from Lean source
+'GovernedDiscovery.A186997.log_derivative_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.A186997.exponent_dvd_weighted_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.A186997.coeff_one_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.A186997.initial_coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling A186997Series from Lean source
+'GovernedDiscovery.A186997.series_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.A186997.series_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.A186997.coeff_u' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.A186997.coeff_u_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.A186997.coeff_decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling A186997Resolution from Lean source
+'GovernedDiscovery.A186997.source_coeff_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.A186997.odd_index_bala' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.A186997.even_index_bala' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.A186997.bala_resolution' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling A186997Histogram from Lean source
+'GovernedDiscovery.A186997.Histogram.ones_high_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.A186997.Histogram.popcount_histogram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.A186997.Histogram.paired_orders' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.A186997.Histogram.block_orders' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.A186997.Histogram.paired_histogram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.A186997.Histogram.even_prefix_histogram' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking HannaCoefficientValuation
+replaying HannaCoefficientValuation
+Checking A186997Arithmetic
+replaying A186997Arithmetic
+Checking A186997Dominance
+replaying A186997Dominance
+Checking A186997LogDerivative
+replaying A186997LogDerivative
+Checking A186997Series
+replaying A186997Series
+Checking A186997Resolution
+replaying A186997Resolution
+Checking A186997Histogram
+replaying A186997Histogram
+All seven modules compiled and passed leanchecker.
