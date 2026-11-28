@@ -1,0 +1,51 @@
+{
+  "checked_utc": "2026-11-28T15:02:11.330307+00:00",
+  "archive_commit": "8d8a0e308f78c6a82e52410c7b70026c7fae5db2",
+  "source_commit": "c9d412a2eae3e65845faa93ba87014bebb930356",
+  "public_raw_files": {
+    "SHA256SUMS": {
+      "url": "https://raw.githubusercontent.com/Bropdrop/AI-Discovery/8d8a0e308f78c6a82e52410c7b70026c7fae5db2/releases/RULE30-007/SHA256SUMS",
+      "bytes": 254,
+      "sha256": "e6904cf5bee4b46448aaf5b422e732eb1bbac1f32dd8a37a3e2df9b2a7e6d8dc"
+    },
+    "SOURCE_COMMIT": {
+      "url": "https://raw.githubusercontent.com/Bropdrop/AI-Discovery/8d8a0e308f78c6a82e52410c7b70026c7fae5db2/releases/RULE30-007/SOURCE_COMMIT",
+      "bytes": 41,
+      "sha256": "45a9dc038fb968f2c5daf52878b896e716fcd9b0a1665490558e4ffb9fe248e3"
+    },
+    "RULE30-007-evidence.zip": {
+      "url": "https://raw.githubusercontent.com/Bropdrop/AI-Discovery/8d8a0e308f78c6a82e52410c7b70026c7fae5db2/releases/RULE30-007/RULE30-007-evidence.zip",
+      "bytes": 2200883,
+      "sha256": "d1d844c6c797acb0f8c9383afaf0cc3a5282f68c3f65dedc742ae430550a96ef"
+    },
+    "RULE30-007.bundle": {
+      "url": "https://raw.githubusercontent.com/Bropdrop/AI-Discovery/8d8a0e308f78c6a82e52410c7b70026c7fae5db2/releases/RULE30-007/RULE30-007.bundle",
+      "bytes": 16592701,
+      "sha256": "4078d54df6429979eca432ba45bb349e84a4c6c8a760e3eddd141eece7a97d4e"
+    }
+  },
+  "anonymous_pr": "https://github.com/Bropdrop/AI-Discovery/pull/11",
+  "draft": true,
+  "restored_bundle_head": "c9d412a2eae3e65845faa93ba87014bebb930356",
+  "study_trees_with_passing_manifests_in_both_archives": {
+    "studies/rule30-001": "e119b4b05b2526ea446f1b201abf244e9286f99d",
+    "studies/rule30-002": "7018b5bb3b3b6534724ec61567b81221426bb4c4",
+    "studies/rule30-003": "22737bff026518a0e3d958ac5adf8c5749fcbbe8",
+    "studies/rule30-004": "bf8bce87aa013a1401cef6886fa5ca1ee8d6e435",
+    "studies/rule30-005": "daaadd7400a8d40f90fd426066a9fd7b5becf399",
+    "studies/rule30-006": "d3f8dea1728bb9802a714d90f9a56ca6cc59b82e",
+    "studies/rule30-006-transfer": "05ef7fd553a5a2bfb28d039f5630ce36cb735b06",
+    "studies/rule30-007": "941c4665e539bd374348b5b16f7adbae7d05a84a"
+  },
+  "earlier_studies_unchanged": true,
+  "zip_replay": {
+    "headlines": 50,
+    "audited_local_declarations": 344,
+    "verified_prize_targets": [],
+    "verdict": "pass",
+    "replay": {
+      "constants": 344,
+      "ok": true
+    }
+  }
+}
