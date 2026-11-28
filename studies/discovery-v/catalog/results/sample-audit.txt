@@ -1,0 +1,102 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+PolynomialRigidity 5887be8237d4ceca2f82ac1882cf380c781ab90b278256aae12688e8bd4b2cc1
+'GovernedDiscovery.PolynomialRigidity.detects_multipliers_iff_regular' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GovernedDiscovery.PolynomialRigidity.first_difference_general' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GovernedDiscovery.PolynomialRigidity.first_discrepancy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.PolynomialRigidity.prefix_iff_of_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.PolynomialRigidity.rigidity_iff_of_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.PolynomialRigidity.first_discrepancy_at_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GovernedDiscovery.PolynomialRigidity.rigidity_at_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+PointedPolynomialExistence 38e98565272548f0afae9d1336bcb98f402843f4334dcb7e254cec60b878b3ac
+'GovernedDiscovery.PolynomialRigidity.gains_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.PolynomialRigidity.solution_equation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.PolynomialRigidity.existsUnique_pointed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.PolynomialRigidity.existsUnique_at_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+PolynomialMapCertificate aa7eeefa1cb0422c2e6b360306e346cae1a80305894af17358d5d1918d36189b
+ClearedDiscrepancy cc06586e5b2eeffbaa94768b5acd71fa6a578ca9d9721f3c4a9357bc73fee4df
+'GovernedDiscovery.BivariateRigidity.difference_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.BivariateRigidity.cleared_first_discrepancy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GovernedDiscovery.BivariateRigidity.cleared_equal_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+BivariateEliminant c0590938838c84e7bd66d001f0b2dc015a8f02d1ee08df32bf2baa7d70ed3d3d
+'GovernedDiscovery.BivariateRigidity.row_eliminant_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.BivariateRigidity.row_difference_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.BivariateRigidity.eliminant_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.BivariateRigidity.bivariate_difference_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+BivariateRigidity 709c5de226bfe7e4af44eda833fe07331199c61ea0dd8c098c669b46eccd347a
+'GovernedDiscovery.BivariateRigidity.row_first_discrepancy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.BivariateRigidity.bivariate_equal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.BivariateRigidity.polynomial_first_discrepancy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GovernedDiscovery.BivariateRigidity.polynomial_equal_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+BivariateMapCertificate a912a58fb5f981f30716b5148b71cacf5202b03fa7b2f59c9938d35e3699edb3
+A119370Bivariate 0563f3f5d15f959115ca8c75fbdd74811b54ff010d74748142c2baa083fdda8e
+'GovernedDiscovery.A119370Bivariate.discrepancy_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.A119370Bivariate.agrees_through_two_then_plus_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+A363560Source d7c6054d06cdf7b7dcd15b389e59415642bbc8ac4509b1d4cb119ea0dd2abe4a
+'GovernedDiscovery.A363560.cubic_exists_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.A363560.septic_exists_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.A363560.original_to_canonical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.A363560.full_residues' depends on axioms: [propext, Classical.choice, Quot.sound]
+ReflectedSource a8bb99819e9c962f956978bf86579533194833ab9968daeede0730fa5ce2f844
+'GovernedDiscovery.ReflectedSource.a368633_mod_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.ReflectedSource.a368633_mod_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.ReflectedSource.a368634_mod_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.ReflectedSource.a369083_mod_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+ReflectedExistence 97f85dc95e7a9b5bbabb7a25fa0d02cd66aa369b0ee5f3ba31662e4e40b5f088
+'GovernedDiscovery.ReflectedSource.existsUnique_strictly_causal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GovernedDiscovery.ReflectedSource.existsUnique_relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.ReflectedSource.a368633_existsUnique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.ReflectedSource.a368634_existsUnique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.ReflectedSource.a369083_existsUnique' depends on axioms: [propext, Classical.choice, Quot.sound]
+ReflectedCatalan 94acd9ba5275296ca34cb3f4e150c7ff2fb13df089f7a3d8fcd704c0fe75bf84
+'GovernedDiscovery.ReflectedSource.a368633_catalan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.ReflectedSource.a368633_shifted_catalan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.ReflectedSource.a368634_shifted_catalan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.ReflectedSource.a369083_shifted_catalan' depends on axioms: [propext, Classical.choice, Quot.sound]
+GeneratedPolynomialCertificates.lean 3a48f6acf0739dccef8394db96cd502f984db1eb775b1df105b4126b5d631c2f
+'GovernedDiscovery.GeneratedPolynomialCertificates.A363560_original_mod_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+A119370Generated.lean 3c572d4f99faec61f650f7f7e2c5d39f0d76eaf6f82295120786d19bcfd873d4
+A168505Generated.lean 79dcbfaf964cb5425a7d13ce9fe28ed3ba7436a47165ad850cae5db32de13f37
+A186997Generated.lean be48558875aece92ecde43cdd2811dbb4d5b09245722edc3fa3ca2e0f67fe8f9
+A368633Generated.lean 6755f503321eb52ac9c27b0d1ce6857b583f85148f70b09f61a44c5845f71b06
+A368634Generated.lean b6d31665b7be7f90b47e9085f87b5daf56c1478341aefa514b4ddb57a41a19b3
+A369083Generated.lean da0c8473a5814d87cfb33a2f024ac21c045398b71de102e566cf2a307f0ff233
+Source scan passed for 19 modules.
+Transitive axiom allowlist passed for 184 project theorems.
+leanchecker passed PolynomialRigidity
+leanchecker passed PointedPolynomialExistence
+leanchecker passed PolynomialMapCertificate
+leanchecker passed ClearedDiscrepancy
+leanchecker passed BivariateEliminant
+leanchecker passed BivariateRigidity
+leanchecker passed BivariateMapCertificate
+leanchecker passed A119370Bivariate
+leanchecker passed A363560Source
+leanchecker passed ReflectedSource
+leanchecker passed ReflectedExistence
+leanchecker passed ReflectedCatalan
+leanchecker passed GeneratedPolynomialCertificates
+leanchecker passed A119370Generated
+leanchecker passed A168505Generated
+leanchecker passed A186997Generated
+leanchecker passed A368633Generated
+leanchecker passed A368634Generated
+leanchecker passed A369083Generated
+9 univariate comparisons, one cubic source bridge, 6 bivariate comparisons compiled.

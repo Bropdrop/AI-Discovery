@@ -1,0 +1,324 @@
+{
+  "version": "v0.3.0-rc.1",
+  "baseline": "3044e70a63ba1ac106d5c50f94761af2780886f3",
+  "inherited_registries": [
+    "registry/claims.json",
+    "registry/discovery-iv.json"
+  ],
+  "historical_evidence": "studies/discovery-v/history/priority-matrix.md",
+  "external_snapshot": "studies/discovery-v/evidence/a368635/public-records.json",
+  "axes": [
+    "mathematical_validity",
+    "formal_verification",
+    "independent_reproduction",
+    "historical_assessment",
+    "external_submission",
+    "official_acceptance"
+  ],
+  "entries": [
+    {
+      "id": "v.A368635.external",
+      "statement": "The coefficients of the specified OEIS series are odd precisely at the binary repunits, including zero.",
+      "mathematical_validity": "PROVED",
+      "formal_verification": "FORMALLY_PROVED",
+      "independent_reproduction": "PUBLIC_UPSTREAM_KERNEL_CHECK; MATCHED_OFFICIAL_ARTIFACT_DIGEST_AND_HEAD",
+      "historical_assessment": "INDEPENDENTLY_REDISCOVERED_WITH_EARLIER_PUBLIC_PROOFS",
+      "external_submission": "Bropdrop proof PR 15924, head abe5555c9f19c3b852155c0c32a8862db3f0c86a",
+      "official_acceptance": "OFFICIAL_CHECKER_ACCEPTED; PROOF_PR_OPEN_AND_NAMED_CATALOG_CREDIT_PENDING_AT_CAPTURE",
+      "file": "studies/discovery-v/evidence/a368635/official/proof.lean",
+      "declaration": "OMA.solution",
+      "references": [
+        "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/15924",
+        "https://github.com/GuillaumeBAUD-coder/open-math-agents/actions/runs/46087756623/job/140801248374"
+      ],
+      "extends_or_qualifies": "A368635.parity"
+    },
+    {
+      "id": "v.A186997.odd-residual",
+      "statement": "Exact order of a_(2h−1)+C_(h−1) for every h≥1, including nonvanishing.",
+      "mathematical_validity": "PROVED",
+      "formal_verification": "FORMALLY_PROVED",
+      "independent_reproduction": "KERNEL_REPLAY_FROM_ANONYMOUS_CHECKOUT",
+      "historical_assessment": "POTENTIALLY_ORIGINAL_IN_PROJECT_V0.2; NEW_FORMALIZATION_IN_V0.3",
+      "external_submission": "NONE_BY_THIS_RESEARCH_PHASE",
+      "official_acceptance": "NOT_APPLICABLE",
+      "file": "studies/discovery-v/lean/A186997SignedResolution.lean",
+      "declaration": "source_signed_odd_all",
+      "references": [
+        "https://oeis.org/A186997",
+        "https://arxiv.org/abs/1106.5187"
+      ],
+      "extends_or_qualifies": "iv.A186997.signed-residuals"
+    },
+    {
+      "id": "v.A186997.even-residual",
+      "statement": "Exact order of a_(2h)+4h C_(h−1) for every h≥1, including h=1,3 and the tied-pair cancellation.",
+      "mathematical_validity": "PROVED",
+      "formal_verification": "FORMALLY_PROVED",
+      "independent_reproduction": "KERNEL_REPLAY_FROM_ANONYMOUS_CHECKOUT",
+      "historical_assessment": "POTENTIALLY_ORIGINAL_IN_PROJECT_V0.2; NEW_FORMALIZATION_IN_V0.3",
+      "external_submission": "NONE_BY_THIS_RESEARCH_PHASE",
+      "official_acceptance": "NOT_APPLICABLE",
+      "file": "studies/discovery-v/lean/A186997SignedResolution.lean",
+      "declaration": "full_signed_corrections",
+      "references": [
+        "https://oeis.org/A186997",
+        "https://arxiv.org/abs/1602.03550"
+      ],
+      "extends_or_qualifies": "iv.A186997.signed-residuals"
+    },
+    {
+      "id": "v.weighted-repunit",
+      "statement": "Exact nonzero support of B=1+txB^d over Z/m at precisely the d-repunits is equivalent to m=p u, p prime, p∤t, u|t² and d=p^r. Hypotheses m,d>1.",
+      "mathematical_validity": "PROVED",
+      "formal_verification": "FORMALLY_PROVED",
+      "independent_reproduction": "KERNEL_REPLAY_FROM_ANONYMOUS_CHECKOUT",
+      "historical_assessment": "POTENTIALLY_ORIGINAL_EXACT_WEIGHTED_CLASSIFICATION",
+      "external_submission": "NONE_BY_THIS_RESEARCH_PHASE",
+      "official_acceptance": "NOT_APPLICABLE",
+      "file": "studies/discovery-v/lean/WeightedRepunit.lean",
+      "declaration": "source_support_iff",
+      "references": [
+        "https://arxiv.org/abs/math/0010148"
+      ],
+      "extends_or_qualifies": "core.composite-support"
+    },
+    {
+      "id": "v.bounded-driver",
+      "statement": "A normalized driver P of degree ≤d for S=xP(S) gives exactly the positive d-repunits iff it is 1+tY^d and the weighted arithmetic criterion holds.",
+      "mathematical_validity": "PROVED",
+      "formal_verification": "FORMALLY_PROVED",
+      "independent_reproduction": "KERNEL_REPLAY_FROM_ANONYMOUS_CHECKOUT",
+      "historical_assessment": "POTENTIALLY_ORIGINAL_CLASSIFICATION; CLASSICAL_INGREDIENTS",
+      "external_submission": "NONE_BY_THIS_RESEARCH_PHASE",
+      "official_acceptance": "NOT_APPLICABLE",
+      "file": "studies/discovery-v/lean/WeightedSubstitution.lean",
+      "declaration": "bounded_polynomial_support_iff",
+      "references": []
+    },
+    {
+      "id": "v.unit-driver",
+      "statement": "For unit P(0)=c, the bounded-degree theorem transfers with top weight c^(d−1) times the leading driver coefficient.",
+      "mathematical_validity": "PROVED",
+      "formal_verification": "FORMALLY_PROVED",
+      "independent_reproduction": "KERNEL_REPLAY_FROM_ANONYMOUS_CHECKOUT",
+      "historical_assessment": "NEW_FORMALIZATION_OF_UNIT_CHANGE_OF_VARIABLES",
+      "external_submission": "NONE_BY_THIS_RESEARCH_PHASE",
+      "official_acceptance": "NOT_APPLICABLE",
+      "file": "studies/discovery-v/lean/PointedUnitSupport.lean",
+      "declaration": "unit_bounded_polynomial_support_iff",
+      "references": []
+    },
+    {
+      "id": "v.unrestricted-degree-refuted",
+      "statement": "Removing the degree bound forces a binomial driver from repunit support. Counterexample over Z/12 with P=1+8Y³+6Y¹².",
+      "mathematical_validity": "DISPROVED",
+      "formal_verification": "FORMALLY_PROVED_COUNTEREXAMPLE",
+      "independent_reproduction": "KERNEL_REPLAY_FROM_ANONYMOUS_CHECKOUT",
+      "historical_assessment": "PROJECT_COUNTEREXAMPLE; PRIORITY_UNDETERMINED",
+      "external_submission": "NONE_BY_THIS_RESEARCH_PHASE",
+      "official_acceptance": "NOT_APPLICABLE",
+      "file": "studies/discovery-v/lean/BeyondDegreeBound.lean",
+      "declaration": "beyond_degree_counterexample",
+      "references": []
+    },
+    {
+      "id": "v.uniform-driver-recovery",
+      "statement": "Uniform recovery of implicit polynomial drivers from their solutions holds exactly at regular driver constants.",
+      "mathematical_validity": "PROVED",
+      "formal_verification": "FORMALLY_PROVED",
+      "independent_reproduction": "KERNEL_REPLAY_FROM_ANONYMOUS_CHECKOUT",
+      "historical_assessment": "NEW_FORMALIZATION_OF_CLASSICAL_FORMAL_SUBSTITUTION",
+      "external_submission": "NONE_BY_THIS_RESEARCH_PHASE",
+      "official_acceptance": "NOT_APPLICABLE",
+      "file": "studies/discovery-v/lean/PolynomialRigidity.lean",
+      "declaration": "detects_multipliers_iff_regular",
+      "references": [
+        "https://arxiv.org/abs/1609.05988"
+      ]
+    },
+    {
+      "id": "v.general-coefficient-discrepancy",
+      "statement": "First driver discrepancy at degree j propagates to degree j+1 with multiplier Q(0)^j; lower coefficients agree.",
+      "mathematical_validity": "PROVED",
+      "formal_verification": "FORMALLY_PROVED",
+      "independent_reproduction": "KERNEL_REPLAY_FROM_ANONYMOUS_CHECKOUT",
+      "historical_assessment": "KNOWN_MECHANISM; NEW_GENERAL_RING_FORMALIZATION",
+      "external_submission": "NONE_BY_THIS_RESEARCH_PHASE",
+      "official_acceptance": "NOT_APPLICABLE",
+      "file": "studies/discovery-v/lean/PolynomialRigidity.lean",
+      "declaration": "first_difference_general",
+      "references": []
+    },
+    {
+      "id": "v.bivariate-eliminant",
+      "statement": "For a pointed implicit polynomial F(x,y) and reference G(y) with G(0)=1, a finite cleared residual determines all-order equality and its first signed discrepancy over any commutative ring.",
+      "mathematical_validity": "PROVED",
+      "formal_verification": "FORMALLY_PROVED",
+      "independent_reproduction": "KERNEL_REPLAY_FROM_ANONYMOUS_CHECKOUT",
+      "historical_assessment": "CLASSICAL_ELIMINATION; NEW_FORMALIZATION; EXACT_PACKAGING_PRIORITY_UNDETERMINED",
+      "external_submission": "NONE_BY_THIS_RESEARCH_PHASE",
+      "official_acceptance": "NOT_APPLICABLE",
+      "file": "studies/discovery-v/lean/BivariateRigidity.lean",
+      "declaration": "polynomial_equal_iff",
+      "references": []
+    },
+    {
+      "id": "v.weighted-orders",
+      "statement": "For every d≥2, nonzero integral weight, prime and index, the d-ary ballot closed form gives the exact weighted valuation and a digit inequality for all prime powers.",
+      "mathematical_validity": "PROVED",
+      "formal_verification": "FORMALLY_PROVED",
+      "independent_reproduction": "KERNEL_REPLAY_FROM_ANONYMOUS_CHECKOUT",
+      "historical_assessment": "KNOWN_LAGRANGE_AND_LEGENDRE_FORMULAS; SOURCE_LEVEL_FORMALIZATION",
+      "external_submission": "NONE_BY_THIS_RESEARCH_PHASE",
+      "official_acceptance": "NOT_APPLICABLE",
+      "file": "studies/discovery-v/lean/WeightedFussOrders.lean",
+      "declaration": "weighted_prime_resolution",
+      "references": [
+        "https://arxiv.org/abs/1609.05988",
+        "https://arxiv.org/abs/math/0010148"
+      ]
+    },
+    {
+      "id": "v.support-equals-values-refuted",
+      "statement": "For every positive modulus support alone determines all power-series coefficients. Distinct full-support solutions at moduli m≥3 refute this assertion.",
+      "mathematical_validity": "DISPROVED",
+      "formal_verification": "FORMALLY_PROVED_COUNTEREXAMPLE",
+      "independent_reproduction": "KERNEL_REPLAY_FROM_ANONYMOUS_CHECKOUT",
+      "historical_assessment": "ELEMENTARY_COUNTEREXAMPLE; NEW_FORMALIZATION",
+      "external_submission": "NONE_BY_THIS_RESEARCH_PHASE",
+      "official_acceptance": "NOT_APPLICABLE",
+      "file": "studies/discovery-v/lean/SupportAndValues.lean",
+      "declaration": "zmod_support_injective_iff",
+      "references": []
+    },
+    {
+      "id": "v.a363560.source-mod3",
+      "statement": "The normalized A363560 cubic gives a shifted septic Fuss–Catalan series modulo three, including its exact surviving residues.",
+      "mathematical_validity": "PROVED",
+      "formal_verification": "FORMALLY_PROVED",
+      "independent_reproduction": "KERNEL_REPLAY_FROM_ANONYMOUS_CHECKOUT",
+      "historical_assessment": "INDEPENDENTLY_REDISCOVERED; EARLIER_PUBLIC_FORMAL_TREATMENT",
+      "external_submission": "NONE_BY_THIS_RESEARCH_PHASE",
+      "official_acceptance": "NOT_APPLICABLE",
+      "file": "studies/discovery-v/catalog/lean/A363560Source.lean",
+      "declaration": "full_residues",
+      "references": [
+        "https://oeis.org/A363560",
+        "https://www.trureturing.org/research/oeis-a363560-cubic-ninth-power-substitution-mod-three/"
+      ]
+    },
+    {
+      "id": "v.reflected.A368633",
+      "statement": "The original A368633 reflection equation gives ordinary Catalan residues modulo 4 and shifted Catalan residues modulo 6.",
+      "mathematical_validity": "PROVED",
+      "formal_verification": "FORMALLY_PROVED",
+      "independent_reproduction": "KERNEL_REPLAY_FROM_ANONYMOUS_CHECKOUT",
+      "historical_assessment": "SOURCE_COROLLARIES; HISTORICAL_PRIORITY_UNDETERMINED",
+      "external_submission": "NONE_BY_THIS_RESEARCH_PHASE",
+      "official_acceptance": "NOT_APPLICABLE",
+      "file": "studies/discovery-v/catalog/lean/ReflectedCatalan.lean",
+      "declaration": "a368633_shifted_catalan",
+      "references": [
+        "https://oeis.org/A368633"
+      ]
+    },
+    {
+      "id": "v.reflected.A368634",
+      "statement": "The original A368634 reflection equation gives shifted Catalan residues modulo 4.",
+      "mathematical_validity": "PROVED",
+      "formal_verification": "FORMALLY_PROVED",
+      "independent_reproduction": "KERNEL_REPLAY_FROM_ANONYMOUS_CHECKOUT",
+      "historical_assessment": "SOURCE_COROLLARY; HISTORICAL_PRIORITY_UNDETERMINED",
+      "external_submission": "NONE_BY_THIS_RESEARCH_PHASE",
+      "official_acceptance": "NOT_APPLICABLE",
+      "file": "studies/discovery-v/catalog/lean/ReflectedCatalan.lean",
+      "declaration": "a368634_shifted_catalan",
+      "references": [
+        "https://oeis.org/A368634"
+      ]
+    },
+    {
+      "id": "v.reflected.A369083",
+      "statement": "The original A369083 reflection equation gives shifted Catalan residues modulo 3.",
+      "mathematical_validity": "PROVED",
+      "formal_verification": "FORMALLY_PROVED",
+      "independent_reproduction": "KERNEL_REPLAY_FROM_ANONYMOUS_CHECKOUT",
+      "historical_assessment": "SOURCE_COROLLARY; HISTORICAL_PRIORITY_UNDETERMINED",
+      "external_submission": "NONE_BY_THIS_RESEARCH_PHASE",
+      "official_acceptance": "NOT_APPLICABLE",
+      "file": "studies/discovery-v/catalog/lean/ReflectedCatalan.lean",
+      "declaration": "a369083_shifted_catalan",
+      "references": [
+        "https://oeis.org/A369083"
+      ]
+    },
+    {
+      "id": "v.A119370.match-refuted",
+      "statement": "The literal A119370 equation has the same solution as the ordinary Catalan equation B=1+xB². Their series agree through degree two; the coefficient of A−B at degree three equals +1.",
+      "mathematical_validity": "DISPROVED",
+      "formal_verification": "FORMALLY_PROVED_COUNTEREXAMPLE",
+      "independent_reproduction": "KERNEL_REPLAY_FROM_ANONYMOUS_CHECKOUT",
+      "historical_assessment": "SOURCE_LEVEL_MODEL_REFUTATION; NO_OEIS_CONJECTURE_STATUS_CLAIM",
+      "external_submission": "NONE_BY_THIS_RESEARCH_PHASE",
+      "official_acceptance": "NOT_APPLICABLE",
+      "file": "studies/discovery-v/lean/A119370Bivariate.lean",
+      "declaration": "agrees_through_two_then_plus_one",
+      "references": [
+        "https://oeis.org/A119370"
+      ]
+    },
+    {
+      "id": "v.nonunit-binomial",
+      "statement": "For S=x(c+aS^d) and q=m/gcd(m,c)>1 the weighted criterion at (q,d,a c^(d−1)) is necessary and sufficient for positive repunit support; q=1 gives the zero solution.",
+      "mathematical_validity": "PROVED",
+      "formal_verification": "FORMALLY_PROVED",
+      "independent_reproduction": "KERNEL_REPLAY_FROM_ANONYMOUS_CHECKOUT",
+      "historical_assessment": "POTENTIALLY_ORIGINAL_SYNTHESIS; ELEMENTARY_SCALAR_CANCELLATION",
+      "external_submission": "NONE_BY_THIS_RESEARCH_PHASE",
+      "official_acceptance": "NOT_APPLICABLE",
+      "file": "studies/discovery-v/lean/NonunitBinomialSupport.lean",
+      "declaration": "arbitrary_slope_support_iff",
+      "references": []
+    },
+    {
+      "id": "v.unbounded-drivers",
+      "statement": "There is a degree cutoff above which exact positive ternary support forces a cubic binomial over Z/12. Explicit counterexamples have arbitrarily large degrees.",
+      "mathematical_validity": "DISPROVED",
+      "formal_verification": "FORMALLY_PROVED_COUNTEREXAMPLE",
+      "independent_reproduction": "KERNEL_REPLAY_FROM_ANONYMOUS_CHECKOUT",
+      "historical_assessment": "PROJECT_COUNTEREXAMPLE; PRIORITY_UNDETERMINED",
+      "external_submission": "NONE_BY_THIS_RESEARCH_PHASE",
+      "official_acceptance": "NOT_APPLICABLE",
+      "file": "studies/discovery-v/lean/BeyondDegreeFamily.lean",
+      "declaration": "unbounded_nonbinomial_drivers",
+      "references": []
+    },
+    {
+      "id": "v.all-bounded-drivers",
+      "statement": "For every slope c, every polynomial P=sum a_jY^j of degree at most d and the unique solution S=xP(S) over Z/m, positive d-repunit support is equivalent to q=m/gcd(m,c)>1, a_j c^j=0 modulo m for 0<j<d, and the weighted arithmetic criterion at (q,d,a_d c^(d−1)).",
+      "mathematical_validity": "PROVED",
+      "formal_verification": "FORMALLY_PROVED",
+      "independent_reproduction": "KERNEL_REPLAY_FROM_ANONYMOUS_CHECKOUT",
+      "historical_assessment": "POTENTIALLY_ORIGINAL_EXACT_CLASSIFICATION; CLASSICAL_CHANGE_OF_VARIABLES_AND_CRT",
+      "external_submission": "NONE_BY_THIS_RESEARCH_PHASE",
+      "official_acceptance": "NOT_APPLICABLE",
+      "file": "studies/discovery-v/lean/NonunitPolynomialSupport.lean",
+      "declaration": "all_bounded_drivers_iff",
+      "references": []
+    }
+  ],
+  "open_questions": [
+    {
+      "id": "v.open.unrestricted-driver",
+      "statement": "Characterize all finite-degree P over Z/m for which the solution of S=xP(S) has exactly the positive d-repunits, without a prescribed degree bound.",
+      "mathematical_validity": "OPEN_IN_THIS_INVESTIGATION",
+      "formal_verification": "NO_COMPLETE_CLASSIFICATION",
+      "independent_reproduction": "UNBOUNDED_COUNTEREXAMPLE_FAMILY_FORMALLY_CHECKED",
+      "historical_assessment": "GLOBAL_OPEN_STATUS_NOT_ESTABLISHED",
+      "external_submission": "NONE",
+      "official_acceptance": "NOT_APPLICABLE",
+      "evidence": "studies/discovery-v/lean/BeyondDegreeFamily.lean"
+    }
+  ]
+}

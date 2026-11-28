@@ -1,0 +1,4 @@
+PASS | source recurrence and two binomial formulas for 2,576 coefficients.
+PASS | 13,248 prime valuations and 39,744 prime-power threshold comparisons.
+Cancellation witness: d=2, t=-2, n=3 gives -40 of order 3 at p=2; the numerator and denominator both have order 2.
+Zero weight gives constant series 1, so positive coefficients have no finite valuation.

@@ -1,0 +1,25 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+0df444a360eaa60ab8c11dca51a86af692955474
+9512f8e352d267f0bfaf5e31d2a8ad6841d282f2f201fb0cb52380c9706a76ca  SupportAndValues.lean
+'GovernedDiscovery.SupportAndValues.support_injective_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.SupportAndValues.zmod_two_support_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GovernedDiscovery.SupportAndValues.geometric_equation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.SupportAndValues.geometric_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.SupportAndValues.same_support_iff_powers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.SupportAndValues.geometric_nilpotent_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GovernedDiscovery.SupportAndValues.zmod_eight_nilpotent_example' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GovernedDiscovery.SupportAndValues.unit_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.SupportAndValues.zmod_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.SupportAndValues.positive_modulus_classification' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GovernedDiscovery.SupportAndValues.zmod_support_injective_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+replaying SupportAndValues

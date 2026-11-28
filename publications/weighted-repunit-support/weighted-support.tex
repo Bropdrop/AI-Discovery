@@ -1,0 +1,95 @@
+\documentclass[11pt,reqno]{amsart}
+\pdftrailerid{}
+\pdfinfoomitdate=1
+\pdfsuppressptexinfo=15
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,amsmath,amssymb}
+\usepackage[margin=1.12in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Repunit support for weighted implicit series over finite residue rings},pdfauthor={Bropdrop}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\Z}{\mathbb Z}
+\title{Repunit support for weighted implicit series over finite residue rings}
+\author{Bropdrop}
+\date{November 28, 2026\quad Review candidate}
+\begin{document}
+\begin{abstract}
+For $m,d>1$ we classify the weights $t$ for which the solution of $B=1+txB^d$ in $(\Z/m\Z)[[x]]$ has nonzero coefficients exactly at the base-$d$ repunits, including zero. The necessary and sufficient condition is $m=pu$, $d=p^r$, $p\nmid t$ and $u\mid t^2$ for some prime $p$. Thus a nonunit weight can produce exact repunit support over a composite residue ring. For $S=xP(S)$ with $P(0)=1$ and $\deg P\le d$, we classify every polynomial that produces precisely the positive repunits. For arbitrary constant slope $c$, the same classification holds after passing to modulus $m/\gcd(m,c)$ and imposing exact annihilator conditions on the intermediate coefficients.
+\end{abstract}
+\maketitle
+\section{The weighted equation}
+Put $R_0=0$ and $R_{j+1}=1+dR_j$. Throughout, support means the set of indices with nonzero coefficient. A nonzero coefficient in a residue ring need not be invertible. Take any integer representative $t$ of the weight. The divisibility tests below are independent of this choice.
+\begin{theorem}\label{weighted}
+The unique solution $B=1+txB^d$ has support $\{R_j:j\ge0\}$ modulo $m$ if and only if
+\[
+   m=pu,\qquad d=p^r,\qquad p\nmid t,\qquad u\mid t^2
+\]
+for some prime $p$, positive $u$ and $r\ge1$.
+\end{theorem}
+Let $F=1+xF^d$ over $\Z$ and $F_n=[x^n]F$. Coefficient recursion constructs $F$ uniquely and likewise gives $B=F(tx)$ modulo $m$. Hence $[x^n]B=t^nF_n$. We recall the finite unweighted criterion and give the short argument linking it to Pascal's triangle.
+\begin{lemma}\label{gap}
+For $q,d>1$, $F_2,\ldots,F_d$ vanish modulo $q$ if and only if $q$ is prime and $d$ is a power of $q$. In the latter case $F$ has support exactly $\{R_j\}$ modulo $q$.
+\end{lemma}
+\begin{proof}
+Compare $F$ successively with $1+x$. Provided the preceding coefficients $F_2,\ldots,F_j$ vanish, $F_{j+1}=[x^j]F^d=\binom dj$ modulo $q$ for $1\le j<d$. Thus the gap holds exactly when $q$ divides every interior coefficient in row $d$ of Pascal's triangle. Their classical greatest common divisor is $p$ when $d$ is a power of the prime $p$, and $1$ otherwise \cite{ram,jos}. In characteristic $p$ and for $d=p^r$, Frobenius gives $F=1+xF(x^d)$. Coefficient recursion now puts a $1$ at each $R_j$ and zero elsewhere.
+\end{proof}
+\begin{proof}[Proof of Theorem \ref{weighted}]
+If every prime factor of $m$ divided $t$, then $m$ would divide a power of $t$. All sufficiently high coefficients of $B$ would vanish, contradicting the unbounded repunits. Choose $p\mid m$ with $p\nmid t$. If $q>1$ divides $m$ and is coprime to $t$, the forced gap in $B$ yields the gap of Lemma \ref{gap} modulo $q$. Taking $q=p$ gives $d=p^r$. Taking $q=p^2$ if $p^2\mid m$ would force $p^2$ to be prime. Therefore $m=pu$ with $p\nmid u$ and $\gcd(u,d)=1$. The missing degree $2$ implies $m\mid t^2 F_2=t^2d$. It follows that $u\mid t^2$.
+
+Conversely, under the displayed conditions a repunit coefficient survives modulo $p$, hence modulo $m$. At every other index $n$ one has $n\ge2$, $p\mid F_n$ by Lemma \ref{gap}, and $u\mid t^n$. Their product is divisible by $pu=m$. This proves both directions.
+\end{proof}
+For comparison, Lagrange inversion gives $F_n=\binom{dn}{n}/((d-1)n+1)$. Thus for a nonzero integer weight and any prime $\ell$,
+\[
+ v_\ell([x^n]B)=n v_\ell(t)+v_\ell\binom{dn}{n}-v_\ell((d-1)n+1).
+\]
+This classical identity also gives an exact coefficient test at every prime power, including when the denominator is divisible by $\ell$. It has been checked directly from the original integer series by a division-free ballot recurrence. Combining it with Legendre's factorial formula yields the digit-sum identity
+\[
+ (\ell-1)\big(v_\ell([x^n]B)-n v_\ell(t)\big)
+ = s_\ell(n)+s_\ell((d-1)n+1)-s_\ell(dn)-1 .
+\]
+
+\section{The inverse problem for polynomial drivers}
+Let $K$ be a commutative ring with identity. For each $P\in K[y]$ there is a unique $S=xP(S)$, obtained successively by degree. If $T=xQ(T)$ and $P$ agrees with $Q$ below degree $j$, then
+\begin{equation}\label{discrepancy}
+ [x^i](S-T)=0\ (i\le j),\qquad
+ [x^{j+1}](S-T)=Q(0)^j [y^j](P-Q).
+\end{equation}
+Indeed, the identity
+$S-T=x(P(S)-P(T))+x(P-Q)(T)$ gives a unit multiple of $S-T$ equal to $x(P-Q)(T)$. The unit has constant coefficient one, while $T=Q(0)x+O(x^2)$. This proves \eqref{discrepancy} in every characteristic. If $Q(0)=1$, equality of the solutions through degree $j$ is equivalent to equality of the drivers below degree $j$.
+
+\begin{theorem}\label{poly}
+Let $P\in(\Z/m\Z)[y]$, $P(0)=1$, $\deg P\le d$ and $t=[y^d]P$. The solution $S=xP(S)$ has support precisely $\{R_{j+1}:j\ge0\}$ if and only if $P=1+ty^d$ and the arithmetic conditions of Theorem \ref{weighted} hold.
+\end{theorem}
+\begin{proof}
+The gap $[x^2]S=\cdots=[x^d]S=0$ says $S$ agrees with $x$ through degree $d$. Apply \eqref{discrepancy} with $Q=1$ to force $[y^i]P=0$ for $1\le i<d$. The degree bound leaves only $1+ty^d$. For this driver,
+$S=xB(x^d)$ by substitution and uniqueness. The map $n\mapsto 1+dn$ is injective and carries each $R_j$ to $R_{j+1}$. Theorem \ref{weighted} finishes the proof.
+\end{proof}
+If instead $P(0)=c$ is a unit, put $S=cT$ and $Q(y)=c^{-1}P(cy)$. The support is preserved. The shape becomes $P=c+t y^d$, and the weight tested in Theorem \ref{weighted} is $tc^{d-1}$. For a nonunit constant the coefficient in \eqref{discrepancy} can vanish even when the displayed driver discrepancy is nonzero.
+
+For the binomial source $S=x(c+aS^d)$ a nonunit slope can also be handled exactly. Take nonnegative representatives for $a,c$, set $q=m/\gcd(m,c)$ and $w=ac^{d-1}$, and let $B=1+wxB^d$ over the integers. Substitution gives $S=cxB(x^d)$ modulo $m$. Since $m\mid cz$ if and only if $q\mid z$, the exact classification is Theorem \ref{weighted} applied to $(q,d,w)$ when $q>1$. For $q=1$ the solution is zero. For example, taking $(m,d,c,a)=(24,3,2,1)$ gives $q=12$, $w=4$, and exactly the positive ternary repunits.
+
+\begin{theorem}[Arbitrary polynomial and slope]\label{full}
+Let $P(y)=\sum_{j=0}^d a_j y^j$, $c=a_0$ modulo $m$, $q=m/\gcd(m,c)$ and $w=a_d c^{d-1}$. The unique solution $S=xP(S)$ has positive $d$-repunit support if and only if
+\begin{enumerate}
+\item $q>1$ and $a_j c^j=0\pmod m$ for every $1\le j<d$,
+\item there are a prime $p$ and positive integers $u,r$ with $q=pu$, $p\nmid w$, $u\mid w^2$ and $d=p^r$.
+\end{enumerate}
+\end{theorem}
+\begin{proof}
+Choose integral representatives. Define $Q(y)=1+\sum_{j=1}^d a_j c^{j-1}y^j$. The identity $P(cy)=cQ(y)$ involves no division by $c$. The solution of $T=xQ(T)$ gives $S=cT$ modulo $m$ by uniqueness, even for a zero divisor $c$. Each coefficient of $S$ vanishes modulo $m$ exactly when the corresponding coefficient of $T$ vanishes modulo $q$. If $q=1$ then $S=0$. Otherwise Theorem \ref{poly} applies to $Q$ modulo $q$. The intermediate coefficients of $Q$ vanish modulo $q$ exactly when $a_j c^j=0$ modulo $m$, and its top coefficient is $w$. This yields the criterion.
+\end{proof}
+
+\section{Boundaries and historical scope}
+With $(m,d,t)=(12,3,2)$ the support is precisely $0,1,4,13,\ldots$ for $B$. Replacing $12$ by $24$ produces an extra coefficient at degree two, since $t^2 F_2=12$. The condition on $u$ can equivalently be checked prime by prime by testing $2v_\ell(t)\ge v_\ell(u)$ for $\ell\mid u$. When $t$ is a unit it forces $u=1$. For the inverse problem the finite gap alone can only control the prefix of a driver with unrestricted degree. For instance $P=1+y^{d+1}$ gives the same gap as $P=1$ and disagrees in solution degree $d+2$ over any nonzero ring.
+
+The degree restriction also affects the all-index converse. Over $\Z/12\Z$, let $d=3$ and $P=1+8y^3+6y^{12}$. Modulo three, $P=1+2y^3$ and the positive ternary repunits are the exact support by Theorem \ref{poly}. Modulo four, the solution is $x+2x^{13}$, as direct substitution shows. Its support is contained in the positive ternary repunits since $13=1+3+3^2$. By the Chinese remainder theorem the solution modulo twelve still has precisely that support. Yet its degree-twelve driver cannot equal a cubic binomial. More generally replace the exponent $12$ by any $e>3$ with $e+1$ a ternary repunit. Modulo four the solution is $x+2x^{e+1}$: the factor $2$ kills all higher terms in the expansion of its $e$th power. The modulo-three solution stays fixed. Thus nonbinomial drivers with the prescribed support have arbitrarily large degrees.
+
+Lagrange inversion, coefficient triangularity and prime-power Frobenius are classical \cite{gessel}. St\u anic\u a's valuation theorem for generalized Catalan numbers already implies the prime-power forward support of Lemma \ref{gap} \cite{stanica}. The candidate contribution is the weighted classification over all residue rings and its bounded-degree inverse formulation. Our historical search found no earlier exact statement of that pair of equivalences. The result is an elementary synthesis of established arithmetic, and the available search record does not establish priority.
+\begin{thebibliography}{9}
+\bibitem{gessel} I. Gessel, Lagrange inversion, J. Combin. Theory Ser. A 144 (2016), 212--249, \href{https://arxiv.org/abs/1609.05988}{arXiv:1609.05988}.
+\bibitem{jos} H. Joris, C. Oestreicher and J. Steinig, The greatest common divisor of certain sets of binomial coefficients, J. Number Theory 21 (1985), 101--119, \href{https://doi.org/10.1016/0022-314X(85)90013-7}{doi:10.1016/0022-314X(85)90013-7}.
+\bibitem{ram} B. Ram, Common factors of $n!/m!(n-m)!$, J. Indian Math. Club 1 (1909), 39--43.
+\bibitem{stanica} P. St\u anic\u a, $pq$-Catalan numbers and squarefree binomial coefficients, J. Number Theory 100 (2003), 203--216, \href{https://arxiv.org/abs/math/0010148}{arXiv:math/0010148}.
+\end{thebibliography}
+\end{document}

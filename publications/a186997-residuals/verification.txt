@@ -1,0 +1,3 @@
+Quartic power-series recurrence matches the D-finite recurrence at indices 0..256.
+Both exact signed orders hold in all 4096 tests, h=1..2048.
+The exact combined rational ratio holds for 99 indices, h=3..101.

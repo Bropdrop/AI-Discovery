@@ -1,0 +1,111 @@
+2026-11-28T02:27:30+00:00
+$ lean --version
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+$ git rev-parse HEAD
+formal-conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+$ git rev-parse HEAD
+mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+$ lake env printenv LEAN_PATH
+5087007a2b3815740e3e8d8afefd30447a36c6494bfecef1bd4e2da0993e79c2 HannaCoefficientValuation.lean
+$ lean -j1 -DwarningAsError=true -o /tmp/a186997-signed-7gq9hvlt/HannaCoefficientValuation.olean HannaCoefficientValuation.lean
+'GovernedDiscovery.Hanna.central_valuation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.Hanna.shifted_choose_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.Hanna.marked_numerator_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.Hanna.marked_coefficient_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+0c0f0296a8d563d05b032b0b4745664da49f00761741a90a6ba1aaa444a1c13d A186997Arithmetic.lean
+$ lean -j1 -DwarningAsError=true -o /tmp/a186997-signed-7gq9hvlt/A186997Arithmetic.olean A186997Arithmetic.lean
+'GovernedDiscovery.A186997.even_degree_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.A186997.odd_degree_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+a0231b829f3f93af9817ece324e0fbf880332382e2c5a12379787f46325f9fb2 A186997Dominance.lean
+$ lean -j1 -DwarningAsError=true -o /tmp/a186997-signed-7gq9hvlt/A186997Dominance.olean A186997Dominance.lean
+'GovernedDiscovery.A186997.exact_two_adic_dominance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.A186997.exact_dvd_valuation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.A186997.finite_difference_valuation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.A186997.range_difference_valuation' depends on axioms: [propext, Classical.choice, Quot.sound]
+a93425434e9667ce18895ba8e66600e1a68ba5b9d6e55f2a4bad3a742b4de79c A186997LogDerivative.lean
+$ lean -j1 -DwarningAsError=true -o /tmp/a186997-signed-7gq9hvlt/A186997LogDerivative.olean A186997LogDerivative.lean
+'GovernedDiscovery.A186997.log_derivative_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.A186997.exponent_dvd_weighted_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.A186997.coeff_one_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.A186997.initial_coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
+cca9381b2250f28b969aeeefe528388db5f560a07a3c9c030d0eb909234c558e A186997Series.lean
+$ lean -j1 -DwarningAsError=true -o /tmp/a186997-signed-7gq9hvlt/A186997Series.olean A186997Series.lean
+'GovernedDiscovery.A186997.series_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.A186997.series_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.A186997.coeff_u' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.A186997.coeff_u_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.A186997.coeff_decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+9d52ab15a8caf1b471823a7a499062de728cdc34fdbab00e4d4552248735c5c7 A186997Resolution.lean
+$ lean -j1 -DwarningAsError=true -o /tmp/a186997-signed-7gq9hvlt/A186997Resolution.olean A186997Resolution.lean
+'GovernedDiscovery.A186997.source_coeff_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.A186997.odd_index_bala' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.A186997.even_index_bala' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.A186997.bala_resolution' depends on axioms: [propext, Classical.choice, Quot.sound]
+7803569425394e049b059110b415a03e6d12878d5e4ec74f9f3e744df54955c4 A186997Ballot.lean
+$ lean -j1 -DwarningAsError=true -o /tmp/a186997-signed-7gq9hvlt/A186997Ballot.olean A186997Ballot.lean
+'GovernedDiscovery.A186997.Signed.catalan_power_marked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.A186997.Signed.catalan_power_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.A186997.Signed.catalan_power_ballot' depends on axioms: [propext, Classical.choice, Quot.sound]
+1e779b3e1ab23ee169f9da4053b1b67a1b22d5ff9269c6e43bd57040773c77a7 A186997SignedOdd.lean
+$ lean -j1 -DwarningAsError=true -o /tmp/a186997-signed-7gq9hvlt/A186997SignedOdd.olean A186997SignedOdd.lean
+'GovernedDiscovery.A186997.Signed.second_catalan_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.A186997.Signed.source_signed_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.A186997.Signed.source_signed_odd_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+011d522764f5ced963b9da2a01ee9bf4ad99d1e7a6dd569ff6e4afd030af1367 A186997SignedEven.lean
+$ lean -j1 -DwarningAsError=true -o /tmp/a186997-signed-7gq9hvlt/A186997SignedEven.olean A186997SignedEven.lean
+'GovernedDiscovery.A186997.Signed.third_catalan_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.A186997.Signed.source_signed_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+19ff3fa62d7c077af4f1e39007a89183f508715984d1a040a0598a1eee0e96bc A186997SignedBoundaries.lean
+$ lean -j1 -DwarningAsError=true -o /tmp/a186997-signed-7gq9hvlt/A186997SignedBoundaries.olean A186997SignedBoundaries.lean
+'GovernedDiscovery.A186997.Signed.source_initial_signed' depends on axioms: [propext, Classical.choice, Quot.sound]
+b66f3f24b6d418776716f715d0369bfca4a4f7290530964a31bb809e904ccbf9 A186997SignedTail.lean
+$ lean -j1 -DwarningAsError=true -o /tmp/a186997-signed-7gq9hvlt/A186997SignedTail.olean A186997SignedTail.lean
+'GovernedDiscovery.A186997.Signed.long_tail_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.A186997.Signed.source_long_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.A186997.Signed.raw_pair_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+81f192b61d317f3d91dfd9504168a09e156c719e1cf513874989749f187449d4 A186997SignedPair.lean
+$ lean -j1 -DwarningAsError=true -o /tmp/a186997-signed-7gq9hvlt/A186997SignedPair.olean A186997SignedPair.lean
+'GovernedDiscovery.A186997.Signed.fifth_catalan_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.A186997.Signed.pair_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.A186997.Signed.source_tied_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+9f141d810a5669d3e08f9d26393753a8ee42b659c5861987d60d626376ce3907 A186997SignedAssembly.lean
+$ lean -j1 -DwarningAsError=true -o /tmp/a186997-signed-7gq9hvlt/A186997SignedAssembly.olean A186997SignedAssembly.lean
+'GovernedDiscovery.A186997.Signed.source_pair_assembly' depends on axioms: [propext, Classical.choice, Quot.sound]
+43922f6c16692cdc8469e3599a4279ac4de5d4ddae9fd4b9b5e96ff2d60c34bb A186997SignedResolution.lean
+$ lean -j1 -DwarningAsError=true -o /tmp/a186997-signed-7gq9hvlt/A186997SignedResolution.olean A186997SignedResolution.lean
+'GovernedDiscovery.A186997.Signed.source_signed_odd_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.A186997.Signed.source_signed_even_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.A186997.Signed.full_signed_corrections' depends on axioms: [propext, Classical.choice, Quot.sound]
+$ lean -j1 -DwarningAsError=true SignedAudit.lean
+All 345 theorem declarations passed the transitive axiom audit in 14 modules.
+$ leanchecker -v HannaCoefficientValuation
+replaying HannaCoefficientValuation
+$ leanchecker -v A186997Arithmetic
+replaying A186997Arithmetic
+$ leanchecker -v A186997Dominance
+replaying A186997Dominance
+$ leanchecker -v A186997LogDerivative
+replaying A186997LogDerivative
+$ leanchecker -v A186997Series
+replaying A186997Series
+$ leanchecker -v A186997Resolution
+replaying A186997Resolution
+$ leanchecker -v A186997Ballot
+replaying A186997Ballot
+$ leanchecker -v A186997SignedOdd
+replaying A186997SignedOdd
+$ leanchecker -v A186997SignedEven
+replaying A186997SignedEven
+$ leanchecker -v A186997SignedBoundaries
+replaying A186997SignedBoundaries
+$ leanchecker -v A186997SignedTail
+replaying A186997SignedTail
+$ leanchecker -v A186997SignedPair
+replaying A186997SignedPair
+$ leanchecker -v A186997SignedAssembly
+replaying A186997SignedAssembly
+$ leanchecker -v A186997SignedResolution
+replaying A186997SignedResolution
+2026-11-28T02:29:19+00:00 | PASS | all 14 modules independently kernel-replayed

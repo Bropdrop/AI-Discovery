@@ -1,0 +1,43 @@
+{
+  "by_dimension": {
+    "univariate": {
+      "maps": 7,
+      "refuted": 481,
+      "identical": 23
+    },
+    "bivariate": {
+      "maps": 37,
+      "refuted": 2650,
+      "identical": 14
+    }
+  },
+  "supported_equation_source": {
+    "formula_only": 36,
+    "name_field": 8
+  },
+  "ids_with_equal_model": [
+    "A001764",
+    "A002293",
+    "A002294",
+    "A106228",
+    "A168505",
+    "A186997",
+    "A363560",
+    "A368628",
+    "A368633",
+    "A368634",
+    "A369083"
+  ],
+  "refutations_by_first_degree": {
+    "1": 1224,
+    "2": 1434,
+    "3": 330,
+    "4": 79,
+    "5": 44,
+    "6": 13,
+    "7": 1,
+    "8": 1,
+    "9": 3,
+    "11": 2
+  }
+}

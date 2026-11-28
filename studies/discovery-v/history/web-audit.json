@@ -1,0 +1,206 @@
+{
+  "date_utc": "2026-11-28",
+  "tool": "web search",
+  "scope": "12 pooled batches with four query strings each; result markers are response markers, not independent hits or the size of any index. Only relevant public source URLs retained; an empty pooled batch returned no result.",
+  "batches": [
+    {
+      "batch": 1,
+      "queries": [
+        "\"A186997\" \"a(2*n-1)\" Catalan \"congruence\" residual valuation difference",
+        "\"A186997\" \"4h\" Catalan signed congruences 2-adic even terms false rows",
+        "\"A186997\" \"Catalan\" \"leading term\" residual exact order signed valuation",
+        "\"A186997\" \"h^2-1\" Catalan congruence residual binary"
+      ],
+      "response_markers": 1,
+      "empty": false,
+      "relevant_urls": []
+    },
+    {
+      "batch": 2,
+      "queries": [
+        "false entries bracketed implications counting Catalan \"2-adic\" difference fn Catalan",
+        "colored Dyck path sequence \"A186997\" modular Catalan powers of 2 congruences shifted Catalan",
+        "Yildiz false truth rows bracketed implications congruences modulo powers of two Catalan number signed Catalan",
+        "binomial sum \"A186997\" residual signed Catalan numbers divisibility 2 powers Catalan numbers"
+      ],
+      "response_markers": 36,
+      "empty": false,
+      "relevant_urls": [
+        "https://oeis.org/A192479",
+        "https://oeis.org/A186997",
+        "https://arxiv.org/abs/2602.16135",
+        "https://oeis.org/A240722",
+        "https://oeis.org/A378290",
+        "https://jeanyeh.github.io/publication/2010Catalan%20Numbers%20Modulo%202%5Ek.pdf",
+        "https://oeis.org/A378290/internal"
+      ]
+    },
+    {
+      "batch": 3,
+      "queries": [
+        "Deutsch Sagan Catalan numbers congruences modulo powers of two odd parts Catalan numbers mod 2^k Liu Yeh",
+        "Kauers Krattenthaler Müller Catalan numbers powers of two congruences algebraic generating series residuals modulo powers of 2",
+        "Rowland Yassawi automatic congruences diagonals rational functions Catalan prime power empirical exact valuation",
+        "Stănică p-adic valuations generalized Catalan numbers congruences modulo prime powers ballot coefficients"
+      ],
+      "response_markers": 44,
+      "empty": false,
+      "relevant_urls": [
+        "https://jeanyeh.github.io/publication/2010Catalan%20Numbers%20Modulo%202%5Ek.pdf",
+        "https://cs.uwaterloo.ca/journals/JIS/VOL13/Liu2/liu6.html",
+        "https://ericrowland.github.io/papers/Automatic_congruences_for_diagonals_of_rational_functions.pdf",
+        "https://jtnb.centre-mersenne.org/item/10.5802/jtnb.901.pdf",
+        "https://cs.uwaterloo.ca/journals/JIS/VOL13/Liu2/liu6.pdf",
+        "https://www.sciencedirect.com/science/article/pii/S0022314X05001472",
+        "https://www.sciencedirect.com/science/article/pii/S0022314X02001257",
+        "https://arxiv.org/abs/math/0407326"
+      ]
+    },
+    {
+      "batch": 4,
+      "queries": [
+        "ord_x (f(g(x))-h(g(x))) formal power series composition order tangent to identity preserves order leading coefficient over commutative ring",
+        "formal substitution power series order of difference compositional congruences x-adic valuation composition tangent to identity general commutative rings nearly identical series",
+        "implicit power series fixed point ultrametric contraction coefficient stabilization A=1+xP(A) congruence first differing coefficient Lagrange inversion",
+        "formal power series reversion tangent to identity first differing coefficient Riordan group formal diffeomorphisms filtration arbitrary commutative ring"
+      ],
+      "response_markers": 33,
+      "empty": false,
+      "relevant_urls": []
+    },
+    {
+      "batch": 5,
+      "queries": [
+        "greatest common divisor initial segment binomial coefficients binom(n,1) binom(n,k) n/lcm(1,...,k) prefix Pascal Joris Oestreicher Steinig proof",
+        "gcd of initial Fuss Catalan numbers generalized Catalan first nonzero mod p powers arity sparse binomial coefficient",
+        "Ram 1909 common factor binomial coefficients Kaplan Levy Joris Oestreicher Steinig truncated Pascal row gcd theorem prime power",
+        "Kummer theorem prime power binomial coefficient congruences Granville first nonzero binomial coefficient p-adic valuation n choose p^j"
+      ],
+      "response_markers": 42,
+      "empty": false,
+      "relevant_urls": [
+        "https://www.sas.rochester.edu/mth/sites/doug-ravenel/otherpapers/granville.pdf",
+        "https://www.sciencedirect.com/science/article/pii/0022314X85900137",
+        "https://peeps.unet.brandeis.edu/~gessel/homepage/papers/Lagrange.pdf",
+        "https://www.cecm.sfu.ca/organics/papers/granville/paper/binomial/html/node2.html",
+        "https://www.cecm.sfu.ca/organics/papers/granville/Binomial/modptoq.html",
+        "https://www.cecm.sfu.ca/organics/papers/granville/paper/binomial/html/node4.html"
+      ]
+    },
+    {
+      "batch": 6,
+      "queries": [
+        "implicit equation first different coefficient power series reversion coefficient dependence linear coefficient unit arbitrary characteristic formal fixed point combinatorial species",
+        "formal power series derivative first nonzero coefficient composition F(G) stable in ring of prime power characteristic Nottingham group ramification number leading term",
+        "difference formal power series bounded x-adic distance substitution first differing Taylor coefficient polynomial at 1 generating functions",
+        "congruences Catalan numbers powers of two binary digit formulas reduced Catalan unit odd part ballot numbers congruences"
+      ],
+      "response_markers": 33,
+      "empty": false,
+      "relevant_urls": [
+        "https://jeanyeh.github.io/publication/2010Catalan%20Numbers%20Modulo%202%5Ek.pdf",
+        "https://www.sciencedirect.com/science/article/pii/S0022314X05001472",
+        "https://cs.uwaterloo.ca/journals/JIS/VOL13/Liu2/liu6.html",
+        "https://users.fmf.uni-lj.si/konvalinka/wcatalan.pdf",
+        "https://link.springer.com/article/10.1365/s13291-022-00256-6",
+        "https://arxiv.org/abs/math/0407326"
+      ]
+    },
+    {
+      "batch": 7,
+      "queries": [
+        "weighted Fuss-Catalan t^n divisibility modulo composite powers nonzero support indices base p repunits binomial coefficient zeros mod p nilpotent",
+        "generalized Catalan numbers nonzero modulo p prime power arity p-ary trees base-p repunit Fine congruence modulo composite Catalan numbers any n",
+        "formal equation S=x+t x S^d weighted Fuss Catalan number counting internal nodes support modulo composite CRT Catalan nilpotent coefficient",
+        "weighted p-Catalan number index repunits only nonzero mod p Frobenius coefficients d-ary trees mod composite support sequence"
+      ],
+      "response_markers": 29,
+      "empty": false,
+      "relevant_urls": [
+        "https://jeanyeh.github.io/publication/2010Catalan%20Numbers%20Modulo%202%5Ek.pdf",
+        "https://users.fmf.uni-lj.si/konvalinka/wcatalan.pdf",
+        "https://cs.uwaterloo.ca/journals/JIS/VOL12/Sury/sury31.html",
+        "https://cs.uwaterloo.ca/journals/JIS/VOL12/Sury/abs/",
+        "https://mathoverflow.net/questions/409735/another-generalization-of-parity-of-catalan-numbers?noredirect=1",
+        "https://arxiv.org/abs/math/0010148"
+      ]
+    },
+    {
+      "batch": 8,
+      "queries": [
+        "Fuss-Catalan sparse mod prime nonzero exactly n sum powers p recurrence q-ary trees powers of p modulo p",
+        "Catalan numbers modulo composite moduli uniform distribution divisibility mod powers of 2 non-zero odd iff 2^k-1 Deutsch Sagan generalized Catalan divisibility",
+        "generating functions Fuss Catalan h(x)=x+txh(x)^d restricted support modulo any modulus nilpotent complete classification",
+        "formal y=x+xy^p support prime powers repunits modulo composite Fuss Catalan 2-adic divisibility t^n multiple congruence Kummer"
+      ],
+      "response_markers": 37,
+      "empty": false,
+      "relevant_urls": [
+        "https://cs.uwaterloo.ca/journals/JIS/VOL12/Sury/sury31.html",
+        "https://users.fmf.uni-lj.si/konvalinka/wcatalan.pdf",
+        "https://cs.uwaterloo.ca/journals/JIS/VOL13/Liu2/liu6.pdf",
+        "https://cs.uwaterloo.ca/journals/JIS/VOL12/Sury/abs/",
+        "https://cs.uwaterloo.ca/journals/JIS/VOL13/Liu2/liu6.html",
+        "https://mathoverflow.net/questions/324816/oddity-of-generalized-catalan-numbers-part-i/324897",
+        "https://mathoverflow.net/questions/324816/oddity-of-generalized-catalan-numbers-part-i/324857",
+        "https://mathoverflow.net/questions/324816/oddity-of-generalized-catalan-numbers-part-i",
+        "https://arxiv.org/abs/math/0601339",
+        "https://arxiv.org/abs/math/0407326"
+      ]
+    },
+    {
+      "batch": 9,
+      "queries": [
+        "\"Lagrange inversion\" \"coefficient\" triangular map f = x phi(f) polynomial in coefficients k coefficient inverse equation rooted trees riordan triangular formal series",
+        "\"formal power series\" \"isometry\" composition inverse Nottingham group filtration coefficient metric first different coefficient group arbitrary ring",
+        "formal series continuous functional equation z phi(y) differentiation perturbation generating tree series marked vertices fixed point y=x phi(y) variations",
+        "fixed point recursive power series proper algebraic system contractive operators x-adic ultrametric forced implicit square-zero errors"
+      ],
+      "response_markers": 33,
+      "empty": false,
+      "relevant_urls": [
+        "https://algo.inria.fr/flajolet/Publications/book.pdf"
+      ]
+    },
+    {
+      "batch": 10,
+      "queries": [
+        "\"Catalan\" \"A186997\" \"congruence\" \"C(h-1)\" signed residual exact binary comparison proof",
+        "\"false entries\" \"Catalan numbers\" \"modulo\" signed row counts E. Deutsch bracketed implications even odd differences",
+        "\"A186997\" \"next power of two\" residual signed leading term proof Bropdrop",
+        "\"A186997\" \"v_2\" difference weighted Catalan arithmetic correction coefficient"
+      ],
+      "response_markers": 0,
+      "empty": true,
+      "relevant_urls": []
+    },
+    {
+      "batch": 11,
+      "queries": [
+        "weighted Fuss Catalan \"repunit\" composite modulus nonzero support t^n Chinese remainder prime t squared nilpotent coefficient generating function",
+        "Fuss Catalan coefficient nonzero exactly repunits composite \"composite\" modulus number theorists OEIS weight t^n modulo m",
+        "binomial transform Fuss Catalan congruences composite support classification p-adic weights constant weight b_n b^n Postnikov Sagan Konvalinka",
+        "greatest common divisor of beginning of row Pascal triangle first few binomial coefficients n over gcd(n, lcm(1,..,k)) exact first term prefix gcd"
+      ],
+      "response_markers": 42,
+      "empty": false,
+      "relevant_urls": [
+        "https://math.colgate.edu/~integers/e14/e14.pdf",
+        "https://oeis.org/A080381/internal",
+        "https://www.sciencedirect.com/science/article/pii/0022314X85900137"
+      ]
+    },
+    {
+      "batch": 12,
+      "queries": [
+        "\"gcd\" \"binomial(n,1)\" \"lcm\" binomial(n,k) initial prefix least common multiple math.stackexchange",
+        "gcd first k interior binomial coefficients Pascal row binomial(n,1) binomial(n,2) binomial(n,k) formula floor log p least common multiple",
+        "\"initial\" \"binomial coefficients\" \"greatest common divisor\" n choose 1 n choose k initial consecutive Joris Theorem",
+        "gcd(n, binomial(n,2),...,binomial(n,k)) number theory n lcm(1,...,k) binomial entries first row prefix"
+      ],
+      "response_markers": 37,
+      "empty": false,
+      "relevant_urls": []
+    }
+  ]
+}

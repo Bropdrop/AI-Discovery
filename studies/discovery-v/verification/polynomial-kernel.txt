@@ -1,0 +1,283 @@
+2026-11-28T02:22:34+00:00
+$ lean --version
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Source scan passed for 10 investigation modules.
+$ git rev-parse HEAD
+formal-conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+$ git rev-parse HEAD
+mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+$ git rev-parse HEAD
+plausible b7eb3304aeae834b12dda98993a37f6a41f6f0bb
+$ git rev-parse HEAD
+LeanSearchClient 5f4d51b81cbd3f6b32b156bfad9056621a040404
+$ git rev-parse HEAD
+importGraph 16f02aa7642864af59f1ff0e384a015994db9118
+$ git rev-parse HEAD
+proofwidgets 4be2e3d5087eeb272cf5a8853b8f9dd025ef5957
+$ git rev-parse HEAD
+aesop 3448c0bcc5ce01b2d1546e483ec3620e32df3d0e
+$ git rev-parse HEAD
+Qq 92c15be17b7caf78c2ad767ec40f89052d908d81
+$ git rev-parse HEAD
+batteries 4488d40d070b9700d4d5a6aa342f0d40c31b2a2d
+$ git rev-parse HEAD
+Cli 6130a47896ce867c6a4a55373441e59e565bad0f
+$ lake env printenv LEAN_PATH
+5887be8237d4ceca2f82ac1882cf380c781ab90b278256aae12688e8bd4b2cc1 PolynomialRigidity.lean
+$ lean -DwarningAsError=true -o /tmp/generalized-parity-odsgpn2n/PolynomialRigidity.olean PolynomialRigidity.lean
+'GovernedDiscovery.PolynomialRigidity.detects_multipliers_iff_regular' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GovernedDiscovery.PolynomialRigidity.first_difference_general' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GovernedDiscovery.PolynomialRigidity.first_discrepancy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.PolynomialRigidity.prefix_iff_of_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.PolynomialRigidity.rigidity_iff_of_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.PolynomialRigidity.first_discrepancy_at_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GovernedDiscovery.PolynomialRigidity.rigidity_at_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+6eb2b2f23c22f2cd59a62bf873c0a0566d503e8e7796efb04aaeef1a5ce1649a BoundedMultiplierGap.lean
+$ lean -DwarningAsError=true -o /tmp/generalized-parity-odsgpn2n/BoundedMultiplierGap.olean BoundedMultiplierGap.lean
+'GovernedDiscovery.PolynomialRigidity.degree_bounded_iff_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+9512f8e352d267f0bfaf5e31d2a8ad6841d282f2f201fb0cb52380c9706a76ca SupportAndValues.lean
+$ lean -DwarningAsError=true -o /tmp/generalized-parity-odsgpn2n/SupportAndValues.olean SupportAndValues.lean
+'GovernedDiscovery.SupportAndValues.support_injective_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.SupportAndValues.zmod_two_support_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GovernedDiscovery.SupportAndValues.geometric_equation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.SupportAndValues.geometric_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.SupportAndValues.same_support_iff_powers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.SupportAndValues.geometric_nilpotent_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GovernedDiscovery.SupportAndValues.zmod_eight_nilpotent_example' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GovernedDiscovery.SupportAndValues.unit_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.SupportAndValues.zmod_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.SupportAndValues.positive_modulus_classification' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GovernedDiscovery.SupportAndValues.zmod_support_injective_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+d9854a9bd10cfce1a9e90a1f5a2f235299f1bb27102ab51bef55413086ca7552 CharacteristicTwoSupport.lean
+$ lean -DwarningAsError=true -o /tmp/generalized-parity-odsgpn2n/CharacteristicTwoSupport.olean CharacteristicTwoSupport.lean
+'GovernedDiscovery.SupportAndValues.binary_product_char_two' depends on axioms: [propext, Quot.sound]
+'GovernedDiscovery.SupportAndValues.binary_product_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.SupportAndValues.binary_product_counterexample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+386db7a4c4d3f7befd74bfb88166ce7c4a161de3359adb2b38e2df4151a37e1f PointedCoefficients.lean
+$ lean -DwarningAsError=true -o /tmp/generalized-parity-odsgpn2n/PointedCoefficients.olean PointedCoefficients.lean
+'GeneralizedParity.repunitIndex_eq_sum' depends on axioms: [propext, Quot.sound]
+'GeneralizedParity.repunitIndex_mul_add_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedParity.index_iff_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedParity.index_succ_iff' depends on axioms: [propext]
+'GeneralizedParity.coeff_values' depends on axioms: [propext]
+'GeneralizedParity.recurrence_of_coeff_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedParity.coeff_ne_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedParity.coeff_one_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedParity.coeff_one_iff_binary' depends on axioms: [propext, Classical.choice, Quot.sound]
+2c7065933d92f57220453c3396facff36dbcaa3ba38364394324dd976e1f7459 PrimeFrobenius.lean
+$ lean -DwarningAsError=true -o /tmp/generalized-parity-odsgpn2n/PrimeFrobenius.olean PrimeFrobenius.lean
+'GeneralizedParity.integral_correction_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedParity.prime_pow_eq_subst' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedParity.integral_pow_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedParity.prime_equation_iff_residues' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedParity.prime_equation_iff_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedParity.prime_nondivisibility_iff_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+fea7794e7c4a69d94ffc62b3d504255a51099e6b194e0b28ce15804233d44d87 TwistedCoefficients.lean
+$ lean -DwarningAsError=true -o /tmp/generalized-parity-odsgpn2n/TwistedCoefficients.olean TwistedCoefficients.lean
+'GeneralizedParity.twisted_orbit_at' depends on axioms: [propext]
+'GeneralizedParity.twisted_zero_off' depends on axioms: [propext]
+'GeneralizedParity.twisted_support_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedParity.twisted_coeff_values' depends on axioms: [propext]
+'GeneralizedParity.twisted_step_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+053d3f18b3dd7ac412c7684d257fc1781653f51637dc73bd6d6ba1949903b2a5 FrobeniusOverRing.lean
+$ lean -DwarningAsError=true -o /tmp/generalized-parity-odsgpn2n/FrobeniusOverRing.olean FrobeniusOverRing.lean
+'GeneralizedParity.primePower_eq_map_expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedParity.ring_equation_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedParity.ring_equation_iff_residues' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedParity.ring_support_iff_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedParity.integral_primePower_iff_residues' depends on axioms: [propext, Classical.choice, Quot.sound]
+38e98565272548f0afae9d1336bcb98f402843f4334dcb7e254cec60b878b3ac PointedPolynomialExistence.lean
+$ lean -DwarningAsError=true -o /tmp/generalized-parity-odsgpn2n/PointedPolynomialExistence.olean PointedPolynomialExistence.lean
+'GovernedDiscovery.PolynomialRigidity.gains_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.PolynomialRigidity.solution_equation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.PolynomialRigidity.existsUnique_pointed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.PolynomialRigidity.existsUnique_at_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+d7ac7e896635bc3ba6386b57c653539b494752d0e16b4f57c79a1353c8c3c1a4 RepunitPolynomialRigidity.lean
+$ lean -DwarningAsError=true -o /tmp/generalized-parity-odsgpn2n/RepunitPolynomialRigidity.olean RepunitPolynomialRigidity.lean
+'GovernedDiscovery.PolynomialRigidity.map_fixed_at_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.PolynomialRigidity.exact_repunit_iff_monomial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GovernedDiscovery.PolynomialRigidity.integral_exact_repunit_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+$ lean -DwarningAsError=true AuditAll.lean
+BoundedMultiplierGap | GovernedDiscovery.PolynomialRigidity.degree_bounded_iff_gap | #[propext, Classical.choice, Quot.sound]
+BoundedMultiplierGap | GovernedDiscovery.PolynomialRigidity.degree_bounded_iff_gap._proof_1_1 | #[propext, Classical.choice, Quot.sound]
+BoundedMultiplierGap | GovernedDiscovery.PolynomialRigidity.degree_bounded_iff_gap._proof_1_2 | #[propext, Classical.choice, Quot.sound]
+BoundedMultiplierGap | GovernedDiscovery.PolynomialRigidity.degree_bounded_iff_gap._proof_1_3 | #[propext, Classical.choice, Quot.sound]
+BoundedMultiplierGap | GovernedDiscovery.PolynomialRigidity.degree_bounded_iff_gap._proof_1_4 | #[propext, Classical.choice, Quot.sound]
+BoundedMultiplierGap | GovernedDiscovery.PolynomialRigidity.degree_bounded_iff_gap._proof_1_5 | #[propext, Classical.choice, Quot.sound]
+BoundedMultiplierGap | GovernedDiscovery.PolynomialRigidity.degree_bounded_iff_gap._proof_1_6 | #[propext, Classical.choice, Quot.sound]
+BoundedMultiplierGap | GovernedDiscovery.PolynomialRigidity.degree_bounded_iff_gap._proof_1_7 | #[propext, Classical.choice, Quot.sound]
+CharacteristicTwoSupport | GovernedDiscovery.SupportAndValues.binary_product_char_two | #[propext, Quot.sound]
+CharacteristicTwoSupport | GovernedDiscovery.SupportAndValues.binary_product_counterexample | #[propext, Classical.choice, Quot.sound]
+CharacteristicTwoSupport | GovernedDiscovery.SupportAndValues.binary_product_tail | #[propext, Classical.choice, Quot.sound]
+CharacteristicTwoSupport | _private.CharacteristicTwoSupport.0.GovernedDiscovery.SupportAndValues.left_power | #[propext, Quot.sound]
+CharacteristicTwoSupport | _private.CharacteristicTwoSupport.0.GovernedDiscovery.SupportAndValues.right_power | #[propext, Quot.sound]
+FrobeniusOverRing | GeneralizedParity.integral_primePower_iff_residues | #[propext, Classical.choice, Quot.sound]
+FrobeniusOverRing | GeneralizedParity.primePower_coeff | #[propext, Classical.choice, Quot.sound]
+FrobeniusOverRing | GeneralizedParity.primePower_eq_map_expand | #[propext, Classical.choice, Quot.sound]
+FrobeniusOverRing | GeneralizedParity.ring_equation_iff_recurrence | #[propext, Classical.choice, Quot.sound]
+FrobeniusOverRing | GeneralizedParity.ring_equation_iff_residues | #[propext, Classical.choice, Quot.sound]
+FrobeniusOverRing | GeneralizedParity.ring_equation_iff_twisted | #[propext, Classical.choice, Quot.sound]
+FrobeniusOverRing | GeneralizedParity.ring_equation_iff_twisted._simp_1_1 | #[propext]
+FrobeniusOverRing | GeneralizedParity.ring_equation_orbit | #[propext, Classical.choice, Quot.sound]
+FrobeniusOverRing | GeneralizedParity.ring_support_iff_power | #[propext, Classical.choice, Quot.sound]
+PointedCoefficients | GeneralizedParity.coeff_ne_zero_iff | #[propext, Classical.choice, Quot.sound]
+PointedCoefficients | GeneralizedParity.coeff_one_iff | #[propext, Classical.choice, Quot.sound]
+PointedCoefficients | GeneralizedParity.coeff_one_iff_binary | #[propext, Classical.choice, Quot.sound]
+PointedCoefficients | GeneralizedParity.coeff_values | #[propext]
+PointedCoefficients | GeneralizedParity.index_iff_power | #[propext, Classical.choice, Quot.sound]
+PointedCoefficients | GeneralizedParity.index_iff_power._proof_1_1 | #[propext, Quot.sound]
+PointedCoefficients | GeneralizedParity.index_iff_power._proof_1_2 | #[propext, Quot.sound]
+PointedCoefficients | GeneralizedParity.index_iff_power._proof_1_3 | #[propext, Quot.sound]
+PointedCoefficients | GeneralizedParity.index_iff_power._proof_1_4 | #[propext, Quot.sound]
+PointedCoefficients | GeneralizedParity.index_succ_iff | #[propext]
+PointedCoefficients | GeneralizedParity.recurrence_of_coeff_values | #[propext, Classical.choice, Quot.sound]
+PointedCoefficients | GeneralizedParity.repunitIndex.eq_1 | #[]
+PointedCoefficients | GeneralizedParity.repunitIndex.eq_2 | #[]
+PointedCoefficients | GeneralizedParity.repunitIndex.eq_def | #[]
+PointedCoefficients | GeneralizedParity.repunitIndex_binary | #[propext, Classical.choice, Quot.sound]
+PointedCoefficients | GeneralizedParity.repunitIndex_eq_sum | #[propext, Quot.sound]
+PointedCoefficients | GeneralizedParity.repunitIndex_mul_add_one | #[propext, Classical.choice, Quot.sound]
+PointedCoefficients | GeneralizedParity.repunitIndex_mul_add_one._proof_1_4 | #[propext, Quot.sound]
+PointedCoefficients | GeneralizedParity.repunitIndex_mul_add_one._proof_1_5 | #[propext, Classical.choice, Quot.sound]
+PointedCoefficients | GeneralizedParity.repunitIndex_succ_add | #[propext, Quot.sound]
+PointedCoefficients | GeneralizedParity.repunitIndex_succ_add._proof_1_4 | #[propext, Quot.sound]
+PointedCoefficients | _private.PointedCoefficients.0.GeneralizedParity.repunitIndex.match_1.eq_1 | #[]
+PointedCoefficients | _private.PointedCoefficients.0.GeneralizedParity.repunitIndex.match_1.eq_2 | #[]
+PointedPolynomialExistence | GovernedDiscovery.PolynomialRigidity.approximation.eq_1 | #[propext, Classical.choice, Quot.sound]
+PointedPolynomialExistence | GovernedDiscovery.PolynomialRigidity.approximation.eq_2 | #[propext, Classical.choice, Quot.sound]
+PointedPolynomialExistence | GovernedDiscovery.PolynomialRigidity.approximation.eq_def | #[propext, Classical.choice, Quot.sound]
+PointedPolynomialExistence | GovernedDiscovery.PolynomialRigidity.approximation_step | #[propext, Classical.choice, Quot.sound]
+PointedPolynomialExistence | GovernedDiscovery.PolynomialRigidity.coefficient_stable | #[propext, Classical.choice, Quot.sound]
+PointedPolynomialExistence | GovernedDiscovery.PolynomialRigidity.coefficient_stable._proof_1_1 | #[propext, Quot.sound]
+PointedPolynomialExistence | GovernedDiscovery.PolynomialRigidity.existsUnique_at_one | #[propext, Classical.choice, Quot.sound]
+PointedPolynomialExistence | GovernedDiscovery.PolynomialRigidity.existsUnique_pointed | #[propext, Classical.choice, Quot.sound]
+PointedPolynomialExistence | GovernedDiscovery.PolynomialRigidity.gains_one | #[propext, Classical.choice, Quot.sound]
+PointedPolynomialExistence | GovernedDiscovery.PolynomialRigidity.solution.eq_1 | #[propext, Classical.choice, Quot.sound]
+PointedPolynomialExistence | GovernedDiscovery.PolynomialRigidity.solution_accuracy | #[propext, Classical.choice, Quot.sound]
+PointedPolynomialExistence | GovernedDiscovery.PolynomialRigidity.solution_accuracy._proof_1_2 | #[propext, Quot.sound]
+PointedPolynomialExistence | GovernedDiscovery.PolynomialRigidity.solution_equation | #[propext, Classical.choice, Quot.sound]
+PointedPolynomialExistence | GovernedDiscovery.PolynomialRigidity.solution_equation._proof_1_1 | #[propext, Quot.sound]
+PointedPolynomialExistence | GovernedDiscovery.PolynomialRigidity.solution_unique | #[propext, Classical.choice, Quot.sound]
+PointedPolynomialExistence | _private.PointedPolynomialExistence.0.GovernedDiscovery.PolynomialRigidity.approximation.match_1.eq_1 | #[]
+PointedPolynomialExistence | _private.PointedPolynomialExistence.0.GovernedDiscovery.PolynomialRigidity.approximation.match_1.eq_2 | #[]
+PolynomialRigidity | GovernedDiscovery.PolynomialRigidity.detects_multipliers_iff_regular | #[propext, Classical.choice, Quot.sound]
+PolynomialRigidity | GovernedDiscovery.PolynomialRigidity.detects_multipliers_iff_regular._proof_1_1 | #[propext, Quot.sound]
+PolynomialRigidity | GovernedDiscovery.PolynomialRigidity.first_difference_general | #[propext, Classical.choice, Quot.sound]
+PolynomialRigidity | GovernedDiscovery.PolynomialRigidity.first_difference_general._proof_1_1 | #[propext, Quot.sound]
+PolynomialRigidity | GovernedDiscovery.PolynomialRigidity.first_discrepancy | #[propext, Classical.choice, Quot.sound]
+PolynomialRigidity | GovernedDiscovery.PolynomialRigidity.first_discrepancy_at_one | #[propext, Classical.choice, Quot.sound]
+PolynomialRigidity | GovernedDiscovery.PolynomialRigidity.first_discrepancy_at_one._simp_1_1 | #[propext]
+PolynomialRigidity | GovernedDiscovery.PolynomialRigidity.prefix_iff | #[propext, Classical.choice, Quot.sound]
+PolynomialRigidity | GovernedDiscovery.PolynomialRigidity.prefix_iff_of_regular | #[propext, Classical.choice, Quot.sound]
+PolynomialRigidity | GovernedDiscovery.PolynomialRigidity.prefix_iff_of_regular._proof_1_1 | #[propext, Quot.sound]
+PolynomialRigidity | GovernedDiscovery.PolynomialRigidity.prefix_iff_of_regular._proof_1_2 | #[propext, Quot.sound]
+PolynomialRigidity | GovernedDiscovery.PolynomialRigidity.prefix_iff_of_regular._proof_1_3 | #[propext, Quot.sound]
+PolynomialRigidity | GovernedDiscovery.PolynomialRigidity.prefix_iff_of_unit | #[propext, Classical.choice, Quot.sound]
+PolynomialRigidity | GovernedDiscovery.PolynomialRigidity.rigidity_at_one | #[propext, Classical.choice, Quot.sound]
+PolynomialRigidity | GovernedDiscovery.PolynomialRigidity.rigidity_iff_of_unit | #[propext, Classical.choice, Quot.sound]
+PolynomialRigidity | GovernedDiscovery.PolynomialRigidity.rigidity_iff_of_unit._proof_1_1 | #[propext, Quot.sound]
+PolynomialRigidity | GovernedDiscovery.PolynomialRigidity.translate_fixed | #[propext, Classical.choice, Quot.sound]
+PolynomialRigidity | _private.PolynomialRigidity.0.GovernedDiscovery.PolynomialRigidity.constant_eval | #[propext, Classical.choice, Quot.sound]
+PolynomialRigidity | _private.PolynomialRigidity.0.GovernedDiscovery.PolynomialRigidity.eval_difference_dvd | #[propext, Classical.choice, Quot.sound]
+PolynomialRigidity | _private.PolynomialRigidity.0.GovernedDiscovery.PolynomialRigidity.solve_difference | #[propext, Classical.choice, Quot.sound]
+PolynomialRigidity | _private.PolynomialRigidity.0.GovernedDiscovery.PolynomialRigidity.solve_difference._proof_1_1 | #[propext, Quot.sound]
+PolynomialRigidity | _private.PolynomialRigidity.0.GovernedDiscovery.PolynomialRigidity.solve_difference._proof_1_2 | #[propext, Quot.sound]
+PrimeFrobenius | GeneralizedParity.coeff_reduceSeries | #[propext, Classical.choice, Quot.sound]
+PrimeFrobenius | GeneralizedParity.integral_correction_iff | #[propext, Classical.choice, Quot.sound]
+PrimeFrobenius | GeneralizedParity.integral_pow_coeff | #[propext, Classical.choice, Quot.sound]
+PrimeFrobenius | GeneralizedParity.prime_equation_iff_lift | #[propext, Classical.choice, Quot.sound]
+PrimeFrobenius | GeneralizedParity.prime_equation_iff_reduced | #[propext, Classical.choice, Quot.sound]
+PrimeFrobenius | GeneralizedParity.prime_equation_iff_residues | #[propext, Classical.choice, Quot.sound]
+PrimeFrobenius | GeneralizedParity.prime_nondivisibility_iff_power | #[propext, Classical.choice, Quot.sound]
+PrimeFrobenius | GeneralizedParity.prime_pow_eq_expand | #[propext, Classical.choice, Quot.sound]
+PrimeFrobenius | GeneralizedParity.prime_pow_eq_subst | #[propext, Classical.choice, Quot.sound]
+PrimeFrobenius | GeneralizedParity.reduceSeries.eq_1 | #[propext, Classical.choice, Quot.sound]
+PrimeFrobenius | GeneralizedParity.reduced_equation_iff_recurrence | #[propext, Classical.choice, Quot.sound]
+PrimeFrobenius | GeneralizedParity.reduced_equation_iff_recurrence._simp_1_1 | #[propext]
+PrimeFrobenius | GeneralizedParity.repunitLift.eq_1 | #[propext, Classical.choice, Quot.sound]
+RepunitPolynomialRigidity | GovernedDiscovery.PolynomialRigidity.exact_repunit_iff_monomial | #[propext, Classical.choice, Quot.sound]
+RepunitPolynomialRigidity | GovernedDiscovery.PolynomialRigidity.integral_exact_repunit_iff | #[propext, Classical.choice, Quot.sound]
+RepunitPolynomialRigidity | GovernedDiscovery.PolynomialRigidity.map_fixed_at_one | #[propext, Classical.choice, Quot.sound]
+SupportAndValues | GovernedDiscovery.SupportAndValues.coeff_geometric_succ | #[propext, Classical.choice, Quot.sound]
+SupportAndValues | GovernedDiscovery.SupportAndValues.coeff_geometric_zero | #[propext, Classical.choice, Quot.sound]
+SupportAndValues | GovernedDiscovery.SupportAndValues.coefficientSupport.eq_1 | #[propext, Classical.choice, Quot.sound]
+SupportAndValues | GovernedDiscovery.SupportAndValues.geometric.eq_1 | #[propext, Classical.choice, Quot.sound]
+SupportAndValues | GovernedDiscovery.SupportAndValues.geometric_equation | #[propext, Classical.choice, Quot.sound]
+SupportAndValues | GovernedDiscovery.SupportAndValues.geometric_injective | #[propext, Classical.choice, Quot.sound]
+SupportAndValues | GovernedDiscovery.SupportAndValues.geometric_nilpotent_support | #[propext, Classical.choice, Quot.sound]
+SupportAndValues | GovernedDiscovery.SupportAndValues.geometric_nilpotent_support._proof_1_2 | #[propext, Quot.sound]
+SupportAndValues | GovernedDiscovery.SupportAndValues.geometric_nilpotent_support._proof_1_3 | #[propext, Quot.sound]
+SupportAndValues | GovernedDiscovery.SupportAndValues.geometric_unique | #[propext, Classical.choice, Quot.sound]
+SupportAndValues | GovernedDiscovery.SupportAndValues.multiplier.eq_1 | #[propext, Classical.choice, Quot.sound]
+SupportAndValues | GovernedDiscovery.SupportAndValues.multiplier_constant | #[propext, Classical.choice, Quot.sound]
+SupportAndValues | GovernedDiscovery.SupportAndValues.multiplier_injective | #[propext, Classical.choice, Quot.sound]
+SupportAndValues | GovernedDiscovery.SupportAndValues.positive_modulus_classification | #[propext, Classical.choice, Quot.sound]
+SupportAndValues | GovernedDiscovery.SupportAndValues.positive_modulus_classification._proof_1_1 | #[propext, Quot.sound]
+SupportAndValues | GovernedDiscovery.SupportAndValues.same_support_iff_powers | #[propext, Classical.choice, Quot.sound]
+SupportAndValues | GovernedDiscovery.SupportAndValues.support_injective_iff | #[propext, Classical.choice, Quot.sound]
+SupportAndValues | GovernedDiscovery.SupportAndValues.unit_counterexample | #[propext, Classical.choice, Quot.sound]
+SupportAndValues | GovernedDiscovery.SupportAndValues.unit_geometric_support | #[propext, Classical.choice, Quot.sound]
+SupportAndValues | GovernedDiscovery.SupportAndValues.zmod_counterexample | #[propext, Classical.choice, Quot.sound]
+SupportAndValues | GovernedDiscovery.SupportAndValues.zmod_counterexample._proof_1_1 | #[propext, Quot.sound]
+SupportAndValues | GovernedDiscovery.SupportAndValues.zmod_eight_nilpotent_example | #[propext, Classical.choice, Quot.sound]
+SupportAndValues | GovernedDiscovery.SupportAndValues.zmod_eight_nilpotent_example._proof_1_1 | #[propext, Quot.sound]
+SupportAndValues | GovernedDiscovery.SupportAndValues.zmod_support_injective_iff | #[propext, Classical.choice, Quot.sound]
+SupportAndValues | GovernedDiscovery.SupportAndValues.zmod_support_injective_iff._proof_1_1 | #[propext, Quot.sound]
+SupportAndValues | GovernedDiscovery.SupportAndValues.zmod_support_injective_iff._proof_1_2 | #[propext, Quot.sound]
+SupportAndValues | GovernedDiscovery.SupportAndValues.zmod_support_injective_iff._proof_1_3 | #[propext, Quot.sound]
+SupportAndValues | GovernedDiscovery.SupportAndValues.zmod_support_injective_iff._proof_1_4 | #[propext, Classical.choice, Quot.sound]
+SupportAndValues | GovernedDiscovery.SupportAndValues.zmod_two_support_injective | #[propext, Classical.choice, Quot.sound]
+TwistedCoefficients | GeneralizedParity.iterateCoefficient.eq_1 | #[]
+TwistedCoefficients | GeneralizedParity.iterateCoefficient.eq_2 | #[]
+TwistedCoefficients | GeneralizedParity.iterateCoefficient.eq_def | #[]
+TwistedCoefficients | GeneralizedParity.twisted_coeff_values | #[propext]
+TwistedCoefficients | GeneralizedParity.twisted_orbit_at | #[propext]
+TwistedCoefficients | GeneralizedParity.twisted_step_iff | #[propext, Classical.choice, Quot.sound]
+TwistedCoefficients | GeneralizedParity.twisted_support_iff | #[propext, Classical.choice, Quot.sound]
+TwistedCoefficients | GeneralizedParity.twisted_zero_off | #[propext]
+TwistedCoefficients | _private.TwistedCoefficients.0.GeneralizedParity.iterateCoefficient.match_1.eq_1 | #[]
+TwistedCoefficients | _private.TwistedCoefficients.0.GeneralizedParity.iterateCoefficient.match_1.eq_2 | #[]
+Transitive axiom allowlist passed for 139 project theorems.
+$ leanchecker -v PolynomialRigidity
+replaying PolynomialRigidity
+$ leanchecker -v BoundedMultiplierGap
+replaying BoundedMultiplierGap
+$ leanchecker -v SupportAndValues
+replaying SupportAndValues
+$ leanchecker -v CharacteristicTwoSupport
+replaying CharacteristicTwoSupport
+$ leanchecker -v PointedCoefficients
+replaying PointedCoefficients
+$ leanchecker -v PrimeFrobenius
+replaying PrimeFrobenius
+$ leanchecker -v TwistedCoefficients
+replaying TwistedCoefficients
+$ leanchecker -v FrobeniusOverRing
+replaying FrobeniusOverRing
+$ leanchecker -v PointedPolynomialExistence
+replaying PointedPolynomialExistence
+$ leanchecker -v RepunitPolynomialRigidity
+replaying RepunitPolynomialRigidity
+2026-11-28T02:23:55+00:00 | PASS | 10 modules independently replayed

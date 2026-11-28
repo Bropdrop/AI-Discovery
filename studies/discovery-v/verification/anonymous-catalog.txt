@@ -1,0 +1,50 @@
+Sat Nov 28 02:38:16 UTC 2026
+938b4729d9d04e1e582129feb0809ed600c2108e
+ea45c5801cc49213881fffd8b3efe19c3620ae7d454a2750629463c5d9e51744  /tmp/discovery5-full-public-7AeIwl/inputs/catalog.json
+ab268ca7f246152a07864452246fa413585d587d2e2085ddd1ce6cbd05222993  /tmp/discovery5-full-public-7AeIwl/inputs/oeisdata.tar.gz
+Verified both downloads and extracted 18452 pinned OEIS records.
+{
+  "catalog_records": 18452,
+  "records_with_normalized_map": 44,
+  "records_without_normalized_map": 18408,
+  "preselected_lines": 1707,
+  "accepted_lines": 51,
+  "rejected_lines": {
+    "additional relational operator": 202,
+    "denominator vanishes at source constant": 1,
+    "exponent outside grammar": 8,
+    "no isolated equality": 164,
+    "no ordinary A(x) in selected equality": 135,
+    "nonintegral or nonpolynomial quotient": 12,
+    "nonordinary generating function": 60,
+    "nonzero or missing offset": 630,
+    "unsupported source notation": 443,
+    "zero constant-in-x row": 1
+  },
+  "normalized_maps": {
+    "univariate": 7,
+    "bivariate": 37
+  },
+  "comparison_counts": {
+    "refuted": 3131,
+    "identical": 37
+  }
+}
+PASS full discovery ledger and summary are byte-identical
+Generated 2664 bivariate theorem declarations.
+PASS all 38 generated Lean files are byte-identical
+test_bivariate_cancellation (test_engine.DiscoveryTests.test_bivariate_cancellation) ... ok
+test_bivariate_witness (test_engine.DiscoveryTests.test_bivariate_witness) ... ok
+test_cubic_before_mod_three (test_engine.DiscoveryTests.test_cubic_before_mod_three) ... ok
+test_fail_closed (test_engine.DiscoveryTests.test_fail_closed) ... ok
+test_fuss_expansion_and_survivors (test_engine.DiscoveryTests.test_fuss_expansion_and_survivors) ... ok
+test_generator_rejects_forged_margin (test_engine.DiscoveryTests.test_generator_rejects_forged_margin) ... ok
+test_golden_sample (test_engine.DiscoveryTests.test_golden_sample) ... ok
+test_known_first_difference_including_zero_divisors (test_engine.DiscoveryTests.test_known_first_difference_including_zero_divisors) ... ok
+test_random_fixed_points_independent_expansion (test_engine.DiscoveryTests.test_random_fixed_points_independent_expansion) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.151s
+
+OK
+Sat Nov 28 02:38:53 UTC 2026
