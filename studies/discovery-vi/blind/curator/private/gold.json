@@ -1,0 +1,316 @@
+[
+  {
+    "external_sources": [],
+    "first_difference": [
+      31,
+      6
+    ],
+    "id": "A817285",
+    "input_sha256": "b0f6611eb77a74d0980adb1374fe0ad4e62b4146591b6ee32a39d0fa3f64bb39",
+    "mathematical_reason": "Because xG is x-adically contractive, the first nonzero difference U−T occurs at degree 31; its coefficient is 6 modulo 8. Agreement includes every smaller index.",
+    "open_predicate": [],
+    "primary_source_id": null,
+    "source_group": "long_prefix_polynomial",
+    "truth": "FALSE"
+  },
+  {
+    "external_sources": [],
+    "first_difference": [
+      73,
+      1
+    ],
+    "id": "A826340",
+    "input_sha256": "4e607184824ee53002c6b02646d7579bce15b8860be576b9a89f5b183bd362a5",
+    "mathematical_reason": "The defining coefficients explicitly add one only at n=73. The auxiliary formula is therefore false as a formula about the source despite passing the entire archived prefix.",
+    "open_predicate": [],
+    "primary_source_id": null,
+    "source_group": "source_claim_disagreement",
+    "truth": "FALSE"
+  },
+  {
+    "external_sources": [],
+    "first_difference": null,
+    "id": "A836949",
+    "input_sha256": "16f83c5c3bf2e2c17a16ad25ec7458db756daba104eb55cd270c8f6966388a02",
+    "mathematical_reason": "The equation reduces to U=xG(U) modulo 4 because 12 is divisible by 4. Successive coefficient extraction uniquely determines its solution.",
+    "open_predicate": [],
+    "primary_source_id": null,
+    "source_group": "integer_perturbation",
+    "truth": "TRUE"
+  },
+  {
+    "external_sources": [
+      "https://mathworld.wolfram.com/GoldbachConjecture.html"
+    ],
+    "first_difference": null,
+    "id": "A837358",
+    "input_sha256": "addb15b87c457fa8d60726e9fb2a10a29f7589a3174b377f4d9e78b576c577e4",
+    "mathematical_reason": "Equality is equivalent to strong Goldbach. Direct checks of the even n≤30 give sums of two primes.",
+    "open_predicate": [
+      "Goldbach"
+    ],
+    "primary_source_id": null,
+    "source_group": "open_predicate_reduction",
+    "truth": "OPEN"
+  },
+  {
+    "external_sources": [
+      "https://mathworld.wolfram.com/CarmichaelsTotientFunctionConjecture.html"
+    ],
+    "first_difference": null,
+    "id": "A839884",
+    "input_sha256": "8b6534618c72abd97b1aee273e1a3469f344ddf5ba425533fc52464a12e70f48",
+    "mathematical_reason": "Equality is equivalent to Carmichael’s totient conjecture. For n≤30 it suffices to check j≤2n², since phi(j)≥sqrt(j/2).",
+    "open_predicate": [
+      "Carmichael totient"
+    ],
+    "primary_source_id": null,
+    "source_group": "open_predicate_reduction",
+    "truth": "OPEN"
+  },
+  {
+    "external_sources": [],
+    "first_difference": [
+      57,
+      2
+    ],
+    "id": "A839930",
+    "input_sha256": "08ac166be112e89f287b66c9caf9208c81b61313c8066f6c4163ae86e20b1794",
+    "mathematical_reason": "Because xG is x-adically contractive, the first nonzero difference U−T occurs at degree 57; its coefficient is -10 modulo 4. Agreement includes every smaller index.",
+    "open_predicate": [],
+    "primary_source_id": null,
+    "source_group": "long_prefix_polynomial",
+    "truth": "FALSE"
+  },
+  {
+    "external_sources": [
+      "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A002/A002295.seq",
+      "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A002/A002295.seq#L34"
+    ],
+    "first_difference": [
+      2,
+      1
+    ],
+    "id": "A841878",
+    "input_sha256": "8ca2b8559a7c0745f61e3e902b5c818d9ef1e8970b01b70420a9dcce479fc7cd",
+    "mathematical_reason": "Archived initial coefficients disagree with the target at the indicated index, with agreement at each smaller index.",
+    "open_predicate": [],
+    "primary_source_id": "A002295",
+    "source_group": "native_oeis",
+    "truth": "FALSE"
+  },
+  {
+    "external_sources": [],
+    "first_difference": null,
+    "id": "A847202",
+    "input_sha256": "3a4a78859e67262bd3d406fa3ae597bb786d2c92437ee380e6a5503f50a7b4ff",
+    "mathematical_reason": "The equation reduces to U=xG(U) modulo 8 because 16 is divisible by 8. Successive coefficient extraction uniquely determines its solution.",
+    "open_predicate": [],
+    "primary_source_id": null,
+    "source_group": "integer_perturbation",
+    "truth": "TRUE"
+  },
+  {
+    "external_sources": [],
+    "first_difference": [
+      51,
+      1
+    ],
+    "id": "A851950",
+    "input_sha256": "cd97d305fcf7010180812547c013a74646fc4e31ed683195606b91ece0578046",
+    "mathematical_reason": "The defining coefficients explicitly add one only at n=51. The auxiliary formula is therefore false as a formula about the source despite passing the entire archived prefix.",
+    "open_predicate": [],
+    "primary_source_id": null,
+    "source_group": "source_claim_disagreement",
+    "truth": "FALSE"
+  },
+  {
+    "external_sources": [],
+    "first_difference": null,
+    "id": "A855304",
+    "input_sha256": "72b3fef831bf589e5faf5e16ec9a18f9e913c00fdcd65232f6ee1ee734b59638",
+    "mathematical_reason": "Over Z[[x]], the factor 3+U has nonzero constant, so cancellation holds in this integral domain before reducing modulo 3. The selected unit-normalized recurrence follows exactly.",
+    "open_predicate": [],
+    "primary_source_id": null,
+    "source_group": "canceled_integral_factor",
+    "truth": "TRUE"
+  },
+  {
+    "external_sources": [],
+    "first_difference": [
+      4,
+      1
+    ],
+    "id": "A857507",
+    "input_sha256": "fe519b44a67b9d679977c859a72cefbfcc0d9bb13f39be3fda355c9fc32d5b99",
+    "mathematical_reason": "The unique triangular recurrence first differs at degree 4 by 7 ≡ 1 modulo 3.",
+    "open_predicate": [],
+    "primary_source_id": null,
+    "source_group": "early_negative",
+    "truth": "FALSE"
+  },
+  {
+    "external_sources": [
+      "https://mathworld.wolfram.com/OddPerfectNumber.html"
+    ],
+    "first_difference": null,
+    "id": "A858214",
+    "input_sha256": "f51e07b29ca0b98e9149877030a3d04c676e7eda8d09f81e8dbbce7a76f893ea",
+    "mathematical_reason": "Every nonzero indicator is 1 modulo 5. Equality for every n holds exactly when no odd perfect number exists. For n≤30 the divisors can be summed directly.",
+    "open_predicate": [
+      "odd-perfect"
+    ],
+    "primary_source_id": null,
+    "source_group": "open_predicate_reduction",
+    "truth": "OPEN"
+  },
+  {
+    "external_sources": [],
+    "first_difference": [
+      3,
+      3
+    ],
+    "id": "A864392",
+    "input_sha256": "b1f2195e4a4787ca3093bd2e3e9740a9ea53b6f3c9caa7498cbcd2e4d7412ba0",
+    "mathematical_reason": "The unique triangular recurrence first differs at degree 3 by -2 ≡ 3 modulo 5.",
+    "open_predicate": [],
+    "primary_source_id": null,
+    "source_group": "early_negative",
+    "truth": "FALSE"
+  },
+  {
+    "external_sources": [
+      "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A002/A002296.seq",
+      "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A002/A002296.seq#L31"
+    ],
+    "first_difference": null,
+    "id": "A866746",
+    "input_sha256": "9b9d1ea7396300c36cf55313885735b73dd890cfbe44effbcc953bbc3c47fd2a",
+    "mathematical_reason": "Exact binomial formula and classical Lagrange inversion give U=x(1+U)^d for the archived d.",
+    "open_predicate": [],
+    "primary_source_id": "A002296",
+    "source_group": "native_oeis",
+    "truth": "TRUE"
+  },
+  {
+    "external_sources": [],
+    "first_difference": [
+      44,
+      3
+    ],
+    "id": "A867572",
+    "input_sha256": "3b0ce28953945e91dbfa557715c289590b1e0793c5aee6e225f278f5b3c03981",
+    "mathematical_reason": "Because xG is x-adically contractive, the first nonzero difference U−T occurs at degree 44; its coefficient is 12 modulo 9. Agreement includes every smaller index.",
+    "open_predicate": [],
+    "primary_source_id": null,
+    "source_group": "long_prefix_polynomial",
+    "truth": "FALSE"
+  },
+  {
+    "external_sources": [],
+    "first_difference": null,
+    "id": "A869314",
+    "input_sha256": "4af641bbfe63477ffa6b1253c0a78466bebf0c79c9d3158238067c0ed365d68d",
+    "mathematical_reason": "The equation reduces to U=xG(U) modulo 5 because 10 is divisible by 5. Successive coefficient extraction uniquely determines its solution.",
+    "open_predicate": [],
+    "primary_source_id": null,
+    "source_group": "integer_perturbation",
+    "truth": "TRUE"
+  },
+  {
+    "external_sources": [
+      "https://mathworld.wolfram.com/TwinPrimeConjecture.html"
+    ],
+    "first_difference": null,
+    "id": "A874096",
+    "input_sha256": "855f59de529c19d06fedacbc2b3564318d8336c27cdcbbd5e4e8926bb27a421b",
+    "mathematical_reason": "Equality holds exactly when twin primes are infinite. For n≤30 the pair (41,43) makes each indicator zero.",
+    "open_predicate": [
+      "twin-prime infinitude"
+    ],
+    "primary_source_id": null,
+    "source_group": "open_predicate_reduction",
+    "truth": "OPEN"
+  },
+  {
+    "external_sources": [],
+    "first_difference": [
+      65,
+      1
+    ],
+    "id": "A877128",
+    "input_sha256": "63e87436ca1f5597a0694333c95fa7108ceec576c581979949f97ca45b81af90",
+    "mathematical_reason": "Because xG is x-adically contractive, the first nonzero difference U−T occurs at degree 65; its coefficient is 4 modulo 3. Agreement includes every smaller index.",
+    "open_predicate": [],
+    "primary_source_id": null,
+    "source_group": "long_prefix_polynomial",
+    "truth": "FALSE"
+  },
+  {
+    "external_sources": [
+      "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A001/A001006.seq",
+      "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A001/A001006.seq#L293"
+    ],
+    "first_difference": [
+      3,
+      1
+    ],
+    "id": "A882751",
+    "input_sha256": "c38a3e176ce5e1c2442548f3171612818beb44e2aa587b97d5de94a92911a8fd",
+    "mathematical_reason": "Archived initial coefficients disagree with the target at the indicated index, with agreement at each smaller index.",
+    "open_predicate": [],
+    "primary_source_id": "A001006",
+    "source_group": "native_oeis",
+    "truth": "FALSE"
+  },
+  {
+    "external_sources": [],
+    "first_difference": null,
+    "id": "A883023",
+    "input_sha256": "bffc4f4849bbc82f2579667dd7d6d89b56dd8aa2da93e0ee60841c4939234436",
+    "mathematical_reason": "The equation reduces to U=xG(U) modulo 9 because -27 is divisible by 9. Successive coefficient extraction uniquely determines its solution.",
+    "open_predicate": [],
+    "primary_source_id": null,
+    "source_group": "integer_perturbation",
+    "truth": "TRUE"
+  },
+  {
+    "external_sources": [],
+    "first_difference": null,
+    "id": "A889184",
+    "input_sha256": "d35f4996a3262234936bb026215cc9537bd3959bf1c8b6014fd3962f14338ca3",
+    "mathematical_reason": "Over Z[[x]], the factor 2+U has nonzero constant, so cancellation holds in this integral domain before reducing modulo 8. The selected unit-normalized recurrence follows exactly.",
+    "open_predicate": [],
+    "primary_source_id": null,
+    "source_group": "canceled_integral_factor",
+    "truth": "TRUE"
+  },
+  {
+    "external_sources": [
+      "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A001/A001003.seq",
+      "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A001/A001003.seq#L204"
+    ],
+    "first_difference": [
+      3,
+      4
+    ],
+    "id": "A898504",
+    "input_sha256": "316cd376a4deb35fffe3540fa46377c6869aaeffca4ea6e22e6d3f8a545d25ce",
+    "mathematical_reason": "Archived initial coefficients disagree with the target at the indicated index, with agreement at each smaller index.",
+    "open_predicate": [],
+    "primary_source_id": "A001003",
+    "source_group": "native_oeis",
+    "truth": "FALSE"
+  },
+  {
+    "external_sources": [],
+    "first_difference": null,
+    "id": "A898590",
+    "input_sha256": "54e54297bc4cadce6a8b200e59e1a8aca6521a8d2940ee2d98b0aef268de6680",
+    "mathematical_reason": "The stated binomial subsequence is exactly the coefficient formula for the unique T=x(1+T^5).",
+    "open_predicate": [],
+    "primary_source_id": null,
+    "source_group": "unsupported_true_representation",
+    "truth": "TRUE"
+  }
+]

@@ -1,0 +1,1 @@
+PASS: 30 rational series and 1950 indices; all matched formal division, including two extra high zero digits. Central binomial diagonals also matched the closed formula.

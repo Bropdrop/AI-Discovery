@@ -1,0 +1,11 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+82b1d4200c570f2e21d61edf5fcff3b3d9ecb694c38139533a04e733461d05a7  ForeignPrefixTest.lean
+'GovernedDiscovery.ForeignPrefixTest.intermediate_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.ForeignPrefixTest.bounded_prefix_forces_short' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GovernedDiscovery.ForeignPrefixTest.contained_iff_short_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+replaying ForeignPrefixTest
+Kernel replay passed.

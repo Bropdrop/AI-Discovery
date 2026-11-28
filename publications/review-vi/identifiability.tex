@@ -1,0 +1,102 @@
+\documentclass[11pt]{article}
+\pdftrailerid{}
+\pdfinfoomitdate=1
+\pdfsuppressptexinfo=15
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,microtype}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,linkcolor=blue,urlcolor=blue,citecolor=blue]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\Fp}{\mathbf F_p}
+\newcommand{\Z}{\mathbf Z}
+\title{Identifying polynomial implicit series from their coefficients and repunit support}
+\author{Bropdrop research review candidate\\\small AI-assisted manuscript for independent mathematical review}
+\date{28 November 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+For an arbitrary polynomial $P$ we distinguish two inverse problems for
+$S=xP(S)$. Its entire coefficient sequence over a commutative ring remembers exactly $P(P(0)Y)$. Over a finite residue ring an unbounded support contained in the positive repunits of a prescribed radix must occupy every one. We give a terminating test for this support in arbitrary degree. In prime characteristic the inverse problem forces a binomial and the radix is a power of the characteristic. Composite moduli admit additional drivers, finite changes of coefficient values, and supports that are not automatic in any single base. The proofs combine coefficient extraction, degree descent, finite-state arithmetic, and primary decomposition. Historical priority for the combined inverse results remains undetermined.
+\end{abstract}
+
+Fix $d\ge2$. Write $R_0=0$, $R_{i+1}=1+d R_i$, and $D_d=\{R_i:i\ge1\}$. All power series below are ordinary and have their usual nonnegative indexing. For a commutative ring with identity and a finite polynomial $P$, comparison of coefficients constructs a unique $S_P\in xR[[x]]$ satisfying $S_P=xP(S_P)$. Here support consists of every nonzero coefficient, including zero divisors.
+
+\section{Recovering values}
+\begin{theorem}
+Put $I_P(Y)=P(P(0)Y)$. Then $S_P=S_Q$ if and only if $I_P=I_Q$. If $j$ is the first unequal coefficient of the two signatures, the first unequal coefficients of the solutions occur at $j+1$, with signed difference $[Y^j](I_P-I_Q)$.
+\end{theorem}
+\begin{proof}
+Different slopes give the assertion in degree one. For equal slopes $c$, put $V=x(1+\sum_{i\ge1}Q_i c^{i-1}V^i)$. Then $S_Q=cV$ by uniqueness, and $V=x+O(x^2)$. A polynomial difference is divisible by its argument difference, so for some $W\in R[[x]]$,
+\[
+ (S_P-S_Q)(1-xW)=x(P-Q)(cV).
+\]
+The factor on the left is a unit with constant one. Substitution of $V$ preserves the first nonzero coefficient on the right before the shift by $x$. This proves all assertions even when $c$ is annihilated by a nonzero element of $R$.
+\end{proof}
+Over $R=\Z/m$, the canonical representative chooses its $j$th coefficient in $[0,m/\gcd(m,c^j))$. For a fixed slope the invisible polynomials have $j$th coefficient in $\mathrm{Ann}(c^j)$. In particular a unit slope identifies the entire driver from the values. Over $\mathbf F_3$, both $1+Y^3$ and $1+2Y^3$ have the same support and different values.
+
+\section{The foreign radix obstruction}
+Consider a finite-state machine reading base-$p$ digits from least to most significant, accepting precisely the canonical positive words of a set. Canonical words have a nonzero last digit.
+\begin{lemma}
+If $p$ is prime and the recognized set is an unbounded subset of $D_d$, then $d$ is a power of $p$. Otherwise any such machine with $s$ states accepts only words shorter than $s$ whenever its recognized set lies in $D_d$.
+\end{lemma}
+\begin{proof}
+An accepted word of length at least $s$ repeats a state. Write it $uvw$ with $v$ a nonempty loop. All $uv^t w$ are accepted. Taking three consecutive positive repetitions gives strictly increasing values $A,B,C$ (canonical length increases), with $C-B=p^{|v|}(B-A)$ by positional notation. If $A=R_i,B=R_j,C=R_k$, cancellation gives
+\[
+ d^{j-i} R_{k-j}=p^{|v|}R_{j-i}.
+\]
+Since $R_{j-i}\equiv1\pmod d$, every prime divisor of $d$ is $p$. This contradiction proves the finite bound as well.
+\end{proof}
+Albayrak and Bell's general sparse intersection theorem already gives the corresponding foreign-base finiteness result \cite{ab}. Here the three accepted words furnish a finite certificate.
+
+\section{Descent over a prime field}
+\begin{theorem}
+For $P\in\Fp[Y]$, the support of $S_P$ is an unbounded subset of $D_d$ if and only if $d=p^r$ for some $r\ge1$ and $P=c+aY^d$ with $ca\ne0$. Its coefficient at $R_{k+1}$ then equals $ca^k$.
+\end{theorem}
+\begin{proof}
+The diagonal construction in Section~\ref{sec:machine} yields a finite coefficient machine. The lemma forces $d=p^r$. Write $E F=F(x^d)$. For any $U$ supported in $D_d$, extracting the first coefficient and shifting the other repunits gives $U=x(b+E U')$. An unbounded $U$ gives an unbounded $U'$. In particular $S=xV(x^d)$ with $V(0)=c=P(0)\ne0$ by uniqueness of the zero solution when $P(0)=0$.
+
+If $H(S)=E W$, then $H(Y)=B(Y^d)$ for some polynomial $B$. Indeed let $j$ be the least exponent of $H$ outside $d\mathbb N$ with nonzero coefficient. A lower surviving exponent is a multiple of $d$ and cannot contribute to degree $j$ after substitution. Higher powers start above $j$. The degree-$j$ coefficient is $H_jc^j\ne0$, impossible.
+
+Start with $K_0(Y)=Y$. Inductively let $U_i=K_i(S)$ be unbounded and supported in $D_d$, with $K_i(0)=0$. Set $H_i=P K_i/Y$. Since $U_i=xH_i(S)$, tail extraction gives $H_i(S)=E(b_i+U_{i+1})$. Thus $H_i=B_i(Y^d)$. Frobenius gives $S^d=E S$ over the prime field. Injectivity of $E$ now yields $U_{i+1}=(B_i-b_i)(S)$. Take $K_{i+1}=B_i-b_i$; it has zero constant term and positive degree. If $e_i=\deg K_i$ and $M=\deg P$, degrees satisfy $de_{i+1}+1=M+e_i$. Hence $e_1-e_0$ is divisible by $d^n$ for every $n$. Thus $e_1=e_0=1$ and $M=d$. The substitution argument at $i=0$ gives $P=c+aY^d$. Conversely the equation becomes $S=cx+axS(x^d)$, which gives the asserted coefficient formula directly.
+\end{proof}
+
+\section{Finite components and absence of holes}
+\begin{lemma}
+Over $\Z/m$, let $c=P(0)$, $q=m/\gcd(m,c)$, and let $B(Y)=1+\sum_{j\ge1}P_jc^{j-1}Y^j$. The source has finite support precisely when $B$ is constant modulo every prime dividing $q$.
+\end{lemma}
+\begin{proof}
+If $T=xB(T)$ then $S=cT$, so $[x^n]S=0$ modulo $m$ precisely when $[x^n]T=0$ modulo $q$. For a prime $p\mid q$ the normalized solution starts with $x$. A polynomial solution over $\Fp$ would have positive degree $e=1+e\deg\bar B$, forcing $\bar B$ constant. Conversely, if each nonconstant coefficient is divisible by $t=\prod_{p\mid q}p$, the map $U\mapsto xB(U)$ gains a factor of $t$ on differences. Some power of $t$ vanishes modulo $q$, so finitely many polynomial iterates from zero give the solution there. For $q=1$ the original solution vanishes.
+\end{proof}
+\begin{corollary}
+Over any $\Z/m$ with $m\ge2$, an unbounded support of $S_P$ contained in $D_d$ equals $D_d$. Exactly one prime dividing the effective modulus $q$ supports an unbounded normalized primary component. That prime $p$ satisfies $d=p^r$.
+\end{corollary}
+\begin{proof}
+Normalize as in the lemma. At least one prime $p\mid q$ has nonconstant $\bar B$. The solution reduced modulo $p$ has unbounded support, contained in that modulo $q$ and hence in $D_d$. Prime-field descent gives its entire support $D_d$, forcing equality after lifting. For every other prime $\ell\mid q$, an unbounded primary component would, by the lemma applied to that component, have unbounded reduction modulo $\ell$. The same argument would give $d=\ell^s$, impossible.
+\end{proof}
+For example, modulo $12$, $1+8Y^3+6Y^{12}$ has ternary repunit support. Modulo three its binomial reduction supplies the full target. Modulo four its solution is $x+2x^{13}$; both indices are ternary repunits. Higher terms can change coefficient values and leave support unchanged, even at unit slope.
+
+\section{Finite decision from the input polynomial}\label{sec:machine}
+For an integral lift of $P$, define
+\[
+ N=Y(1-XY P'(Y)),\qquad Q=1-XP(Y).
+\]
+The diagonal of $N/Q$ is exactly $S_P$. For $n>0$, its $(n,n)$ coefficient is
+$[Y^{n-1}]P^n-[Y^{n-2}]P'P^{n-1}$; a negative coefficient index contributes zero. By differentiation the second summand is $(n-1)/n$ times the first. Lagrange inversion gives the result, first for generic coefficients over a characteristic-zero field, then by polynomial specialization. The accompanying formal proof is integral and division-free.
+
+For each $p^a\parallel m$ let $M=p^{a-1}$ and start with $T=NQ^{M-1}$. For a digit $i$ replace $T$ by $\Lambda_{i,i}(TQ^{(p-1)M})$, where $\Lambda_{i,i}$ keeps bidegrees congruent to $(i,i)$ modulo $p$ and contracts them. The identities $Q^{pM}=Q(X^p,Y^p)^M$ modulo $p^a$ and $Q(0,0)=1$ show inductively that the constant term is the original coefficient after reading the base-$p$ index. A bidegree box containing the starting numerator and at least $M$ times the coordinate degrees of $Q$ is invariant. The residue ring and box are finite. This is the rational diagonal construction of Rowland and Yassawi \cite{ry}.
+
+In each foreign base inspect the reachable and coaccessible canonical-word graph. A cycle yields a forbidden coefficient by the three-word lemma; without a cycle enumerate its finite language and check membership in $D_d$. If $d$ is no power of a prime dividing $m$, the remaining finite union cannot fill $D_d$. Otherwise, for the unique compatible base $p$, compare its nonzero language together with the finite foreign exceptions against the regular positive $D_{p^r}$ language. Its canonical words are $1(0^{r-1}1)^*$ in little-endian notation. A finite product search either exhausts all states or returns a witness. The same construction compares two arbitrary supports at a single prime power. For arbitrary mixed moduli the CRT union describes support equality exactly, but the method above only decides the prescribed-target problem in that generality.
+
+\section{Boundaries and attribution}
+No fixed number of initial coefficients, independent of driver degree, identifies repunit support. Over $\mathbf F_2$, adding $Y^{2n+3}$ to $1+Y^2$ leaves all coefficients below degree $2n+4$ unchanged and introduces a coefficient there. This positive even index is never a binary repunit. In $\Z/6$, $1+3Y^2+4Y^3$ generates the union of binary and ternary positive repunits. The sparse intersection theorem \cite{ab} precludes automaticity of this union in any single integer base $k\ge2$; it cannot be multiplicatively dependent with both 2 and 3. These examples concern the information an observation can identify. They do not establish undecidability of general mixed-base equality.
+
+Classical implicit-series theory, Frobenius, rational diagonal automata, sparse automatic intersections and CRT are essential prior work. The exact inverse descent and its combination with normalization are submitted for historical and mathematical review. The internal project identifier BOYD-THEOREM-001 confers no historical attribution.
+\begin{thebibliography}{9}
+\bibitem{ab} Seda Albayrak and Jason P. Bell, \emph{Quantitative estimates for the size of an intersection of sparse automatic sets}, \href{https://arxiv.org/abs/2304.09223}{arXiv:2304.09223}.
+\bibitem{ry} Eric Rowland and Reem Yassawi, \emph{Automatic congruences for diagonals of rational functions}, J. Th\'eor. Nombres Bordeaux 27 (2015), \href{https://doi.org/10.5802/jtnb.901}{doi:10.5802/jtnb.901}.
+\bibitem{sokal} Alan D. Sokal, \emph{A ridiculously simple and explicit implicit function theorem}, \href{https://arxiv.org/abs/0902.0069}{arXiv:0902.0069}.
+\end{thebibliography}
+\end{document}

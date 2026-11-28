@@ -1,0 +1,11 @@
+test_conjectural_remains_conditional (test_blind.BlindAdapterTests.test_conjectural_remains_conditional) ... ok
+test_counterexample_preserves_orientation_and_degree (test_blind.BlindAdapterTests.test_counterexample_preserves_orientation_and_degree) ... ok
+test_disagreement_including_different_witnesses (test_blind.BlindAdapterTests.test_disagreement_including_different_witnesses) ... ok
+test_exact_engine_hashes (test_blind.BlindAdapterTests.test_exact_engine_hashes) ... ok
+test_missing_grid_is_detected (test_blind.BlindAdapterTests.test_missing_grid_is_detected) ... ok
+test_outside_grammar_is_abstention (test_blind.BlindAdapterTests.test_outside_grammar_is_abstention) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.001s
+
+OK

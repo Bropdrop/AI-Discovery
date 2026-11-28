@@ -1,0 +1,3 @@
+%S A837358 0,1,0,0,0,1,0,0,0,4,0,0,0,22,0,0,0,140,0,0,0,969,0,0,0,7084,0,0,0,53820,0
+%N A837358 a(0)=0. For n>0 let b(1+4j)=binomial(4j,j)/(3j+1) for j>=0, b(n)=0 at other n>=1. Then a(n)=b(n)+1 when n is an even integer at least 4 with no decomposition into two primes, and a(n)=b(n) otherwise.
+%O A837358 0,1

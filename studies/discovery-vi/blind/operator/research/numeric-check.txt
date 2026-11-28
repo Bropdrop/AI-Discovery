@@ -1,0 +1,5 @@
+2050 independent finite-sum evaluations across parameters −12 through 12 and degrees 0 through 81.
+A368633: archived coefficients through degree 24 agree, optimal modulus 36.
+A368634: archived coefficients through degree 26 agree, optimal modulus 16.
+A368635: archived coefficients through degree 23 agree, optimal modulus 100.
+A369083: archived coefficients through degree 27 agree, optimal modulus 9.

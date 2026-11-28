@@ -1,0 +1,91 @@
+Inventory: 143 baseline, 29 VI research, 0 VI blind; selected closure: 3
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+pin formal-conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+pin mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+pin plausible b7eb3304aeae834b12dda98993a37f6a41f6f0bb
+pin LeanSearchClient 5f4d51b81cbd3f6b32b156bfad9056621a040404
+pin importGraph 16f02aa7642864af59f1ff0e384a015994db9118
+pin proofwidgets 4be2e3d5087eeb272cf5a8853b8f9dd025ef5957
+pin aesop 3448c0bcc5ce01b2d1546e483ec3620e32df3d0e
+pin Qq 92c15be17b7caf78c2ad767ec40f89052d908d81
+pin batteries 4488d40d070b9700d4d5a6aa342f0d40c31b2a2d
+pin Cli 6130a47896ce867c6a4a55373441e59e565bad0f
+Source scan passed for 172 staged modules.
+Mathlib overlay checked 4 direct imports.
+Mathlib.Tactic.ProxyType
+Mathlib.Tactic.DeriveFintype
+Mathlib.Computability.Language
+Mathlib.Computability.DFA
+386db7a4c4d3f7befd74bfb88166ce7c4a161de3359adb2b38e2df4151a37e1f PointedCoefficients.lean
+compile PointedCoefficients studies/governed-discovery/lean/PointedCoefficients.lean
+'GeneralizedParity.repunitIndex_eq_sum' depends on axioms: [propext, Quot.sound]
+'GeneralizedParity.repunitIndex_mul_add_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedParity.index_iff_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedParity.index_succ_iff' depends on axioms: [propext]
+'GeneralizedParity.coeff_values' depends on axioms: [propext]
+'GeneralizedParity.recurrence_of_coeff_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedParity.coeff_ne_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedParity.coeff_one_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedParity.coeff_one_iff_binary' depends on axioms: [propext, Classical.choice, Quot.sound]
+5496253480300dcff1fb1b06e6beeb96060fa3c8d4a5bbd4ffcdc5982b159636 RepunitGapObstruction.lean
+compile RepunitGapObstruction studies/discovery-vi/lean/RepunitGapObstruction.lean
+'GovernedDiscovery.RepunitGap.gap_ratio_dvd' depends on axioms: [propext, Quot.sound]
+'GovernedDiscovery.RepunitGap.prime_base_forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+ee4a90671f5be2c7f062e3f03c091e57cbc7bd148d7690fd51b7c0976e003225 ForeignBaseBound.lean
+compile ForeignBaseBound studies/discovery-vi/lean/ForeignBaseBound.lean
+'GovernedDiscovery.ForeignBase.foreign_length_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ForeignBaseBound | GovernedDiscovery.ForeignBase.foreign_length_bound | #[propext, Classical.choice, Quot.sound]
+ForeignBaseBound | GovernedDiscovery.ForeignBase.foreign_length_bound._proof_1_1 | #[propext, Classical.choice, Quot.sound]
+ForeignBaseBound | GovernedDiscovery.ForeignBase.foreign_length_bound._proof_1_2 | #[propext, Classical.choice, Quot.sound]
+ForeignBaseBound | GovernedDiscovery.ForeignBase.foreign_length_bound._proof_1_3 | #[propext, Classical.choice, Quot.sound]
+ForeignBaseBound | GovernedDiscovery.ForeignBase.value.eq_1 | #[]
+ForeignBaseBound | GovernedDiscovery.ForeignBase.value.eq_2 | #[]
+ForeignBaseBound | GovernedDiscovery.ForeignBase.value.eq_def | #[]
+ForeignBaseBound | GovernedDiscovery.ForeignBase.value_append | #[propext]
+ForeignBaseBound | GovernedDiscovery.ForeignBase.value_lt | #[propext, Classical.choice, Quot.sound]
+ForeignBaseBound | GovernedDiscovery.ForeignBase.value_lt._proof_1_4 | #[propext, Quot.sound]
+ForeignBaseBound | GovernedDiscovery.ForeignBase.value_lt._proof_1_5 | #[propext, Quot.sound]
+ForeignBaseBound | _private.ForeignBaseBound.0.GovernedDiscovery.ForeignBase.index_mono | #[propext, Quot.sound]
+ForeignBaseBound | _private.ForeignBaseBound.0.GovernedDiscovery.ForeignBase.index_mono._proof_1_1 | #[propext, Quot.sound]
+ForeignBaseBound | _private.ForeignBaseBound.0.GovernedDiscovery.ForeignBase.shorter | #[propext, Classical.choice, Quot.sound]
+ForeignBaseBound | _private.ForeignBaseBound.0.GovernedDiscovery.ForeignBase.shorter._proof_1_1 | #[propext, Quot.sound]
+ForeignBaseBound | _private.ForeignBaseBound.0.GovernedDiscovery.ForeignBase.shorter._proof_1_2 | #[propext, Quot.sound]
+ForeignBaseBound | _private.ForeignBaseBound.0.GovernedDiscovery.ForeignBase.value.match_1.eq_1 | #[]
+ForeignBaseBound | _private.ForeignBaseBound.0.GovernedDiscovery.ForeignBase.value.match_1.eq_2 | #[]
+PointedCoefficients | GeneralizedParity.coeff_ne_zero_iff | #[propext, Classical.choice, Quot.sound]
+PointedCoefficients | GeneralizedParity.coeff_one_iff | #[propext, Classical.choice, Quot.sound]
+PointedCoefficients | GeneralizedParity.coeff_one_iff_binary | #[propext, Classical.choice, Quot.sound]
+PointedCoefficients | GeneralizedParity.coeff_values | #[propext]
+PointedCoefficients | GeneralizedParity.index_iff_power | #[propext, Classical.choice, Quot.sound]
+PointedCoefficients | GeneralizedParity.index_iff_power._proof_1_1 | #[propext, Quot.sound]
+PointedCoefficients | GeneralizedParity.index_iff_power._proof_1_2 | #[propext, Quot.sound]
+PointedCoefficients | GeneralizedParity.index_iff_power._proof_1_3 | #[propext, Quot.sound]
+PointedCoefficients | GeneralizedParity.index_iff_power._proof_1_4 | #[propext, Quot.sound]
+PointedCoefficients | GeneralizedParity.index_succ_iff | #[propext]
+PointedCoefficients | GeneralizedParity.recurrence_of_coeff_values | #[propext, Classical.choice, Quot.sound]
+PointedCoefficients | GeneralizedParity.repunitIndex.eq_1 | #[]
+PointedCoefficients | GeneralizedParity.repunitIndex.eq_2 | #[]
+PointedCoefficients | GeneralizedParity.repunitIndex.eq_def | #[]
+PointedCoefficients | GeneralizedParity.repunitIndex_binary | #[propext, Classical.choice, Quot.sound]
+PointedCoefficients | GeneralizedParity.repunitIndex_eq_sum | #[propext, Quot.sound]
+PointedCoefficients | GeneralizedParity.repunitIndex_mul_add_one | #[propext, Classical.choice, Quot.sound]
+PointedCoefficients | GeneralizedParity.repunitIndex_mul_add_one._proof_1_4 | #[propext, Quot.sound]
+PointedCoefficients | GeneralizedParity.repunitIndex_mul_add_one._proof_1_5 | #[propext, Classical.choice, Quot.sound]
+PointedCoefficients | GeneralizedParity.repunitIndex_succ_add | #[propext, Quot.sound]
+PointedCoefficients | GeneralizedParity.repunitIndex_succ_add._proof_1_4 | #[propext, Quot.sound]
+PointedCoefficients | _private.PointedCoefficients.0.GeneralizedParity.repunitIndex.match_1.eq_1 | #[]
+PointedCoefficients | _private.PointedCoefficients.0.GeneralizedParity.repunitIndex.match_1.eq_2 | #[]
+RepunitGapObstruction | GovernedDiscovery.RepunitGap.gap_ratio_dvd | #[propext, Quot.sound]
+RepunitGapObstruction | GovernedDiscovery.RepunitGap.gap_ratio_dvd._proof_1_1 | #[propext, Quot.sound]
+RepunitGapObstruction | GovernedDiscovery.RepunitGap.gap_ratio_dvd._proof_1_2 | #[propext, Quot.sound]
+RepunitGapObstruction | GovernedDiscovery.RepunitGap.gap_ratio_dvd._proof_1_3 | #[propext, Quot.sound]
+RepunitGapObstruction | GovernedDiscovery.RepunitGap.gap_ratio_dvd._proof_1_4 | #[propext, Quot.sound]
+RepunitGapObstruction | GovernedDiscovery.RepunitGap.gap_ratio_dvd._proof_1_5 | #[propext, Quot.sound]
+RepunitGapObstruction | GovernedDiscovery.RepunitGap.prime_base_forced | #[propext, Classical.choice, Quot.sound]
+RepunitGapObstruction | GovernedDiscovery.RepunitGap.prime_base_forced._proof_1_1 | #[propext, Quot.sound]
+RepunitGapObstruction | GovernedDiscovery.RepunitGap.repunit_add | #[propext, Quot.sound]
+Transitive axiom allowlist passed for 50 project theorems.
+replaying PointedCoefficients
+replaying RepunitGapObstruction
+replaying ForeignBaseBound
+PASS | 3 modules independently replayed

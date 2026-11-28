@@ -1,0 +1,136 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype}
+\usepackage[margin=.86in,top=.79in,bottom=.84in,headheight=14pt,headsep=14pt]{geometry}
+\usepackage{amsmath,amssymb,booktabs,array,fancyhdr,xcolor}
+\usepackage[colorlinks=true,linkcolor=black,urlcolor=teal!70!black]{hyperref}
+\hypersetup{pdftitle={Dyadic Catalan truncations of OEIS A186997},pdfauthor={Bropdrop}}
+\definecolor{ink}{HTML}{163B45}
+\definecolor{rulecolor}{HTML}{8DA7AC}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt plus 1pt minus 1pt}
+\newcommand{\head}[1]{\par\vspace{5pt}{\large\sffamily\bfseries\color{ink}#1}\par\vspace{1pt}}
+\newcommand{\smallhead}[1]{\par\vspace{3pt}{\sffamily\bfseries\color{ink}#1}\par}
+\newcommand{\carry}{s}
+\newcommand{\ord}{v}
+\newcommand{\code}[1]{{\small\texttt{#1}}}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\footnotesize\sffamily Bropdrop\quad $\cdot$\quad Mathematical research notes}
+\fancyhead[R]{\footnotesize\sffamily OEIS A186997}
+\fancyfoot[R]{\small\sffamily\thepage}
+\renewcommand{\headrulewidth}{.35pt}
+\setlength{\abovedisplayskip}{6pt}
+\setlength{\belowdisplayskip}{6pt}
+\begin{document}
+{\LARGE\bfseries Dyadic Catalan truncations of OEIS A186997\par}
+{\small\sffamily\color{ink} Bropdrop\hspace{.75em}\textbar\hspace{.75em} 28 November 2026}
+\vspace{4pt}
+
+Let $A(x)=\sum_{n\ge0}a_nx^n$ denote the unique integral power series satisfying
+\[
+             A=1+xA^3+x^2A^4.
+\]
+A Catalan expansion of $a_n$ gives a succession of approximations in the 2-adic integers. After any $2^e$ terms, with $e\ge1$ and at least one term still omitted, the error has an exact valuation given by binary digit sums. Both parities of the coefficient index are covered.
+
+\head{The exact error}
+Let $C(z)=\sum_{m\ge0} C_mz^m=1+zC(z)^2$. Set $N=2h+r$ for $h\ge1$ and $r\in\{0,1\}$. The coefficient of interest is $a_{N-1}$. At each position $0\le i<h$, write $k=h-i$ and $j=2i+r$, and define
+\[
+          T_i=C_{k-1}\,2^j[z^j]C(z)^{2k}.
+\]
+These $h$ correction terms are positive. They are ordered from the largest $k$ down to $k=1$. For a cutoff $L$, the actual signed error is
+\[
+                  E_L=a_{N-1}+\sum_{i=0}^{L-1}T_i .
+\]
+Write $s(n)$ for the sum of the binary digits of $n$ (including $s(0)=0$), and $v$ for the 2-adic valuation of a nonzero integer.
+
+\vspace{2pt}\hrule height .48pt\vspace{5pt}
+\textbf{Theorem.} For every $L=2^e$ with $e\ge1$ and $L<h$, the integer $E_L$ is nonzero and
+\begin{equation}
+ \boxed{\ v(E_L)=s(h-L-1)+2L+r+s(2L+r)+s(2h+r)-s(h+L+r-1)-1.\ }\tag{1}
+\end{equation}
+Equivalently, if $b$ denotes the right-hand side, then
+\[
+             a_{N-1}\equiv -\sum_{i<L}T_i+2^b \pmod {2^{b+1}} .
+\]
+\vspace{2pt}\hrule height .48pt\vspace{5pt}
+
+For $N=6$ we have $h=3$, $r=0$, and $L=2$. Here $a_5=614$, $T_0=2$ and $T_1=56$, so $E_2=672=2^5\cdot21$. The plus sign in $E_L$ is essential because the Catalan terms are subtracted in the source expansion.
+
+\smallhead{Relation to earlier work}
+Paul D. Hanna's OEIS entry gives the sequence. Peter J. Cameron and Volkan Yildiz studied the associated truth-table counts and generating function. In 2016 Peter Bala conjectured formulas for the valuations of the individual $a_n$. Formula (1) addresses an entire family of remainders after correcting those coefficients. See the references on page~3.
+
+\newpage
+\head{Proof of the truncation theorem}
+\textbf{The source expansion.} Put $u=xC(2x)$, $w=u^2C(u^2)$ and $f=u-w$. Then $u=x+2u^2$ and $w=u^2+w^2$, hence $f^2+(1-2u)f=x$. If $K=f^2+f-x=2uf$, the first identity gives $K^2-fK+2xf^2=0$. Expansion yields $f^4+f^3-xf+x^2=0$. As $f=x+O(x^2)$, division by $x^2$ proves that $f/x$ satisfies the defining equation. The factor $x$ in each higher-order term makes the solution unique coefficient by coefficient. Thus $xA=u-u^2C(u^2)$, and
+\begin{equation}
+  a_{N-1}=U_N-\sum_{i=0}^{h-1}T_i,\qquad U_N=[x^N]u=2T_{h-1}.\tag{2}
+\end{equation}
+The endpoint equality uses $N\ge2$, $u=x+2u^2$ and $C_0=1$.
+
+\textbf{The order of each summand.} The ballot identity
+\[
+     (2j+2k)[z^j]C(z)^{2k}=2k\binom{2j+2k}{j}
+\]
+follows from Lagrange inversion, and can also be derived from $C=1+zC^2$ using Pascal's recurrence. Applying binary binomial valuation gives
+\[
+ v\bigl([z^j]C(z)^{2k}\bigr)=v(k)-v(k+j)+s(j)+s(2k+j)-s(k+j).
+\]
+Use $v(C_{k-1})=s(k)-1$ and $s(m-1)=v(m)+s(m)-1$ for $m>0$. With $V_i=v(T_i)$, the result is
+\begin{equation}
+ V_i+s(h+i+r-1)+1=s(h-i-1)+(2i+r)+s(2i+r)+s(2h+r).\tag{3}
+\end{equation}
+
+\textbf{Separation at powers of two.} Taking the difference of (3) at adjacent positions and using $s(2i+r)=s(i)+r$ yields
+\begin{equation}
+ V_{i+1}-s(i+1)=V_i-s(i)+v(h-i-1)+v(h+i+r),\qquad i+1<h.\tag{4}
+\end{equation}
+Thus $V_i-s(i)$ is nondecreasing. It rises strictly across any two consecutive increments, since one of $h-i-1$ and $h-i-2$ is even. At $L=2^e$ with $e\ge1$, we have $s(L)=1$ and $s(L+1)=2$. Hence $V_{L+1}>V_L$ whenever $L+1<h$. For every $L+2\le i<h$ the adjusted order has increased strictly, while $s(i)\ge1=s(L)$. It follows that $V_i>V_L$ at every later position.
+
+\textbf{Exactness.} By (2), $U_N=2T_{h-1}$ is divisible by $2^{V_L+1}$, including when $L=h-1$. All terms after $T_L$ are divisible by the same power. Therefore
+\[
+ E_L=U_N-\sum_{i=L}^{h-1}T_i\equiv -T_L\equiv 2^{V_L}\pmod {2^{V_L+1}} .
+\]
+This proves nonvanishing and exact order $V_L$. Substitution of $i=L$ in (3) proves (1).\hfill$\square$
+
+\smallhead{Formal verification}
+Lean 4.33.1 verifies the source equation's existence and uniqueness, (3), (4), strict separation and (1). The principal declaration is \code{source\_dyadic\_digits} in \code{A186997DyadicResolution.lean}. A separate kernel replay checked eight project modules and all 200 local theorem declarations. Their transitive dependencies use only \code{propext}, \code{Classical.choice} and \code{Quot.sound}.
+
+\newpage
+\head{Where first-omitted-term dominance fails}
+For $k\ge2$, the ballot formula gives an identity of positive rationals valid at every neighboring pair:
+\begin{equation}
+ \frac{T_{i+1}}{T_i}
+     =\frac{4(k-1)(k+j)(2k+2j+1)}{(2k-3)(j+1)(j+2)}.\tag{5}
+\end{equation}
+Indeed, $T_i=2^{j+1}(2k-2)!(2k+2j-1)!/(((k-1)!)^2j!N!)$, and the next pair of parameters is $(k-1,j+2)$. Taking a prime valuation in (5) gives the corresponding difference in term orders. At $p=2$ this recovers (4). At other primes first-omitted-term dominance can fail even for a dyadic cutoff.
+\begin{center}\small
+\begin{tabular}{rrrrrr}
+\toprule
+$p$ & $h$ & $r$ & $L$ & $v_p(T_L)$ & $v_p(E_L)$\\
+\midrule
+2 & 3 & 1 & 1 & 7 & 8 \\
+2 & 5 & 1 & 3 & 12 & 11 \\
+2 & 18 & 1 & 14 & 36 & 38 \\
+3 & 4 & 1 & 2 & 0 & 2 \\
+5 & 4 & 0 & 2 & 1 & 0 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\textbf{An unbounded deficit at even cutoffs.} For any $q\ge5$, set $L=2^q-2$, $h=2^q+2$ and $r=1$. Four terms remain. Equation (4) gives the three successive increments $1,3-q,1$. Indeed, $h-i-1$ successively takes the values $3,2,1$, while $h+i+1$ has valuations $0,1,0$, and $i+1$ has valuations $0,q,0$. The four orders are
+\[
+             V_L,\quad V_L+1,\quad V_L+4-q,\quad V_L+5-q .
+\]
+The third is uniquely minimal. The endpoint identity gives $U_N=2T_{L+3}$, hence $v(E_L)=V_L+4-q$. At these even cutoffs the first omitted term overestimates the precision by arbitrarily many binary digits.
+
+The all-prime ratio (5) and the infinite family in the preceding paragraph have written proofs. Independent exact integer checks cover 256 source coefficients, 16,512 individual term valuations, 16,256 adjacent identities and 1,284 dyadic remainders. Those checks also reproduce every counterexample in the table. A targeted literature search located the earlier generating-function and parity results below. Historical priority for (1) remains undetermined.
+
+\smallhead{References}
+\small
+\href{https://oeis.org/A186997}{OEIS A186997}, by Paul D. Hanna. See also the \href{https://oeis.org/history/view?seq=A186997&v=51}{2016 revision identifying Bala's conjectures}.
+
+P. J. Cameron and V. Yildiz, \href{https://arxiv.org/abs/1106.4443}{Counting false entries in truth tables of bracketed formulae connected by implication}, 2011. V. Yildiz, \href{https://arxiv.org/abs/1106.5187}{Catalan tree and parity of some sequences related to Catalan numbers}, 2011.
+
+I. M. Gessel, \href{https://doi.org/10.1016/j.jcta.2016.06.018}{Lagrange inversion}, \emph{Journal of Combinatorial Theory, Series A} 144 (2016), 212--249.
+\end{document}

@@ -1,0 +1,27 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+0df444a360eaa60ab8c11dca51a86af692955474
+413c2b112d88117bd9ac844469d5e869e22513dc195f378dd680ba62d2b5a057  SparseRepunitTail.lean
+'GovernedDiscovery.SparseTail.decompose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.SparseTail.tail_thin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.SparseTail.tail_unbounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.SparseTail.unbounded_of_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SparseRepunitTail
+5a0b5399f9fd898444ab15127aad47d696145e7a156153611c08187a038e262a  LacunaryComposition.lean
+'GovernedDiscovery.LacunaryComposition.polynomial_residues' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.LacunaryComposition.polynomial_expand_contract' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GovernedDiscovery.LacunaryComposition.eval_expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LacunaryComposition
+4a929e08543c344bf652157c2913faee000d9a2d24af4744e1d6b6ed263da2d2  RepunitDegreeDescent.lean
+'GovernedDiscovery.RepunitDegreeDescent.degree_eq_of_unbounded_thin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+replaying RepunitDegreeDescent
+7acabf0ca0e889bb00903b28a2d2acc8a7d0240dca645ae7baa759c0305a638a  PrimeRepunitRigidity.lean
+'GovernedDiscovery.PrimeRepunitRigidity.binomial_amplitudes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.PrimeRepunitRigidity.unbounded_thin_iff_binomial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GovernedDiscovery.PrimeRepunitRigidity.no_holes_and_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PrimeRepunitRigidity

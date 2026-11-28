@@ -1,0 +1,242 @@
+2026-11-28T03:15:18+00:00
+$ lean --version
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Source scan passed for 10 investigation modules.
+$ git rev-parse HEAD
+formal-conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+$ git rev-parse HEAD
+mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+$ git rev-parse HEAD
+plausible b7eb3304aeae834b12dda98993a37f6a41f6f0bb
+$ git rev-parse HEAD
+LeanSearchClient 5f4d51b81cbd3f6b32b156bfad9056621a040404
+$ git rev-parse HEAD
+importGraph 16f02aa7642864af59f1ff0e384a015994db9118
+$ git rev-parse HEAD
+proofwidgets 4be2e3d5087eeb272cf5a8853b8f9dd025ef5957
+$ git rev-parse HEAD
+aesop 3448c0bcc5ce01b2d1546e483ec3620e32df3d0e
+$ git rev-parse HEAD
+Qq 92c15be17b7caf78c2ad767ec40f89052d908d81
+$ git rev-parse HEAD
+batteries 4488d40d070b9700d4d5a6aa342f0d40c31b2a2d
+$ git rev-parse HEAD
+Cli 6130a47896ce867c6a4a55373441e59e565bad0f
+$ lake env printenv LEAN_PATH
+5887be8237d4ceca2f82ac1882cf380c781ab90b278256aae12688e8bd4b2cc1 PolynomialRigidity.lean
+$ lean -DwarningAsError=true -o /tmp/generalized-parity-f0hwkgq3/PolynomialRigidity.olean PolynomialRigidity.lean
+'GovernedDiscovery.PolynomialRigidity.detects_multipliers_iff_regular' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GovernedDiscovery.PolynomialRigidity.first_difference_general' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GovernedDiscovery.PolynomialRigidity.first_discrepancy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.PolynomialRigidity.prefix_iff_of_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.PolynomialRigidity.rigidity_iff_of_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.PolynomialRigidity.first_discrepancy_at_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GovernedDiscovery.PolynomialRigidity.rigidity_at_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+38e98565272548f0afae9d1336bcb98f402843f4334dcb7e254cec60b878b3ac PointedPolynomialExistence.lean
+$ lean -DwarningAsError=true -o /tmp/generalized-parity-f0hwkgq3/PointedPolynomialExistence.olean PointedPolynomialExistence.lean
+'GovernedDiscovery.PolynomialRigidity.gains_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.PolynomialRigidity.solution_equation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.PolynomialRigidity.existsUnique_pointed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.PolynomialRigidity.existsUnique_at_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+aa7eeefa1cb0422c2e6b360306e346cae1a80305894af17358d5d1918d36189b PolynomialMapCertificate.lean
+$ lean -DwarningAsError=true -o /tmp/generalized-parity-f0hwkgq3/PolynomialMapCertificate.olean PolynomialMapCertificate.lean
+a8bb99819e9c962f956978bf86579533194833ab9968daeede0730fa5ce2f844 ReflectedSource.lean
+$ lean -DwarningAsError=true -o /tmp/generalized-parity-f0hwkgq3/ReflectedSource.olean ReflectedSource.lean
+'GovernedDiscovery.ReflectedSource.a368633_mod_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.ReflectedSource.a368633_mod_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.ReflectedSource.a368634_mod_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.ReflectedSource.a369083_mod_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+94acd9ba5275296ca34cb3f4e150c7ff2fb13df089f7a3d8fcd704c0fe75bf84 ReflectedCatalan.lean
+$ lean -DwarningAsError=true -o /tmp/generalized-parity-f0hwkgq3/ReflectedCatalan.olean ReflectedCatalan.lean
+'GovernedDiscovery.ReflectedSource.a368633_catalan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.ReflectedSource.a368633_shifted_catalan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.ReflectedSource.a368634_shifted_catalan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.ReflectedSource.a369083_shifted_catalan' depends on axioms: [propext, Classical.choice, Quot.sound]
+3e92c12c83ba99c2e693f3a9bf61376253f1673aee4c329399f3039021524c52 ReflectedSquareZero.lean
+$ lean -DwarningAsError=true -o /tmp/generalized-parity-f0hwkgq3/ReflectedSquareZero.olean ReflectedSquareZero.lean
+addb186fa74ed55fe98eb63e486455dee1cc0915404f28cc9219e7f7385ccc0a ReflectedCentralResidues.lean
+$ lean -DwarningAsError=true -o /tmp/generalized-parity-f0hwkgq3/ReflectedCentralResidues.olean ReflectedCentralResidues.lean
+'GovernedDiscovery.ReflectedSquareZero.positive_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.ReflectedSquareZero.positive_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+97f85dc95e7a9b5bbabb7a25fa0d02cd66aa369b0ee5f3ba31662e4e40b5f088 ReflectedExistence.lean
+$ lean -DwarningAsError=true -o /tmp/generalized-parity-f0hwkgq3/ReflectedExistence.olean ReflectedExistence.lean
+'GovernedDiscovery.ReflectedSource.existsUnique_strictly_causal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GovernedDiscovery.ReflectedSource.existsUnique_relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.ReflectedSource.a368633_existsUnique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.ReflectedSource.a368634_existsUnique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.ReflectedSource.a369083_existsUnique' depends on axioms: [propext, Classical.choice, Quot.sound]
+cc357abedc4f8db62d8253f0eed5a87452d25a1d7b4cdcd4b4d6e929d49e93f2 ReflectedPrimaryLifts.lean
+$ lean -DwarningAsError=true -o /tmp/generalized-parity-f0hwkgq3/ReflectedPrimaryLifts.olean ReflectedPrimaryLifts.lean
+'GovernedDiscovery.ReflectedSquareZero.square_modulus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.ReflectedSquareZero.a368635_existsUnique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.ReflectedSquareZero.a368633_mod36' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.ReflectedSquareZero.a368634_mod16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.ReflectedSquareZero.a369083_mod9' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.ReflectedSquareZero.a368635_mod100' depends on axioms: [propext, Classical.choice, Quot.sound]
+ab92638ae2122b9f4f3e21a0e8133a64822e089e08985c75ab8dea5c9efd2880 ReflectedOptimalModulus.lean
+$ lean -DwarningAsError=true -o /tmp/generalized-parity-f0hwkgq3/ReflectedOptimalModulus.olean ReflectedOptimalModulus.lean
+'GovernedDiscovery.ReflectedSquareZero.first_obstructions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.ReflectedSquareZero.pattern_iff_square_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GovernedDiscovery.ReflectedSquareZero.modulus_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+$ lean -DwarningAsError=true AuditAll.lean
+PointedPolynomialExistence | GovernedDiscovery.PolynomialRigidity.approximation.eq_1 | #[propext, Classical.choice, Quot.sound]
+PointedPolynomialExistence | GovernedDiscovery.PolynomialRigidity.approximation.eq_2 | #[propext, Classical.choice, Quot.sound]
+PointedPolynomialExistence | GovernedDiscovery.PolynomialRigidity.approximation.eq_def | #[propext, Classical.choice, Quot.sound]
+PointedPolynomialExistence | GovernedDiscovery.PolynomialRigidity.approximation_step | #[propext, Classical.choice, Quot.sound]
+PointedPolynomialExistence | GovernedDiscovery.PolynomialRigidity.coefficient_stable | #[propext, Classical.choice, Quot.sound]
+PointedPolynomialExistence | GovernedDiscovery.PolynomialRigidity.coefficient_stable._proof_1_1 | #[propext, Quot.sound]
+PointedPolynomialExistence | GovernedDiscovery.PolynomialRigidity.existsUnique_at_one | #[propext, Classical.choice, Quot.sound]
+PointedPolynomialExistence | GovernedDiscovery.PolynomialRigidity.existsUnique_pointed | #[propext, Classical.choice, Quot.sound]
+PointedPolynomialExistence | GovernedDiscovery.PolynomialRigidity.gains_one | #[propext, Classical.choice, Quot.sound]
+PointedPolynomialExistence | GovernedDiscovery.PolynomialRigidity.solution.eq_1 | #[propext, Classical.choice, Quot.sound]
+PointedPolynomialExistence | GovernedDiscovery.PolynomialRigidity.solution_accuracy | #[propext, Classical.choice, Quot.sound]
+PointedPolynomialExistence | GovernedDiscovery.PolynomialRigidity.solution_accuracy._proof_1_2 | #[propext, Quot.sound]
+PointedPolynomialExistence | GovernedDiscovery.PolynomialRigidity.solution_equation | #[propext, Classical.choice, Quot.sound]
+PointedPolynomialExistence | GovernedDiscovery.PolynomialRigidity.solution_equation._proof_1_1 | #[propext, Quot.sound]
+PointedPolynomialExistence | GovernedDiscovery.PolynomialRigidity.solution_unique | #[propext, Classical.choice, Quot.sound]
+PointedPolynomialExistence | _private.PointedPolynomialExistence.0.GovernedDiscovery.PolynomialRigidity.approximation.match_1.eq_1 | #[]
+PointedPolynomialExistence | _private.PointedPolynomialExistence.0.GovernedDiscovery.PolynomialRigidity.approximation.match_1.eq_2 | #[]
+PolynomialMapCertificate | GovernedDiscovery.PolynomialMapCertificate.certify_difference | #[propext, Classical.choice, Quot.sound]
+PolynomialMapCertificate | GovernedDiscovery.PolynomialMapCertificate.coeff_ofList | #[propext, Classical.choice, Quot.sound]
+PolynomialMapCertificate | GovernedDiscovery.PolynomialMapCertificate.ofList.eq_1 | #[propext, Classical.choice, Quot.sound]
+PolynomialMapCertificate | GovernedDiscovery.PolynomialMapCertificate.ofList.eq_2 | #[propext, Classical.choice, Quot.sound]
+PolynomialMapCertificate | GovernedDiscovery.PolynomialMapCertificate.ofList.eq_def | #[propext, Classical.choice, Quot.sound]
+PolynomialMapCertificate | _private.PolynomialMapCertificate.0.GovernedDiscovery.PolynomialMapCertificate.ofList.match_1.eq_1 | #[]
+PolynomialMapCertificate | _private.PolynomialMapCertificate.0.GovernedDiscovery.PolynomialMapCertificate.ofList.match_1.eq_2 | #[]
+PolynomialRigidity | GovernedDiscovery.PolynomialRigidity.detects_multipliers_iff_regular | #[propext, Classical.choice, Quot.sound]
+PolynomialRigidity | GovernedDiscovery.PolynomialRigidity.detects_multipliers_iff_regular._proof_1_1 | #[propext, Quot.sound]
+PolynomialRigidity | GovernedDiscovery.PolynomialRigidity.first_difference_general | #[propext, Classical.choice, Quot.sound]
+PolynomialRigidity | GovernedDiscovery.PolynomialRigidity.first_difference_general._proof_1_1 | #[propext, Quot.sound]
+PolynomialRigidity | GovernedDiscovery.PolynomialRigidity.first_discrepancy | #[propext, Classical.choice, Quot.sound]
+PolynomialRigidity | GovernedDiscovery.PolynomialRigidity.first_discrepancy_at_one | #[propext, Classical.choice, Quot.sound]
+PolynomialRigidity | GovernedDiscovery.PolynomialRigidity.first_discrepancy_at_one._simp_1_1 | #[propext]
+PolynomialRigidity | GovernedDiscovery.PolynomialRigidity.prefix_iff | #[propext, Classical.choice, Quot.sound]
+PolynomialRigidity | GovernedDiscovery.PolynomialRigidity.prefix_iff_of_regular | #[propext, Classical.choice, Quot.sound]
+PolynomialRigidity | GovernedDiscovery.PolynomialRigidity.prefix_iff_of_regular._proof_1_1 | #[propext, Quot.sound]
+PolynomialRigidity | GovernedDiscovery.PolynomialRigidity.prefix_iff_of_regular._proof_1_2 | #[propext, Quot.sound]
+PolynomialRigidity | GovernedDiscovery.PolynomialRigidity.prefix_iff_of_regular._proof_1_3 | #[propext, Quot.sound]
+PolynomialRigidity | GovernedDiscovery.PolynomialRigidity.prefix_iff_of_unit | #[propext, Classical.choice, Quot.sound]
+PolynomialRigidity | GovernedDiscovery.PolynomialRigidity.rigidity_at_one | #[propext, Classical.choice, Quot.sound]
+PolynomialRigidity | GovernedDiscovery.PolynomialRigidity.rigidity_iff_of_unit | #[propext, Classical.choice, Quot.sound]
+PolynomialRigidity | GovernedDiscovery.PolynomialRigidity.rigidity_iff_of_unit._proof_1_1 | #[propext, Quot.sound]
+PolynomialRigidity | GovernedDiscovery.PolynomialRigidity.translate_fixed | #[propext, Classical.choice, Quot.sound]
+PolynomialRigidity | _private.PolynomialRigidity.0.GovernedDiscovery.PolynomialRigidity.constant_eval | #[propext, Classical.choice, Quot.sound]
+PolynomialRigidity | _private.PolynomialRigidity.0.GovernedDiscovery.PolynomialRigidity.eval_difference_dvd | #[propext, Classical.choice, Quot.sound]
+PolynomialRigidity | _private.PolynomialRigidity.0.GovernedDiscovery.PolynomialRigidity.solve_difference | #[propext, Classical.choice, Quot.sound]
+PolynomialRigidity | _private.PolynomialRigidity.0.GovernedDiscovery.PolynomialRigidity.solve_difference._proof_1_1 | #[propext, Quot.sound]
+PolynomialRigidity | _private.PolynomialRigidity.0.GovernedDiscovery.PolynomialRigidity.solve_difference._proof_1_2 | #[propext, Quot.sound]
+ReflectedCatalan | GovernedDiscovery.ReflectedSource.a368633_catalan | #[propext, Classical.choice, Quot.sound]
+ReflectedCatalan | GovernedDiscovery.ReflectedSource.a368633_shifted_catalan | #[propext, Classical.choice, Quot.sound]
+ReflectedCatalan | GovernedDiscovery.ReflectedSource.a368634_shifted_catalan | #[propext, Classical.choice, Quot.sound]
+ReflectedCatalan | GovernedDiscovery.ReflectedSource.a369083_shifted_catalan | #[propext, Classical.choice, Quot.sound]
+ReflectedCatalan | GovernedDiscovery.ReflectedSource.catalanOver.eq_1 | #[propext, Classical.choice, Quot.sound]
+ReflectedCatalan | GovernedDiscovery.ReflectedSource.catalanOver_coeff | #[propext, Classical.choice, Quot.sound]
+ReflectedCatalan | GovernedDiscovery.ReflectedSource.catalanOver_equation | #[propext, Classical.choice, Quot.sound]
+ReflectedCatalan | GovernedDiscovery.ReflectedSource.ordinary_unique | #[propext, Classical.choice, Quot.sound]
+ReflectedCatalan | GovernedDiscovery.ReflectedSource.shifted_coeff | #[propext, Classical.choice, Quot.sound]
+ReflectedCentralResidues | GovernedDiscovery.ReflectedSquareZero.centralOver.eq_1 | #[propext, Classical.choice, Quot.sound]
+ReflectedCentralResidues | GovernedDiscovery.ReflectedSquareZero.central_coeff | #[propext, Classical.choice, Quot.sound]
+ReflectedCentralResidues | GovernedDiscovery.ReflectedSquareZero.central_inverse | #[propext, Classical.choice, Quot.sound]
+ReflectedCentralResidues | GovernedDiscovery.ReflectedSquareZero.coeff_double_even | #[propext, Classical.choice, Quot.sound]
+ReflectedCentralResidues | GovernedDiscovery.ReflectedSquareZero.coeff_double_odd | #[propext, Classical.choice, Quot.sound]
+ReflectedCentralResidues | GovernedDiscovery.ReflectedSquareZero.coeff_double_odd._proof_1_1 | #[propext, Quot.sound]
+ReflectedCentralResidues | GovernedDiscovery.ReflectedSquareZero.doubleSeries._proof_1 | #[]
+ReflectedCentralResidues | GovernedDiscovery.ReflectedSquareZero.positive_even | #[propext, Classical.choice, Quot.sound]
+ReflectedCentralResidues | GovernedDiscovery.ReflectedSquareZero.positive_even._proof_1_1 | #[propext, Quot.sound]
+ReflectedCentralResidues | GovernedDiscovery.ReflectedSquareZero.positive_even._proof_1_2 | #[propext, Quot.sound]
+ReflectedCentralResidues | GovernedDiscovery.ReflectedSquareZero.positive_odd | #[propext, Classical.choice, Quot.sound]
+ReflectedCentralResidues | GovernedDiscovery.ReflectedSquareZero.positive_odd._proof_1_1 | #[propext, Quot.sound]
+ReflectedCentralResidues | GovernedDiscovery.ReflectedSquareZero.positive_odd._proof_1_2 | #[propext, Quot.sound]
+ReflectedCentralResidues | GovernedDiscovery.ReflectedSquareZero.positive_odd._proof_1_3 | #[propext, Quot.sound]
+ReflectedCentralResidues | GovernedDiscovery.ReflectedSquareZero.reflected_series | #[propext, Classical.choice, Quot.sound]
+ReflectedExistence | GovernedDiscovery.ReflectedSource.a368633_existsUnique | #[propext, Classical.choice, Quot.sound]
+ReflectedExistence | GovernedDiscovery.ReflectedSource.a368633_existsUnique._simp_1_1 | #[propext, Classical.choice, Quot.sound]
+ReflectedExistence | GovernedDiscovery.ReflectedSource.a368633_relation_iff | #[propext, Classical.choice, Quot.sound]
+ReflectedExistence | GovernedDiscovery.ReflectedSource.a368634_existsUnique | #[propext, Classical.choice, Quot.sound]
+ReflectedExistence | GovernedDiscovery.ReflectedSource.a368634_existsUnique._simp_1_1 | #[propext, Classical.choice, Quot.sound]
+ReflectedExistence | GovernedDiscovery.ReflectedSource.a368634_relation_iff | #[propext, Classical.choice, Quot.sound]
+ReflectedExistence | GovernedDiscovery.ReflectedSource.a369083_existsUnique | #[propext, Classical.choice, Quot.sound]
+ReflectedExistence | GovernedDiscovery.ReflectedSource.a369083_existsUnique._simp_1_1 | #[propext, Classical.choice, Quot.sound]
+ReflectedExistence | GovernedDiscovery.ReflectedSource.a369083_relation_iff | #[propext, Classical.choice, Quot.sound]
+ReflectedExistence | GovernedDiscovery.ReflectedSource.existsUnique_relation | #[propext, Classical.choice, Quot.sound]
+ReflectedExistence | GovernedDiscovery.ReflectedSource.existsUnique_relation._proof_1_2 | #[propext, Quot.sound]
+ReflectedExistence | GovernedDiscovery.ReflectedSource.existsUnique_relation._proof_1_3 | #[propext, Classical.choice, Quot.sound]
+ReflectedExistence | GovernedDiscovery.ReflectedSource.existsUnique_strictly_causal | #[propext, Classical.choice, Quot.sound]
+ReflectedExistence | _private.ReflectedExistence.0.GovernedDiscovery.ReflectedSource.agree_mul | #[propext, Classical.choice, Quot.sound]
+ReflectedExistence | _private.ReflectedExistence.0.GovernedDiscovery.ReflectedSource.agree_mul._proof_1_1 | #[propext, Quot.sound]
+ReflectedExistence | _private.ReflectedExistence.0.GovernedDiscovery.ReflectedSource.agree_mul._proof_1_2 | #[propext, Quot.sound]
+ReflectedExistence | _private.ReflectedExistence.0.GovernedDiscovery.ReflectedSource.causalCoefficient._proof_1 | #[]
+ReflectedExistence | _private.ReflectedExistence.0.GovernedDiscovery.ReflectedSource.causalCoefficient.eq_1 | #[propext, Classical.choice, Quot.sound]
+ReflectedExistence | _private.ReflectedExistence.0.GovernedDiscovery.ReflectedSource.causalCoefficient.eq_def | #[propext, Classical.choice, Quot.sound]
+ReflectedExistence | _private.ReflectedExistence.0.GovernedDiscovery.ReflectedSource.reflectedMap.eq_1 | #[propext, Classical.choice, Quot.sound]
+ReflectedOptimalModulus | GovernedDiscovery.ReflectedSquareZero.first_obstructions | #[propext, Classical.choice, Quot.sound]
+ReflectedOptimalModulus | GovernedDiscovery.ReflectedSquareZero.modulus_iff | #[propext, Classical.choice, Quot.sound]
+ReflectedOptimalModulus | GovernedDiscovery.ReflectedSquareZero.modulus_iff._simp_1_1 | #[propext]
+ReflectedOptimalModulus | GovernedDiscovery.ReflectedSquareZero.pattern_iff_square_zero | #[propext, Classical.choice, Quot.sound]
+ReflectedOptimalModulus | _private.ReflectedOptimalModulus.0.GovernedDiscovery.ReflectedSquareZero.conv | #[propext, Classical.choice, Quot.sound]
+ReflectedOptimalModulus | _private.ReflectedOptimalModulus.0.GovernedDiscovery.ReflectedSquareZero.recurrence | #[propext, Classical.choice, Quot.sound]
+ReflectedPrimaryLifts | GovernedDiscovery.ReflectedSquareZero.a368633_mod36 | #[propext, Classical.choice, Quot.sound]
+ReflectedPrimaryLifts | GovernedDiscovery.ReflectedSquareZero.a368634_mod16 | #[propext, Classical.choice, Quot.sound]
+ReflectedPrimaryLifts | GovernedDiscovery.ReflectedSquareZero.a368635_existsUnique | #[propext, Classical.choice, Quot.sound]
+ReflectedPrimaryLifts | GovernedDiscovery.ReflectedSquareZero.a368635_mod100 | #[propext, Classical.choice, Quot.sound]
+ReflectedPrimaryLifts | GovernedDiscovery.ReflectedSquareZero.a368635_relation_iff | #[propext, Classical.choice, Quot.sound]
+ReflectedPrimaryLifts | GovernedDiscovery.ReflectedSquareZero.a369083_mod9 | #[propext, Classical.choice, Quot.sound]
+ReflectedPrimaryLifts | GovernedDiscovery.ReflectedSquareZero.initial | #[propext, Classical.choice, Quot.sound]
+ReflectedPrimaryLifts | GovernedDiscovery.ReflectedSquareZero.square_modulus | #[propext, Classical.choice, Quot.sound]
+ReflectedPrimaryLifts | GovernedDiscovery.ReflectedSquareZero.square_modulus._simp_1_1 | #[propext]
+ReflectedSource | GovernedDiscovery.ReflectedSource.a368633_mod_four | #[propext, Classical.choice, Quot.sound]
+ReflectedSource | GovernedDiscovery.ReflectedSource.a368633_mod_six | #[propext, Classical.choice, Quot.sound]
+ReflectedSource | GovernedDiscovery.ReflectedSource.a368633_relation | #[propext, Classical.choice, Quot.sound]
+ReflectedSource | GovernedDiscovery.ReflectedSource.a368634_mod_four | #[propext, Classical.choice, Quot.sound]
+ReflectedSource | GovernedDiscovery.ReflectedSource.a368634_relation | #[propext, Classical.choice, Quot.sound]
+ReflectedSource | GovernedDiscovery.ReflectedSource.a368634_relation._proof_1_1 | #[propext, Quot.sound]
+ReflectedSource | GovernedDiscovery.ReflectedSource.a369083_mod_three | #[propext, Classical.choice, Quot.sound]
+ReflectedSource | GovernedDiscovery.ReflectedSource.a369083_relation | #[propext, Classical.choice, Quot.sound]
+ReflectedSource | GovernedDiscovery.ReflectedSource.a369083_relation._proof_1_1 | #[propext, Quot.sound]
+ReflectedSource | GovernedDiscovery.ReflectedSource.evenPart.eq_1 | #[propext, Classical.choice, Quot.sound]
+ReflectedSource | GovernedDiscovery.ReflectedSource.even_identity | #[propext, Classical.choice, Quot.sound]
+ReflectedSource | GovernedDiscovery.ReflectedSource.even_identity._proof_1_1 | #[propext, Quot.sound]
+ReflectedSource | GovernedDiscovery.ReflectedSource.oddPart.eq_1 | #[propext, Classical.choice, Quot.sound]
+ReflectedSource | GovernedDiscovery.ReflectedSource.ordinary_equation | #[propext, Classical.choice, Quot.sound]
+ReflectedSource | GovernedDiscovery.ReflectedSource.reflect_even | #[propext, Classical.choice, Quot.sound]
+ReflectedSource | GovernedDiscovery.ReflectedSource.reflect_odd | #[propext, Classical.choice, Quot.sound]
+ReflectedSource | GovernedDiscovery.ReflectedSource.reflected_parts | #[propext, Classical.choice, Quot.sound]
+ReflectedSource | GovernedDiscovery.ReflectedSource.shifted_solution | #[propext, Classical.choice, Quot.sound]
+ReflectedSource | GovernedDiscovery.ReflectedSource.sum_parts | #[propext, Classical.choice, Quot.sound]
+ReflectedSquareZero | GovernedDiscovery.ReflectedSquareZero.odd_identity | #[propext, Classical.choice, Quot.sound]
+ReflectedSquareZero | GovernedDiscovery.ReflectedSquareZero.reflected_first_order | #[propext, Classical.choice, Quot.sound]
+ReflectedSquareZero | GovernedDiscovery.ReflectedSquareZero.square_zero_components | #[propext, Classical.choice, Quot.sound]
+ReflectedSquareZero | _private.ReflectedSquareZero.0.GovernedDiscovery.ReflectedSquareZero.vanish | #[propext, Classical.choice, Quot.sound]
+Transitive axiom allowlist passed for 128 project theorems.
+$ leanchecker -v PolynomialRigidity
+replaying PolynomialRigidity
+$ leanchecker -v PointedPolynomialExistence
+replaying PointedPolynomialExistence
+$ leanchecker -v PolynomialMapCertificate
+replaying PolynomialMapCertificate
+$ leanchecker -v ReflectedSource
+replaying ReflectedSource
+$ leanchecker -v ReflectedCatalan
+replaying ReflectedCatalan
+$ leanchecker -v ReflectedSquareZero
+replaying ReflectedSquareZero
+$ leanchecker -v ReflectedCentralResidues
+replaying ReflectedCentralResidues
+$ leanchecker -v ReflectedExistence
+replaying ReflectedExistence
+$ leanchecker -v ReflectedPrimaryLifts
+replaying ReflectedPrimaryLifts
+$ leanchecker -v ReflectedOptimalModulus
+replaying ReflectedOptimalModulus
+2026-11-28T03:16:47+00:00 | PASS | 10 modules independently replayed
+End-to-end verification wall seconds 89.568.

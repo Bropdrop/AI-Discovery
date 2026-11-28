@@ -1,0 +1,4 @@
+%S A898590 0,1,0,0,0,0,1,0,0,0,0,5,0,0,0,0,35,0,0,0,0,285,0,0,0,0,2530,0,0,0,0
+%N A898590 a(0)=0. For positive n let b(1+5j)=binomial(5j,j)/(4j+1) for j>=0, b(n)=0 at other n>=1. Then a(n)=b(n).
+%F A898590 O.g.f.: coefficients of the inverse at the origin of the formal map z/(1+z^5).
+%O A898590 0,1

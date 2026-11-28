@@ -1,0 +1,21 @@
+{
+  "dependencies/pins.json": "0957a7aa033e3c98aa28ccf4004a5c79930a131a0d47b9ac8562f9173590fc45",
+  "lean/BoundedMultiplierGap.lean": "6eb2b2f23c22f2cd59a62bf873c0a0566d503e8e7796efb04aaeef1a5ce1649a",
+  "lean/CanonicalDriver.lean": "4b493e9c03af46a1066c2b6e991b2441dbf442fc88171a3ce05a76f6a647936f",
+  "lean/CompositeSupport.lean": "a22de59a9ba6a7088104f1b8075c896853890f813152da873d27a41b2ce3b91e",
+  "lean/DriverValueCertificate.lean": "08fb316fa3992c1ec0fd5cd6166ac7d4fd2ac3a9b966167b3b7fb0ad10f330a9",
+  "lean/DriverValueRigidity.lean": "81a996e56f70d764c09b547a915e7563e7911b4182cc3880224e7614416f59c5",
+  "lean/FrobeniusOverRing.lean": "053d3f18b3dd7ac412c7684d257fc1781653f51637dc73bd6d6ba1949903b2a5",
+  "lean/NonunitBinomialSupport.lean": "d4cde90b4d8af7c8384293047f0d367e196ffb29a125f8b4bb8377bd5497deb0",
+  "lean/NonunitPolynomialSupport.lean": "a4d0682f9c88680f24e8d67f71499717ac5dec42a0e3d35c0db9490b8c1ab7eb",
+  "lean/PointedCoefficients.lean": "386db7a4c4d3f7befd74bfb88166ce7c4a161de3359adb2b38e2df4151a37e1f",
+  "lean/PointedPolynomialExistence.lean": "38e98565272548f0afae9d1336bcb98f402843f4334dcb7e254cec60b878b3ac",
+  "lean/PolynomialRigidity.lean": "5887be8237d4ceca2f82ac1882cf380c781ab90b278256aae12688e8bd4b2cc1",
+  "lean/PrescribedCorrection.lean": "b3b2ac122d5cb33ddcfc1491dde36cc915686b8d7422f445ae2f6dc4828b398c",
+  "lean/PrimeFrobenius.lean": "2c7065933d92f57220453c3396facff36dbcaa3ba38364394324dd976e1f7459",
+  "lean/SharpArity.lean": "a7f1be5d407910871a5a4a6ac67f2526e1cbcc400e523044bd1a8bbd619e215b",
+  "lean/TwistedCoefficients.lean": "fea7794e7c4a69d94ffc62b3d504255a51099e6b194e0b28ce15804233d44d87",
+  "lean/WeightedRepunit.lean": "46e037c6db03376ec90be9ca4c1ef09fc33e4fbf946b7899dc153dca38e2e352",
+  "lean/WeightedSubstitution.lean": "0834746fd31b644bb22fbc7fc2ff2b29bc2bf75c82f8e4fe59eeaf1912b2ca09",
+  "verify.py": "e6b3f12b333a8dd7fca4ab96667e254d2ed00ca329f880ebb9c6da94bedc87d6"
+}

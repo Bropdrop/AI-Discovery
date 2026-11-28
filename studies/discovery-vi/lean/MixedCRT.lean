@@ -68,7 +68,7 @@ theorem support_eq_union_exceptions {m q : ℕ} (hm : m ≠ 0) (hq : q ∈ m.pri
     · have mem := (Finset.mem_erase.mp hp).2
       exact ⟨p,mem,(correct p mem n).mp hit⟩
 
-/-- Acceptance on exceptions can repair a missing active value, but never an extra target value. -/
+/-- The target must include every exception and agree with the active factor elsewhere. -/
 theorem target_iff {m q : ℕ} (hm : m ≠ 0) (hq : q ∈ m.primeFactors)
     (A : PowerSeries (ZMod m)) (test : ℕ → ℕ → Bool) (cut : ℕ → ℕ)
     (correct : ∀ p ∈ m.primeFactors, ∀ n,

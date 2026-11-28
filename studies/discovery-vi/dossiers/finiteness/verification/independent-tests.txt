@@ -1,0 +1,7 @@
+PASS | 11025 quadratic-or-lower drivers across m=1..14, 1685 exact polynomial fixed points, 1495 finite nonunit slopes.
+564 finite nonzero cases reached the stated linear degree bound.
+m=8, coefficients=(2, 2, 1), finite=True
+m=8, coefficients=(2, 1, 0), finite=False
+m=12, coefficients=(6, 2, 3), finite=True
+m=6, coefficients=(1, 2, 0), finite=False
+m=12, coefficients=(0, 1, 0), finite=True

@@ -1,0 +1,164 @@
+2026-11-28T03:20:35+00:00
+$ lean --version
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+$ git rev-parse HEAD
+formal-conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+$ git rev-parse HEAD
+mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+$ lake env printenv LEAN_PATH
+$ lean -j1 -DwarningAsError=true -o /tmp/finite-driver-nahpdx5e/Mathlib/Algebra/Field/ZMod.olean Mathlib/Algebra/Field/ZMod.lean
+af0e705b6c909b1495e3c45476b477cd14046d36fa0094b7a0ebf4f06968a404 FiniteDriverCore.lean
+$ lean -j1 -DwarningAsError=true -o /tmp/finite-driver-nahpdx5e/FiniteDriverCore.olean FiniteDriverCore.lean
+'GovernedDiscovery.FiniteDriver.polynomial_iff_eventually_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GovernedDiscovery.FiniteDriver.domain_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.FiniteDriver.finite_of_nilpotent_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+8dbf1c4fda98621cd6f4316218d322e8e3f090f9f3cd0061e73c576e789a479c FiniteDriverModular.lean
+$ lean -j1 -DwarningAsError=true -o /tmp/finite-driver-nahpdx5e/FiniteDriverModular.olean FiniteDriverModular.lean
+'GovernedDiscovery.FiniteDriver.unit_finite_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.FiniteDriver.prime_power_approx' depends on axioms: [propext, Classical.choice, Quot.sound]
+386db7a4c4d3f7befd74bfb88166ce7c4a161de3359adb2b38e2df4151a37e1f PointedCoefficients.lean
+$ lean -j1 -DwarningAsError=true -o /tmp/finite-driver-nahpdx5e/PointedCoefficients.olean PointedCoefficients.lean
+'GeneralizedParity.repunitIndex_eq_sum' depends on axioms: [propext, Quot.sound]
+'GeneralizedParity.repunitIndex_mul_add_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedParity.index_iff_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedParity.index_succ_iff' depends on axioms: [propext]
+'GeneralizedParity.coeff_values' depends on axioms: [propext]
+'GeneralizedParity.recurrence_of_coeff_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedParity.coeff_ne_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedParity.coeff_one_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedParity.coeff_one_iff_binary' depends on axioms: [propext, Classical.choice, Quot.sound]
+2c7065933d92f57220453c3396facff36dbcaa3ba38364394324dd976e1f7459 PrimeFrobenius.lean
+$ lean -j1 -DwarningAsError=true -o /tmp/finite-driver-nahpdx5e/PrimeFrobenius.olean PrimeFrobenius.lean
+'GeneralizedParity.integral_correction_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedParity.prime_pow_eq_subst' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedParity.integral_pow_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedParity.prime_equation_iff_residues' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedParity.prime_equation_iff_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedParity.prime_nondivisibility_iff_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+fea7794e7c4a69d94ffc62b3d504255a51099e6b194e0b28ce15804233d44d87 TwistedCoefficients.lean
+$ lean -j1 -DwarningAsError=true -o /tmp/finite-driver-nahpdx5e/TwistedCoefficients.olean TwistedCoefficients.lean
+'GeneralizedParity.twisted_orbit_at' depends on axioms: [propext]
+'GeneralizedParity.twisted_zero_off' depends on axioms: [propext]
+'GeneralizedParity.twisted_support_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedParity.twisted_coeff_values' depends on axioms: [propext]
+'GeneralizedParity.twisted_step_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+053d3f18b3dd7ac412c7684d257fc1781653f51637dc73bd6d6ba1949903b2a5 FrobeniusOverRing.lean
+$ lean -j1 -DwarningAsError=true -o /tmp/finite-driver-nahpdx5e/FrobeniusOverRing.olean FrobeniusOverRing.lean
+'GeneralizedParity.primePower_eq_map_expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedParity.ring_equation_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedParity.ring_equation_iff_residues' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedParity.ring_support_iff_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedParity.integral_primePower_iff_residues' depends on axioms: [propext, Classical.choice, Quot.sound]
+a7f1be5d407910871a5a4a6ac67f2526e1cbcc400e523044bd1a8bbd619e215b SharpArity.lean
+$ lean -j1 -DwarningAsError=true -o /tmp/finite-driver-nahpdx5e/SharpArity.olean SharpArity.lean
+'GeneralizedParity.integral_repunit_support_iff_primePower_arity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GeneralizedParity.mixed_arity_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedParity.mixed_arity_before_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedParity.repunit_support_iff_primePower_arity' depends on axioms: [propext, Classical.choice, Quot.sound]
+a22de59a9ba6a7088104f1b8075c896853890f813152da873d27a41b2ce3b91e CompositeSupport.lean
+$ lean -j1 -DwarningAsError=true -o /tmp/finite-driver-nahpdx5e/CompositeSupport.olean CompositeSupport.lean
+'GovernedDiscovery.gap_successor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.gap_iff_prime_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.integral_composite_support_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+b3b2ac122d5cb33ddcfc1491dde36cc915686b8d7422f445ae2f6dc4828b398c PrescribedCorrection.lean
+$ lean -j1 -DwarningAsError=true -o /tmp/finite-driver-nahpdx5e/PrescribedCorrection.olean PrescribedCorrection.lean
+'GeneralizedParity.existsUnique_prescribed_correction' depends on axioms: [propext, Classical.choice, Quot.sound]
+46e037c6db03376ec90be9ca4c1ef09fc33e4fbf946b7899dc153dca38e2e352 WeightedRepunit.lean
+$ lean -j1 -DwarningAsError=true -o /tmp/finite-driver-nahpdx5e/WeightedRepunit.olean WeightedRepunit.lean
+'GovernedDiscovery.WeightedRepunit.source_support_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.WeightedRepunit.exists_unique_weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.WeightedRepunit.composite_twelve_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.WeightedRepunit.weighted_support_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+5887be8237d4ceca2f82ac1882cf380c781ab90b278256aae12688e8bd4b2cc1 PolynomialRigidity.lean
+$ lean -j1 -DwarningAsError=true -o /tmp/finite-driver-nahpdx5e/PolynomialRigidity.olean PolynomialRigidity.lean
+'GovernedDiscovery.PolynomialRigidity.detects_multipliers_iff_regular' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GovernedDiscovery.PolynomialRigidity.first_difference_general' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GovernedDiscovery.PolynomialRigidity.first_discrepancy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.PolynomialRigidity.prefix_iff_of_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.PolynomialRigidity.rigidity_iff_of_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.PolynomialRigidity.first_discrepancy_at_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GovernedDiscovery.PolynomialRigidity.rigidity_at_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+6eb2b2f23c22f2cd59a62bf873c0a0566d503e8e7796efb04aaeef1a5ce1649a BoundedMultiplierGap.lean
+$ lean -j1 -DwarningAsError=true -o /tmp/finite-driver-nahpdx5e/BoundedMultiplierGap.olean BoundedMultiplierGap.lean
+'GovernedDiscovery.PolynomialRigidity.degree_bounded_iff_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+0834746fd31b644bb22fbc7fc2ff2b29bc2bf75c82f8e4fe59eeaf1912b2ca09 WeightedSubstitution.lean
+$ lean -j1 -DwarningAsError=true -o /tmp/finite-driver-nahpdx5e/WeightedSubstitution.olean WeightedSubstitution.lean
+'GovernedDiscovery.WeightedRepunit.bounded_polynomial_support_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+38e98565272548f0afae9d1336bcb98f402843f4334dcb7e254cec60b878b3ac PointedPolynomialExistence.lean
+$ lean -j1 -DwarningAsError=true -o /tmp/finite-driver-nahpdx5e/PointedPolynomialExistence.olean PointedPolynomialExistence.lean
+'GovernedDiscovery.PolynomialRigidity.gains_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.PolynomialRigidity.solution_equation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.PolynomialRigidity.existsUnique_pointed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.PolynomialRigidity.existsUnique_at_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+d4cde90b4d8af7c8384293047f0d367e196ffb29a125f8b4bb8377bd5497deb0 NonunitBinomialSupport.lean
+$ lean -j1 -DwarningAsError=true -o /tmp/finite-driver-nahpdx5e/NonunitBinomialSupport.olean NonunitBinomialSupport.lean
+'GovernedDiscovery.NonunitBinomial.existsUnique_binomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.NonunitBinomial.slope_two_mod_twenty_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.NonunitBinomial.cancel_slope' depends on axioms: [propext, Quot.sound]
+'GovernedDiscovery.NonunitBinomial.quotient_one_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.NonunitBinomial.arbitrary_slope_support_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+a4d0682f9c88680f24e8d67f71499717ac5dec42a0e3d35c0db9490b8c1ab7eb NonunitPolynomialSupport.lean
+$ lean -j1 -DwarningAsError=true -o /tmp/finite-driver-nahpdx5e/NonunitPolynomialSupport.olean NonunitPolynomialSupport.lean
+'GovernedDiscovery.NonunitPolynomial.factor_solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.NonunitPolynomial.all_bounded_drivers_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+40d1d0b8ed8ef028a844eb426e59210b11f6f4476b4fe765bfe317fee04ecf56 FiniteDriverAllSlopes.lean
+$ lean -j1 -DwarningAsError=true -o /tmp/finite-driver-nahpdx5e/FiniteDriverAllSlopes.olean FiniteDriverAllSlopes.lean
+'GovernedDiscovery.FiniteDriver.finite_iff_all_slopes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.FiniteDriver.finite_iff_bounded_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+62e469442bca132664f09f51aa48afccf01afc6a1f2b0a07f66a73425665733e FiniteDriverDecision.lean
+$ lean -j1 -DwarningAsError=true -o /tmp/finite-driver-nahpdx5e/FiniteDriverDecision.olean FiniteDriverDecision.lean
+'GovernedDiscovery.FiniteDriver.decision_examples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.FiniteDriver.finiteSupportB_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+$ lean -j1 -DwarningAsError=true FiniteDriverAudit.lean
+All 244 theorem declarations passed the transitive axiom audit in 18 modules.
+$ leanchecker -v FiniteDriverCore
+replaying FiniteDriverCore
+$ leanchecker -v FiniteDriverModular
+replaying FiniteDriverModular
+$ leanchecker -v PointedCoefficients
+replaying PointedCoefficients
+$ leanchecker -v PrimeFrobenius
+replaying PrimeFrobenius
+$ leanchecker -v TwistedCoefficients
+replaying TwistedCoefficients
+$ leanchecker -v FrobeniusOverRing
+replaying FrobeniusOverRing
+$ leanchecker -v SharpArity
+replaying SharpArity
+$ leanchecker -v CompositeSupport
+replaying CompositeSupport
+$ leanchecker -v PrescribedCorrection
+replaying PrescribedCorrection
+$ leanchecker -v WeightedRepunit
+replaying WeightedRepunit
+$ leanchecker -v PolynomialRigidity
+replaying PolynomialRigidity
+$ leanchecker -v BoundedMultiplierGap
+replaying BoundedMultiplierGap
+$ leanchecker -v WeightedSubstitution
+replaying WeightedSubstitution
+$ leanchecker -v PointedPolynomialExistence
+replaying PointedPolynomialExistence
+$ leanchecker -v NonunitBinomialSupport
+replaying NonunitBinomialSupport
+$ leanchecker -v NonunitPolynomialSupport
+replaying NonunitPolynomialSupport
+$ leanchecker -v FiniteDriverAllSlopes
+replaying FiniteDriverAllSlopes
+$ leanchecker -v FiniteDriverDecision
+replaying FiniteDriverDecision
+2026-11-28T03:22:46+00:00 | PASS | all 18 local modules independently kernel-replayed

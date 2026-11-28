@@ -28,7 +28,15 @@ def prime_powers(n):
     return answer
 
 
+def _check_base(base):
+    if base < 2:
+        raise ValueError("base must be at least 2")
+
+
 def digits(n, base):
+    _check_base(base)
+    if n < 0:
+        raise ValueError("coefficient index must be nonnegative")
     word = []
     while n:
         n, r = divmod(n, base)
@@ -37,6 +45,7 @@ def digits(n, base):
 
 
 def number(word, base):
+    _check_base(base)
     n = 0
     for r in reversed(word):
         n = base*n+r
@@ -44,6 +53,7 @@ def number(word, base):
 
 
 def is_repunit(n, d):
+    _check_base(d)
     if n <= 0:
         return False
     while n > 0:
