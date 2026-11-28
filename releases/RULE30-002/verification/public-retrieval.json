@@ -1,0 +1,53 @@
+{
+  "retrieved_utc": "2026-11-28T05:37:44.528771+00:00",
+  "credentials": "Anonymous raw HTTP downloads and public clone. Tokens unset and Git credential helpers disabled for the clone.",
+  "public_prs_at_archive_verification": [
+    {
+      "number": 5,
+      "head": "a1456a3eeb0752a9063a23261ed51f987e6c989c",
+      "base": "main",
+      "draft": true
+    },
+    {
+      "number": 6,
+      "head": "f3a4d1e079287a6c0f652148a8556a5ddd5cfc17",
+      "base": "research/rule30-001",
+      "draft": true
+    }
+  ],
+  "artifacts": {
+    "SHA256SUMS": {
+      "url": "https://raw.githubusercontent.com/Bropdrop/AI-Discovery/f3a4d1e079287a6c0f652148a8556a5ddd5cfc17/releases/RULE30-002/SHA256SUMS",
+      "bytes": 254,
+      "sha256": "361b6fdfe2061dddbff65f9d5f58a9226a981a2377e250f836c9603a6354863c"
+    },
+    "SOURCE_COMMIT": {
+      "url": "https://raw.githubusercontent.com/Bropdrop/AI-Discovery/f3a4d1e079287a6c0f652148a8556a5ddd5cfc17/releases/RULE30-002/SOURCE_COMMIT",
+      "bytes": 41,
+      "sha256": "c827866d0dbdf324611b2ca34f56c066499d49f313846b918f78bfcb8363fff0"
+    },
+    "RULE30-002-evidence.zip": {
+      "url": "https://raw.githubusercontent.com/Bropdrop/AI-Discovery/f3a4d1e079287a6c0f652148a8556a5ddd5cfc17/releases/RULE30-002/RULE30-002-evidence.zip",
+      "bytes": 465932,
+      "sha256": "802b42b042f0bc7afd9797244e4f12c1b16df66e385560fa5c98358345756000"
+    },
+    "RULE30-002.bundle": {
+      "url": "https://raw.githubusercontent.com/Bropdrop/AI-Discovery/f3a4d1e079287a6c0f652148a8556a5ddd5cfc17/releases/RULE30-002/RULE30-002.bundle",
+      "bytes": 450114,
+      "sha256": "38b60ca850a619768577b343d775b4dc8c1beb0c3bfd63678540e6233f7e3f0c"
+    }
+  },
+  "bundle": "Restored a complete-history branch clone at the source commit.",
+  "source_manifests": "Passed in public Git clone, extracted ZIP and bundle clone for both studies.",
+  "finite_evidence": "Recomputed with identical output in all three restorations.",
+  "zip_replay": {
+    "verdict": "pass",
+    "headlines": 42,
+    "replay": {
+      "constants": 273,
+      "ok": true
+    },
+    "verifiedTargets": [],
+    "transcript_sha256": "9438232e8d175cb8e90d3f4ec8aa9021e0ff3cf96def6e41c767b95a0e5c2d1e"
+  }
+}
