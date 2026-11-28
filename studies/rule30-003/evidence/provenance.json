@@ -1,0 +1,33 @@
+{
+  "recorded_utc": "2026-11-28T06:08:51.649412+00:00",
+  "branch": "research/rule30-003",
+  "base": "90bf6b6c3a27110a0fba75a56585f044e27d44e1",
+  "scope": "partial",
+  "credits": [
+    "Bropdrop / The Wolfpack \u2014 research direction",
+    "OpenAI Codex \u2014 derivation, formalization and replay",
+    "Wolfram Rule30PrizeKit and credited registry contributors \u2014 imported foundations"
+  ],
+  "receipts": {
+    "primary": {
+      "assembled_source_sha256": "1c6c23ccc9da32038b2d163925948b9afce19816787b4ab74e961782cfce4b87",
+      "replay": {
+        "constants": 541,
+        "ok": true
+      },
+      "verdict": "pass",
+      "headlines": 76,
+      "audited_local_declarations": 541
+    },
+    "independent": {
+      "assembled_source_sha256": "1c6c23ccc9da32038b2d163925948b9afce19816787b4ab74e961782cfce4b87",
+      "replay": {
+        "constants": 541,
+        "ok": true
+      },
+      "verdict": "pass",
+      "headlines": 76,
+      "audited_local_declarations": 541
+    }
+  }
+}
