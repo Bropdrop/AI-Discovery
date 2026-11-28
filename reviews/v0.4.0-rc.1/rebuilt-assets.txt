@@ -1,0 +1,4 @@
+On 2026-11-28 at 03:45:56 UTC a second export at evidence commit 9b28b57bed132bd2c9c75302f54a3043737d09c5 produced byte-identical ZIP and Git bundle files. The comparison used separate output directories and cmp on each pair.
+
+e32eb01ab615e6b7be00d587beeddfb36a248e87cc1acbfb4372e09e0a618fed  Discovery-VI-Evidence-v0.4.0-rc.1.zip
+6eb871eba55b59f0f7d9c8f420ab24629155f37fa832e9be6937320f0f0939db  AI-Discovery-v0.4.0-rc.1.bundle

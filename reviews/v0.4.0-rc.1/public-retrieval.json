@@ -1,0 +1,55 @@
+{
+  "result": "PASS",
+  "started_utc": "2026-11-28T03:45:47+00:00",
+  "completed_utc": "2026-11-28T03:45:54+00:00",
+  "public_repository": "https://github.com/Bropdrop/AI-Discovery.git",
+  "packaging_commit": "36843e1469facf3a7618a6c93879133e1f467f2a",
+  "evidence_source_commit": "9b28b57bed132bd2c9c75302f54a3043737d09c5",
+  "source_tree": "1ec8251fbcd93aee89a217986fae5e06aa3f2cdf",
+  "restored_commit": "9b28b57bed132bd2c9c75302f54a3043737d09c5",
+  "restored_tree": "1ec8251fbcd93aee89a217986fae5e06aa3f2cdf",
+  "baseline_commit": "bc130307d944c80306610a472ac077fd9729fcea",
+  "bundle_required_commits": [
+    "bc130307d944c80306610a472ac077fd9729fcea"
+  ],
+  "bundle_ref": "refs/heads/research/governed-discovery-v0.4.0-rc.1",
+  "initial_baseline_objects": 683,
+  "unchanged_baseline_files": 507,
+  "new_source_paths": 451,
+  "new_packaging_paths": 456,
+  "zip": {
+    "verified_source_files": 920,
+    "manifest_rows": 920,
+    "verified_source_bytes": 13862108,
+    "zip_entries": 1121
+  },
+  "artifacts": {
+    "releases/v0.4.0-rc.1/Discovery-VI-Evidence-v0.4.0-rc.1.zip": {
+      "public_url": "https://raw.githubusercontent.com/Bropdrop/AI-Discovery/36843e1469facf3a7618a6c93879133e1f467f2a/releases/v0.4.0-rc.1/Discovery-VI-Evidence-v0.4.0-rc.1.zip",
+      "sha256": "e32eb01ab615e6b7be00d587beeddfb36a248e87cc1acbfb4372e09e0a618fed",
+      "bytes": 3970161
+    },
+    "releases/v0.4.0-rc.1/AI-Discovery-v0.4.0-rc.1.bundle": {
+      "public_url": "https://raw.githubusercontent.com/Bropdrop/AI-Discovery/36843e1469facf3a7618a6c93879133e1f467f2a/releases/v0.4.0-rc.1/AI-Discovery-v0.4.0-rc.1.bundle",
+      "sha256": "6eb871eba55b59f0f7d9c8f420ab24629155f37fa832e9be6937320f0f0939db",
+      "bytes": 1164342
+    },
+    "releases/v0.4.0-rc.1/PAYLOAD.sha256": {
+      "public_url": "https://raw.githubusercontent.com/Bropdrop/AI-Discovery/36843e1469facf3a7618a6c93879133e1f467f2a/releases/v0.4.0-rc.1/PAYLOAD.sha256",
+      "sha256": "8fc810df3eec27849ec3ff7b2446ff4a24c655a58677ed98d1bf56e3f1f06b41",
+      "bytes": 115332
+    },
+    "releases/v0.4.0-rc.1/SOURCE_COMMIT": {
+      "public_url": "https://raw.githubusercontent.com/Bropdrop/AI-Discovery/36843e1469facf3a7618a6c93879133e1f467f2a/releases/v0.4.0-rc.1/SOURCE_COMMIT",
+      "sha256": "18a3343a26c1244610a020dc2cb31820de638edd09c8f7a9ba7df70309dd7457",
+      "bytes": 41
+    },
+    "releases/v0.4.0-rc.1/ASSETS.sha256": {
+      "public_url": "https://raw.githubusercontent.com/Bropdrop/AI-Discovery/36843e1469facf3a7618a6c93879133e1f467f2a/releases/v0.4.0-rc.1/ASSETS.sha256",
+      "sha256": "9d39eb734ee0544009467bf55b70b6bba29fc0eced5419812314ff47285843d1",
+      "bytes": 447
+    }
+  },
+  "retrieval_scope": "Anonymous, read-only public Git and raw files. Isolated home, no inherited Git configuration, credential helpers, tokens or interactive prompts.",
+  "verification_scope": "Checks published byte integrity, complete ZIP payload, incremental restoration and all baseline blob IDs and modes. Lean replay and scientific priority are separate checks."
+}
