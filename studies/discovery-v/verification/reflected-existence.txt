@@ -1,0 +1,10 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+97f85dc95e7a9b5bbabb7a25fa0d02cd66aa369b0ee5f3ba31662e4e40b5f088  ReflectedExistence.lean
+'GovernedDiscovery.ReflectedSource.existsUnique_strictly_causal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GovernedDiscovery.ReflectedSource.existsUnique_relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.ReflectedSource.a368633_existsUnique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.ReflectedSource.a368634_existsUnique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.ReflectedSource.a369083_existsUnique' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ReflectedExistence

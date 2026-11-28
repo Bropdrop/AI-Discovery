@@ -255,7 +255,7 @@
     },
     {
       "id": "v.A119370.match-refuted",
-      "statement": "The archived A119370 driver equals the specified shifted binary comparison model. Their series agree through degree two; their degree-three discrepancy equals +1.",
+      "statement": "The literal A119370 equation has the same solution as the ordinary Catalan equation B=1+xB². Their series agree through degree two; the coefficient of A−B at degree three equals +1.",
       "mathematical_validity": "DISPROVED",
       "formal_verification": "FORMALLY_PROVED_COUNTEREXAMPLE",
       "independent_reproduction": "KERNEL_REPLAY_FROM_ANONYMOUS_CHECKOUT",
@@ -267,6 +267,45 @@
       "references": [
         "https://oeis.org/A119370"
       ]
+    },
+    {
+      "id": "v.nonunit-binomial",
+      "statement": "For S=x(c+aS^d) and q=m/gcd(m,c)>1 the weighted criterion at (q,d,a c^(d−1)) is necessary and sufficient for positive repunit support; q=1 gives the zero solution.",
+      "mathematical_validity": "PROVED",
+      "formal_verification": "FORMALLY_PROVED",
+      "independent_reproduction": "KERNEL_REPLAY_FROM_ANONYMOUS_CHECKOUT",
+      "historical_assessment": "POTENTIALLY_ORIGINAL_SYNTHESIS; ELEMENTARY_SCALAR_CANCELLATION",
+      "external_submission": "NONE_BY_THIS_RESEARCH_PHASE",
+      "official_acceptance": "NOT_APPLICABLE",
+      "file": "studies/discovery-v/lean/NonunitBinomialSupport.lean",
+      "declaration": "arbitrary_slope_support_iff",
+      "references": []
+    },
+    {
+      "id": "v.unbounded-drivers",
+      "statement": "There is a degree cutoff above which exact positive ternary support forces a cubic binomial over Z/12. Explicit counterexamples have arbitrarily large degrees.",
+      "mathematical_validity": "DISPROVED",
+      "formal_verification": "FORMALLY_PROVED_COUNTEREXAMPLE",
+      "independent_reproduction": "KERNEL_REPLAY_FROM_ANONYMOUS_CHECKOUT",
+      "historical_assessment": "PROJECT_COUNTEREXAMPLE; PRIORITY_UNDETERMINED",
+      "external_submission": "NONE_BY_THIS_RESEARCH_PHASE",
+      "official_acceptance": "NOT_APPLICABLE",
+      "file": "studies/discovery-v/lean/BeyondDegreeFamily.lean",
+      "declaration": "unbounded_nonbinomial_drivers",
+      "references": []
+    },
+    {
+      "id": "v.all-bounded-drivers",
+      "statement": "For every slope c, every polynomial P=sum a_jY^j of degree at most d and the unique solution S=xP(S) over Z/m, positive d-repunit support is equivalent to q=m/gcd(m,c)>1, a_j c^j=0 modulo m for 0<j<d, and the weighted arithmetic criterion at (q,d,a_d c^(d−1)).",
+      "mathematical_validity": "PROVED",
+      "formal_verification": "FORMALLY_PROVED",
+      "independent_reproduction": "KERNEL_REPLAY_FROM_ANONYMOUS_CHECKOUT",
+      "historical_assessment": "POTENTIALLY_ORIGINAL_EXACT_CLASSIFICATION; CLASSICAL_CHANGE_OF_VARIABLES_AND_CRT",
+      "external_submission": "NONE_BY_THIS_RESEARCH_PHASE",
+      "official_acceptance": "NOT_APPLICABLE",
+      "file": "studies/discovery-v/lean/NonunitPolynomialSupport.lean",
+      "declaration": "all_bounded_drivers_iff",
+      "references": []
     }
   ]
 }

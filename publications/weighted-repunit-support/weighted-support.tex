@@ -15,7 +15,7 @@
 \date{November 28, 2026\quad Review candidate}
 \begin{document}
 \begin{abstract}
-For $m,d>1$ we classify the weights $t$ for which the solution of $B=1+txB^d$ in $(\Z/m\Z)[[x]]$ has nonzero coefficients exactly at the base-$d$ repunits, including zero. The necessary and sufficient condition is $m=pu$, $d=p^r$, $p\nmid t$ and $u\mid t^2$ for some prime $p$. Thus a nonunit weight can produce exact repunit support over a composite residue ring. For $S=xP(S)$ with $P(0)=1$ and $\deg P\le d$, we classify every polynomial that produces precisely the positive repunits. The first $d-1$ forbidden coefficients already force the polynomial to be a binomial.
+For $m,d>1$ we classify the weights $t$ for which the solution of $B=1+txB^d$ in $(\Z/m\Z)[[x]]$ has nonzero coefficients exactly at the base-$d$ repunits, including zero. The necessary and sufficient condition is $m=pu$, $d=p^r$, $p\nmid t$ and $u\mid t^2$ for some prime $p$. Thus a nonunit weight can produce exact repunit support over a composite residue ring. For $S=xP(S)$ with $P(0)=1$ and $\deg P\le d$, we classify every polynomial that produces precisely the positive repunits. For arbitrary constant slope $c$, the same classification holds after passing to modulus $m/\gcd(m,c)$ and imposing exact annihilator conditions on the intermediate coefficients.
 \end{abstract}
 \maketitle
 \section{The weighted equation}
@@ -66,6 +66,19 @@ The gap $[x^2]S=\cdots=[x^d]S=0$ says $S$ agrees with $x$ through degree $d$. Ap
 $S=xB(x^d)$ by substitution and uniqueness. The map $n\mapsto 1+dn$ is injective and carries each $R_j$ to $R_{j+1}$. Theorem \ref{weighted} finishes the proof.
 \end{proof}
 If instead $P(0)=c$ is a unit, put $S=cT$ and $Q(y)=c^{-1}P(cy)$. The support is preserved. The shape becomes $P=c+t y^d$, and the weight tested in Theorem \ref{weighted} is $tc^{d-1}$. For a nonunit constant the coefficient in \eqref{discrepancy} can vanish even when the displayed driver discrepancy is nonzero.
+
+For the binomial source $S=x(c+aS^d)$ a nonunit slope can also be handled exactly. Take nonnegative representatives for $a,c$, set $q=m/\gcd(m,c)$ and $w=ac^{d-1}$, and let $B=1+wxB^d$ over the integers. Substitution gives $S=cxB(x^d)$ modulo $m$. Since $m\mid cz$ if and only if $q\mid z$, the exact classification is Theorem \ref{weighted} applied to $(q,d,w)$ when $q>1$. For $q=1$ the solution is zero. For example, taking $(m,d,c,a)=(24,3,2,1)$ gives $q=12$, $w=4$, and exactly the positive ternary repunits.
+
+\begin{theorem}[Arbitrary polynomial and slope]\label{full}
+Let $P(y)=\sum_{j=0}^d a_j y^j$, $c=a_0$ modulo $m$, $q=m/\gcd(m,c)$ and $w=a_d c^{d-1}$. The unique solution $S=xP(S)$ has positive $d$-repunit support if and only if
+\begin{enumerate}
+\item $q>1$ and $a_j c^j=0\pmod m$ for every $1\le j<d$,
+\item there are a prime $p$ and positive integers $u,r$ with $q=pu$, $p\nmid w$, $u\mid w^2$ and $d=p^r$.
+\end{enumerate}
+\end{theorem}
+\begin{proof}
+Choose integral representatives. Define $Q(y)=1+\sum_{j=1}^d a_j c^{j-1}y^j$. The identity $P(cy)=cQ(y)$ involves no division by $c$. The solution of $T=xQ(T)$ gives $S=cT$ modulo $m$ by uniqueness, even for a zero divisor $c$. Each coefficient of $S$ vanishes modulo $m$ exactly when the corresponding coefficient of $T$ vanishes modulo $q$. If $q=1$ then $S=0$. Otherwise Theorem \ref{poly} applies to $Q$ modulo $q$. The intermediate coefficients of $Q$ vanish modulo $q$ exactly when $a_j c^j=0$ modulo $m$, and its top coefficient is $w$. This yields the criterion.
+\end{proof}
 
 \section{Boundaries and historical scope}
 With $(m,d,t)=(12,3,2)$ the support is precisely $0,1,4,13,\ldots$ for $B$. Replacing $12$ by $24$ produces an extra coefficient at degree two, since $t^2 F_2=12$. The condition on $u$ can equivalently be checked prime by prime by testing $2v_\ell(t)\ge v_\ell(u)$ for $\ell\mid u$. When $t$ is a unit it forces $u=1$. For the inverse problem the finite gap alone can only control the prefix of a driver with unrestricted degree. For instance $P=1+y^{d+1}$ gives the same gap as $P=1$ and disagrees in solution degree $d+2$ over any nonzero ring.

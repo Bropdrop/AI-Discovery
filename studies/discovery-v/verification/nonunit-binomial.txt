@@ -1,0 +1,10 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+d4cde90b4d8af7c8384293047f0d367e196ffb29a125f8b4bb8377bd5497deb0  NonunitBinomialSupport.lean
+'GovernedDiscovery.NonunitBinomial.existsUnique_binomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.NonunitBinomial.slope_two_mod_twenty_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.NonunitBinomial.cancel_slope' depends on axioms: [propext, Quot.sound]
+'GovernedDiscovery.NonunitBinomial.quotient_one_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.NonunitBinomial.arbitrary_slope_support_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+replaying NonunitBinomialSupport
