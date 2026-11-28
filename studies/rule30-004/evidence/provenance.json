@@ -1,0 +1,37 @@
+{
+  "recorded_utc": "2026-11-28T06:33:14.426740+00:00",
+  "branch": "research/rule30-004",
+  "parent": "b386846c6a618a22a751763ec4792969fb4b2637",
+  "credits": [
+    "David Boyd / Bropdrop \u2014 research direction",
+    "OpenAI Codex \u2014 formalization, mathematical analysis and verification",
+    "Wolfram Rule30PrizeKit and contributors credited in sources.json \u2014 prior results"
+  ],
+  "independence": "Two kit checkouts on one machine with shared toolchain and possibly shared caches.",
+  "receipts": {
+    "primary": {
+      "source_sha256": "9c08f1a0e9555c209adeeddba2679bc9b31ee08f4f9125e9d5ccd5ae5970e69a",
+      "checker": "pass",
+      "claim": "partial",
+      "headlines": 94,
+      "kernel_replay": {
+        "constants": 706,
+        "ok": true
+      },
+      "prize_targets": [],
+      "custom_axioms": []
+    },
+    "independent": {
+      "source_sha256": "9c08f1a0e9555c209adeeddba2679bc9b31ee08f4f9125e9d5ccd5ae5970e69a",
+      "checker": "pass",
+      "claim": "partial",
+      "headlines": 94,
+      "kernel_replay": {
+        "constants": 706,
+        "ok": true
+      },
+      "prize_targets": [],
+      "custom_axioms": []
+    }
+  }
+}

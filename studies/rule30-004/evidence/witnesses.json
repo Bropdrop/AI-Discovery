@@ -1,0 +1,29 @@
+{
+  "four_readouts": "1011",
+  "budget_three_rows": [
+    [
+      -1,
+      0,
+      1
+    ],
+    [
+      -1,
+      0,
+      2
+    ]
+  ],
+  "three_readout_spurious_row": [
+    -2,
+    -1,
+    0
+  ],
+  "period_five_word": "10110",
+  "age_one_real_prefix": "10111",
+  "budget_three_matches_five_readouts": 0,
+  "four_black_witness": [
+    -4,
+    -1,
+    0,
+    1
+  ]
+}
