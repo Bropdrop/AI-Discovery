@@ -1,0 +1,88 @@
+{
+  "baseline": "7ff7c25b08e9b40a6449dbe0fb37850ed76f9bed",
+  "rule30_011_commit": "c56210f5a4b6a99885a369b53f1b783a0c13cd61",
+  "checked_utc": "2026-11-28T17:48:27.677536+00:00",
+  "public_branch_heads": {
+    "refs/heads/research/rule30-001": "a1456a3eeb0752a9063a23261ed51f987e6c989c",
+    "refs/heads/research/rule30-002": "90bf6b6c3a27110a0fba75a56585f044e27d44e1",
+    "refs/heads/research/rule30-003": "b386846c6a618a22a751763ec4792969fb4b2637",
+    "refs/heads/research/rule30-004": "ee48b13fbeb1e4a0b597e6938b235da04689d547",
+    "refs/heads/research/rule30-005": "2c58ab374341bdcd2b96801f9a9dd521fd4ea336",
+    "refs/heads/research/rule30-006": "7069d1e2949c5cf8664087ea466ee4726f850016",
+    "refs/heads/research/rule30-007": "eb5660d631c37873aff41b85837d0ad2e3bd5877",
+    "refs/heads/research/rule30-008": "73565e7ebdf5952b5974c9b13ad8b55a3899a63f",
+    "refs/heads/research/rule30-009": "5a15b3f61629d77f124066132742fbd6e2adefae",
+    "refs/heads/research/rule30-010": "2d1897b20f36dff78c510d7e298739b8eec3b4dd",
+    "refs/heads/research/rule30-011": "7ff7c25b08e9b40a6449dbe0fb37850ed76f9bed"
+  },
+  "manifests": {
+    "studies/rule30-001/SHA256SUMS": {
+      "sha256": "a5ef309ed4011ea5be023354de5c911273794fa308ef1cf45073b064c38a7cd7",
+      "verified_local_entries": 13
+    },
+    "studies/rule30-002/SHA256SUMS": {
+      "sha256": "c0a16a6dcdc3ced1c4e463bcf9da126a70b22913eb094fd36654efaa5c3a04e5",
+      "verified_local_entries": 18
+    },
+    "studies/rule30-003/SHA256SUMS": {
+      "sha256": "f568a9df77a317d13343104344bf87671a7d99396b7b75ef90edf559b13900d5",
+      "verified_local_entries": 16
+    },
+    "studies/rule30-004/SHA256SUMS": {
+      "sha256": "42725f205415385b3d1df5668da379d18258e91296e6dc6062d54dc801937f91",
+      "verified_local_entries": 14
+    },
+    "studies/rule30-005/SHA256SUMS": {
+      "sha256": "49bb5a4624a8982b1954492883c03b31614795f9411b5236240a3eec3b7dfdb3",
+      "verified_local_entries": 14
+    },
+    "studies/rule30-006/SHA256SUMS": {
+      "sha256": "cba585f0ab1cd7dfe52ebb1900ee382569d3fec50ac313f99fd5b260ca537a3c",
+      "verified_local_entries": 15
+    },
+    "studies/rule30-006-transfer/SHA256SUMS": {
+      "sha256": "7fff12d3e09b854dbedf89019565ab4f9257c23650dbc243135f6887ed3ced66",
+      "verified_local_entries": 10
+    },
+    "studies/rule30-007/SHA256SUMS": {
+      "sha256": "0cfa6c631f6ce06a425786a70a75154644555b6873793ea5d68c4267fce5f4bd",
+      "verified_local_entries": 14
+    },
+    "studies/rule30-008/SHA256SUMS": {
+      "sha256": "85caf84eec93e8a5777d651b0e3c37b530f3dd5cb5eda5757f0615dd09055dbe",
+      "verified_local_entries": 15
+    },
+    "studies/rule30-009/SHA256SUMS": {
+      "sha256": "eda767057c5ece4b122e35340e87f14a13ae0a36c9304389a86423252afdf362",
+      "verified_local_entries": 21
+    },
+    "studies/rule30-009-barriers/SHA256SUMS": {
+      "sha256": "82075f4aa0c285647d527ce52c3a98f24d63129b8e1bb8039eabae8a9be37d0c",
+      "verified_local_entries": 8
+    },
+    "studies/rule30-009-collective/SHA256SUMS": {
+      "sha256": "19cf10b14306d9c268a50ab6b38e958132049045bac1c7f192ae46793db347ce",
+      "verified_local_entries": 11
+    },
+    "studies/rule30-009-refinement/SHA256SUMS": {
+      "sha256": "6469a83c94b3b5551b8e490683fc5584107a11d5d91ec65831e8fd8d748262e5",
+      "verified_local_entries": 13
+    },
+    "studies/rule30-009-scaling/SHA256SUMS": {
+      "sha256": "1e232948acf3b4fe13daee72a18646778fdd27f4e9ab8336c48d2378e9866c7a",
+      "verified_local_entries": 13
+    },
+    "studies/rule30-010/SHA256SUMS": {
+      "sha256": "d5c88493455cedd95b15107a08a1f5971957cbe28d24e939e2184de1c5708972",
+      "verified_local_entries": 10
+    },
+    "studies/rule30-011/SHA256SUMS": {
+      "sha256": "fba945197613a04172f09b329a7c8b2af0731cf086a571f027a27a89932e6364",
+      "verified_local_entries": 5
+    },
+    "studies/rule30-012/SHA256SUMS": {
+      "sha256": "fcdb56dbf4b981866b31a90d71a3ca72a2d85d576566f1c289a840ce69a19149",
+      "verified_local_entries": 7
+    }
+  }
+}

@@ -1,0 +1,11 @@
+(1,3) through 9: full 10, east 2, west-only 8
+(1,3) through 15: full 12, east 3, west-only 9
+(1,3) through 16: full 13, east 3, west-only 10
+Isolates -9 at 16; dual trial sites [-9, -5, -4, -2, 2, 7].
+(2,4) through 17: full 18, east 4, west-only 14
+(2,4) through 18: full 19, east 4, west-only 15
+Isolates -17 at 18; dual trial sites [-17, -16, 6].
+(1, 3) ([0, 2, 3, 8, 9], [-9, 1, 4, 7], [-9, 1, 7], 1)
+(2, 4) ([1, 2, 3, 7, 8, 10, 15, 16, 17], [-17, 1, 2, 6, 8, 9], [-17, 1, 2, 6], 0)
+Rule 102, Rule 150, gated swap, and path-parity controls passed.
+Earlier paired-neighbor singleton cancellation and periodic ether controls passed.
