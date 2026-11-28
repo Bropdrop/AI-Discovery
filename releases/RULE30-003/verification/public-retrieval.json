@@ -1,0 +1,64 @@
+{
+  "checked_utc": "2026-11-28T06:11:15.026620+00:00",
+  "public_prs_at_packaging": {
+    "5": {
+      "head": "a1456a3eeb0752a9063a23261ed51f987e6c989c",
+      "draft": true,
+      "state": "open",
+      "url": "https://github.com/Bropdrop/AI-Discovery/pull/5"
+    },
+    "6": {
+      "head": "90bf6b6c3a27110a0fba75a56585f044e27d44e1",
+      "draft": true,
+      "state": "open",
+      "url": "https://github.com/Bropdrop/AI-Discovery/pull/6"
+    },
+    "7": {
+      "head": "56b8fe6a2c1fae6375f79e945978dccdec1b3e5a",
+      "draft": true,
+      "state": "open",
+      "url": "https://github.com/Bropdrop/AI-Discovery/pull/7"
+    }
+  },
+  "files": {
+    "RULE30-003-evidence.zip": {
+      "url": "https://raw.githubusercontent.com/Bropdrop/AI-Discovery/56b8fe6a2c1fae6375f79e945978dccdec1b3e5a/releases/RULE30-003/RULE30-003-evidence.zip",
+      "bytes": 881574,
+      "sha256": "79890a57c2264b86068f8d0f7bea40a1088dd70d3e5ae542ee2a86776fb58563"
+    },
+    "RULE30-003.bundle": {
+      "url": "https://raw.githubusercontent.com/Bropdrop/AI-Discovery/56b8fe6a2c1fae6375f79e945978dccdec1b3e5a/releases/RULE30-003/RULE30-003.bundle",
+      "bytes": 1409225,
+      "sha256": "37be4b188e3b7674dbaaf7aee5e79482e5cbeaab458b83b0fa7a86a5577b3962"
+    },
+    "SHA256SUMS": {
+      "url": "https://raw.githubusercontent.com/Bropdrop/AI-Discovery/56b8fe6a2c1fae6375f79e945978dccdec1b3e5a/releases/RULE30-003/SHA256SUMS",
+      "bytes": 254,
+      "sha256": "aee41b286ffb87685936c9b60287fb689ce7cb8db767c0630ee83c184a5b7ade"
+    },
+    "SOURCE_COMMIT": {
+      "url": "https://raw.githubusercontent.com/Bropdrop/AI-Discovery/56b8fe6a2c1fae6375f79e945978dccdec1b3e5a/releases/RULE30-003/SOURCE_COMMIT",
+      "bytes": 41,
+      "sha256": "34b35ad745edf9420ae0e7bdc0250530979bb68418cb3521126fb7d88455bc45"
+    }
+  },
+  "source_commit": "8f5f56f315f58d16dc29dac21beb66d2d03a1d52",
+  "anonymous_https_clone": "56b8fe6a2c1fae6375f79e945978dccdec1b3e5a",
+  "restored_from_bundle": "8f5f56f315f58d16dc29dac21beb66d2d03a1d52",
+  "manifest_entries_verified_in_public_clone_bundle_and_zip": {
+    "rule30-001": 13,
+    "rule30-002": 18,
+    "rule30-003": 16
+  },
+  "prior_study_trees_exact": true,
+  "replay_from_public_zip": {
+    "verdict": "pass",
+    "headlines": 76,
+    "audited_local_declarations": 541,
+    "verified_prize_targets": [],
+    "replay": {
+      "constants": 541,
+      "ok": true
+    }
+  }
+}
