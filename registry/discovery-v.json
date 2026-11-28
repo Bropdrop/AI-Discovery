@@ -307,5 +307,18 @@
       "declaration": "all_bounded_drivers_iff",
       "references": []
     }
+  ],
+  "open_questions": [
+    {
+      "id": "v.open.unrestricted-driver",
+      "statement": "Characterize all finite-degree P over Z/m for which the solution of S=xP(S) has exactly the positive d-repunits, without a prescribed degree bound.",
+      "mathematical_validity": "OPEN_IN_THIS_INVESTIGATION",
+      "formal_verification": "NO_COMPLETE_CLASSIFICATION",
+      "independent_reproduction": "UNBOUNDED_COUNTEREXAMPLE_FAMILY_FORMALLY_CHECKED",
+      "historical_assessment": "GLOBAL_OPEN_STATUS_NOT_ESTABLISHED",
+      "external_submission": "NONE",
+      "official_acceptance": "NOT_APPLICABLE",
+      "evidence": "studies/discovery-v/lean/BeyondDegreeFamily.lean"
+    }
   ]
 }

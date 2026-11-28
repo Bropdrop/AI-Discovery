@@ -1,0 +1,4 @@
+Exhaustive finite grid of 4298 source-polynomial coefficient vectors.
+52 satisfied the criterion and matched the predicted support through degree 40.
+4246 failed the criterion and exhibited a mismatch by degree 40.
+0 failed the criterion with no witness within the degree cutoff.

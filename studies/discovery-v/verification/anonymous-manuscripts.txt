@@ -1,0 +1,8 @@
+Sat Nov 28 02:45:42 UTC 2026
+5ee724499f09306c29fbd61203ee6246d9423a4c
+pdfTeX 3.141592653-2.6-1.40.26 (TeX Live 2025/dev/Debian)
+8f8ba6fa79ed610eafcb81b17e0557453d7099f234f0d2b22a746e62f849f7cc  signed-residuals.pdf
+Pages:           4
+c24bd355d001a738bed4cc373ef59d30a2bcd47aa9dbe6f8e402f7dd6d9fbb80  weighted-support.pdf
+Pages:           3
+PASS both independently rebuilt PDFs match the public source revision byte for byte.

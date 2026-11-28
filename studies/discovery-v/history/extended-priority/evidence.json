@@ -1,0 +1,458 @@
+{
+  "checked_date_utc": "2026-11-28",
+  "scope": "Exact and equivalent phrases for nonunit slope, reduced modulus, the two descriptions of the example, automatic sets and lacunary series. Result-marker totals describe pooled response text; unrelated hits omitted.",
+  "web_search": [
+    {
+      "batch": 1,
+      "queries": [
+        "implicit power series y=x P(y) nonunit constant term reduction modulo m/gcd(m,c) support Fuss Catalan coefficients repunits composite modulus",
+        "\"repunit\" \"Fuss-Catalan\" \"modulo\" weighted generating function composite gcd coefficient support",
+        "formal implicit equation zero divisor constant term coefficient normalization S=cT Z/mZ generating function support polynomial annihilator",
+        "\"power series\" \"repunit\" \"composite modulus\" Catalan congruence implicit polynomial nonzero coefficients"
+      ],
+      "returned_markers": 33,
+      "selected_public_sources": []
+    },
+    {
+      "batch": 2,
+      "queries": [
+        "lacunary formal power series x+ax^4+bx^13 over finite ring modulo 12 ternary repunits algebraic coefficients sparse generating functions CRT",
+        "\"1+8\" \"6Y\" \"ternary\" repunit polynomial implicit modulo 12 coefficients",
+        "nonbinomial polynomial generating function coefficients ternary repunits x+x^4+x^13 finite ring of characteristic 12 nilpotent algebraic power series",
+        "Chinese remainder theorem algebraic formal power series nonzero support finite commutative rings automatic sequence modulo composite support union zero divisors"
+      ],
+      "returned_markers": 35,
+      "selected_public_sources": [
+        "https://wstein.org/books/ant/ant/ch_crt.html"
+      ]
+    },
+    {
+      "batch": 3,
+      "queries": [
+        "Christol Kamae Mendes France Rauzy algebraic power series finite fields automatic sequences support lacunary coefficient automatic sparse Bell Byszewski Hare automatic sparsity polynomial logarithmic",
+        "Rowland Yassawi automatic congruences diagonals of rational power series prime powers automatic sequences arbitrary modulus CRT combinations automaticity finite ring prime powers",
+        "sparse automatic sets structure powers regular languages sparse automatic sequence Cobham Bell Moosa F-sets intersection characteristic finite rings support",
+        "lacunary power series support base p repunit Christol algebraic series automatic sets y=x+x y^p C-finite digits"
+      ],
+      "returned_markers": 41,
+      "selected_public_sources": [
+        "https://ericrowland.github.io/papers/Automatic_congruences_for_diagonals_of_rational_functions.pdf",
+        "https://arxiv.org/abs/1310.8635",
+        "https://www.numdam.org/item/10.24033/bsmf.1926.pdf",
+        "https://numdam.org/articles/10.5802/jtnb.901/?source=BSMF_1980__108__401_0",
+        "https://jtnb.centre-mersenne.org/item/10.5802/jtnb.901.pdf",
+        "https://arxiv.org/abs/2408.00750",
+        "https://arxiv.org/abs/2611.01481"
+      ]
+    },
+    {
+      "batch": 4,
+      "queries": [
+        "coefficient [x^n] y(x) x phi(y) degree of constant coefficient powers universal polynomial c^(... ) cancellation Lagrange inversion arbitrary ring formal series leading coefficients noninvertible",
+        "S=x P(S) modular congruences general rooted trees arity degree bounded internal vertex weights composite modulus exactly repunits divisibility support classification",
+        "\"weighted Catalan\" \"repunit\" power series mod m Chinese remainder binomial nonunit slope generalized Catalan prime power",
+        "formal power series polynomial has same support modulo composite modulus nilpotent high degree terms CRT inverse problem congruences lucas Fuss-Catalan"
+      ],
+      "returned_markers": 30,
+      "selected_public_sources": [
+        "https://www.mat.univie.ac.at/~slc/s/s61Asokal2.pdf"
+      ]
+    },
+    {
+      "batch": 5,
+      "queries": [
+        "arbitrary degree polynomial modulo 12 3-repunits base-3 repunit exponents power series 1,4,13,40 ternary sparse implicit functions Sierpinski",
+        "\"1,4,13,40\" formal power series generating functions finite field characteristic 3 automatic series indices repunit",
+        "formal power series S=x+t xS^d modulus composite repunit support first nonzero coefficient generalized Catalan numbers Stănică congruences",
+        "diagonals rational functions finite rings Christol theorem modulo prime powers automatic coefficients broad context exact support p-automatic"
+      ],
+      "returned_markers": 37,
+      "selected_public_sources": [
+        "https://jtnb.centre-mersenne.org/item/10.5802/jtnb.901.pdf",
+        "https://arxiv.org/abs/2611.01481",
+        "https://arxiv.org/abs/2408.00750",
+        "https://numdam.org/articles/10.5802/jtnb.901/?source=BSMF_1980__108__401_0",
+        "https://arxiv.org/abs/1310.8635"
+      ]
+    },
+    {
+      "batch": 6,
+      "queries": [
+        "On vanishing coefficients of algebraic power series over fields of positive characteristic Adamczewski Bell automatic zero sets 2012 Mod p Christol source PDF",
+        "Christol Kamae Mendes France Rauzy Suites algébriques automates et substitutions 1980 Numdam 108 401 419 automatic coefficients theorem finite fields",
+        "Rowland Yassawi automatic congruences modulo prime powers non prime powers coefficients rational diagonals Chinese remainder multiplicatively independent moduli Catalan automaticity m different primes",
+        "linear congruence cancellation ax ≡ ay (mod m) iff x≡y mod m/gcd(a,m) elementary number theory gcd residue annihilator"
+      ],
+      "returned_markers": 39,
+      "selected_public_sources": [
+        "https://archive.numdam.org/item/10.24033/bsmf.1926.pdf",
+        "https://adamczewski.perso.math.cnrs.fr/ZeroSets_Final.pdf",
+        "https://numdam.org/articles/10.24033/bsmf.1926/",
+        "https://ericrowland.github.io/papers/Automatic_congruences_for_diagonals_of_rational_functions.pdf",
+        "https://arxiv.org/abs/1310.8635",
+        "https://numdam.org/articles/10.5802/jtnb.901/?source=BSMF_1980__108__401_0",
+        "https://arxiv.org/abs/2408.00750",
+        "https://arxiv.org/abs/2611.01481"
+      ]
+    },
+    {
+      "batch": 7,
+      "queries": [
+        "\"nonunit\" \"Fuss-Catalan\" power series support modulo implicit equation",
+        "formal power series \"modulo 12\" \"repunit\" generating function sparse coefficient Chinese remainder theorem",
+        "formal power series \"modulo 12\" \"ternary repunits\" polynomial Catalan S=x",
+        "\"repunit support\" \"nonunit\" weighted polynomial arbitrary slope generating series mathematical theorem"
+      ],
+      "returned_markers": 19,
+      "selected_public_sources": []
+    }
+  ],
+  "primary_sources_and_index_queries": [
+    {
+      "source": "PDF",
+      "label_or_query": "Sokal, formal implicit-function theorem",
+      "url": "https://arxiv.org/pdf/0902.0069",
+      "checked_utc": "2026-11-28T02:42:11+00:00",
+      "status": "ok",
+      "bytes": 312147,
+      "sha256": "5ef4e5d1052243979ffee7a9f424664819138288e24682209c869853eed4c165",
+      "pdf_pages": 25,
+      "term_locators": {
+        "automatique": [
+          24
+        ],
+        "commutative ring": [
+          10,
+          13,
+          14,
+          15
+        ]
+      }
+    },
+    {
+      "source": "PDF",
+      "label_or_query": "Gessel, Lagrange inversion",
+      "url": "https://arxiv.org/pdf/1609.05988",
+      "checked_utc": "2026-11-28T02:42:11+00:00",
+      "status": "ok",
+      "bytes": 592157,
+      "sha256": "d233acf41264be0f67db15d883be22c94c26f835bfdde342a01684fc403c8b7e",
+      "pdf_pages": 32,
+      "term_locators": {
+        "Fuss": [
+          16,
+          18,
+          20,
+          21,
+          29,
+          30,
+          31
+        ],
+        "Theorem 2.1.1": [
+          2,
+          3,
+          5,
+          8
+        ]
+      }
+    },
+    {
+      "source": "PDF",
+      "label_or_query": "Stănică, prime-power arities",
+      "url": "https://arxiv.org/pdf/math/0010148",
+      "checked_utc": "2026-11-28T02:42:11+00:00",
+      "status": "ok",
+      "bytes": 164541,
+      "sha256": "c32fddfad5fd366099fefb9116a6975ee2e57b835ccbc3e702625354e8c093c0",
+      "pdf_pages": 19,
+      "term_locators": {
+        "Lemma 5.": [
+          6
+        ],
+        "prime power": [
+          4,
+          17
+        ]
+      }
+    },
+    {
+      "source": "PDF",
+      "label_or_query": "Rowland–Yassawi, automatic congruences",
+      "url": "https://arxiv.org/pdf/1310.8635",
+      "checked_utc": "2026-11-28T02:42:11+00:00",
+      "status": "ok",
+      "bytes": 693606,
+      "sha256": "17ff14e22d4dce2c8f0723dc9273ee888239b853d3cf0c556134da089a868c4d",
+      "pdf_pages": 42,
+      "term_locators": {
+        "automatic": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "automatique": [
+          41
+        ],
+        "p-automatic": [
+          2,
+          3,
+          4,
+          6,
+          7,
+          8,
+          18,
+          23
+        ],
+        "prime power": [
+          1,
+          2,
+          3,
+          4,
+          23,
+          25,
+          26,
+          38
+        ]
+      }
+    },
+    {
+      "source": "PDF",
+      "label_or_query": "Rowland–Yassawi, automatic complexity modulo prime powers",
+      "url": "https://arxiv.org/pdf/2408.00750",
+      "checked_utc": "2026-11-28T02:42:11+00:00",
+      "status": "ok",
+      "bytes": 919349,
+      "sha256": "ececeb6dea540cd19db347131ecd4e01a6c7e1fea910e917b51e65eb24c67f8a",
+      "pdf_pages": 50,
+      "term_locators": {
+        "automatic": [
+          1,
+          3,
+          5,
+          6,
+          7,
+          9,
+          11,
+          13
+        ],
+        "p-automatic": [
+          1,
+          6,
+          43
+        ],
+        "prime power": [
+          1,
+          29
+        ]
+      }
+    },
+    {
+      "source": "PDF",
+      "label_or_query": "Christol–Kamae–Mendès France–Rauzy",
+      "url": "https://www.numdam.org/item/10.24033/bsmf.1926.pdf",
+      "checked_utc": "2026-11-28T02:42:12+00:00",
+      "status": "ok",
+      "bytes": 1489147,
+      "sha256": "ca6bc2485bca42d07fd0a47084f2f282fb58427872f279296d2665bcd824cf40",
+      "pdf_pages": 20,
+      "term_locators": {}
+    },
+    {
+      "source": "PDF",
+      "label_or_query": "Adamczewski–Bell, zero sets",
+      "url": "https://adamczewski.perso.math.cnrs.fr/ZeroSets_Final.pdf",
+      "checked_utc": "2026-11-28T02:42:12+00:00",
+      "status": "ok",
+      "bytes": 1369621,
+      "sha256": "21cffc2976880b9cd4dc2ed861bf8a1a29b0fb1e047ebed2ac3cb33ffe1727f8",
+      "pdf_pages": 51,
+      "term_locators": {
+        "automatic": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "automatique": [
+          50
+        ],
+        "p-automatic": [
+          1,
+          3,
+          4,
+          5,
+          6,
+          7,
+          9,
+          11
+        ],
+        "Theorem 1.4": [
+          5,
+          6,
+          7,
+          8,
+          26,
+          30,
+          31,
+          37
+        ]
+      }
+    },
+    {
+      "source": "Crossref DOI",
+      "label_or_query": "Allouche–Mendès France, Stern–Brocot series",
+      "url": "https://api.crossref.org/works/10.4064/aa159-1-3",
+      "checked_utc": "2026-11-28T02:42:12+00:00",
+      "status": "ok",
+      "bytes": 1844,
+      "sha256": "83a1d7a07d9a47889d0ad41f32ff511f713c3848065345f7bc2845af62bf0f8f",
+      "title": "Lacunary formal power series and the Stern–Brocot sequence",
+      "doi": "10.4064/aa159-1-3",
+      "volume": "159",
+      "pages": "47-61"
+    },
+    {
+      "source": "Crossref DOI",
+      "label_or_query": "Denef–Lipshitz, algebraic power series and diagonals",
+      "url": "https://api.crossref.org/works/10.1016/0022-314X(87)90095-3",
+      "checked_utc": "2026-11-28T02:42:12+00:00",
+      "status": "ok",
+      "bytes": 4789,
+      "sha256": "0210cdd9bd9b71cdb5a6d9df64d371a969e90b3fceae86911e80106042d1682f",
+      "title": "Algebraic power series and diagonals",
+      "doi": "10.1016/0022-314x(87)90095-3",
+      "volume": "26",
+      "pages": "46-67"
+    },
+    {
+      "source": "Crossref DOI",
+      "label_or_query": "Adamczewski–Bell journal details",
+      "url": "https://api.crossref.org/works/10.1007/s00222-011-0337-4",
+      "checked_utc": "2026-11-28T02:42:12+00:00",
+      "status": "ok",
+      "bytes": 15982,
+      "sha256": "c5877a6700f2059782d053733d08ec4c65228e14bf26dcc3a34147d94f1ebc6e",
+      "title": "On vanishing coefficients of algebraic power series over fields of positive characteristic",
+      "doi": "10.1007/s00222-011-0337-4",
+      "volume": "187",
+      "pages": "343-393"
+    },
+    {
+      "source": "Crossref DOI",
+      "label_or_query": "Christol et al. journal details",
+      "url": "https://api.crossref.org/works/10.24033/bsmf.1926",
+      "checked_utc": "2026-11-28T02:42:12+00:00",
+      "status": "ok",
+      "bytes": 1896,
+      "sha256": "a20a9f61eddd5bec2069260b005f53db65fcd3649e9e40e8c73253f04c6d615e",
+      "title": "Suites algébriques, automates et substitutions",
+      "doi": "10.24033/bsmf.1926",
+      "volume": "79",
+      "pages": "401-419"
+    },
+    {
+      "source": "arXiv metadata",
+      "label_or_query": "all:\"repunit support\" AND all:\"Catalan\"",
+      "url": "https://export.arxiv.org/api/query?search_query=all%3A%22repunit+support%22+AND+all%3A%22Catalan%22&max_results=5",
+      "checked_utc": "2026-11-28T02:42:12+00:00",
+      "status": "ok",
+      "bytes": 757,
+      "sha256": "bc0005231779f4f1b3ee375eab9f8f4029c8952642338d16cafdd70c323eb1c5",
+      "total": 0
+    },
+    {
+      "source": "arXiv metadata",
+      "label_or_query": "all:\"nonunit slope\" AND all:\"power series\"",
+      "url": "https://export.arxiv.org/api/query?search_query=all%3A%22nonunit+slope%22+AND+all%3A%22power+series%22&max_results=5",
+      "checked_utc": "2026-11-28T02:42:12+00:00",
+      "status": "ok",
+      "bytes": 763,
+      "sha256": "139b968dec85c3a9a02cd1ee13b39c8db9ad7efefbd9ca6e054b01d81b52b39e",
+      "total": 0
+    },
+    {
+      "source": "arXiv metadata",
+      "label_or_query": "all:\"ternary repunits\" AND all:\"polynomial\"",
+      "url": "https://export.arxiv.org/api/query?search_query=all%3A%22ternary+repunits%22+AND+all%3A%22polynomial%22&max_results=5",
+      "checked_utc": "2026-11-28T02:42:13+00:00",
+      "status": "ok",
+      "bytes": 765,
+      "sha256": "87ec8d41d614b9c1e4d9e43e9f01cf81e1dd04ea736b7789d2c8fcee8288400a",
+      "total": 0
+    },
+    {
+      "source": "arXiv metadata",
+      "label_or_query": "all:\"Chinese remainder\" AND all:\"Fuss-Catalan\"",
+      "url": "https://export.arxiv.org/api/query?search_query=all%3A%22Chinese+remainder%22+AND+all%3A%22Fuss-Catalan%22&max_results=5",
+      "checked_utc": "2026-11-28T02:42:13+00:00",
+      "status": "ok",
+      "bytes": 771,
+      "sha256": "324fc8c685792853cb44b63cd99001b20c793e80081021c79a549a60f3b0b164",
+      "total": 0
+    },
+    {
+      "source": "arXiv metadata",
+      "label_or_query": "all:\"ternary repunits\" AND all:\"modulo 12\"",
+      "url": "https://export.arxiv.org/api/query?search_query=all%3A%22ternary+repunits%22+AND+all%3A%22modulo+12%22&max_results=5",
+      "checked_utc": "2026-11-28T02:42:13+00:00",
+      "status": "ok",
+      "bytes": 763,
+      "sha256": "df8f2d60868480b452d2d538eadd60b7d784f26f22f90728cad4671d04d25848",
+      "total": 0
+    },
+    {
+      "source": "Stack Exchange questions",
+      "label_or_query": "mathoverflow / ternary repunits modulo 12 polynomial",
+      "url": "https://api.stackexchange.com/2.3/search/advanced?site=mathoverflow&q=ternary+repunits+modulo+12+polynomial&filter=total",
+      "checked_utc": "2026-11-28T02:42:13+00:00",
+      "status": "ok",
+      "bytes": 11,
+      "sha256": "31f48ed33afe7e437efa2c30cbf97fbd62c2de5c0732504077377846fe64973f",
+      "total": 0
+    },
+    {
+      "source": "Stack Exchange questions",
+      "label_or_query": "mathoverflow / nonunit slope Fuss-Catalan repunits",
+      "url": "https://api.stackexchange.com/2.3/search/advanced?site=mathoverflow&q=nonunit+slope+Fuss-Catalan+repunits&filter=total",
+      "checked_utc": "2026-11-28T02:42:13+00:00",
+      "status": "ok",
+      "bytes": 11,
+      "sha256": "31f48ed33afe7e437efa2c30cbf97fbd62c2de5c0732504077377846fe64973f",
+      "total": 0
+    },
+    {
+      "source": "Stack Exchange questions",
+      "label_or_query": "math / ternary repunits modulo 12 polynomial",
+      "url": "https://api.stackexchange.com/2.3/search/advanced?site=math&q=ternary+repunits+modulo+12+polynomial&filter=total",
+      "checked_utc": "2026-11-28T02:42:13+00:00",
+      "status": "ok",
+      "bytes": 11,
+      "sha256": "31f48ed33afe7e437efa2c30cbf97fbd62c2de5c0732504077377846fe64973f",
+      "total": 0
+    },
+    {
+      "source": "Stack Exchange questions",
+      "label_or_query": "math / nonunit slope Fuss-Catalan repunits",
+      "url": "https://api.stackexchange.com/2.3/search/advanced?site=math&q=nonunit+slope+Fuss-Catalan+repunits&filter=total",
+      "checked_utc": "2026-11-28T02:42:13+00:00",
+      "status": "ok",
+      "bytes": 11,
+      "sha256": "31f48ed33afe7e437efa2c30cbf97fbd62c2de5c0732504077377846fe64973f",
+      "total": 0
+    }
+  ],
+  "completed_utc": "2026-11-28T02:42:30+00:00",
+  "limits": [
+    "One exploratory broad Crossref title query for Adamczewski–Bell, the sparse automatic sets search and the Rowland–Yassawi title were rate-limited (HTTP 429); direct source/DOI checks and independent title lookups supplied the cited metadata.",
+    "A finite web/index search and PDF term locators cannot exclude differently presented proofs or consequences of general theorems."
+  ]
+}

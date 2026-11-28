@@ -1,7 +1,6 @@
 """Verify the SHA-256 ledgers from each research phase at their declared roots."""
 import hashlib
 import re
-import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[3]
@@ -13,7 +12,7 @@ CURRENT = ROOT / "studies/discovery-v"
 def ledger_paths():
     for parent in (ROOT / "releases", ROOT / "reviews"):
         for path in sorted(parent.glob("*/*")):
-            if path.name in {"ASSETS.sha256", "SHA256SUMS"}:
+            if path.name in {"ASSETS.sha256", "SHA256SUMS", "LIGHTWEIGHT.sha256"}:
                 yield path, ROOT
     standalone = ROOT / "publications/a186997/formal-package"
     yield standalone / "SHA256SUMS", standalone
@@ -25,6 +24,7 @@ def ledger_paths():
     yield PRIOR / "qualification/arithmetic-review/reviewed-inputs.sha256", PRIOR / "arithmetic"
     yield PRIOR / "qualification/lean-baseline/public-61-sources.sha256", BASE / "lean"
     yield CURRENT / "evidence/a368635/SHA256SUMS", CURRENT / "evidence/a368635"
+    yield CURRENT / "catalog/sources/SHA256SUMS", CURRENT / "catalog"
 
 
 def digest(path):

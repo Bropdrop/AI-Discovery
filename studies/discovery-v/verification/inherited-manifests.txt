@@ -13,4 +13,5 @@ PASS    6  studies/discovery-iv/qualification/lean-baseline/SHA256SUMS
 PASS    4  studies/discovery-iv/qualification/arithmetic-review/reviewed-inputs.sha256
 PASS   61  studies/discovery-iv/qualification/lean-baseline/public-61-sources.sha256
 PASS    9  studies/discovery-v/evidence/a368635/SHA256SUMS
-PASS 593 listed payload digests, including repeated historical attestations.
+PASS   53  studies/discovery-v/catalog/sources/SHA256SUMS
+PASS 646 listed payload digests, including repeated historical attestations.

@@ -13,3 +13,5 @@ $$
 The kernel statement also proves nonvanishing. The digit-sum form handles denominator cancellation even when $p$ divides $(d-1)n+1$. [Closed form from the source series](../../studies/discovery-v/lean/WeightedFussBallot.lean) · [Exact order and prime-power test](../../studies/discovery-v/lean/WeightedFussOrders.lean)
 
 Run `sh build.sh` in this directory to rebuild the manuscript with pdfLaTeX. Run the combined release verifier from the repository root to check the formal sources and audit their dependencies. [Verifier](../../studies/discovery-v/verification/replay_all.py)
+
+The full polynomial criterion also covers zero and nonunit slopes. If $P(y)=\sum a_jy^j$, $c=a_0$ and $q=m/\gcd(m,c)$, the intermediate terms are invisible precisely when $a_jc^j=0$ modulo $m$ for $0<j<d$. The remaining test is $q>1$ and the weighted criterion modulo $q$ with weight $a_dc^{d-1}$. [Complete proof for every slope](../../studies/discovery-v/lean/NonunitPolynomialSupport.lean) · [Converse counterexamples of unbounded degree](../../studies/discovery-v/lean/BeyondDegreeFamily.lean)

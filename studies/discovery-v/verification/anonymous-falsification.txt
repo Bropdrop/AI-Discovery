@@ -1,0 +1,30 @@
+5ee724499f09306c29fbd61203ee6246d9423a4c
+Sat Nov 28 02:45:32 UTC 2026
+Quartic power-series recurrence matches the D-finite recurrence at indices 0..256.
+Both exact signed orders hold in all 4096 tests, h=1..2048.
+The exact combined rational ratio holds for 99 indices, h=3..101.
+PASS | 1,024 exact dyadic residues from the source recurrence, n=1 through 1024.
+For each case the residue mod 2^(V+1) is 2^V, so an extra factor two fails.
+Wrong-sign witness: a3+C1=20 has order 2, while a3-C1=18 has order 1.
+Small cases: a1+C0=2; a4+8=112; a6+24=3840; a10+280=7581184.
+PASS | source recurrence and two binomial formulas for 2,576 coefficients.
+PASS | 13,248 prime valuations and 39,744 prime-power threshold comparisons.
+Cancellation witness: d=2, t=-2, n=3 gives -40 of order 3 at p=2; the numerator and denominator both have order 2.
+Zero weight gives constant series 1, so positive coefficients have no finite valuation.
+Weighted B; all 2<=m<=96, 2<=d<=24 and 0<=t<m: {'composite_positive': 900, 'composites': 84916, 'positive': 996, 'triples': 107065}
+All predicted-positive B prefixes pass through degree 512. Latest separating degree among negative predictions: (25, (4, 24, 2))
+Independent direct B recurrence, 2<=m<=18, 2<=d<=8, all weights, degrees 0..26: 1190 parameter triples
+All polynomial tails, 2<=m<=10, 2<=d<=4, every unit slope: {'degree_less_than_bound': 15480, 'drivers': 131202, 'exact_support_prefix': 22, 'normalized': 28740, 'unit_not_one': 102462}
+Non-binomial drivers separated by degree d; binomial drivers checked through degree 1+24d.
+B=1+2xB^3 modulo 12; nonzero (index,value) through 55: [(0, 1), (1, 2), (4, 4), (13, 8), (40, 4)]
+Failed arithmetic condition, (m,d,t), first mismatch: (24, 3, 2) 2
+Failed arithmetic condition, (m,d,t), first mismatch: (9, 9, 1) 4
+Failed arithmetic condition, (m,d,t), first mismatch: (6, 2, 1) 2
+Failed arithmetic condition, (m,d,t), first mismatch: (8, 2, 2) 3
+Modulo 4, d=2,t=2, B has no extra support through degree 10 but first misses repunit 3.
+Beyond degree bound: P=1+8Y^3+6Y^12 modulo 12, positive ternary repunits through 150 and mod-4 component x+2x^13.
+Unit slope 2 modulo 75 changes the top weight from 5 to 20; the degree-four source coefficient is 40.
+Nonunit slope: x(3+2S+S^2) and x(3+S^2) modulo 6 agree through degree 127 at positive binary repunits.
+Other boundaries passed: zero ring, zero slope, nilpotent slope mod 4, d=0, d=1, and same support with different values over F3.
+PASS
+Sat Nov 28 02:45:55 UTC 2026

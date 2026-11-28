@@ -24,6 +24,9 @@ def main():
         src = (ROOT / row["file"]).read_text()
         definition = r"\btheorem\s+" + re.escape(row["declaration"]) + r"\b"
         require(re.search(definition, src), row["id"] + " lacks its Lean witness")
+    for question in book.get("open_questions", []):
+        require(all(question.get(axis) for axis in book["axes"]), question["id"] + " lacks an axis")
+        require((ROOT / question["evidence"]).is_file(), "Missing evidence for "+question["id"])
     require(all((ROOT/path).is_file() for path in book["inherited_registries"]), "Missing inherited ledger")
     catalog = ROOT / "studies/discovery-v/catalog"
     summary = json.loads((catalog/"results/summary.json").read_text())
