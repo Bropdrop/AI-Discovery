@@ -10,7 +10,7 @@ test "$(cat "$kit/lean-toolchain")" = leanprover/lean4:v4.35.0
 work=$(mktemp -d)
 trap 'rm -rf "$work"' EXIT
 cd "$kit/lean"
-lake build +Ruliology.CellularAutomata.Rule30Prize +Ruliology.CellularAutomata.Rule30CenterRuns +Ruliology.CellularAutomata.Rule30FiniteDiagonals +Ruliology.CellularAutomata.Rule30ControlledResponse
+lake build +Ruliology.CellularAutomata.Rule30Prize +Ruliology.CellularAutomata.Rule30FiniteWhiteRuns +Ruliology.CellularAutomata.Rule30CenterRuns +Ruliology.CellularAutomata.Rule30FiniteDiagonals +Ruliology.CellularAutomata.Rule30ControlledResponse
 compiler="$(lake env lean --print-prefix)/bin/lean"
 "$compiler" --version | tee "$work/version"
 grep -q 'version 4.35.0,.*eb6cafb7290e8bd5f2937522d8d804f58f02bafc' "$work/version"
@@ -20,7 +20,7 @@ cp "$study/Rule30Submission.lean" .
 sha256sum Rule30Submission.lean
 "$compiler" -o Rule30Submission.olean Rule30Submission.lean
 args=()
-while IFS= read -r name; do args+=(--headline "Rule30Submission.AncestralRigidity.$name"); done < "$study/headlines.txt"
+while IFS= read -r name; do args+=(--headline "Rule30Submission.$name"); done < "$study/headlines.txt"
 "$compiler" --run "$kit/Check.lean" Rule30Submission --claim partial "${args[@]}"
 "$(dirname "$compiler")/leanchecker" Rule30Submission
 echo 'Standalone leanchecker passed.'

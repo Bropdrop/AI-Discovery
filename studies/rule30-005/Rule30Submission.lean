@@ -1,4 +1,5 @@
 import Ruliology.CellularAutomata.Rule30Prize
+import Ruliology.CellularAutomata.Rule30FiniteWhiteRuns
 import Ruliology.CellularAutomata.Rule30CenterRuns
 import Ruliology.CellularAutomata.Rule30ControlledResponse
 import Ruliology.CellularAutomata.Rule30FiniteDiagonals
@@ -264,7 +265,7 @@ def Budget (b : Nat → Bool) (k : Nat) : Prop :=
 def IsCost (b : Nat → Bool) (k : Nat) : Prop :=
   Budget b k ∧ ∀ j, j<k → ¬Budget b j
 
-private theorem cone {x y : Int → Bool} (t : Nat) (i : Int)
+theorem cone {x y : Int → Bool} (t : Nat) (i : Int)
     (agree : ∀ p, i-t≤p → p≤i+t → x p=y p) : evol x t i = evol y t i := by
   induction t generalizing i with
   | zero => exact agree i (by omega) (by omega)
@@ -599,11 +600,11 @@ theorem shift_merges_histories :
 /-- Grow both sides of the light cone; retain exactly the branches passing
 the next observation and the fixed population budget. -/
 private def shell (n : Nat) : List Int := [-(n:Int),n]
-private def sites : Nat → List Int
+def sites : Nat → List Int
   | 0 => [0]
   | n+1 => shell (n+1) ++ sites n
 
-private theorem sites_mem (n : Nat) (i : Int) :
+theorem sites_mem (n : Nat) (i : Int) :
     i ∈ sites n ↔ -(n:Int)≤i ∧ i≤n := by
   induction n with
   | zero => simp [sites]; omega
@@ -714,7 +715,7 @@ theorem periodic_phase_fiber (T P : Nat) (hp : 0<P)
       (fun p hp => by simp [seed,show p≠0 by omega])
       (T+phase) P hp k 0 m hm
 
-private theorem saturates {s u : List Int} (nd : s.Nodup) (le : u.length≤s.length)
+theorem saturates {s u : List Int} (nd : s.Nodup) (le : u.length≤s.length)
     (sub : s ⊆ u) : line u = line s := by
   funext i
   by_cases hi : i∈s
@@ -1427,4 +1428,655 @@ theorem rank_radius_lower (k r : Nat) (F : List Bool → Nat)
   have black : b 0=true := run 0 (by omega)
   rw [e,black] at bound; simp at bound; omega
 
+
+theorem five_fixed_rank : ∃ F : List Bool → Nat, ∀ b, Budget b 5 →
+    (if b 0 then 1 else 0)+F (readingBlock (shift b) 14)≤F (readingBlock b 14) :=
+  ⟨fun w => score5 (label w),fun b => rank_step b 14 5 score5 rank_certificate_five⟩
+
 end Rule30Submission.AncestralRigidity
+
+namespace Rule30Submission.Refinement
+open Rule30Submission.AncestralRigidity
+open Ruliology.CellularAutomata Rule30Realization
+
+abbrev Stream := Nat → Bool
+def tail (b : Stream) (a j : Nat) := b (a+j)
+def Fits (x y : Stream) (n : Nat) := ∀ j, j<n → x j=y j
+private def Often (p : Nat → Prop) := ∀ n, ∃ t, n≤t ∧ p t
+
+private theorem often_or {p q : Nat → Prop} (h : Often (fun t => p t ∨ q t)) :
+    Often p ∨ Often q := by
+  classical
+  by_cases left : Often p
+  · exact Or.inl left
+  · right
+    have cutoff : ∃ n, ∀ t, n≤t → ¬p t := by
+      apply Classical.byContradiction; intro no
+      apply left; intro n
+      apply Classical.byContradiction; intro missing
+      apply no; exact ⟨n,fun t ht yes => missing ⟨t,ht,yes⟩⟩
+    obtain ⟨n,stop⟩ := cutoff
+    intro a
+    obtain ⟨t,late,e⟩ := h (max a n)
+    refine ⟨t,by omega,?_⟩
+    exact e.resolve_left (stop t (by omega))
+
+private theorem finite_choice {α : Type} (s : List α) (p : α → Nat → Prop)
+    (h : Often (fun t => ∃ i ∈ s, p i t)) : ∃ i ∈ s, Often (p i) := by
+  induction s with
+  | nil => obtain ⟨_,_,_,bad,_⟩ := h 0; exact (List.not_mem_nil bad).elim
+  | cons x xs ih =>
+    have split : Often (fun t => p x t ∨ ∃ i∈xs,p i t) := by
+      intro n
+      obtain ⟨t,late,i,mem,ok⟩ := h n
+      refine ⟨t,late,?_⟩
+      rcases List.mem_cons.mp mem with eq|m
+      · exact Or.inl (eq ▸ ok)
+      · exact Or.inr ⟨i,m,ok⟩
+    rcases often_or split with hit|rest
+    · exact ⟨x,by simp,hit⟩
+    · obtain ⟨i,mem,yes⟩ := ih rest
+      exact ⟨i,List.mem_cons_of_mem _ mem,yes⟩
+
+private def Approx (s : List Int) (k : Nat) (b : Stream) (distinct : Bool) :=
+  ∀ N, ∃ u : List Int, s⊆u ∧ u.length≤k ∧
+    (distinct=true → trace (line u)≠b) ∧ Fits (trace (line u)) b N
+
+/-- Limit points of genuinely different k-cell traces cost one cell less.
+The same induction gives closedness when distinctness is not required. -/
+private theorem prune (s : List Int) (nd : s.Nodup) (d : Nat) (b : Stream) (v : Bool)
+    (approx : Approx s (s.length+d) b v) :
+    ∃ u : List Int, u.length+(if v then 1 else 0)≤s.length+d ∧ trace (line u)=b := by
+  classical
+  induction d generalizing s with
+  | zero =>
+    have only (u : List Int) (sub : s⊆u) (le : u.length≤s.length+0) :
+        trace (line u)=trace (line s) := congrArg trace (saturates nd le sub)
+    have eq : trace (line s)=b := by
+      funext j
+      obtain ⟨u,sub,le,_,fits⟩ := approx (j+1)
+      exact (congrFun (only u sub le) j).symm.trans (fits j (by omega))
+    cases v with
+    | false => exact ⟨s,Nat.le_refl _,eq⟩
+    | true =>
+      obtain ⟨u,sub,le,away,_⟩ := approx 0
+      exact (away rfl ((only u sub le).trans eq)).elim
+  | succ d ih =>
+    by_cases eq : trace (line s)=b
+    · exact ⟨s,by cases v <;> simp <;> omega,eq⟩
+    have miss : ∃ j, trace (line s) j≠b j := by
+      apply Classical.byContradiction; intro no; apply eq; funext j
+      exact Classical.byContradiction (fun ne => no ⟨j,ne⟩)
+    obtain ⟨j,wrong⟩ := miss
+    let good := fun (i : Int) (N : Nat) => i∉s ∧ ∃ u : List Int, i∈u ∧ s⊆u ∧
+      u.length≤s.length+(d+1) ∧ (v=true → trace (line u)≠b) ∧ Fits (trace (line u)) b N
+    have freq : Often (fun N => ∃ i ∈ sites j, good i N) := by
+      intro N
+      let M := max N (j+1)
+      obtain ⟨u,sub,le,apart,close⟩ := approx M
+      have newSite : ∃ i∈sites j, i∉s ∧ i∈u := by
+        apply Classical.byContradiction; intro none
+        apply wrong
+        have localEq : trace (line s) j = trace (line u) j := by
+          apply cone
+          intro i lo hi
+          have mem := (sites_mem j i).mpr (by omega)
+          by_cases inside : i∈s
+          · simp [line,inside,sub inside]
+          · have outside : i∉u := fun hit => none ⟨i,mem,inside,hit⟩
+            simp [line,inside,outside]
+        exact localEq.trans (close j (by dsimp [M]; omega))
+      obtain ⟨i,mem,out,hit⟩ := newSite
+      exact ⟨M,by dsimp [M]; omega,i,mem,out,u,hit,sub,le,apart,close⟩
+    obtain ⟨i,_,often⟩ := finite_choice _ _ freq
+    have fresh := (often 0).choose_spec.2.1
+    have next : Approx (i::s) ((i::s).length+d) b v := by
+      intro N
+      obtain ⟨M,late,_,u,hit,sub,le,apart,close⟩ := often N
+      exact ⟨u,List.cons_subset.mpr ⟨hit,sub⟩,by simp; omega,apart,
+        fun q hq => close q (by omega)⟩
+    obtain ⟨u,sz,done⟩ := ih (i::s) (List.nodup_cons.mpr ⟨fresh,nd⟩) next
+    exact ⟨u,by simp at sz; omega,done⟩
+
+private theorem limit_budget (k : Nat) (b : Stream) (v : Bool)
+    (h : ∀ N, ∃ u : List Int, u.length≤k ∧ (v=true → trace (line u)≠b) ∧
+      Fits (trace (line u)) b N) :
+    ∃ u : List Int, u.length+(if v then 1 else 0)≤k ∧ trace (line u)=b := by
+  suffices z : Approx [] (([] : List Int).length+k) b v by simpa using prune [] List.nodup_nil k b v z
+  intro N
+  obtain ⟨u,sz,aw,ok⟩ := h N
+  exact ⟨u,by simp,by simpa using sz,aw,ok⟩
+
+private noncomputable def thin (A : Nat → Prop) (seq : Nat → Stream) : Nat → Nat → Prop
+  | 0 => A
+  | n+1 => by
+    classical
+    let prev := thin A seq n
+    let bit := decide (Often (fun i => prev i ∧ seq i n=true))
+    exact fun i => prev i ∧ seq i n=bit
+
+private noncomputable def limitBit (A : Nat → Prop) (seq : Nat → Stream) (n : Nat) : Bool := by
+  classical exact decide (Often (fun i => thin A seq n i ∧ seq i n=true))
+
+private theorem thin_often {A : Nat → Prop} (seq : Nat → Stream) (h : Often A) (n : Nat) :
+    Often (thin A seq n) := by
+  classical
+  induction n with
+  | zero => exact h
+  | succ n ih =>
+    by_cases b : Often (fun i => thin A seq n i ∧ seq i n = true)
+    · simp [thin,b]
+    have split : Often (fun i => (thin A seq n i ∧ seq i n=true) ∨ (thin A seq n i ∧ seq i n=false)) := by
+      intro N
+      obtain ⟨i,le,hi⟩ := ih N
+      refine ⟨i,le,?_⟩
+      cases bit : seq i n with
+      | false => exact Or.inr ⟨hi,bit⟩
+      | true => exact Or.inl ⟨hi,bit⟩
+    simpa [thin,b] using (often_or split).resolve_left b
+
+private theorem thin_prefix (A : Nat → Prop) (seq : Nat → Stream) (n i : Nat) (h : thin A seq n i) :
+    A i ∧ Fits (seq i) (limitBit A seq) n := by
+  induction n with
+  | zero => exact ⟨h,fun _ lt => by omega⟩
+  | succ n ih =>
+    have prev := ih h.1
+    refine ⟨prev.1,fun j lt => ?_⟩
+    by_cases eq : j=n
+    · subst j; exact h.2
+    · exact prev.2 j (by omega)
+
+private theorem compact_subsequence {A : Nat → Prop} (seq : Nat → Stream) (h : Often A) :
+    ∃ b, ∀ n, Often (fun i => A i ∧ Fits (seq i) b n) := by
+  refine ⟨limitBit A seq,fun n N => ?_⟩
+  obtain ⟨i,le,hi⟩ := thin_often seq h n N
+  exact ⟨i,le,thin_prefix A seq n i hi⟩
+
+def AllCheap (b : Stream) (k : Nat) := ∀ j, Budget (tail b j) k
+def Pure (b : Stream) (p : Nat) := 0<p ∧ ∀ j, b (j+p)=b j
+def PeriodicTrap (k : Nat) := ∃ b p, b 0=true ∧ Pure b p ∧ AllCheap b k
+def LocalCycle (k N : Nat) := ∃ b p, b 0=true ∧ Pure b p ∧
+  ∀ a, ∃ u : List Int, u.length≤k ∧ Fits (trace (line u)) (tail b a) N
+def AnchoredInfinite (k : Nat) := ∃ b, b 0=true ∧ AllCheap b k
+def Recurrent (b : Stream) := ∀ n, Often (fun i => Fits (tail b i) b n)
+def UniformlyRecurrent (b : Stream) := ∀ n, ∃ G, ∀ a,
+  ∃ t, a≤t ∧ t<a+G ∧ Fits (tail b t) b n
+
+private theorem line_fin (s : List Int) : Rule30PeriodTwoSideways.FinConfig (line s) := by
+  induction s with
+  | nil => exact ⟨0,by simp [line]⟩
+  | cons a s ih =>
+    obtain ⟨W,clear⟩ := ih
+    refine ⟨max a.natAbs W,fun p big => ?_⟩
+    have ne : p≠a := by intro eq; subst p; omega
+    have prev := clear p (by omega)
+    simpa [line,ne] using prev
+
+private theorem black_often {b : Stream} {k : Nat} (black : b 0=true)
+    (cheap : AllCheap b k) : Often (fun t => b t=true) := by
+  obtain ⟨s,_,eq⟩ := cheap 0
+  have same : trace (line s)=b := eq.trans (funext (fun j => by simp [tail]))
+  have nz : ∃ p, line s p=true := ⟨0,(congrFun same 0).trans black⟩
+  intro N
+  apply Classical.byContradiction; intro no
+  apply Rule30FiniteConfigs.no_column_eventually_constant_finite (line_fin s) nz 0
+  refine ⟨N,false,fun t ht => ?_⟩
+  change trace (line s) t=false
+  rw [same]
+  cases e : b t with
+  | false => rfl
+  | true => exact (no ⟨t,ht,e⟩).elim
+
+/-- Anchoring prevents escape to the zero stream. Only finite realizability
+at every phase is asserted for this compactness step. -/
+theorem infinite_of_persistent_cycles (k : Nat) (cycles : ∀ N, LocalCycle k N) : AnchoredInfinite k := by
+  classical
+  let seq := fun N => (cycles N).choose
+  have props (N : Nat) := (cycles N).choose_spec.choose_spec
+  obtain ⟨b,converges⟩ := compact_subsequence (A:=fun _=>True) seq (fun n => ⟨n,by omega,trivial⟩)
+  have black : b 0=true := by
+    obtain ⟨i,_,_,close⟩ := converges 1 0
+    exact (close 0 (by decide)).symm.trans (props i).1
+  refine ⟨b,black,fun j => ?_⟩
+  obtain ⟨s,size,eq⟩ := limit_budget k (tail b j) false (by
+    intro N
+    obtain ⟨i,large,_,close⟩ := converges (j+N) N
+    obtain ⟨u,sz,ok⟩ := (props i).2.2 j
+    refine ⟨u,sz,by intro impos; contradiction,fun t ht => ?_⟩
+    exact (ok t (by omega)).trans (close (j+t) (by omega)))
+  exact ⟨s,size,eq⟩
+
+private theorem repeat_gives_ep {b : Stream} {i j : Nat} (lt : i<j) (e : tail b i=tail b j) :
+    Rule30Jen.EventuallyPeriodic b := by
+  refine ⟨i,j-i,by omega,fun t ht => ?_⟩
+  have q := congrFun e (t-i)
+  simpa [tail,show i+(t-i)=t by omega,show j+(t-i)=t+(j-i) by omega] using q.symm
+
+/-- A limit of distinct time shifts loses a cell of ancestral cost at
+*every* phase; no period is inferred from coordinatewise convergence. -/
+private theorem lower_limit {b z : Stream} {k : Nat} (cheap : AllCheap b (k+1))
+    (aper : ¬ Rule30Jen.EventuallyPeriodic b)
+    (conv : ∀ n, Often (fun i => Fits (tail b i) z n)) : AllCheap z k := by
+  intro j
+  obtain ⟨s,sz,eq⟩ := limit_budget (k+1) (tail z j) true (by
+    intro N
+    obtain ⟨i,_,c⟩ := conv (j+N) 0
+    obtain ⟨u,late,d⟩ := conv (j+N) (i+1)
+    have make (v : Nat) (close : Fits (tail b v) z (j+N)) (ne : tail b (v+j)≠tail z j) :
+        ∃ s : List Int, s.length≤k+1 ∧ (true=true → trace (line s)≠tail z j) ∧
+          Fits (trace (line s)) (tail z j) N := by
+      obtain ⟨s,sz,eq⟩ := cheap (v+j)
+      refine ⟨s,sz,fun _ h => ne (eq.symm.trans h),fun t ht => ?_⟩
+      rw [eq]
+      simpa only [tail,Nat.add_assoc] using close (j+t) (by omega)
+    by_cases ne : tail b (i+j)=tail z j
+    · apply make u d
+      intro e
+      exact aper (repeat_gives_ep (by omega) (ne.trans e.symm))
+    · exact make i c ne)
+  exact ⟨s,by simp at sz; omega,eq⟩
+
+private theorem trap_mono {k : Nat} (h : PeriodicTrap k) : PeriodicTrap (k+1) := by
+  obtain ⟨b,p,black,per,cheap⟩ := h
+  refine ⟨b,p,black,per,fun j => ?_⟩
+  obtain ⟨s,sz,eq⟩ := cheap j
+  exact ⟨s,by omega,eq⟩
+
+private theorem trap_of_ep {b : Stream} {k : Nat} (black : b 0=true) (cheap : AllCheap b k)
+    (per : Rule30Jen.EventuallyPeriodic b) : PeriodicTrap k := by
+  obtain ⟨T,P,hp,h⟩ := per
+  obtain ⟨u,late,one⟩ := black_often black cheap T
+  refine ⟨tail b u,P,by simpa [tail] using one,⟨hp,fun j => ?_⟩,fun j => ?_⟩
+  · simpa [tail,Nat.add_assoc] using h (u+j) (by omega)
+  · have e : tail (tail b u) j=tail b (u+j) := funext (fun t => by simp [tail,Nat.add_assoc])
+    rw [e]; exact cheap (u+j)
+
+/-- Finite-budget descent produces a possibly different periodic witness. -/
+theorem periodic_trap_of_infinite (k : Nat) (h : AnchoredInfinite k) : PeriodicTrap k := by
+  classical
+  induction k with
+  | zero =>
+    obtain ⟨b,black,cheap⟩ := h
+    obtain ⟨s,sz,eq⟩ := cheap 0
+    have nil : s=[] := List.length_eq_zero_iff.mp (by omega)
+    subst s
+    have clash := (congrFun eq 0).trans black
+    exact (Bool.noConfusion clash)
+  | succ k ih =>
+    obtain ⟨b,black,cheap⟩ := h
+    by_cases ep : Rule30Jen.EventuallyPeriodic b
+    · exact trap_of_ep black cheap ep
+    let seq := fun i => tail b i
+    obtain ⟨z,conv⟩ := compact_subsequence seq (black_often black cheap)
+    have zb : z 0=true := by
+      obtain ⟨i,_,one,fit⟩ := conv 1 0
+      simpa [seq,tail] using (fit 0 (by decide)).symm.trans (by simpa [seq,tail] using one)
+    apply trap_mono (ih ⟨z,zb,lower_limit cheap ep ?_⟩)
+    intro n N
+    obtain ⟨i,late,_,ok⟩ := conv n N
+    exact ⟨i,late,ok⟩
+
+theorem persistent_cycles_iff_periodic_trap (k : Nat) :
+    (∀ N, LocalCycle k N) ↔ PeriodicTrap k := by
+  constructor
+  · exact fun h => periodic_trap_of_infinite k (infinite_of_persistent_cycles k h)
+  · rintro ⟨b,p,black,per,cheap⟩ N
+    refine ⟨b,p,black,per,fun a => ?_⟩
+    obtain ⟨s,sz,eq⟩ := cheap a
+    exact ⟨s,sz,fun t _ => congrFun eq t⟩
+
+/-- For this finite-budget system one may choose the same period at every
+depth, without imposing any bound on the periods of the input witnesses. -/
+theorem uniform_period_if_persistent (k : Nat) (h : ∀ N, LocalCycle k N) :
+    ∃ b p, b 0=true ∧ Pure b p ∧ ∀ N a, ∃ s : List Int,
+      s.length≤k ∧ Fits (trace (line s)) (tail b a) N := by
+  obtain ⟨b,p,anchored,per,cheap⟩ := (persistent_cycles_iff_periodic_trap k).mp h
+  refine ⟨b,p,anchored,per,fun _ a => ?_⟩
+  obtain ⟨s,sz,eq⟩ := cheap a
+  exact ⟨s,sz,fun t _ => congrFun eq t⟩
+
+theorem uniform_implies_recurrent {b : Stream} (u : UniformlyRecurrent b) : Recurrent b := by
+  intro n a
+  obtain ⟨_,h⟩ := u n
+  obtain ⟨t,lo,_,close⟩ := h a
+  exact ⟨t,lo,close⟩
+
+theorem pure_implies_uniform {b : Stream} {p : Nat} (per : Pure b p) : UniformlyRecurrent b := by
+  obtain ⟨hp,per⟩ := per
+  intro n
+  refine ⟨p+1,fun a => ?_⟩
+  let t := (a/p+1)*p
+  have decomp := Nat.mod_add_div a p
+  have rem := Nat.mod_lt a hp
+  rw [Nat.mul_comm p] at decomp
+  refine ⟨t,by dsimp [t]; rw [Nat.succ_mul]; omega,by dsimp [t]; rw [Nat.succ_mul]; omega,fun j _ => ?_⟩
+  have h := Rule30Jen.periodic_mul (T:=0) (fun x _ => per x) (a/p+1) j (by omega)
+  simpa [tail,t,Nat.add_comm j] using h
+
+private theorem pure_of_recurrent_ep {b : Stream} (rec : Recurrent b)
+    (ep : Rule30Jen.EventuallyPeriodic b) : ∃ p, Pure b p := by
+  obtain ⟨T,P,hp,per⟩ := ep
+  refine ⟨P,hp,fun j => ?_⟩
+  obtain ⟨i,late,fit⟩ := rec (j+P+1) T
+  have e := per (i+j) (by omega)
+  exact (fit (j+P) (by omega)).symm.trans
+    ((by simpa [tail,Nat.add_assoc] using e : tail b i (j+P)=tail b i j).trans (fit j (by omega)))
+
+/-- Recurrence of a *particular* bounded-budget orbit forces that same
+stream to be periodic. The arbitrary-limit theorem has a different quantifier. -/
+theorem recurrent_cheap_is_periodic (k : Nat) (b : Stream) (rec : Recurrent b) (cheap : AllCheap b k) :
+    ∃ p, Pure b p := by
+  classical
+  induction k with
+  | zero =>
+    have white (j : Nat) : b j=false := by
+      obtain ⟨s,sz,eq⟩ := cheap j
+      have nil : s=[] := List.length_eq_zero_iff.mp (by omega)
+      subst s
+      simpa [tail,trace,line,evol] using (congrFun eq 0).symm
+    exact ⟨1,by decide,fun j => (white _).trans (white _).symm⟩
+  | succ k ih =>
+    by_cases ep : Rule30Jen.EventuallyPeriodic b
+    · exact pure_of_recurrent_ep rec ep
+    · exact ih (lower_limit cheap ep rec)
+
+def LocalWindows (b : Stream) (k N : Nat) :=
+  ∀ a, ∃ s : List Int, s.length≤k ∧ Fits (trace (line s)) (tail b a) N
+
+/-- There is a uniform finite bound on the white gap following a black bit
+for any seed of bounded weight. The proof uses compactness and the established
+finite-seed exclusion of an eventually white center. -/
+theorem bounded_white_gap (k : Nat) : ∃ G, 0<G ∧ ∀ s : List Int, s.length≤k →
+    trace (line s) 0=true → ∃ t, 0<t ∧ t≤G ∧ trace (line s) t=true := by
+  classical
+  let needle := fun t : Nat => decide (t=0)
+  apply Classical.byContradiction
+  intro no
+  obtain ⟨s,_,eq⟩ := limit_budget k needle false (by
+    intro N
+    have witness : ∃ s : List Int, s.length≤k ∧ trace (line s) 0=true ∧
+        ¬ ∃ t, 0<t ∧ t≤N+1 ∧ trace (line s) t=true := by
+      apply Classical.byContradiction; intro none
+      exact no ⟨N+1,by omega,fun s sz black => Classical.byContradiction
+        (fun missing => none ⟨s,sz,black,missing⟩)⟩
+    obtain ⟨u,sz,black,missing⟩ := witness
+    refine ⟨u,sz,by intro bad; contradiction,fun j hj => ?_⟩
+    by_cases z : j=0
+    · subst j; exact black
+    · cases e : trace (line u) j with
+      | false => simp [needle,z]
+      | true => exact (missing ⟨j,by omega,by omega,e⟩).elim)
+  have nz : ∃ i, line s i=true := ⟨0,congrFun eq 0⟩
+  apply Rule30FiniteConfigs.no_column_eventually_constant_finite (line_fin s) nz 0
+  exact ⟨1,false,fun t ht => (congrFun eq t).trans (by simp [needle,show t≠0 by omega])⟩
+
+/-- Anchored positive cycles, and even nonperiodic admissible walks, have
+a black bit in *every* G consecutive positions once the memory is sufficiently
+deep. Thus the black densities of such fixed-budget cycles cannot tend to zero. -/
+theorem positive_gaps_at_depth (k : Nat) : ∃ G, 0<G ∧
+    ∀ b : Stream, b 0=true → LocalWindows b k (G+1) →
+      ∀ a, ∃ t, a≤t ∧ t<a+G ∧ b t=true := by
+  obtain ⟨G,pos,bound⟩ := bounded_white_gap k
+  refine ⟨G,pos,fun b anchor win a => ?_⟩
+  induction a with
+  | zero => exact ⟨0,by omega,by omega,anchor⟩
+  | succ a ih =>
+    obtain ⟨t,lo,hi,black⟩ := ih
+    by_cases eq : t=a
+    · subst t
+      obtain ⟨s,sz,agree⟩ := win a
+      have start : trace (line s) 0=true := (agree 0 (by omega)).trans black
+      obtain ⟨j,positive,small,one⟩ := bound s sz start
+      exact ⟨a+j,by omega,by omega,(agree j (by omega)).symm.trans one⟩
+    · exact ⟨t,by omega,by omega,black⟩
+
+/-- N counts temporal readings on each edge; the corresponding de Bruijn
+vertex remembers N-1 readings when N≥1. -/
+def HasSufficientDepth (k : Nat) := ∃ N, 0<N ∧ ¬LocalCycle k N
+
+theorem cycle_refines {k k' N M : Nat} (h : LocalCycle k N) (budget : k≤k') (depth : M≤N) :
+    LocalCycle k' M := by
+  obtain ⟨b,p,one,per,windows⟩ := h
+  refine ⟨b,p,one,per,fun a => ?_⟩
+  obtain ⟨s,sz,fit⟩ := windows a
+  exact ⟨s,Nat.le_trans sz budget,fun j hj => fit j (by omega)⟩
+
+theorem sufficient_depth_iff_no_trap (k : Nat) :
+    HasSufficientDepth k ↔ ¬PeriodicTrap k := by
+  classical
+  constructor
+  · rintro ⟨N,_,no⟩ trap
+    exact no ((persistent_cycles_iff_periodic_trap k).mpr trap N)
+  · intro absent
+    apply Classical.byContradiction; intro no
+    apply absent ((persistent_cycles_iff_periodic_trap k).mp ?_)
+    intro N
+    have next : LocalCycle k (N+1) := Classical.byContradiction (fun miss => no ⟨N+1,by omega,miss⟩)
+    exact cycle_refines next (by omega) (by omega)
+
+private theorem tail_budget {b : Stream} {k : Nat} (cheap : Budget b k) (a : Nat) :
+    Budget (tail b a) (3^a*k) := by
+  induction a with
+  | zero =>
+    have eq : tail b 0=b := funext (fun j => by simp [tail])
+    simpa [eq] using cheap
+  | succ a ih =>
+    have eq : shift (tail b a)=tail b (a+1) := by
+      funext t; exact congrArg b (show a+(t+1)=a+1+t by omega)
+    simpa only [eq,Nat.pow_succ,Nat.mul_comm (3^a) 3,Nat.mul_assoc] using shift_budget ih
+
+private theorem trap_for_finite_period {s : List Int} (nz : ∃ p, line s p=true)
+    (ep : Rule30Jen.EventuallyPeriodic (trace (line s))) : ∃ k, PeriodicTrap k := by
+  let b := trace (line s)
+  obtain ⟨T,P,pos,per⟩ := ep
+  have black : ∃ u, T≤u ∧ b u=true := by
+    apply Classical.byContradiction; intro no
+    apply Rule30FiniteConfigs.no_column_eventually_constant_finite (line_fin s) nz 0
+    refine ⟨T,false,fun t late => ?_⟩
+    cases e : evol (line s) t 0 with
+    | false => rfl
+    | true => exact (no ⟨t,late,e⟩).elim
+  obtain ⟨u,late,one⟩ := black
+  let z := tail b u
+  have zp : Pure z P := ⟨pos,fun j => by simpa [z,b,tail,Nat.add_assoc] using per (u+j) (by omega)⟩
+  have cheap := tail_budget (b:=b) (k:=s.length) ⟨s,Nat.le_refl _,rfl⟩ u
+  refine ⟨3^P*(3^u*s.length),z,P,by simpa [z,tail] using one,zp,fun j => ?_⟩
+  let r := j%P
+  have red : tail z j=tail z r := by
+    funext a
+    have e := Rule30Jen.periodic_mul (T:=0) (fun t _ => zp.2 t) (j/P) (r+a) (by omega)
+    have div := Nat.mod_add_div j P
+    rw [Nat.mul_comm P] at div
+    simpa only [tail,show r+a+j/P*P=j+a by dsimp [r]; omega] using e
+  rw [red]
+  obtain ⟨q,sz,eq⟩ := tail_budget cheap r
+  exact ⟨q,Nat.le_trans sz (Nat.mul_le_mul_right _ (Nat.pow_le_pow_right (by decide)
+    (Nat.le_of_lt (Nat.mod_lt j pos)))),eq⟩
+
+/-- A depth for *every* budget is exactly as strong as the finite-seed
+nonperiodicity conjecture, which covers all finite placements on the line. -/
+theorem all_depths_iff_finite_seed_nonperiodicity :
+    (∀ k, HasSufficientDepth k) ↔ ∀ s : List Int, (∃ p, line s p=true) →
+      ¬Rule30Jen.EventuallyPeriodic (trace (line s)) := by
+  constructor
+  · intro depths s nz ep
+    obtain ⟨k,trap⟩ := trap_for_finite_period nz ep
+    exact (sufficient_depth_iff_no_trap k).mp (depths k) trap
+  · intro global k
+    apply (sufficient_depth_iff_no_trap k).mpr
+    rintro ⟨b,p,black,⟨hp,period⟩,cheap⟩
+    obtain ⟨s,_,eq⟩ := cheap 0
+    have same := eq.trans (funext (fun j => by simp [tail]) : tail b 0=b)
+    apply global s ⟨0,(congrFun same 0).trans black⟩
+    rw [same]
+    exact ⟨0,p,hp,fun t _ => period t⟩
+
+theorem depth_forces_singleton_escape (k : Nat) (depth : HasSufficientDepth k) (A : Nat) :
+    ∃ t, A≤t ∧ k<singletonCost t := by
+  classical
+  apply Classical.byContradiction; intro no
+  obtain ⟨u,late,black⟩ := singleton_black_cofinal A
+  apply (sufficient_depth_iff_no_trap k).mp depth
+  apply periodic_trap_of_infinite k
+  refine ⟨tail Rule30Prize.center u,by simpa [tail] using black,fun j => ?_⟩
+  obtain ⟨s,sz,eq⟩ := (singleton_cost_spec (u+j)).1
+  have le : singletonCost (u+j)≤k := by
+    by_cases big : k<singletonCost (u+j)
+    · exact (no ⟨u+j,by omega,big⟩).elim
+    · omega
+  exact ⟨s,Nat.le_trans sz le,eq.trans (funext (fun t => by simp [fromAge,tail,Nat.add_assoc]))⟩
+
+theorem all_depths_suffice (depth : ∀ k, HasSufficientDepth k) : Rule30Prize.Problem1 := by
+  apply problem1_of_unbounded_minimum
+  intro k
+  obtain ⟨t,_,hi⟩ := depth_forces_singleton_escape k (depth k) 0
+  exact ⟨t,hi⟩
+
+def obstructionBit (t : Nat) := decide (t%10 < 2)
+private def obstructionRow : Nat → List Int
+  | 0 => [-6, -5, -4, -3, 0]
+  | 1 => [-7, -5, -3, -1, 0]
+  | 2 => [-11, -8, 11]
+  | 3 => [-13, -11, 7]
+  | 4 => [-13, -12, -6, 9]
+  | 5 => [-13, -11, -9, 5]
+  | 6 => [-13, -10, -9, -4, 5]
+  | 7 => [-11, -9, -7, 3]
+  | 8 => [-11, -8, -7, -2]
+  | 9 => [-12, -9, -7, -5, 1]
+  | _ => []
+set_option maxHeartbeats 10000000 in
+set_option maxRecDepth 20000 in
+private theorem obstruction_checks : (List.range 10).all (fun i =>
+    decide ((obstructionRow i).length≤5) && (List.range 14).all (fun j =>
+      trace (line (obstructionRow i)) j == obstructionBit (i+j))) = true := by decide
+
+/-- The ten rotated windows have individual sparse witnesses. -/
+theorem budget_five_cycle_fourteen : LocalCycle 5 14 := by
+  refine ⟨obstructionBit,10,by decide,⟨by decide,fun j => by simp [obstructionBit]⟩,fun a => ?_⟩
+  let r := a%10
+  have e := List.all_eq_true.mp obstruction_checks r (List.mem_range.mpr (Nat.mod_lt _ (by decide)))
+  obtain ⟨sz,ok⟩ := Bool.and_eq_true_iff.mp e
+  refine ⟨obstructionRow r,of_decide_eq_true sz,fun j hj => ?_⟩
+  have obs := beq_iff_eq.mp (List.all_eq_true.mp ok j (List.mem_range.mpr hj))
+  exact obs.trans (by simp [obstructionBit,tail,r,Nat.mod_add_mod])
+
+private theorem same_block (x y : Stream) (n : Nat) (h : Fits x y n) : readingBlock x n=readingBlock y n := by
+  induction n generalizing x y with
+  | zero => rfl
+  | succ n ih =>
+    rw [readingBlock,readingBlock,h 0 (by omega)]
+    exact congrArg (_ :: ·) (ih _ _ (fun j hj => h (j+1) (by omega)))
+
+theorem rank_excludes_cycle (k r : Nat) (F : List Bool → Nat)
+    (step : ∀ b, Budget b k → (if b 0 then 1 else 0)+F (readingBlock (shift b) r)≤F (readingBlock b r)) :
+    ¬LocalCycle k (r+1) := by
+  rintro ⟨b,p,black,⟨hp,per⟩,win⟩
+  let w := fun a => F (readingBlock (tail b a) r)
+  have edge (a : Nat) : (if b a then 1 else 0)+w (a+1) ≤ w a := by
+    obtain ⟨s,sz,fit⟩ := win a
+    have h := step (trace (line s)) ⟨s,sz,rfl⟩
+    have old := same_block _ _ r (fun j hj => fit j (by omega))
+    have new := same_block (shift (trace (line s))) (tail b (a+1)) r
+      (fun j hj => (fit (j+1) (by omega)).trans (by simp [tail,show a+(j+1)=a+1+j by omega]))
+    have b0 : trace (line s) 0=b a := (fit 0 (by omega)).trans (by simp [tail])
+    rwa [old,new,b0] at h
+  have mono (a d : Nat) : w (a+d)≤w a := by
+    induction d with
+    | zero => exact Nat.le_refl _
+    | succ d ih => rw [← Nat.add_assoc]; have := edge (a+d); omega
+  have loop : w p=w 0 := by
+    apply congrArg F
+    apply same_block
+    intro j _
+    simpa [tail,Nat.add_comm p] using per j
+  have first := edge 0
+  rw [black] at first
+  have rest := mono 1 (p-1)
+  rw [show 1+(p-1)=p by omega,loop] at rest
+  simp at first; omega
+
+/-- The bounded-cost subshift as a subtype of the one-sided binary shift. -/
+def HistorySpace (k : Nat) := {b : Stream // AllCheap b k}
+
+theorem space_shift_closed {b : Stream} {k : Nat} (h : AllCheap b k) (a : Nat) :
+    AllCheap (tail b a) k := by
+  intro j
+  have e : tail (tail b a) j=tail b (a+j) := funext (fun t => by simp [tail,Nat.add_assoc])
+  rw [e]; exact h _
+
+/-- An injection into finite lists of integers witnesses countability. -/
+theorem space_countable_code (k : Nat) : ∃ code : HistorySpace k → List Int,
+    ∀ u v, code u=code v → u=v := by
+  classical
+  let code := fun w : HistorySpace k => (w.property 0).choose
+  refine ⟨code,fun u v e => ?_⟩
+  have a := (u.property 0).choose_spec.2
+  have b := (v.property 0).choose_spec.2
+  apply Subtype.ext
+  funext t
+  have same := congrArg (fun s => trace (line s) t) e
+  have hu := congrFun a t
+  have hv := congrFun b t
+  simpa only [tail,Nat.zero_add] using hu.symm.trans (same.trans hv)
+
+/-- Sequential compactness in the finite-prefix topology. Every neighborhood
+of the limit contains terms arbitrarily far along the supplied sequence. -/
+theorem space_compact (k : Nat) (seq : Nat → Stream) (h : ∀ i, AllCheap (seq i) k) :
+    ∃ b, AllCheap b k ∧ ∀ N A, ∃ i, A≤i ∧ Fits (seq i) b N := by
+  obtain ⟨b,c⟩ := compact_subsequence (A:=fun _ => True) seq (fun n => ⟨n,by omega,trivial⟩)
+  refine ⟨b,fun j => ?_,fun N A => ?_⟩
+  · obtain ⟨s,sz,eq⟩ := limit_budget k (tail b j) false (by
+      intro N
+      obtain ⟨i,_,_,close⟩ := c (j+N) 0
+      obtain ⟨s,sz,eq⟩ := h i j
+      exact ⟨s,sz,by intro bad; contradiction,fun t ht => (congrFun eq t).trans (close (j+t) (by omega))⟩)
+    exact ⟨s,sz,eq⟩
+  · obtain ⟨i,late,_,ok⟩ := c N A
+    exact ⟨i,late,ok⟩
+
+/-- The first Cantor–Bendixson derivative of X_(k+1) lies inside X_k.
+Equality for these invariant spaces is not needed. -/
+theorem space_derivative_drops (k : Nat) (b : Stream)
+    (acc : ∀ N, ∃ c, AllCheap c (k+1) ∧ c≠b ∧ Fits c b N) : AllCheap b k := by
+  intro j
+  obtain ⟨s,sz,eq⟩ := limit_budget (k+1) (tail b j) true (by
+    intro N
+    obtain ⟨c,cheap,apart,close⟩ := acc (j+N)
+    obtain ⟨u,size,eq⟩ := cheap j
+    refine ⟨u,size,fun _ same => apart ?_,fun i hi => (congrFun eq i).trans (close (j+i) (by omega))⟩
+    funext n
+    by_cases early : n<j
+    · exact close n (by omega)
+    · have e := congrFun (eq.symm.trans same) (n-j)
+      simpa [tail,show j+(n-j)=n by omega] using e)
+  exact ⟨s,by simp at sz; omega,eq⟩
+
+/-- The apparent 10-cycle is globally incompatible with *every* finite
+seed, even when the five-cell budget is removed. This is an application
+of the kit's earlier finite-configuration white-run theorem. -/
+theorem obstruction_never_finite (s : List Int) : trace (line s)≠obstructionBit := by
+  intro eq
+  have atTime (t : Nat) : evol (line s) t 0=obstructionBit t := congrFun eq t
+  have nz : ∃ i, line s i=true := ⟨0,(atTime 0).trans (by decide)⟩
+  apply Rule30FiniteWhiteRuns.no_white_run_11_finite (line_fin s) nz 0 0 8 2 (by decide)
+  · intro t _; rw [atTime,atTime]; simp [obstructionBit]
+  · decide
+  · intro j hj; rw [atTime]; simp [obstructionBit,show (2+j)%10=2+j by omega]
+  · exact (atTime 10).trans (by decide)
+  · exact (atTime 11).trans (by decide)
+
+/-- Fifteen readings per edge (fourteen vertex bits) are necessary
+and sufficient for budget five in the local-cycle test. -/
+theorem budget_five_exact_depth (N : Nat) : (¬LocalCycle 5 N) ↔ 15≤N := by
+  obtain ⟨F,step⟩ := five_fixed_rank
+  have exclude : ¬LocalCycle 5 15 := rank_excludes_cycle 5 14 F step
+  constructor
+  · intro no
+    by_cases le : 15≤N
+    · exact le
+    · exact (no (cycle_refines budget_five_cycle_fourteen (by omega) (by omega))).elim
+  · intro high candidate
+    exact exclude (cycle_refines candidate (by omega) high)
+
+end Rule30Submission.Refinement
