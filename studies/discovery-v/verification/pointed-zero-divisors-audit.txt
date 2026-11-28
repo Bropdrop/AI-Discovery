@@ -1,0 +1,9 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+411055cfeb72582b8e6000c6b8700d88aa65c63d84df5a3b9d1fd232bc533e3d  PointedZeroDivisors.lean
+'GovernedDiscovery.ZeroDivisorDrivers.pointed_zero_divisor_full_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GovernedDiscovery.ZeroDivisorDrivers.pointed_zero_divisor_collapse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+replaying PointedZeroDivisors

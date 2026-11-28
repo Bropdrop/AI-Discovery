@@ -1,0 +1,22 @@
+{
+  "catalog_records": 14,
+  "records_with_normalized_map": 13,
+  "records_without_normalized_map": 1,
+  "preselected_lines": 88,
+  "accepted_lines": 19,
+  "rejected_lines": {
+    "additional relational operator": 5,
+    "no isolated equality": 4,
+    "no ordinary A(x) in selected equality": 3,
+    "nonintegral or nonpolynomial quotient": 1,
+    "unsupported source notation": 56
+  },
+  "normalized_maps": {
+    "univariate": 7,
+    "bivariate": 6
+  },
+  "comparison_counts": {
+    "refuted": 901,
+    "identical": 35
+  }
+}

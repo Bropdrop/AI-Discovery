@@ -18,8 +18,14 @@ def main():
         root = Path(dest)
         proofs = root/"lean"
         proofs.mkdir()
-        for source in (BASE/"lean", HERE.parents[1]/"discovery-iv"/"lean", HERE.parent/"lean", HERE.parent/"catalog"/"lean"):
+        catalog = HERE.parent / "catalog"
+        for source in (BASE/"lean", HERE.parents[1]/"discovery-iv"/"lean", HERE.parent/"lean",
+                       catalog/"lean", catalog/"generated"):
             for file in sorted(source.glob("*.lean")):
+                # The published short sample is checked by the catalog verifier.
+                # The complete, identically named generated module supersedes it here.
+                if source == catalog/"lean" and (catalog/"generated"/file.name).is_file():
+                    continue
                 target = proofs/file.name
                 if target.exists():
                     raise ValueError("Conflicting module name: "+file.name)

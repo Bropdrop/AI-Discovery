@@ -1,0 +1,27 @@
+{
+  "catalog_records": 18452,
+  "records_with_normalized_map": 44,
+  "records_without_normalized_map": 18408,
+  "preselected_lines": 1707,
+  "accepted_lines": 51,
+  "rejected_lines": {
+    "additional relational operator": 202,
+    "denominator vanishes at source constant": 1,
+    "exponent outside grammar": 8,
+    "no isolated equality": 164,
+    "no ordinary A(x) in selected equality": 135,
+    "nonintegral or nonpolynomial quotient": 12,
+    "nonordinary generating function": 60,
+    "nonzero or missing offset": 630,
+    "unsupported source notation": 443,
+    "zero constant-in-x row": 1
+  },
+  "normalized_maps": {
+    "univariate": 7,
+    "bivariate": 37
+  },
+  "comparison_counts": {
+    "refuted": 3131,
+    "identical": 37
+  }
+}

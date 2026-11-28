@@ -1,0 +1,7 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+da79043e9237058a15fb3140c131347bb1a643917d33906dc111d705c952e454  BeyondDegreeFamily.lean
+'GovernedDiscovery.BeyondDegreeFamily.family_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.BeyondDegreeFamily.unbounded_nonbinomial_drivers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+replaying BeyondDegreeFamily

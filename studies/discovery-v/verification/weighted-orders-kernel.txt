@@ -1,0 +1,54 @@
+2026-11-28T02:34:17+00:00
+$ lean --version
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+$ git rev-parse HEAD
+formal-conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+$ git rev-parse HEAD
+mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+$ lake env printenv LEAN_PATH
+aa1816dcebc19f706a19e9c3a16173ae355b53daf80d6b605088955f20d97985 FussValuations.lean
+$ lean -j1 -DwarningAsError=true -o /tmp/weighted-fuss-72j7oieb/FussValuations.olean FussValuations.lean
+'GovernedDiscovery.Fuss.digit_sum_valuation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.Fuss.pow_dvd_iff_digits' depends on axioms: [propext, Classical.choice, Quot.sound]
+b3b2ac122d5cb33ddcfc1491dde36cc915686b8d7422f445ae2f6dc4828b398c PrescribedCorrection.lean
+$ lean -j1 -DwarningAsError=true -o /tmp/weighted-fuss-72j7oieb/PrescribedCorrection.olean PrescribedCorrection.lean
+'GeneralizedParity.existsUnique_prescribed_correction' depends on axioms: [propext, Classical.choice, Quot.sound]
+71ea3b82e297be897f456f19daf1b80067df5ec1c3a4557bd23cda4bf7665b0a MarkedDigitCarry.lean
+$ lean -j1 -DwarningAsError=true -o /tmp/weighted-fuss-72j7oieb/MarkedDigitCarry.olean MarkedDigitCarry.lean
+'GovernedDiscovery.MarkedDigitCarry.binomial_digit_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.MarkedDigitCarry.marked_carry_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.MarkedDigitCarry.marked_carry_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ba85b6820771cfd5b582601a02d5d56a6938b25baf98825847b62e72ebf29f20 WeightedFussBallot.lean
+$ lean -j1 -DwarningAsError=true -o /tmp/weighted-fuss-72j7oieb/WeightedFussBallot.olean WeightedFussBallot.lean
+'GovernedDiscovery.WeightedFuss.weight_power_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.WeightedFuss.weight_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+adf08b9b2ac394bc111d384c7639401e85181a212bfa707c3853f7d9de7380de WeightedFussArithmetic.lean
+$ lean -j1 -DwarningAsError=true -o /tmp/weighted-fuss-72j7oieb/WeightedFussArithmetic.olean WeightedFussArithmetic.lean
+'GovernedDiscovery.WeightedFuss.weighted_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.WeightedFuss.order_from_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.WeightedFuss.digits_from_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+d5c7c5770a8eebdab7d32a2b1791fd99174ae8e19d9a239897b1447c62d1d739 WeightedFussOrders.lean
+$ lean -j1 -DwarningAsError=true -o /tmp/weighted-fuss-72j7oieb/WeightedFussOrders.olean WeightedFussOrders.lean
+'GovernedDiscovery.WeightedFuss.source_eq_fuss_number' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.WeightedFuss.unique_weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.WeightedFuss.weighted_prime_resolution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.WeightedFuss.source_digit_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.WeightedFuss.source_prime_power_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.WeightedFuss.natural_source_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.WeightedFuss.natural_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.WeightedFuss.zero_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+$ lean -j1 -DwarningAsError=true WeightedFussAudit.lean
+All 81 theorem declarations passed the transitive axiom audit in 6 modules.
+$ leanchecker -v FussValuations
+replaying FussValuations
+$ leanchecker -v PrescribedCorrection
+replaying PrescribedCorrection
+$ leanchecker -v MarkedDigitCarry
+replaying MarkedDigitCarry
+$ leanchecker -v WeightedFussBallot
+replaying WeightedFussBallot
+$ leanchecker -v WeightedFussArithmetic
+replaying WeightedFussArithmetic
+$ leanchecker -v WeightedFussOrders
+replaying WeightedFussOrders
+2026-11-28T02:35:29+00:00 | PASS | all 6 modules independently kernel-replayed

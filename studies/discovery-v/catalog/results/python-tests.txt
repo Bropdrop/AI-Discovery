@@ -1,0 +1,14 @@
+test_bivariate_cancellation (test_engine.DiscoveryTests.test_bivariate_cancellation) ... ok
+test_bivariate_witness (test_engine.DiscoveryTests.test_bivariate_witness) ... ok
+test_cubic_before_mod_three (test_engine.DiscoveryTests.test_cubic_before_mod_three) ... ok
+test_fail_closed (test_engine.DiscoveryTests.test_fail_closed) ... ok
+test_fuss_expansion_and_survivors (test_engine.DiscoveryTests.test_fuss_expansion_and_survivors) ... ok
+test_generator_rejects_forged_margin (test_engine.DiscoveryTests.test_generator_rejects_forged_margin) ... ok
+test_golden_sample (test_engine.DiscoveryTests.test_golden_sample) ... ok
+test_known_first_difference_including_zero_divisors (test_engine.DiscoveryTests.test_known_first_difference_including_zero_divisors) ... ok
+test_random_fixed_points_independent_expansion (test_engine.DiscoveryTests.test_random_fixed_points_independent_expansion) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.046s
+
+OK

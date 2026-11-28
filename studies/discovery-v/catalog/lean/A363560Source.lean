@@ -47,7 +47,6 @@ theorem septic_exists_unique : ∃! C₇ : PowerSeries (ZMod 3), C₇ = 1+X*C₇
     rwa [hv] at hd
   · intro B hB
     apply hu
-    change B = 1 + X*(Polynomial.X^7 : Polynomial (ZMod 3)).eval₂ C B
     rwa [hv]
 
 /-- Translate the original cubic to its integer coefficient list, then reduce the list. -/
