@@ -1,0 +1,312 @@
+2026-11-28T03:26:03+00:00
+$ lean --version
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+$ git rev-parse HEAD
+formal-conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+$ git rev-parse HEAD
+mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+$ lake env printenv LEAN_PATH
+$ lean -j1 -DwarningAsError=true -o /tmp/composite-repunit-kps90iaf/Mathlib/Tactic/ProxyType.olean Mathlib/Tactic/ProxyType.lean
+$ lean -j1 -DwarningAsError=true -o /tmp/composite-repunit-kps90iaf/Mathlib/Tactic/DeriveFintype.olean Mathlib/Tactic/DeriveFintype.lean
+$ lean -j1 -DwarningAsError=true -o /tmp/composite-repunit-kps90iaf/Mathlib/Computability/Language.olean Mathlib/Computability/Language.lean
+$ lean -j1 -DwarningAsError=true -o /tmp/composite-repunit-kps90iaf/Mathlib/Computability/DFA.olean Mathlib/Computability/DFA.lean
+$ lean -j1 -DwarningAsError=true -o /tmp/composite-repunit-kps90iaf/Mathlib/Algebra/Polynomial/Expand.olean Mathlib/Algebra/Polynomial/Expand.lean
+$ lean -j1 -DwarningAsError=true -o /tmp/composite-repunit-kps90iaf/Mathlib/Algebra/Field/ZMod.olean Mathlib/Algebra/Field/ZMod.lean
+af0e705b6c909b1495e3c45476b477cd14046d36fa0094b7a0ebf4f06968a404 FiniteDriverCore.lean
+$ lean -j1 -DwarningAsError=true -o /tmp/composite-repunit-kps90iaf/FiniteDriverCore.olean FiniteDriverCore.lean
+'GovernedDiscovery.FiniteDriver.polynomial_iff_eventually_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GovernedDiscovery.FiniteDriver.domain_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.FiniteDriver.finite_of_nilpotent_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+8dbf1c4fda98621cd6f4316218d322e8e3f090f9f3cd0061e73c576e789a479c FiniteDriverModular.lean
+$ lean -j1 -DwarningAsError=true -o /tmp/composite-repunit-kps90iaf/FiniteDriverModular.olean FiniteDriverModular.lean
+'GovernedDiscovery.FiniteDriver.unit_finite_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.FiniteDriver.prime_power_approx' depends on axioms: [propext, Classical.choice, Quot.sound]
+386db7a4c4d3f7befd74bfb88166ce7c4a161de3359adb2b38e2df4151a37e1f PointedCoefficients.lean
+$ lean -j1 -DwarningAsError=true -o /tmp/composite-repunit-kps90iaf/PointedCoefficients.olean PointedCoefficients.lean
+'GeneralizedParity.repunitIndex_eq_sum' depends on axioms: [propext, Quot.sound]
+'GeneralizedParity.repunitIndex_mul_add_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedParity.index_iff_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedParity.index_succ_iff' depends on axioms: [propext]
+'GeneralizedParity.coeff_values' depends on axioms: [propext]
+'GeneralizedParity.recurrence_of_coeff_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedParity.coeff_ne_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedParity.coeff_one_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedParity.coeff_one_iff_binary' depends on axioms: [propext, Classical.choice, Quot.sound]
+2c7065933d92f57220453c3396facff36dbcaa3ba38364394324dd976e1f7459 PrimeFrobenius.lean
+$ lean -j1 -DwarningAsError=true -o /tmp/composite-repunit-kps90iaf/PrimeFrobenius.olean PrimeFrobenius.lean
+'GeneralizedParity.integral_correction_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedParity.prime_pow_eq_subst' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedParity.integral_pow_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedParity.prime_equation_iff_residues' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedParity.prime_equation_iff_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedParity.prime_nondivisibility_iff_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+fea7794e7c4a69d94ffc62b3d504255a51099e6b194e0b28ce15804233d44d87 TwistedCoefficients.lean
+$ lean -j1 -DwarningAsError=true -o /tmp/composite-repunit-kps90iaf/TwistedCoefficients.olean TwistedCoefficients.lean
+'GeneralizedParity.twisted_orbit_at' depends on axioms: [propext]
+'GeneralizedParity.twisted_zero_off' depends on axioms: [propext]
+'GeneralizedParity.twisted_support_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedParity.twisted_coeff_values' depends on axioms: [propext]
+'GeneralizedParity.twisted_step_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+053d3f18b3dd7ac412c7684d257fc1781653f51637dc73bd6d6ba1949903b2a5 FrobeniusOverRing.lean
+$ lean -j1 -DwarningAsError=true -o /tmp/composite-repunit-kps90iaf/FrobeniusOverRing.olean FrobeniusOverRing.lean
+'GeneralizedParity.primePower_eq_map_expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedParity.ring_equation_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedParity.ring_equation_iff_residues' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedParity.ring_support_iff_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedParity.integral_primePower_iff_residues' depends on axioms: [propext, Classical.choice, Quot.sound]
+a7f1be5d407910871a5a4a6ac67f2526e1cbcc400e523044bd1a8bbd619e215b SharpArity.lean
+$ lean -j1 -DwarningAsError=true -o /tmp/composite-repunit-kps90iaf/SharpArity.olean SharpArity.lean
+'GeneralizedParity.integral_repunit_support_iff_primePower_arity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GeneralizedParity.mixed_arity_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedParity.mixed_arity_before_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedParity.repunit_support_iff_primePower_arity' depends on axioms: [propext, Classical.choice, Quot.sound]
+a22de59a9ba6a7088104f1b8075c896853890f813152da873d27a41b2ce3b91e CompositeSupport.lean
+$ lean -j1 -DwarningAsError=true -o /tmp/composite-repunit-kps90iaf/CompositeSupport.olean CompositeSupport.lean
+'GovernedDiscovery.gap_successor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.gap_iff_prime_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.integral_composite_support_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+b3b2ac122d5cb33ddcfc1491dde36cc915686b8d7422f445ae2f6dc4828b398c PrescribedCorrection.lean
+$ lean -j1 -DwarningAsError=true -o /tmp/composite-repunit-kps90iaf/PrescribedCorrection.olean PrescribedCorrection.lean
+'GeneralizedParity.existsUnique_prescribed_correction' depends on axioms: [propext, Classical.choice, Quot.sound]
+46e037c6db03376ec90be9ca4c1ef09fc33e4fbf946b7899dc153dca38e2e352 WeightedRepunit.lean
+$ lean -j1 -DwarningAsError=true -o /tmp/composite-repunit-kps90iaf/WeightedRepunit.olean WeightedRepunit.lean
+'GovernedDiscovery.WeightedRepunit.source_support_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.WeightedRepunit.exists_unique_weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.WeightedRepunit.composite_twelve_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.WeightedRepunit.weighted_support_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+5887be8237d4ceca2f82ac1882cf380c781ab90b278256aae12688e8bd4b2cc1 PolynomialRigidity.lean
+$ lean -j1 -DwarningAsError=true -o /tmp/composite-repunit-kps90iaf/PolynomialRigidity.olean PolynomialRigidity.lean
+'GovernedDiscovery.PolynomialRigidity.detects_multipliers_iff_regular' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GovernedDiscovery.PolynomialRigidity.first_difference_general' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GovernedDiscovery.PolynomialRigidity.first_discrepancy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.PolynomialRigidity.prefix_iff_of_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.PolynomialRigidity.rigidity_iff_of_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.PolynomialRigidity.first_discrepancy_at_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GovernedDiscovery.PolynomialRigidity.rigidity_at_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+6eb2b2f23c22f2cd59a62bf873c0a0566d503e8e7796efb04aaeef1a5ce1649a BoundedMultiplierGap.lean
+$ lean -j1 -DwarningAsError=true -o /tmp/composite-repunit-kps90iaf/BoundedMultiplierGap.olean BoundedMultiplierGap.lean
+'GovernedDiscovery.PolynomialRigidity.degree_bounded_iff_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+0834746fd31b644bb22fbc7fc2ff2b29bc2bf75c82f8e4fe59eeaf1912b2ca09 WeightedSubstitution.lean
+$ lean -j1 -DwarningAsError=true -o /tmp/composite-repunit-kps90iaf/WeightedSubstitution.olean WeightedSubstitution.lean
+'GovernedDiscovery.WeightedRepunit.bounded_polynomial_support_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+38e98565272548f0afae9d1336bcb98f402843f4334dcb7e254cec60b878b3ac PointedPolynomialExistence.lean
+$ lean -j1 -DwarningAsError=true -o /tmp/composite-repunit-kps90iaf/PointedPolynomialExistence.olean PointedPolynomialExistence.lean
+'GovernedDiscovery.PolynomialRigidity.gains_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.PolynomialRigidity.solution_equation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.PolynomialRigidity.existsUnique_pointed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.PolynomialRigidity.existsUnique_at_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+d4cde90b4d8af7c8384293047f0d367e196ffb29a125f8b4bb8377bd5497deb0 NonunitBinomialSupport.lean
+$ lean -j1 -DwarningAsError=true -o /tmp/composite-repunit-kps90iaf/NonunitBinomialSupport.olean NonunitBinomialSupport.lean
+'GovernedDiscovery.NonunitBinomial.existsUnique_binomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.NonunitBinomial.slope_two_mod_twenty_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.NonunitBinomial.cancel_slope' depends on axioms: [propext, Quot.sound]
+'GovernedDiscovery.NonunitBinomial.quotient_one_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.NonunitBinomial.arbitrary_slope_support_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+a4d0682f9c88680f24e8d67f71499717ac5dec42a0e3d35c0db9490b8c1ab7eb NonunitPolynomialSupport.lean
+$ lean -j1 -DwarningAsError=true -o /tmp/composite-repunit-kps90iaf/NonunitPolynomialSupport.olean NonunitPolynomialSupport.lean
+'GovernedDiscovery.NonunitPolynomial.factor_solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.NonunitPolynomial.all_bounded_drivers_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+40d1d0b8ed8ef028a844eb426e59210b11f6f4476b4fe765bfe317fee04ecf56 FiniteDriverAllSlopes.lean
+$ lean -j1 -DwarningAsError=true -o /tmp/composite-repunit-kps90iaf/FiniteDriverAllSlopes.olean FiniteDriverAllSlopes.lean
+'GovernedDiscovery.FiniteDriver.finite_iff_all_slopes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.FiniteDriver.finite_iff_bounded_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+413c2b112d88117bd9ac844469d5e869e22513dc195f378dd680ba62d2b5a057 SparseRepunitTail.lean
+$ lean -j1 -DwarningAsError=true -o /tmp/composite-repunit-kps90iaf/SparseRepunitTail.olean SparseRepunitTail.lean
+'GovernedDiscovery.SparseTail.decompose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.SparseTail.tail_thin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.SparseTail.tail_unbounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.SparseTail.unbounded_of_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+3388ec46dd3421b7e8b064f6b3216f3e1bb23090d8108e511cf350ab8fffac3c PrimeSupportWitness.lean
+$ lean -j1 -DwarningAsError=true -o /tmp/composite-repunit-kps90iaf/PrimeSupportWitness.olean PrimeSupportWitness.lean
+'GovernedDiscovery.PrimeSupportWitness.exists_prime_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+a0fd227a7aac9355efbe6a4bc7e2df8cf31bb9227102e537cfc7c251d005b7ed ImplicitDiagonal.lean
+$ lean -j1 -DwarningAsError=true -o /tmp/composite-repunit-kps90iaf/ImplicitDiagonal.olean ImplicitDiagonal.lean
+'GovernedDiscovery.ImplicitDiagonal.eval_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.ImplicitDiagonal.source_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+9621db5928e23cabb55e422aa9427a67d76b65cc9c129bad8c98b39b1fc81c3c BivariateSourceDiagonal.lean
+$ lean -j1 -DwarningAsError=true -o /tmp/composite-repunit-kps90iaf/BivariateSourceDiagonal.olean BivariateSourceDiagonal.lean
+'GovernedDiscovery.BivariateSource.rational_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.BivariateSource.diagonal_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+1d5c15ca6ea97c3aa5c929701622888a16873bcf69c95604aad35818fd425469 MultivariateCartier.lean
+$ lean -j1 -DwarningAsError=true -o /tmp/composite-repunit-kps90iaf/MultivariateCartier.olean MultivariateCartier.lean
+'GovernedDiscovery.MultivariateCartier.section_mul_expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.MultivariateCartier.rational_transition' depends on axioms: [propext, Classical.choice, Quot.sound]
+847987e4d518fd1f03ccc2a52d66c6f0fd4d74bfa96afe87ac88bc98aa17db9e CartierPrimePower.lean
+$ lean -j1 -DwarningAsError=true -o /tmp/composite-repunit-kps90iaf/CartierPrimePower.olean CartierPrimePower.lean
+'GovernedDiscovery.MultivariateCartier.power_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.MultivariateCartier.frobenius_denominator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.MultivariateCartier.prime_power_transition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ef6290e33fb16a888d6cd7af62bc09d0cbfe746cbe4be0578a4cab6b46fb7479 CartierDigitMachine.lean
+$ lean -j1 -DwarningAsError=true -o /tmp/composite-repunit-kps90iaf/CartierDigitMachine.olean CartierDigitMachine.lean
+'GovernedDiscovery.MultivariateCartier.word_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+ed937b23944703b95171176d4436efaee564b43c0c51b25b1ddcf911f936346e FinitePolynomialBox.lean
+$ lean -j1 -DwarningAsError=true -o /tmp/composite-repunit-kps90iaf/FinitePolynomialBox.olean FinitePolynomialBox.lean
+'GovernedDiscovery.FinitePolynomialBox.coefficientTable_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+9c36ef2a03faa08d2dbd8d49fd9475b8902562daf9e166bd6b2208043cfe892b FiniteCartierMachine.lean
+$ lean -j1 -DwarningAsError=true -o /tmp/composite-repunit-kps90iaf/FiniteCartierMachine.olean FiniteCartierMachine.lean
+'GovernedDiscovery.MultivariateCartier.boxStep_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.MultivariateCartier.finite_rational_diagonal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GovernedDiscovery.MultivariateCartier.finite_rational_diagonal_nat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+9ba6a0a0c304f2902abf35fcbcf02d7edbd821796ccd39b3444bf223aacd2d07 CartierStateBound.lean
+$ lean -j1 -DwarningAsError=true -o /tmp/composite-repunit-kps90iaf/CartierStateBound.olean CartierStateBound.lean
+'GovernedDiscovery.MultivariateCartier.box_state_card_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+f7c0e273aeed746a238b59178f67f1791a14ddd47d97fa291eed54027f843459 SourceCoefficientMachine.lean
+$ lean -j1 -DwarningAsError=true -o /tmp/composite-repunit-kps90iaf/SourceCoefficientMachine.olean SourceCoefficientMachine.lean
+'GovernedDiscovery.SourceCoefficientMachine.map_solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.SourceCoefficientMachine.source_rational' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.SourceCoefficientMachine.source_coefficients' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GovernedDiscovery.SourceCoefficientMachine.source_dfa' depends on axioms: [propext, Classical.choice, Quot.sound]
+5496253480300dcff1fb1b06e6beeb96060fa3c8d4a5bbd4ffcdc5982b159636 RepunitGapObstruction.lean
+$ lean -j1 -DwarningAsError=true -o /tmp/composite-repunit-kps90iaf/RepunitGapObstruction.olean RepunitGapObstruction.lean
+'GovernedDiscovery.RepunitGap.gap_ratio_dvd' depends on axioms: [propext, Quot.sound]
+'GovernedDiscovery.RepunitGap.prime_base_forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+ee4a90671f5be2c7f062e3f03c091e57cbc7bd148d7690fd51b7c0976e003225 ForeignBaseBound.lean
+$ lean -j1 -DwarningAsError=true -o /tmp/composite-repunit-kps90iaf/ForeignBaseBound.olean ForeignBaseBound.lean
+'GovernedDiscovery.ForeignBase.foreign_length_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+5a0b5399f9fd898444ab15127aad47d696145e7a156153611c08187a038e262a LacunaryComposition.lean
+$ lean -j1 -DwarningAsError=true -o /tmp/composite-repunit-kps90iaf/LacunaryComposition.olean LacunaryComposition.lean
+'GovernedDiscovery.LacunaryComposition.polynomial_residues' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.LacunaryComposition.polynomial_expand_contract' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GovernedDiscovery.LacunaryComposition.eval_expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+4a929e08543c344bf652157c2913faee000d9a2d24af4744e1d6b6ed263da2d2 RepunitDegreeDescent.lean
+$ lean -j1 -DwarningAsError=true -o /tmp/composite-repunit-kps90iaf/RepunitDegreeDescent.olean RepunitDegreeDescent.lean
+'GovernedDiscovery.RepunitDegreeDescent.degree_eq_of_unbounded_thin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+7acabf0ca0e889bb00903b28a2d2acc8a7d0240dca645ae7baa759c0305a638a PrimeRepunitRigidity.lean
+$ lean -j1 -DwarningAsError=true -o /tmp/composite-repunit-kps90iaf/PrimeRepunitRigidity.olean PrimeRepunitRigidity.lean
+'GovernedDiscovery.PrimeRepunitRigidity.binomial_amplitudes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.PrimeRepunitRigidity.unbounded_thin_iff_binomial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GovernedDiscovery.PrimeRepunitRigidity.no_holes_and_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+b7b1e07a4f31415cf6f1836dcb0b706f5f86344747b59d4115a3818c4e079d50 AutomaticRepunitRadix.lean
+$ lean -j1 -DwarningAsError=true -o /tmp/composite-repunit-kps90iaf/AutomaticRepunitRadix.olean AutomaticRepunitRadix.lean
+'GovernedDiscovery.AutomaticRepunitRadix.foreign_support_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GovernedDiscovery.AutomaticRepunitRadix.radix_forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.AutomaticRepunitRadix.driver_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+8f9a19be64340611f1c5026ffa06e31145a178a699ba0f6a5765bbf4d2c3296b SourceRepunitClassification.lean
+$ lean -j1 -DwarningAsError=true -o /tmp/composite-repunit-kps90iaf/SourceRepunitClassification.olean SourceRepunitClassification.lean
+'GovernedDiscovery.SourceRepunitClassification.no_holes_and_values' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GovernedDiscovery.SourceRepunitClassification.foreign_source_cutoff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GovernedDiscovery.SourceRepunitClassification.source_radix_forced' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GovernedDiscovery.SourceRepunitClassification.unbounded_thin_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+bcad41e7dfcea69f529d115a0cc5de4a07ab8ae7a5c906fd5a824865cc41533a CompositeRepunitNoHoles.lean
+$ lean -j1 -DwarningAsError=true -o /tmp/composite-repunit-kps90iaf/CompositeRepunitNoHoles.olean CompositeRepunitNoHoles.lean
+'GovernedDiscovery.CompositeRepunitNoHoles.full_support_and_residues' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GovernedDiscovery.CompositeRepunitNoHoles.thin_unbounded_iff_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+$ lean -j1 -DwarningAsError=true RepunitRigidityAudit.lean
+All 406 theorem declarations passed the transitive axiom audit in 36 modules.
+$ leanchecker -v FiniteDriverCore
+replaying FiniteDriverCore
+$ leanchecker -v FiniteDriverModular
+replaying FiniteDriverModular
+$ leanchecker -v PointedCoefficients
+replaying PointedCoefficients
+$ leanchecker -v PrimeFrobenius
+replaying PrimeFrobenius
+$ leanchecker -v TwistedCoefficients
+replaying TwistedCoefficients
+$ leanchecker -v FrobeniusOverRing
+replaying FrobeniusOverRing
+$ leanchecker -v SharpArity
+replaying SharpArity
+$ leanchecker -v CompositeSupport
+replaying CompositeSupport
+$ leanchecker -v PrescribedCorrection
+replaying PrescribedCorrection
+$ leanchecker -v WeightedRepunit
+replaying WeightedRepunit
+$ leanchecker -v PolynomialRigidity
+replaying PolynomialRigidity
+$ leanchecker -v BoundedMultiplierGap
+replaying BoundedMultiplierGap
+$ leanchecker -v WeightedSubstitution
+replaying WeightedSubstitution
+$ leanchecker -v PointedPolynomialExistence
+replaying PointedPolynomialExistence
+$ leanchecker -v NonunitBinomialSupport
+replaying NonunitBinomialSupport
+$ leanchecker -v NonunitPolynomialSupport
+replaying NonunitPolynomialSupport
+$ leanchecker -v FiniteDriverAllSlopes
+replaying FiniteDriverAllSlopes
+$ leanchecker -v SparseRepunitTail
+replaying SparseRepunitTail
+$ leanchecker -v PrimeSupportWitness
+replaying PrimeSupportWitness
+$ leanchecker -v ImplicitDiagonal
+replaying ImplicitDiagonal
+$ leanchecker -v BivariateSourceDiagonal
+replaying BivariateSourceDiagonal
+$ leanchecker -v MultivariateCartier
+replaying MultivariateCartier
+$ leanchecker -v CartierPrimePower
+replaying CartierPrimePower
+$ leanchecker -v CartierDigitMachine
+replaying CartierDigitMachine
+$ leanchecker -v FinitePolynomialBox
+replaying FinitePolynomialBox
+$ leanchecker -v FiniteCartierMachine
+replaying FiniteCartierMachine
+$ leanchecker -v CartierStateBound
+replaying CartierStateBound
+$ leanchecker -v SourceCoefficientMachine
+replaying SourceCoefficientMachine
+$ leanchecker -v RepunitGapObstruction
+replaying RepunitGapObstruction
+$ leanchecker -v ForeignBaseBound
+replaying ForeignBaseBound
+$ leanchecker -v LacunaryComposition
+replaying LacunaryComposition
+$ leanchecker -v RepunitDegreeDescent
+replaying RepunitDegreeDescent
+$ leanchecker -v PrimeRepunitRigidity
+replaying PrimeRepunitRigidity
+$ leanchecker -v AutomaticRepunitRadix
+replaying AutomaticRepunitRadix
+$ leanchecker -v SourceRepunitClassification
+replaying SourceRepunitClassification
+$ leanchecker -v CompositeRepunitNoHoles
+replaying CompositeRepunitNoHoles
+2026-11-28T03:29:40+00:00 | PASS | all 36 local modules independently kernel-replayed

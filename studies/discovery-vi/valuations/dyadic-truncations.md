@@ -57,7 +57,7 @@ Thus the difference of term valuations at an arbitrary prime $p$ is the sum of t
 | 3 | 4 | 1 | 2 | 0 | 2 |
 | 5 | 4 | 0 | 2 | 1 | 0 |
 
-The first row excludes $e=0$ from the universal dyadic theorem. The next two rows rule out arbitrary cutoffs and even cutoffs as replacements. Both larger and smaller residual orders occur. The last rows rule out the direct substitution of 3 or 5 for the prime in the theorem. The exact adjacent relation still holds in each case. [Independent tests](../tests/check_dyadic.py) · [Results](../verification/independent-tests.txt)
+The first row excludes $e=0$ from the universal dyadic theorem. The next two rows rule out arbitrary cutoffs and even cutoffs as replacements. Both larger and smaller residual orders occur. The last rows rule out the direct substitution of 3 or 5 for the prime in the theorem. The exact adjacent relation still holds in each case. [Independent tests](../dossiers/valuations/tests/check_dyadic.py) · [Results](../dossiers/valuations/verification/independent-tests.txt)
 
 ### The deficit at even cutoffs is unbounded
 

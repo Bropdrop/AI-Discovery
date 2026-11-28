@@ -34,6 +34,6 @@ For example, modulo 12 at slope 2 the coefficient moduli start $12,6,3,3,3,\ldot
 
 ## Verification and scope
 
-Lean 4.33.1 proves the ring statement for every commutative ring and the canonical result for every positive modulus. The separate Python grid recomputes seven solution coefficients from the defining equation using Horner evaluation and direct convolutions. It tests every polynomial of degree at most three modulo each integer from one through eight and also checks signed first discrepancies. [Grid implementation](../check_values.py) · [Grid results](../verification/canonical-grid.txt) · [Clean kernel replay](../verification/clean-replay.txt)
+Lean 4.33.1 proves the ring statement for every commutative ring and the canonical result for every positive modulus. The separate Python grid recomputes seven solution coefficients from the defining equation using Horner evaluation and direct convolutions. It tests every polynomial of degree at most three modulo each integer from one through eight and also checks signed first discrepancies. [Grid implementation](../dossiers/values/check_values.py) · [Grid results](../dossiers/values/verification/canonical-grid.txt) · [Clean kernel replay](../dossiers/values/verification/clean-replay.txt)
 
 The degree bound in the finite test is the maximum degree of the two actual inputs. There is no uniform cutoff across unrestricted polynomial degrees. These identities follow from formal polynomial division by $Y$ and the filtration by powers of $x$; no claim of historical priority is required.

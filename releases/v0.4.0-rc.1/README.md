@@ -4,6 +4,8 @@ This branch is a draft for independent review. It builds on the published PR #3 
 
 ## Download and verify
 
+[Evidence ZIP](Discovery-VI-Evidence-v0.4.0-rc.1.zip) · [Incremental Git bundle](AI-Discovery-v0.4.0-rc.1.bundle) · [Asset SHA-256](ASSETS.sha256) · [Per-file SHA-256](PAYLOAD.sha256) · [Source commit](SOURCE_COMMIT)
+
 The ZIP includes the research tree, all local proof sources, both new manuscripts, prior manuscripts, engine and curator records, a complete integrated verification transcript, toolchain/dependency pins and a member-by-member SHA-256 ledger. The compiler executable and the third-party Mathlib cache are obtained from the pinned upstream distributions. The incremental Git bundle carries the research commits after PR #3. It requires the baseline Git object graph. The ZIP can be used independently of that bundle.
 
 ```sh

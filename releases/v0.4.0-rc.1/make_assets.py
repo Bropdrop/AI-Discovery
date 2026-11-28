@@ -13,7 +13,8 @@ BRANCH = "research/governed-discovery-v0.4.0-rc.1"
 NAME = "Discovery-VI-Evidence-" + VERSION
 INCLUDE = ["studies", "publications", "registry", "governance", "PROVENANCE.md",
            "README.md", "DISCOVERY-IV.md", "DISCOVERY-V.md", "DISCOVERY-VI.md",
-           str(REL / "README.md"), str(REL / "make_assets.py")]
+           str(REL / "README.md"), str(REL / "make_assets.py"),
+           "reviews/v0.4.0-rc.1/verify_public.py"]
 
 def git(repo, *args):
     return subprocess.check_output(["git", "-C", str(repo), *map(str, args)])

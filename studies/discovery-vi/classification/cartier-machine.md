@@ -31,7 +31,7 @@ The machine declaration is noncomputable in Lean because it uses Mathlib power-s
 
 ## Verification
 
-The clean replay used Lean 4.33.1 at commit `819816b2e0a3bf405af45ae5c7af2491d8f5bee6` and Mathlib at `0df444a360eaa60ab8c11dca51a86af692955474`. All six modules were rebuilt and each replayed with `leanchecker`. The transitive axiom audit covered 37 theorem declarations and allowed only `propext`, `Classical.choice`, and `Quot.sound`. [Replay transcript](verification/clean-replay.txt)
+The clean replay used Lean 4.33.1 at commit `819816b2e0a3bf405af45ae5c7af2491d8f5bee6` and Mathlib at `0df444a360eaa60ab8c11dca51a86af692955474`. All six modules were rebuilt and each replayed with `leanchecker`. The transitive axiom audit covered 37 theorem declarations and allowed only `propext`, `Classical.choice`, and `Quot.sound`. [Replay transcript](../dossiers/cartier/verification/clean-replay.txt)
 
 With the pinned Lean binaries on `PATH` and the pinned dependency checkout prepared, run the following commands from this directory. The first command checks the six source hashes, the public verifier and the dependency lock, and builds in a fresh temporary directory. The second checks 30 rational series at indices 0 through 64 against independent coefficient division, including a central-binomial closed formula for each tested modulus.
 

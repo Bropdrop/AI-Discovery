@@ -4,7 +4,7 @@
 \pdfsuppressptexinfo=15
 \usepackage[T1]{fontenc}
 \usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,microtype}
-\usepackage[margin=1in]{geometry}
+\usepackage[margin=.9in]{geometry}
 \usepackage[colorlinks=true,linkcolor=blue,urlcolor=blue,citecolor=blue]{hyperref}
 \newtheorem{theorem}{Theorem}
 \newtheorem{lemma}[theorem]{Lemma}
@@ -76,6 +76,12 @@ Over any $\Z/m$ with $m\ge2$, an unbounded support of $S_P$ contained in $D_d$ e
 \begin{proof}
 Normalize as in the lemma. At least one prime $p\mid q$ has nonconstant $\bar B$. The solution reduced modulo $p$ has unbounded support, contained in that modulo $q$ and hence in $D_d$. Prime-field descent gives its entire support $D_d$, forcing equality after lifting. For every other prime $\ell\mid q$, an unbounded primary component would, by the lemma applied to that component, have unbounded reduction modulo $\ell$. The same argument would give $d=\ell^s$, impossible.
 \end{proof}
+The witness prime also satisfies $p\nmid c$. Otherwise the reduced normalized driver $B$ has degree at most one, whereas the field theorem forces degree $d\ge2$. The normalized binomial has constant $1$ and leading coefficient $P_dc^{d-1}$ modulo $p$. Consequently the original coefficients obey
+\[
+ [x^{R_{k+1}}]S_P\equiv c(P_dc^{d-1})^k \pmod p.
+\]
+Thus one original residue field detects the whole target even when another prime divides the slope.
+
 For example, modulo $12$, $1+8Y^3+6Y^{12}$ has ternary repunit support. Modulo three its binomial reduction supplies the full target. Modulo four its solution is $x+2x^{13}$; both indices are ternary repunits. Higher terms can change coefficient values and leave support unchanged, even at unit slope.
 
 \section{Finite decision from the input polynomial}\label{sec:machine}
@@ -89,6 +95,13 @@ $[Y^{n-1}]P^n-[Y^{n-2}]P'P^{n-1}$; a negative coefficient index contributes zero
 For each $p^a\parallel m$ let $M=p^{a-1}$ and start with $T=NQ^{M-1}$. For a digit $i$ replace $T$ by $\Lambda_{i,i}(TQ^{(p-1)M})$, where $\Lambda_{i,i}$ keeps bidegrees congruent to $(i,i)$ modulo $p$ and contracts them. The identities $Q^{pM}=Q(X^p,Y^p)^M$ modulo $p^a$ and $Q(0,0)=1$ show inductively that the constant term is the original coefficient after reading the base-$p$ index. A bidegree box containing the starting numerator and at least $M$ times the coordinate degrees of $Q$ is invariant. The residue ring and box are finite. This is the rational diagonal construction of Rowland and Yassawi \cite{ry}.
 
 In each foreign base inspect the reachable and coaccessible canonical-word graph. A cycle yields a forbidden coefficient by the three-word lemma; without a cycle enumerate its finite language and check membership in $D_d$. If $d$ is no power of a prime dividing $m$, the remaining finite union cannot fill $D_d$. Otherwise, for the unique compatible base $p$, compare its nonzero language together with the finite foreign exceptions against the regular positive $D_{p^r}$ language. Its canonical words are $1(0^{r-1}1)^*$ in little-endian notation. A finite product search either exhausts all states or returns a witness. The same construction compares two arbitrary supports at a single prime power. For arbitrary mixed moduli the CRT union describes support equality exactly, but the method above only decides the prescribed-target problem in that generality.
+
+One can also give a finite prefix criterion without running the graph algorithm. For $p^a\parallel m$, let $b_p$ be the maximum of the total degree of $NQ^{M-1}$ and $M\deg Q$ after reduction modulo $p^a$. Set $H_p=(p^a)^{(b_p+1)^2}$ and $K=\max_{p\mid m}p^{H_p(d+6)}$. For $m\ge2$, the following two finite tests together characterize $\supp S_P=D_d$.
+\begin{enumerate}
+\item Some $p\mid q$ and some $j\ge1$ within the input degree have $P_jc^{j-1}\not\equiv0\pmod p$.
+\item Every nonzero coefficient with index $n<K$ occurs in $D_d$.
+\end{enumerate}
+The first condition is exactly infinitude. For the second, a foreign-base canonical machine with $s$ states has an off-target witness of length below $3s$ whenever its language is not contained in the target. To see this, if a word of length at least $s$ is accepted, choose a shortest such word. Deleting a loop of length at most $s$ leaves a shorter accepted word, now of length below $s$. Deletion, the original word and one extra traversal therefore all have length below $3s$. They cannot all represent repunits by the three-word lemma. The bit recording canonicality gives $s\le 2H_p$. In a compatible base, the product with the target recognizer has at most $H_p(r+3)$ states for $d=p^r$. A shortest witness is shorter than that count. The stated $K$ dominates both bounds. The no-holes theorem converts infinitude and containment into equality. There is also a test using just the coefficient values: equality of supports holds if and only if their indicators agree at every $0\le n\le dK+1$. Indeed any finite local support of a canonical finite machine has no accepted word with a repeatable state, and so has indices below $p^{2H_p}$. Thus a finite global support ends before $K$. A target repunit lies strictly above $K$ and at most $dK+1$, by the recursion and monotonicity. Agreement on this prefix therefore excludes finite support and proves containment by the preceding bound. The uniform bound is deliberately coarse; the implementation explores reachable states instead.
 
 \section{Boundaries and attribution}
 No fixed number of initial coefficients, independent of driver degree, identifies repunit support. Over $\mathbf F_2$, adding $Y^{2n+3}$ to $1+Y^2$ leaves all coefficients below degree $2n+4$ unchanged and introduces a coefficient there. This positive even index is never a binary repunit. In $\Z/6$, $1+3Y^2+4Y^3$ generates the union of binary and ternary positive repunits. The sparse intersection theorem \cite{ab} precludes automaticity of this union in any single integer base $k\ge2$; it cannot be multiplicatively dependent with both 2 and 3. These examples concern the information an observation can identify. They do not establish undecidability of general mixed-base equality.

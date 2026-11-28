@@ -6,15 +6,15 @@ Let $m\ge1$, $P(Y)=\sum_{i=0}^d b_iY^i$ over $\mathbb Z/m$, and $S(x)=xP(S(x))$.
 $$
                   b_i c^{i-1}=0\pmod p.
 $$
-The executable Boolean in the fourth Lean module accepts the modulus, the constant coefficient, and the list of higher coefficient representatives. Its reflection theorem identifies its return value with finite support of the actual series and allows trailing zeros and noncanonical representatives. [Executable decision](lean/FiniteDriverDecision.lean)
+The executable Boolean in the fourth Lean module accepts the modulus, the constant coefficient, and the list of higher coefficient representatives. Its reflection theorem identifies its return value with finite support of the actual series and allows trailing zeros and noncanonical representatives. [Executable decision](../lean/FiniteDriverDecision.lean)
 
-Coefficients on the left can be replaced by any integer representatives. When $q=1$ the solution is zero. When $c$ is a unit, the test simply asks whether the driver reduces to a constant polynomial modulo every prime divisor of $m$. For $m=p^a$ in a finite case with unit slope, $a$ polynomial iterations beginning from zero recover the exact answer. [All-slopes finite decision](lean/FiniteDriverAllSlopes.lean) · [Unit-slope and prime-power theorems](lean/FiniteDriverModular.lean)
+Coefficients on the left can be replaced by any integer representatives. When $q=1$ the solution is zero. When $c$ is a unit, the test simply asks whether the driver reduces to a constant polynomial modulo every prime divisor of $m$. For $m=p^a$ in a finite case with unit slope, $a$ polynomial iterations beginning from zero recover the exact answer. [All-slopes finite decision](../lean/FiniteDriverAllSlopes.lean) · [Unit-slope and prime-power theorems](../lean/FiniteDriverModular.lean)
 
 ## Why the prime test decides both sides
 
 First work with a unit $c$. Suppose $S$ is a polynomial and reduce its defining identity modulo a prime $p\mid m$. Write $Q$ for its reduced polynomial. The identity $Q=x\bar P(Q)$ implies $\bar P(Q)\ne0$, for otherwise $Q=0$ and $\bar P(0)=\bar c\ne0$. Degrees over the field thus give $\deg Q=1+(\deg\bar P)\deg Q$, forcing $\deg\bar P=0$.
 
-Conversely, let $t=\prod_{p\mid m}p$. If every nonconstant coefficient is divisible by each of these primes, write $P=c+tH$ in $(\mathbb Z/m)[Y]$. For $F(T)=xP(T)$, the divisibility $U-V\mid H(U)-H(V)$ shows that $t^n$ divides $S-F^n(0)$ for every $n$. Since $t^m=0$ in the residue ring, $S=F^m(0)$ is a polynomial. If $m=p^a$, one may use $t=p$, so that $a$ steps suffice. [Common-factor and domain proof](lean/FiniteDriverCore.lean)
+Conversely, let $t=\prod_{p\mid m}p$. If every nonconstant coefficient is divisible by each of these primes, write $P=c+tH$ in $(\mathbb Z/m)[Y]$. For $F(T)=xP(T)$, the divisibility $U-V\mid H(U)-H(V)$ shows that $t^n$ divides $S-F^n(0)$ for every $n$. Since $t^m=0$ in the residue ring, $S=F^m(0)$ is a polynomial. If $m=p^a$, one may use $t=p$, so that $a$ steps suffice. [Common-factor and domain proof](../lean/FiniteDriverCore.lean)
 
 For arbitrary $c$, set
 $$
@@ -33,7 +33,7 @@ For the sharper degree bound, expand $T=xB(T)$ as a sum of rooted ordered trees,
 * In $\mathbb Z/8$, the driver $2+2Y+Y^2$ has the polynomial solution $2x+4x^2+4x^3$. Its quadratic coefficient is a unit modulo 2. The effective modulus is $q=4$ and the coefficient in the normalized driver is $2$.
 * Still in $\mathbb Z/8$, $P=2+Y$ gives $S=2x/(1-x)$ with infinitely many nonzero coefficients; both source equations have zero reduction modulo 2.
 * In $\mathbb Z/6$ the unit-slope driver $1+2Y$ is constant modulo 2 and has a nonconstant reduction modulo 3. Its support is infinite.
-* The independent test covers all 11,025 polynomials of degree at most two over the rings $\mathbb Z/m$ for $1\le m\le14$. In the 1,685 finite cases it checks exact equality $F(S)=S$ as polynomials. In every tested infinite case the candidate $F^e(0)$ fails that exact equality. The universal classification follows from the proof. [Test program](tests/check_finite.py) · [Transcript](verification/independent-tests.txt)
+* The independent test covers all 11,025 polynomials of degree at most two over the rings $\mathbb Z/m$ for $1\le m\le14$. In the 1,685 finite cases it checks exact equality $F(S)=S$ as polynomials. In every tested infinite case the candidate $F^e(0)$ fails that exact equality. The universal classification follows from the proof. [Test program](../dossiers/finiteness/tests/check_finite.py) · [Transcript](../dossiers/finiteness/verification/independent-tests.txt)
 
 ## General ring context and attribution
 

@@ -1,0 +1,60 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+1614d5db2f02cee040e8318b0c53efb2c889e94f3bc67f01074b408fcaa235d5 PrescribedSupportPrefix.lean
++ lean -DwarningAsError=true -o /tmp/prescribed-prefix-r8u6p8zu/PrescribedSupportPrefix.olean PrescribedSupportPrefix.lean
+'GovernedDiscovery.PrescribedSupportPrefix.prescribed_support_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GovernedDiscovery.PrescribedSupportPrefix.compatible_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.PrescribedSupportPrefix.thin_iff_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.PrescribedSupportPrefix.exact_iff_finite_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+dc5cfede10f1763b13ed8b9c3b6128716b9e286fa03cb873053632c26a6a5c0c FiniteSourceCutoff.lean
++ lean -DwarningAsError=true -o /tmp/prescribed-prefix-r8u6p8zu/FiniteSourceCutoff.olean FiniteSourceCutoff.lean
+'GovernedDiscovery.FiniteSourceCutoff.canonical_finite_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.FiniteSourceCutoff.source_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+7ece67c5e093240895dc19cadbcf430bbb07f2166289ad0e65a4c8735087ca52 PurePrefix.lean
++ lean -DwarningAsError=true -o /tmp/prescribed-prefix-r8u6p8zu/PurePrefix.olean PurePrefix.lean
+'GovernedDiscovery.PrescribedSupportPrefix.exact_iff_only_coefficients' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
++ lean -DwarningAsError=true Audit.lean
+FiniteSourceCutoff | GovernedDiscovery.FiniteSourceCutoff.canonical_finite_bound | #[propext, Classical.choice, Quot.sound]
+FiniteSourceCutoff | GovernedDiscovery.FiniteSourceCutoff.canonical_finite_bound._proof_1_1 | #[propext, Classical.choice, Quot.sound]
+FiniteSourceCutoff | GovernedDiscovery.FiniteSourceCutoff.grow | #[propext, Classical.choice, Quot.sound]
+FiniteSourceCutoff | GovernedDiscovery.FiniteSourceCutoff.grow._proof_1_1 | #[propext, Classical.choice, Quot.sound]
+FiniteSourceCutoff | GovernedDiscovery.FiniteSourceCutoff.grow._proof_1_2 | #[propext, Classical.choice, Quot.sound]
+FiniteSourceCutoff | GovernedDiscovery.FiniteSourceCutoff.grow._proof_1_3 | #[propext, Classical.choice, Quot.sound]
+FiniteSourceCutoff | GovernedDiscovery.FiniteSourceCutoff.source_cutoff | #[propext, Classical.choice, Quot.sound]
+FiniteSourceCutoff | GovernedDiscovery.FiniteSourceCutoff.source_cutoff._proof_1_1 | #[propext, Classical.choice, Quot.sound]
+FiniteSourceCutoff | _private.FiniteSourceCutoff.0.GovernedDiscovery.FiniteSourceCutoff.numerical | #[propext]
+PrescribedSupportPrefix | GovernedDiscovery.PrescribedSupportPrefix.compatible_prefix | #[propext, Classical.choice, Quot.sound]
+PrescribedSupportPrefix | GovernedDiscovery.PrescribedSupportPrefix.exact_iff_finite_test | #[propext, Classical.choice, Quot.sound]
+PrescribedSupportPrefix | GovernedDiscovery.PrescribedSupportPrefix.prescribed_support_iff | #[propext, Classical.choice, Quot.sound]
+PrescribedSupportPrefix | GovernedDiscovery.PrescribedSupportPrefix.thin_iff_prefix | #[propext, Classical.choice, Quot.sound]
+PrescribedSupportPrefix | _private.PrescribedSupportPrefix.0.GovernedDiscovery.PrescribedSupportPrefix.primary_prefix | #[propext, Classical.choice, Quot.sound]
+PrescribedSupportPrefix | _private.PrescribedSupportPrefix.0.GovernedDiscovery.PrescribedSupportPrefix.primary_prefix._proof_1_1 | #[propext, Quot.sound]
+PrescribedSupportPrefix | _private.PrescribedSupportPrefix.0.GovernedDiscovery.PrescribedSupportPrefix.primary_prefix._proof_1_2 | #[propext, Classical.choice, Quot.sound]
+PrescribedSupportPrefix | _private.PrescribedSupportPrefix.0.GovernedDiscovery.PrescribedSupportPrefix.primary_prefix._proof_1_3 | #[propext, Classical.choice, Quot.sound]
+PrescribedSupportPrefix | _private.PrescribedSupportPrefix.0.GovernedDiscovery.PrescribedSupportPrefix.short_accepted | #[propext, Classical.choice, Quot.sound]
+PrescribedSupportPrefix | _private.PrescribedSupportPrefix.0.GovernedDiscovery.PrescribedSupportPrefix.spelling | #[propext, Classical.choice, Quot.sound]
+PrescribedSupportPrefix | _private.PrescribedSupportPrefix.0.GovernedDiscovery.PrescribedSupportPrefix.value_eq_digits | #[propext]
+PurePrefix | GovernedDiscovery.PrescribedSupportPrefix.exact_iff_only_coefficients | #[propext, Classical.choice, Quot.sound]
+PurePrefix | GovernedDiscovery.PrescribedSupportPrefix.exact_iff_only_coefficients._proof_1_1 | #[propext, Classical.choice, Quot.sound]
+PurePrefix | GovernedDiscovery.PrescribedSupportPrefix.exact_iff_only_coefficients._proof_1_2 | #[propext, Classical.choice, Quot.sound]
+PurePrefix | GovernedDiscovery.PrescribedSupportPrefix.finite_cutoff | #[propext, Classical.choice, Quot.sound]
+PurePrefix | _private.PurePrefix.0.GovernedDiscovery.PrescribedSupportPrefix.finite_primary | #[propext, Classical.choice, Quot.sound]
+PurePrefix | _private.PurePrefix.0.GovernedDiscovery.PrescribedSupportPrefix.finite_primary._proof_1_1 | #[propext, Quot.sound]
+PurePrefix | _private.PurePrefix.0.GovernedDiscovery.PrescribedSupportPrefix.finite_primary._proof_1_2 | #[propext, Classical.choice, Quot.sound]
+PurePrefix | _private.PurePrefix.0.GovernedDiscovery.PrescribedSupportPrefix.nearby | #[propext, Classical.choice, Quot.sound]
+PurePrefix | _private.PurePrefix.0.GovernedDiscovery.PrescribedSupportPrefix.nearby._proof_1_1 | #[propext, Quot.sound]
+PurePrefix | _private.PurePrefix.0.GovernedDiscovery.PrescribedSupportPrefix.nearby._proof_1_2 | #[propext, Quot.sound]
+PurePrefix | _private.PurePrefix.0.GovernedDiscovery.PrescribedSupportPrefix.nearby._proof_1_3 | #[propext, Classical.choice, Quot.sound]
+Transitive axiom allowlist passed for 31 project theorems.
++ leanchecker -v PrescribedSupportPrefix
+replaying PrescribedSupportPrefix
++ leanchecker -v FiniteSourceCutoff
+replaying FiniteSourceCutoff
++ leanchecker -v PurePrefix
+replaying PurePrefix
+PASS. Recompiled three modules, audited all theorems and replayed all kernels.
