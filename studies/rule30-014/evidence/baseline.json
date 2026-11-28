@@ -1,0 +1,79 @@
+{
+  "baseline": "0aa36449589d590716c739bae37973307c49dd5d",
+  "method": "Public immutable raw manifests matched local copies. Every locally listed file matched its digest. Previous remote branch heads were checked by git ls-remote.",
+  "checked_day_utc": "2026-11-28",
+  "manifests": {
+    "studies/rule30-001/SHA256SUMS": {
+      "sha256": "a5ef309ed4011ea5be023354de5c911273794fa308ef1cf45073b064c38a7cd7",
+      "entries": 13
+    },
+    "studies/rule30-002/SHA256SUMS": {
+      "sha256": "c0a16a6dcdc3ced1c4e463bcf9da126a70b22913eb094fd36654efaa5c3a04e5",
+      "entries": 18
+    },
+    "studies/rule30-003/SHA256SUMS": {
+      "sha256": "f568a9df77a317d13343104344bf87671a7d99396b7b75ef90edf559b13900d5",
+      "entries": 16
+    },
+    "studies/rule30-004/SHA256SUMS": {
+      "sha256": "42725f205415385b3d1df5668da379d18258e91296e6dc6062d54dc801937f91",
+      "entries": 14
+    },
+    "studies/rule30-005/SHA256SUMS": {
+      "sha256": "49bb5a4624a8982b1954492883c03b31614795f9411b5236240a3eec3b7dfdb3",
+      "entries": 14
+    },
+    "studies/rule30-006/SHA256SUMS": {
+      "sha256": "cba585f0ab1cd7dfe52ebb1900ee382569d3fec50ac313f99fd5b260ca537a3c",
+      "entries": 15
+    },
+    "studies/rule30-006-transfer/SHA256SUMS": {
+      "sha256": "7fff12d3e09b854dbedf89019565ab4f9257c23650dbc243135f6887ed3ced66",
+      "entries": 10
+    },
+    "studies/rule30-007/SHA256SUMS": {
+      "sha256": "0cfa6c631f6ce06a425786a70a75154644555b6873793ea5d68c4267fce5f4bd",
+      "entries": 14
+    },
+    "studies/rule30-008/SHA256SUMS": {
+      "sha256": "85caf84eec93e8a5777d651b0e3c37b530f3dd5cb5eda5757f0615dd09055dbe",
+      "entries": 15
+    },
+    "studies/rule30-009/SHA256SUMS": {
+      "sha256": "eda767057c5ece4b122e35340e87f14a13ae0a36c9304389a86423252afdf362",
+      "entries": 21
+    },
+    "studies/rule30-009-barriers/SHA256SUMS": {
+      "sha256": "82075f4aa0c285647d527ce52c3a98f24d63129b8e1bb8039eabae8a9be37d0c",
+      "entries": 8
+    },
+    "studies/rule30-009-collective/SHA256SUMS": {
+      "sha256": "19cf10b14306d9c268a50ab6b38e958132049045bac1c7f192ae46793db347ce",
+      "entries": 11
+    },
+    "studies/rule30-009-refinement/SHA256SUMS": {
+      "sha256": "6469a83c94b3b5551b8e490683fc5584107a11d5d91ec65831e8fd8d748262e5",
+      "entries": 13
+    },
+    "studies/rule30-009-scaling/SHA256SUMS": {
+      "sha256": "1e232948acf3b4fe13daee72a18646778fdd27f4e9ab8336c48d2378e9866c7a",
+      "entries": 13
+    },
+    "studies/rule30-010/SHA256SUMS": {
+      "sha256": "d5c88493455cedd95b15107a08a1f5971957cbe28d24e939e2184de1c5708972",
+      "entries": 10
+    },
+    "studies/rule30-011/SHA256SUMS": {
+      "sha256": "fba945197613a04172f09b329a7c8b2af0731cf086a571f027a27a89932e6364",
+      "entries": 5
+    },
+    "studies/rule30-012/SHA256SUMS": {
+      "sha256": "fcdb56dbf4b981866b31a90d71a3ca72a2d85d576566f1c289a840ce69a19149",
+      "entries": 7
+    },
+    "studies/rule30-013/SHA256SUMS": {
+      "sha256": "de04543137568679a717315ce48ecb62c03d577331865a2e11dc2f3974369520",
+      "entries": 8
+    }
+  }
+}
