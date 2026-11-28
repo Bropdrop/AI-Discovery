@@ -1,0 +1,34 @@
+{
+  "checked_utc": "2026-11-28T15:00:24.908938+00:00",
+  "parent": "7069d1e2949c5cf8664087ea466ee4726f850016",
+  "branch": "research/rule30-007",
+  "official_kit": "5fb591588cfa869bfdc47946799b5ddd70a903d1",
+  "toolchain": "leanprover/lean4:v4.35.0",
+  "verification": {
+    "primary": {
+      "verdict": "pass",
+      "claim": "partial",
+      "headlines": 50,
+      "all_local_declarations_checked": 344,
+      "verifiedTargets": [],
+      "newAxioms": [],
+      "standalone_leanchecker": true,
+      "source_sha256": "fe2e3f59125a87a28791181700c65c4ce8013a4ee6c3ef75951b780d04cabe2e"
+    },
+    "independent": {
+      "verdict": "pass",
+      "claim": "partial",
+      "headlines": 50,
+      "all_local_declarations_checked": 344,
+      "verifiedTargets": [],
+      "newAxioms": [],
+      "standalone_leanchecker": true,
+      "source_sha256": "fe2e3f59125a87a28791181700c65c4ce8013a4ee6c3ef75951b780d04cabe2e"
+    }
+  },
+  "credits": [
+    "David Boyd (Bropdrop), research direction",
+    "OpenAI Codex, mathematics, implementation, replay and preservation",
+    "Wolfram Rule30PrizeKit and earlier contributors, imported foundations"
+  ]
+}
