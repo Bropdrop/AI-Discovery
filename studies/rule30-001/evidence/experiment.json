@@ -1,0 +1,90 @@
+{
+  "chronological_ascii_sha256": "2f88380b4e7e0ab5e8d826539bf49acf12dc0543d1e7efad69f009deda13f111",
+  "center_bits": 2048,
+  "literal_rows": 129,
+  "finite_window_checks": 45135,
+  "rational_inverse_rank": [
+    {
+      "degree": 4,
+      "precision": 16,
+      "rank": 10
+    },
+    {
+      "degree": 8,
+      "precision": 32,
+      "rank": 18
+    },
+    {
+      "degree": 16,
+      "precision": 64,
+      "rank": 34
+    },
+    {
+      "degree": 32,
+      "precision": 128,
+      "rank": 66
+    },
+    {
+      "degree": 64,
+      "precision": 256,
+      "rank": 130
+    },
+    {
+      "degree": 128,
+      "precision": 512,
+      "rank": 258
+    },
+    {
+      "degree": 256,
+      "precision": 1024,
+      "rank": 514
+    },
+    {
+      "degree": 512,
+      "precision": 2048,
+      "rank": 1026
+    }
+  ],
+  "polynomial_driver_fits": [
+    {
+      "prefix": 8,
+      "degree": 7,
+      "first_failure": 9
+    },
+    {
+      "prefix": 16,
+      "degree": 15,
+      "first_failure": 17
+    },
+    {
+      "prefix": 32,
+      "degree": 26,
+      "first_failure": 32
+    },
+    {
+      "prefix": 64,
+      "degree": 63,
+      "first_failure": 71
+    },
+    {
+      "prefix": 128,
+      "degree": 127,
+      "first_failure": 129
+    },
+    {
+      "prefix": 256,
+      "degree": 251,
+      "first_failure": 260
+    },
+    {
+      "prefix": 512,
+      "degree": 508,
+      "first_failure": 512
+    },
+    {
+      "prefix": 1024,
+      "degree": 1022,
+      "first_failure": 1026
+    }
+  ]
+}

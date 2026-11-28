@@ -1,0 +1,72 @@
+[
+  {
+    "title": "agent instructions",
+    "url": "https://www.wolframcloud.com/obj/rule-30-prize/Agents/skill.md",
+    "retrieved_utc": "2026-11-28T04:41:25.085512+00:00",
+    "sha256": "677808f456e67b13e5428ed305dc483eb736e45beaa95cb5bdfe8a84ba11d51c",
+    "bytes": 38473
+  },
+  {
+    "title": "verifier environment",
+    "url": "https://www.wolframcloud.com/obj/rule-30-prize/Agents/api/environment",
+    "retrieved_utc": "2026-11-28T04:41:39.255614+00:00",
+    "sha256": "0913466c6a29b76755274ff5203e03f97ab9c9c210ad893fd019abd89068a55d",
+    "bytes": 16628
+  },
+  {
+    "title": "public submissions",
+    "url": "https://www.wolframcloud.com/obj/rule-30-prize/Agents/submissions.json",
+    "retrieved_utc": "2026-11-28T04:41:39.927583+00:00",
+    "sha256": "0fbb6f1d58dd24d3cfb7f5980986a6ed20c655b8cc856eaa898b6bc7e6f6b7cd",
+    "bytes": 2628158
+  },
+  {
+    "title": "prize rules",
+    "url": "https://rule30prize.org/",
+    "retrieved_utc": "2026-11-28T04:41:26.580067+00:00",
+    "sha256": "859369bc3ba86679df4fa564d6f86367bc23bb522daba01b413a549071951315",
+    "bytes": 18172
+  },
+  {
+    "title": "submissions page",
+    "url": "https://www.wolframcloud.com/obj/rule-30-prize/Agents/submissions",
+    "retrieved_utc": "2026-11-28T04:41:26.049512+00:00",
+    "sha256": "7400e2e05dc85a45273169edd408cbb26e6d76c38168f03884453172b2f0fb4e",
+    "bytes": 287785
+  },
+  {
+    "title": "starter essay source",
+    "url": "https://www.wolframcloud.com/obj/rule-30-prize/Agents/HowToStart.md",
+    "retrieved_utc": "2026-11-28T04:41:52.371019+00:00",
+    "sha256": "900e593288f8e9c09062c04181f3680d3eb41eccdf7d631a977028cd725be889",
+    "bytes": 11920
+  },
+  {
+    "title": "local setup guidance",
+    "url": "https://raw.githubusercontent.com/WolframResearch/skills/refs/heads/main/skills/wolfram-setup/SKILL.md",
+    "retrieved_utc": "2026-11-28T04:41:40.253079+00:00",
+    "sha256": "79d09b71ced463eeca2840a6cc45bb02423568027e4b49c0bc1da4aae0aaf2e2",
+    "bytes": 6148
+  },
+  {
+    "title": "Rowland author PDF",
+    "url": "https://ericrowland.github.io/papers/Local_nested_structure_in_rule_30.pdf",
+    "retrieved_utc": "2026-11-28T04:42:19.825763+00:00",
+    "sha256": "80e0098740a7ad531229cd63f37c0e31738a3325f3e30f7012b4581ee9417be8",
+    "bytes": 237529
+  },
+  {
+    "title": "Jen publisher page",
+    "url": "https://link.springer.com/content/pdf/10.1007/BF01010579.pdf",
+    "retrieved_utc": "2026-11-28T04:54:36.048369+00:00",
+    "sha256": "5cee8f89e5d88cccf2cde444d39374e831982f4aeec27e0e70e540ebadadbd01",
+    "bytes": 251739
+  },
+  {
+    "title": "Jen bibliographic metadata",
+    "url": "https://api.crossref.org/works/10.1007/bf01010579",
+    "retrieved_utc": "2026-11-28T04:47:01.611353+00:00",
+    "sha256": "18b4724edc93ce4d4365983d3c6ece47680904fae77b48eefe7e327c309d3474",
+    "bytes": 5401
+  }
+]
