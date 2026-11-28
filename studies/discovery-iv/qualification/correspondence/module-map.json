@@ -1,0 +1,1037 @@
+{
+  "A186997Arithmetic": {
+    "scope_and_limit": "2-adic arithmetic of the candidate leading and nonleading terms. The indices h>0, k and l have distinct upper/lower restrictions in even and odd degrees. This file does not define the OEIS series.",
+    "source": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/A186997Arithmetic.lean",
+    "sha256": "0c0f0296a8d563d05b032b0b4745664da49f00761741a90a6ba1aaa444a1c13d",
+    "roles": {
+      "AUTHORED_PUBLIC_THEOREM": 12,
+      "GENERATED_AUXILIARY": 28,
+      "AUTHORED_PRIVATE_HELPER": 4
+    },
+    "named_targets": [],
+    "indirect_registered_targets": [
+      "core.A186997.bala-resolution"
+    ]
+  },
+  "A186997Dominance": {
+    "scope_and_limit": "Finite sums whose uniquely least-valent term dominates. The distinguished term and strict inequalities are necessary; two terms of equal order can cancel.",
+    "source": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/A186997Dominance.lean",
+    "sha256": "a0231b829f3f93af9817ece324e0fbf880332382e2c5a12379787f46325f9fb2",
+    "roles": {
+      "AUTHORED_PUBLIC_THEOREM": 4,
+      "GENERATED_AUXILIARY": 4
+    },
+    "named_targets": [],
+    "indirect_registered_targets": [
+      "core.A186997.bala-resolution"
+    ]
+  },
+  "A186997LogDerivative": {
+    "scope_and_limit": "Differential coefficient divisibility over integer power series is stated as ordinary divisibility, including cases with j=0. Turning it into a valuation inequality needs nonzero factors.",
+    "source": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/A186997LogDerivative.lean",
+    "sha256": "a93425434e9667ce18895ba8e66600e1a68ba5b9d6e55f2a4bad3a742b4de79c",
+    "roles": {
+      "AUTHORED_PUBLIC_THEOREM": 5,
+      "GENERATED_AUXILIARY": 1
+    },
+    "named_targets": [],
+    "indirect_registered_targets": [
+      "core.A186997.bala-resolution"
+    ]
+  },
+  "A186997Resolution": {
+    "scope_and_limit": "Combines series uniqueness, nonzero coefficients and Catalan valuations; this is the bridge to both original Bala identities. n≥2 for the even formula is essential.",
+    "source": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/A186997Resolution.lean",
+    "sha256": "9d52ab15a8caf1b471823a7a499062de728cdc34fdbab00e4d4552248735c5c7",
+    "roles": {
+      "REGISTERED_TARGET_OR_SUPPORT": 4,
+      "AUTHORED_PUBLIC_THEOREM": 4,
+      "GENERATED_AUXILIARY": 28,
+      "AUTHORED_PRIVATE_HELPER": 2
+    },
+    "named_targets": [
+      "core.A186997.bala-resolution"
+    ],
+    "indirect_registered_targets": [
+      "core.A186997.bala-resolution"
+    ]
+  },
+  "A186997Series": {
+    "scope_and_limit": "Constructs the parent integer quartic series from the Catalan series, proves its equation and uniqueness, and expresses its coefficients as a finite difference. The explicit shift from degree N of xA to N−1 of A is substantive.",
+    "source": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/A186997Series.lean",
+    "sha256": "cca9381b2250f28b969aeeefe528388db5f560a07a3c9c030d0eb909234c558e",
+    "roles": {
+      "GENERATED_AUXILIARY": 7,
+      "AUTHORED_PUBLIC_THEOREM": 16,
+      "AUTHORED_PRIVATE_HELPER": 3
+    },
+    "named_targets": [],
+    "indirect_registered_targets": [
+      "core.A186997.bala-resolution"
+    ]
+  },
+  "AdditionalExamplesDerivative": {
+    "scope_and_limit": "OEIS A397588 starts at index 1. The formal derivative equation includes a(0)=0 and establishes the uniquely normalized coefficient model, also at the formal degree 0.",
+    "source": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/AdditionalExamplesDerivative.lean",
+    "sha256": "d20644734244a46a4df6296c3c5d13cb4e40096ca9532cea49ff9a467d632a73",
+    "roles": {
+      "GENERATED_AUXILIARY": 19,
+      "REGISTERED_TARGET_OR_SUPPORT": 1,
+      "AUTHORED_PUBLIC_THEOREM": 6,
+      "AUTHORED_PRIVATE_HELPER": 2
+    },
+    "named_targets": [
+      "A397588.parity"
+    ],
+    "indirect_registered_targets": [
+      "A397588.parity"
+    ]
+  },
+  "AdditionalExamplesFactorial": {
+    "scope_and_limit": "OEIS A222013 and A222014 use different numerator/denominator exponents. Reciprocal series represent units with constant 1; finite truncation is justified degree by degree. Their two parity proofs have earlier public predecessors.",
+    "source": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/AdditionalExamplesFactorial.lean",
+    "sha256": "cdcb1a4b65204c1123c6060e3b73626fb8e242ce33a96429017e03a421241845",
+    "roles": {
+      "GENERATED_AUXILIARY": 82,
+      "AUTHORED_PUBLIC_THEOREM": 9,
+      "REGISTERED_TARGET_OR_SUPPORT": 2,
+      "AUTHORED_PRIVATE_HELPER": 11
+    },
+    "named_targets": [
+      "A222013.parity",
+      "A222014.parity"
+    ],
+    "indirect_registered_targets": [
+      "A222013.parity",
+      "A222014.parity"
+    ]
+  },
+  "BinaryParity": {
+    "scope_and_limit": "Elementary integer-valued Cauchy convolution modulo two. Its zero-index offset and the unpaired even-degree term are essential for the stated iff.",
+    "source": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/BinaryParity.lean",
+    "sha256": "077f74417e2e173fd0bb1de83b31dba7bbce1d4cf823e5839dd2fcbac57981b2",
+    "roles": {
+      "AUTHORED_PUBLIC_THEOREM": 4,
+      "GENERATED_AUXILIARY": 17,
+      "REGISTERED_TARGET_OR_SUPPORT": 1,
+      "AUTHORED_PRIVATE_HELPER": 3
+    },
+    "named_targets": [
+      "core.frobenius-support"
+    ],
+    "indirect_registered_targets": [
+      "A222013.parity",
+      "A222014.parity",
+      "A268300.parity",
+      "A268301.parity",
+      "A368633.parity",
+      "A368634.parity",
+      "A368635.parity",
+      "A397588.parity",
+      "core.frobenius-support",
+      "core.hanna-odd-tail",
+      "core.hanna-parameter"
+    ]
+  },
+  "CompositeSupport": {
+    "scope_and_limit": "Support is the nonzero residue modulo m, not being a unit. Modulus and arity exceed one; an arbitrary integer lift satisfies the indicated correction mE.",
+    "source": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/CompositeSupport.lean",
+    "sha256": "a22de59a9ba6a7088104f1b8075c896853890f813152da873d27a41b2ce3b91e",
+    "roles": {
+      "AUTHORED_PUBLIC_THEOREM": 2,
+      "REGISTERED_TARGET_OR_SUPPORT": 4,
+      "GENERATED_AUXILIARY": 16,
+      "AUTHORED_PRIVATE_HELPER": 3
+    },
+    "named_targets": [
+      "core.composite-support"
+    ],
+    "indirect_registered_targets": [
+      "core.composite-support",
+      "core.first-nonzero-gap"
+    ]
+  },
+  "DigitAutomaton": {
+    "scope_and_limit": "Word evaluation tracks the least-significant-digit-first state transitions. General equivalence assumes the given outputs/zero transition where stated; individual words include leading zeros.",
+    "source": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/DigitAutomaton.lean",
+    "sha256": "c5be34c06cf589f1eac9f2cb6d319168d07d473f2cb6b81801558ca0b9c45846",
+    "roles": {
+      "GENERATED_AUXILIARY": 27,
+      "AUTHORED_PUBLIC_THEOREM": 10
+    },
+    "named_targets": [],
+    "indirect_registered_targets": [
+      "core.digit-inverse",
+      "core.digit-inverse-fibbinary",
+      "failed.digit-incompatible-zero"
+    ]
+  },
+  "DigitAutomatonSeries": {
+    "scope_and_limit": "Dilation X→X^d models the digit system on series over a commutative semiring. Dilation/substitution has radix restrictions; its result does not classify all algebraic series.",
+    "source": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/DigitAutomatonSeries.lean",
+    "sha256": "e9e2fc7e4ce231a944c2d2abcd0440e76229e115625a1490702e291467d9124e",
+    "roles": {
+      "AUTHORED_PUBLIC_THEOREM": 2,
+      "REGISTERED_TARGET_OR_SUPPORT": 1,
+      "GENERATED_AUXILIARY": 2,
+      "AUTHORED_PRIVATE_HELPER": 1
+    },
+    "named_targets": [
+      "core.digit-inverse"
+    ],
+    "indirect_registered_targets": [
+      "core.digit-inverse",
+      "core.digit-inverse-fibbinary"
+    ]
+  },
+  "DigitDesign": {
+    "scope_and_limit": "Unique normalized solutions require compatible prescribed outputs. Explicit Boolean and natural-number counterexamples refute dropping compatibility and normalization separately.",
+    "source": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/DigitDesign.lean",
+    "sha256": "4ead5a3ad4b379ad67dd93081732ab86a05de0b09c6483fa87f6d9e3e4294d6e",
+    "roles": {
+      "GENERATED_AUXILIARY": 3,
+      "REGISTERED_TARGET_OR_SUPPORT": 3
+    },
+    "named_targets": [
+      "core.digit-inverse",
+      "failed.digit-incompatible-zero",
+      "failed.digit-unnormalized-uniqueness"
+    ],
+    "indirect_registered_targets": [
+      "core.digit-inverse",
+      "core.digit-inverse-fibbinary",
+      "failed.digit-incompatible-zero",
+      "failed.digit-unnormalized-uniqueness"
+    ]
+  },
+  "DigitDesignExample": {
+    "scope_and_limit": "The no-adjacent-ones sequence has three residual states and the stated scalar series law; the finite prefix is illustrative. Identification with A085357 uses its published Fibbinary characterization.",
+    "source": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/DigitDesignExample.lean",
+    "sha256": "171c1b74a03d699acbce0d27e6a90b59319e1c2693bd594ee3393117987057fa",
+    "roles": {
+      "GENERATED_AUXILIARY": 33,
+      "AUTHORED_PUBLIC_THEOREM": 2,
+      "REGISTERED_TARGET_OR_SUPPORT": 3,
+      "AUTHORED_PRIVATE_HELPER": 9
+    },
+    "named_targets": [
+      "core.digit-inverse-fibbinary"
+    ],
+    "indirect_registered_targets": [
+      "core.digit-inverse-fibbinary"
+    ]
+  },
+  "DigitIntegralLift": {
+    "scope_and_limit": "Mod-m reduction of an integer series is controlled by a correction precisely with a coherent digit system. It does not uniquely choose an integer lift of residue data.",
+    "source": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/DigitIntegralLift.lean",
+    "sha256": "5028c5f4175da96e247268c9c5cf9e661cfb12445d6f407f6f21583a3241dded",
+    "roles": {
+      "AUTHORED_PUBLIC_THEOREM": 1,
+      "GENERATED_AUXILIARY": 2,
+      "REGISTERED_TARGET_OR_SUPPORT": 1
+    },
+    "named_targets": [
+      "core.digit-inverse"
+    ],
+    "indirect_registered_targets": [
+      "core.digit-inverse"
+    ]
+  },
+  "DigitKernel": {
+    "scope_and_limit": "The finite-realization theorem applies to radix d>1 and arbitrary coefficient outputs; the state lower bound counts distinct reachable residual functions, not arbitrary duplicated states of a presentation.",
+    "source": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/DigitKernel.lean",
+    "sha256": "21ceeec92d701086c2933ab4f3ae1c300b549c3f26258c12c11d218e8f5a9ea4",
+    "roles": {
+      "GENERATED_AUXILIARY": 5,
+      "AUTHORED_PUBLIC_THEOREM": 4,
+      "REGISTERED_TARGET_OR_SUPPORT": 2,
+      "AUTHORED_PRIVATE_HELPER": 3
+    },
+    "named_targets": [
+      "core.digit-inverse"
+    ],
+    "indirect_registered_targets": [
+      "core.digit-inverse"
+    ]
+  },
+  "FactorProducts": {
+    "scope_and_limit": "Degree-truncated normalized Euler factors and a separate convolution inverse equation. A parity result conditional on F,G is applied unconditionally only after ThetaExistence.",
+    "source": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/FactorProducts.lean",
+    "sha256": "991684a224e3cf6276371d70a1eb4948deb345718adbbd4bfb5224ddab6978f2",
+    "roles": {
+      "AUTHORED_PUBLIC_THEOREM": 10,
+      "GENERATED_AUXILIARY": 37,
+      "AUTHORED_PRIVATE_HELPER": 5
+    },
+    "named_targets": [],
+    "indirect_registered_targets": [
+      "A268300.mod-eight",
+      "A268300.parity",
+      "A268301.mod-eight",
+      "A268301.parity",
+      "core.theta-cross-congruence",
+      "core.theta-normalization"
+    ]
+  },
+  "FactorProductsHigher": {
+    "scope_and_limit": "Normalized pair modulo 8 from its product equation and reciprocal identity. An equality of residues does not imply equality over ℤ.",
+    "source": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/FactorProductsHigher.lean",
+    "sha256": "5fec6b64e79050754af505e5b78d5263ea032cb3b03e09e64cb099a6b7c5561e",
+    "roles": {
+      "AUTHORED_PUBLIC_THEOREM": 5,
+      "GENERATED_AUXILIARY": 27,
+      "AUTHORED_PRIVATE_HELPER": 13
+    },
+    "named_targets": [],
+    "indirect_registered_targets": [
+      "A268300.mod-eight",
+      "A268301.mod-eight",
+      "core.theta-normalization"
+    ]
+  },
+  "FinitePicard": {
+    "scope_and_limit": "Finite polynomial truncation computes the requested coefficient prefix, with stated precision bounds. Results beyond the chosen cutoff require another run or the separate all-degree proof.",
+    "source": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/FinitePicard.lean",
+    "sha256": "1c3c87e4411477a834c9e76f451c0b16dd53871747f2119af0443912f8283f49",
+    "roles": {
+      "GENERATED_AUXILIARY": 7,
+      "REGISTERED_TARGET_OR_SUPPORT": 2,
+      "AUTHORED_PRIVATE_HELPER": 2
+    },
+    "named_targets": [
+      "core.picard-precision"
+    ],
+    "indirect_registered_targets": [
+      "core.picard-precision"
+    ]
+  },
+  "FrobeniusOverRing": {
+    "scope_and_limit": "Prime characteristic, commutative ring; Frobenius on general coefficients raises them to a power. The normalized zero/one orbit is fixed by Frobenius; nonzero support needs nontriviality.",
+    "source": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/FrobeniusOverRing.lean",
+    "sha256": "053d3f18b3dd7ac412c7684d257fc1781653f51637dc73bd6d6ba1949903b2a5",
+    "roles": {
+      "REGISTERED_TARGET_OR_SUPPORT": 2,
+      "AUTHORED_PUBLIC_THEOREM": 6,
+      "GENERATED_AUXILIARY": 1
+    },
+    "named_targets": [
+      "core.frobenius-support"
+    ],
+    "indirect_registered_targets": [
+      "core.arity-classification",
+      "core.composite-support",
+      "core.first-nonzero-gap",
+      "core.frobenius-support",
+      "core.picard-precision"
+    ]
+  },
+  "FussValuations": {
+    "scope_and_limit": "Values are those of an explicitly defined binomial quotient, with exact division proved. The classical Lagrange-inversion bridge from the generating function is external to these declarations.",
+    "source": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/FussValuations.lean",
+    "sha256": "aa1816dcebc19f706a19e9c3a16173ae355b53daf80d6b605088955f20d97985",
+    "roles": {
+      "AUTHORED_PUBLIC_THEOREM": 1,
+      "REGISTERED_TARGET_OR_SUPPORT": 2,
+      "GENERATED_AUXILIARY": 8,
+      "AUTHORED_PRIVATE_HELPER": 3
+    },
+    "named_targets": [
+      "core.fuss-valuations"
+    ],
+    "indirect_registered_targets": [
+      "core.fuss-valuations"
+    ]
+  },
+  "HannaCoefficientValuation": {
+    "scope_and_limit": "Conditional marked-coefficient valuation estimate with an explicit multiplicative representation. The module does not derive that representation for the source family.",
+    "source": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/HannaCoefficientValuation.lean",
+    "sha256": "5087007a2b3815740e3e8d8afefd30447a36c6494bfecef1bd4e2da0993e79c2",
+    "roles": {
+      "REGISTERED_TARGET_OR_SUPPORT": 3,
+      "GENERATED_AUXILIARY": 20,
+      "AUTHORED_PUBLIC_THEOREM": 7,
+      "AUTHORED_PRIVATE_HELPER": 1
+    },
+    "named_targets": [
+      "core.hanna-marked-valuation"
+    ],
+    "indirect_registered_targets": [
+      "core.A186997.bala-resolution",
+      "core.hanna-marked-valuation"
+    ]
+  },
+  "HannaOddTailSharp": {
+    "scope_and_limit": "TailAgrees starts at odd degree five. Arbitrary integer parameters and a modulus dividing the displayed parameter difference are allowed; s=t gives universal agreement.",
+    "source": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/HannaOddTailSharp.lean",
+    "sha256": "878ddd0d3c1add1f2261901aaf9cee9d4f3dedf57fcb8aeaa90699f6a8a9641d",
+    "roles": {
+      "AUTHORED_PUBLIC_THEOREM": 2,
+      "GENERATED_AUXILIARY": 46,
+      "REGISTERED_TARGET_OR_SUPPORT": 1,
+      "AUTHORED_PRIVATE_HELPER": 10
+    },
+    "named_targets": [
+      "core.hanna-odd-tail"
+    ],
+    "indirect_registered_targets": [
+      "core.hanna-odd-tail"
+    ]
+  },
+  "ImplicitCriterion": {
+    "scope_and_limit": "Universal identities in a mapped ring; the coefficient-detection lemmas carry algebra-map and nondegeneracy hypotheses. A finite cleared numerator test addresses only the canonical branch.",
+    "source": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/ImplicitCriterion.lean",
+    "sha256": "6c28f9a764497ed4fc9b46fcbfeb60317567e57b0e1e4ca9c12923f891460c62",
+    "roles": {
+      "GENERATED_AUXILIARY": 70,
+      "AUTHORED_PUBLIC_THEOREM": 4,
+      "AUTHORED_PRIVATE_HELPER": 6
+    },
+    "named_targets": [],
+    "indirect_registered_targets": [
+      "core.implicit-polynomial"
+    ]
+  },
+  "ImplicitCriterionIdeal": {
+    "scope_and_limit": "Divisibility by the defining polynomial, in the specified bivariate coefficient representation. Its formal variable ordering matters when translating a separate input polynomial.",
+    "source": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/ImplicitCriterionIdeal.lean",
+    "sha256": "fd335c82769b748d669ae0cea5c19f71fadf2f517fe0102289e0910c80833100",
+    "roles": {
+      "GENERATED_AUXILIARY": 10,
+      "AUTHORED_PUBLIC_THEOREM": 2,
+      "AUTHORED_PRIVATE_HELPER": 3
+    },
+    "named_targets": [],
+    "indirect_registered_targets": [
+      "core.implicit-polynomial"
+    ]
+  },
+  "ImplicitCriterionPowerSeries": {
+    "scope_and_limit": "Specialization to the Mathlib power-series ring. The leading residual certificate returns c; obtaining an actual first violation requires c≠0.",
+    "source": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/ImplicitCriterionPowerSeries.lean",
+    "sha256": "13d2101153bef523fe068db27b2cd165b9c5bf360a55411cdb662207ca2f4e17",
+    "roles": {
+      "REGISTERED_TARGET_OR_SUPPORT": 3,
+      "GENERATED_AUXILIARY": 7
+    },
+    "named_targets": [
+      "core.implicit-polynomial"
+    ],
+    "indirect_registered_targets": [
+      "core.implicit-polynomial"
+    ]
+  },
+  "ImplicitCriterionWitness": {
+    "scope_and_limit": "Leading-coefficient witness for the chosen augmentation and fixed point. It is a formal low-order detection theorem, not existence of the originating data.",
+    "source": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/ImplicitCriterionWitness.lean",
+    "sha256": "e8b61b42fb9256e10d5c2824ec9e79ad90815b81e191726b467a727aa530d833",
+    "roles": {
+      "AUTHORED_PUBLIC_THEOREM": 1,
+      "GENERATED_AUXILIARY": 9,
+      "AUTHORED_PRIVATE_HELPER": 2
+    },
+    "named_targets": [],
+    "indirect_registered_targets": [
+      "core.implicit-polynomial"
+    ]
+  },
+  "MixedArityGap": {
+    "scope_and_limit": "First nonzero coefficient after one at modulus p^a and arity p^r s; p∤s and a>0 are explicit. The result is about one initial gap.",
+    "source": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/MixedArityGap.lean",
+    "sha256": "ab855aa70e06daafbd276f91d3924955950f8b81dc15c69a4667d951a48bb07c",
+    "roles": {
+      "AUTHORED_PUBLIC_THEOREM": 1,
+      "GENERATED_AUXILIARY": 24,
+      "REGISTERED_TARGET_OR_SUPPORT": 1
+    },
+    "named_targets": [
+      "core.first-nonzero-gap"
+    ],
+    "indirect_registered_targets": [
+      "core.first-nonzero-gap"
+    ]
+  },
+  "ModEightAlgebra": {
+    "scope_and_limit": "Abstract identities in characteristic eight include normalization and auxiliary equations; one cannot insert arbitrary ring elements into hypotheses such as unit cancellation.",
+    "source": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/ModEightAlgebra.lean",
+    "sha256": "3da7005d208b5ba042bf6e1a5290c8c038840ef2a62d337c0a9dd71d58b6c0dd",
+    "roles": {
+      "AUTHORED_PUBLIC_THEOREM": 2,
+      "AUTHORED_PRIVATE_HELPER": 19,
+      "GENERATED_AUXILIARY": 21
+    },
+    "named_targets": [],
+    "indirect_registered_targets": []
+  },
+  "ModEightCoefficients": {
+    "scope_and_limit": "Integer coefficient recursions discharge the congruence hypotheses for Hanna’s family. The split formulas start with m≥2, and the Catalan is the t=1 family.",
+    "source": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/ModEightCoefficients.lean",
+    "sha256": "0d128bd5cfb1caab48aa86d6f7d3e66ee73a7745379451679288727d3b45e7bd",
+    "roles": {
+      "REGISTERED_TARGET_OR_SUPPORT": 2,
+      "GENERATED_AUXILIARY": 47,
+      "AUTHORED_PRIVATE_HELPER": 30
+    },
+    "named_targets": [
+      "core.hanna-odd-tail"
+    ],
+    "indirect_registered_targets": [
+      "core.hanna-odd-tail"
+    ]
+  },
+  "OEISFamily": {
+    "scope_and_limit": "Identifies the three signed-square integer recurrences with t=3,2,5. Clearing 2 in the t=2 equation is performed over integers before modular reduction.",
+    "source": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/OEISFamily.lean",
+    "sha256": "e3bad6f1a6fdedf8763afb4e421b1db0577f960cba8c3184dffc47dbaac2c528",
+    "roles": {
+      "REGISTERED_TARGET_OR_SUPPORT": 6,
+      "GENERATED_AUXILIARY": 27,
+      "AUTHORED_PUBLIC_THEOREM": 6,
+      "AUTHORED_PRIVATE_HELPER": 3
+    },
+    "named_targets": [
+      "A368633.parity",
+      "A368634.parity",
+      "A368635.parity",
+      "core.hanna-parameter"
+    ],
+    "indirect_registered_targets": [
+      "A268300.mod-eight",
+      "A268301.mod-eight",
+      "A368633.parity",
+      "A368634.parity",
+      "A368635.parity",
+      "core.hanna-odd-tail",
+      "core.hanna-parameter",
+      "core.theta-normalization"
+    ]
+  },
+  "OddTailModuli": {
+    "scope_and_limit": "Uniform agreement on the odd tail for three particular OEIS pairs, using finite witnesses for best moduli. This is not a statement at all positive odd indices.",
+    "source": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/OddTailModuli.lean",
+    "sha256": "3ec995c17fd9eddaace649797fcacd5968c91637b8627e2bf0fe68a761437f2c",
+    "roles": {
+      "AUTHORED_PUBLIC_THEOREM": 3,
+      "GENERATED_AUXILIARY": 13,
+      "AUTHORED_PRIVATE_HELPER": 6
+    },
+    "named_targets": [],
+    "indirect_registered_targets": []
+  },
+  "OriginalA368635": {
+    "scope_and_limit": "Relates the copied original statement’s recursive array to the generalized family. Its module is separate from the external platform proof PR file.",
+    "source": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/OriginalA368635.lean",
+    "sha256": "d59a1bc4c5c4c638eddd4878b3db13984bb387b1e87850a9e58b58e2797ef4cb",
+    "roles": {
+      "GENERATED_AUXILIARY": 9,
+      "AUTHORED_PUBLIC_THEOREM": 1,
+      "REGISTERED_TARGET_OR_SUPPORT": 1,
+      "AUTHORED_PRIVATE_HELPER": 3
+    },
+    "named_targets": [
+      "core.hanna-parameter"
+    ],
+    "indirect_registered_targets": [
+      "core.hanna-parameter"
+    ]
+  },
+  "ParameterModuli": {
+    "scope_and_limit": "Uniform all-index congruence iff d divides 2(s−t); a single early coefficient is a necessary obstruction. It is distinct from odd-tail or fixed-index divisibility.",
+    "source": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/ParameterModuli.lean",
+    "sha256": "71383f0b1febdec419ca1aa7521fd31b202975b22124af3465e65d116cb3a1f6",
+    "roles": {
+      "AUTHORED_PUBLIC_THEOREM": 4,
+      "GENERATED_AUXILIARY": 9,
+      "REGISTERED_TARGET_OR_SUPPORT": 1,
+      "AUTHORED_PRIVATE_HELPER": 3
+    },
+    "named_targets": [
+      "core.hanna-parameter"
+    ],
+    "indirect_registered_targets": [
+      "A268300.mod-eight",
+      "A268301.mod-eight",
+      "core.hanna-odd-tail",
+      "core.hanna-parameter",
+      "core.theta-normalization"
+    ]
+  },
+  "PicardPrecision": {
+    "scope_and_limit": "Conditional ring divisibility for errors of an iterated fixed-point map; initial precision, prime and fixed point conditions must be supplied.",
+    "source": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/PicardPrecision.lean",
+    "sha256": "10790bf44efed0cb2d3ca9912776bee9a56eb06f5179b0897009bacaeed2f510",
+    "roles": {
+      "GENERATED_AUXILIARY": 7,
+      "AUTHORED_PUBLIC_THEOREM": 4,
+      "REGISTERED_TARGET_OR_SUPPORT": 2,
+      "AUTHORED_PRIVATE_HELPER": 1
+    },
+    "named_targets": [
+      "core.picard-precision"
+    ],
+    "indirect_registered_targets": [
+      "core.picard-precision"
+    ]
+  },
+  "PicardSharpness": {
+    "scope_and_limit": "Explicit normalized witnesses attain the general Picard leading term across all iterations. The quantifier is existence of witnesses, not necessity for every input.",
+    "source": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/PicardSharpness.lean",
+    "sha256": "d52e9d6b501eabd61790faa44d24c576101115ba2419fa8baedc6ad19d7e25bf",
+    "roles": {
+      "AUTHORED_PUBLIC_THEOREM": 3,
+      "GENERATED_AUXILIARY": 4,
+      "REGISTERED_TARGET_OR_SUPPORT": 1,
+      "AUTHORED_PRIVATE_HELPER": 2
+    },
+    "named_targets": [
+      "core.picard-precision"
+    ],
+    "indirect_registered_targets": [
+      "core.picard-precision"
+    ]
+  },
+  "PointedCoefficients": {
+    "scope_and_limit": "Abstract predecessor orbit in a type carrying 0 and 1; coefficient-value statements do not assume 0≠1 unless nonzero or support is inferred.",
+    "source": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/PointedCoefficients.lean",
+    "sha256": "386db7a4c4d3f7befd74bfb88166ce7c4a161de3359adb2b38e2df4151a37e1f",
+    "roles": {
+      "AUTHORED_PUBLIC_THEOREM": 10,
+      "REGISTERED_TARGET_OR_SUPPORT": 1,
+      "GENERATED_AUXILIARY": 12
+    },
+    "named_targets": [
+      "core.frobenius-support"
+    ],
+    "indirect_registered_targets": [
+      "A222013.parity",
+      "A222014.parity",
+      "A268300.parity",
+      "A268301.parity",
+      "A368633.parity",
+      "A368634.parity",
+      "A368635.parity",
+      "A397588.parity",
+      "core.arity-classification",
+      "core.composite-support",
+      "core.frobenius-support",
+      "core.hanna-parameter",
+      "core.picard-precision"
+    ]
+  },
+  "PrescribedCorrection": {
+    "scope_and_limit": "Fixing the full correction gives a unique formal series for arbitrary natural arity and modulus. The constant term is 1 plus the correction’s constant.",
+    "source": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/PrescribedCorrection.lean",
+    "sha256": "b3b2ac122d5cb33ddcfc1491dde36cc915686b8d7422f445ae2f6dc4828b398c",
+    "roles": {
+      "REGISTERED_TARGET_OR_SUPPORT": 1,
+      "AUTHORED_PUBLIC_THEOREM": 1,
+      "GENERATED_AUXILIARY": 8,
+      "AUTHORED_PRIVATE_HELPER": 2
+    },
+    "named_targets": [
+      "core.prescribed-correction"
+    ],
+    "indirect_registered_targets": [
+      "core.prescribed-correction"
+    ]
+  },
+  "PrimeFrobenius": {
+    "scope_and_limit": "Frobenius over the prime field gives the repunit support and the equivalence after reduction of an integer series. Arbitrary moduli do not inherit this field argument unmodified.",
+    "source": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/PrimeFrobenius.lean",
+    "sha256": "2c7065933d92f57220453c3396facff36dbcaa3ba38364394324dd976e1f7459",
+    "roles": {
+      "AUTHORED_PUBLIC_THEOREM": 9,
+      "REGISTERED_TARGET_OR_SUPPORT": 1,
+      "GENERATED_AUXILIARY": 3
+    },
+    "named_targets": [
+      "core.frobenius-support"
+    ],
+    "indirect_registered_targets": [
+      "core.arity-classification",
+      "core.composite-support",
+      "core.frobenius-support",
+      "core.picard-precision"
+    ]
+  },
+  "PrimePowerGap": {
+    "scope_and_limit": "The first gap for pure p-power arity and positive p-adic precision; the prime-power modulus can be composite and is not a field in general.",
+    "source": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/PrimePowerGap.lean",
+    "sha256": "1829e758f028a6575cc5be1896005925d4cfdf48e560ccb5f9960b17b8077e99",
+    "roles": {
+      "REGISTERED_TARGET_OR_SUPPORT": 1,
+      "GENERATED_AUXILIARY": 12
+    },
+    "named_targets": [
+      "core.first-nonzero-gap"
+    ],
+    "indirect_registered_targets": [
+      "core.first-nonzero-gap"
+    ]
+  },
+  "PriorA131935": {
+    "scope_and_limit": "Barker’s recurrence and generating function follow from the endpoint recurrence. Samieinia’s external counting theorem identifies its model with Khalimsky-continuous maps.",
+    "source": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/PriorA131935.lean",
+    "sha256": "a4802a6c25205cc57d8faf0dce53624c6c4edd3865b315c3561c98d7a47de692",
+    "roles": {
+      "GENERATED_AUXILIARY": 38,
+      "REGISTERED_TARGET_OR_SUPPORT": 1,
+      "AUTHORED_PRIVATE_HELPER": 1
+    },
+    "named_targets": [
+      "prior.A131935"
+    ],
+    "indirect_registered_targets": [
+      "prior.A131935"
+    ]
+  },
+  "PriorA267515": {
+    "scope_and_limit": "A finite automaton computation refutes a universal conjunction using the recurrence at n=62. The separate rational generating-function conjunct is not independently refuted by this theorem.",
+    "source": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/PriorA267515.lean",
+    "sha256": "031447ba754151a32ae06a0e486d59577f963f9795b248404913e86c43097a99",
+    "roles": {
+      "GENERATED_AUXILIARY": 19,
+      "REGISTERED_TARGET_OR_SUPPORT": 1
+    },
+    "named_targets": [
+      "prior.A267515"
+    ],
+    "indirect_registered_targets": [
+      "prior.A267515"
+    ]
+  },
+  "PriorA389536": {
+    "scope_and_limit": "The normalized substitution equation is represented via explicit binomial contributions to B=A/x. The positive source offset and b(0)=1 disallow the zero series.",
+    "source": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/PriorA389536.lean",
+    "sha256": "34b7cef0556ae0f657ae02fc18d10cd2e97e8dcc71eae39067864bc9d22d6772",
+    "roles": {
+      "GENERATED_AUXILIARY": 36,
+      "REGISTERED_TARGET_OR_SUPPORT": 1,
+      "AUTHORED_PRIVATE_HELPER": 9
+    },
+    "named_targets": [
+      "prior.A389536"
+    ],
+    "indirect_registered_targets": [
+      "prior.A389536"
+    ]
+  },
+  "PriorA402459AllLengths": {
+    "scope_and_limit": "For each L≥3 it supplies one good lower square and compatible modular roots at all 3-adic precisions. The witnesses form a sequence of residues and provide no integer upper square.",
+    "source": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/PriorA402459AllLengths.lean",
+    "sha256": "407059e4af0e9675cd64d46dbd7875eb0f5261a2e3713c7267ebe80fb245a992",
+    "roles": {
+      "REGISTERED_TARGET_OR_SUPPORT": 1,
+      "GENERATED_AUXILIARY": 6,
+      "AUTHORED_PRIVATE_HELPER": 4
+    },
+    "named_targets": [
+      "prior.A402459.local"
+    ],
+    "indirect_registered_targets": [
+      "prior.A402459.local"
+    ]
+  },
+  "PriorA402459Family": {
+    "scope_and_limit": "For L=132t+66 an integer gap pair satisfies size bounds but has a lower digit 2. It is excluded by the source digit condition.",
+    "source": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/PriorA402459Family.lean",
+    "sha256": "8ea59eb83be6191a8f87c45a20885d58875a065767bcf10d8c1ec493610c3af7",
+    "roles": {
+      "REGISTERED_TARGET_OR_SUPPORT": 1,
+      "GENERATED_AUXILIARY": 10,
+      "AUTHORED_PRIVATE_HELPER": 3
+    },
+    "named_targets": [
+      "prior.A402459.local"
+    ],
+    "indirect_registered_targets": [
+      "prior.A402459.local"
+    ]
+  },
+  "PriorA402459LocalObstruction": {
+    "scope_and_limit": "Mod-three/mod-nine obstructions and compatible local lifts under the specified valuation hypotheses. Local necessity does not prove absolute impossibility.",
+    "source": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/PriorA402459LocalObstruction.lean",
+    "sha256": "902c61af86e038a350ad21939ecc7c7c4b930ecdce2915c78c9ed8df7eaeda43",
+    "roles": {
+      "REGISTERED_TARGET_OR_SUPPORT": 1,
+      "GENERATED_AUXILIARY": 7,
+      "AUTHORED_PUBLIC_THEOREM": 8
+    },
+    "named_targets": [
+      "prior.A402459.local"
+    ],
+    "indirect_registered_targets": [
+      "prior.A402459.local"
+    ]
+  },
+  "PriorA402459Reduction": {
+    "scope_and_limit": "Formally computes the digitwise increment as a repunit shift and proves a conditional implication from lowerHalfConjecture. The antecedent remains unproved in this module.",
+    "source": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/PriorA402459Reduction.lean",
+    "sha256": "02c42ba65998e58284e0782bd1cbc0a8f637acc274efcb5df1b9642a3f17d416",
+    "roles": {
+      "GENERATED_AUXILIARY": 16,
+      "AUTHORED_PUBLIC_THEOREM": 4,
+      "REGISTERED_TARGET_OR_SUPPORT": 1
+    },
+    "named_targets": [
+      "prior.A402459.sparse"
+    ],
+    "indirect_registered_targets": [
+      "prior.A402459.local",
+      "prior.A402459.sparse"
+    ]
+  },
+  "PriorA402459ScaledBranches": {
+    "scope_and_limit": "Parametrizes scaled roots modulo powers of three with their exact order conditions. Multiplicity within residue classes cannot be interpreted as distinct global square pairs.",
+    "source": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/PriorA402459ScaledBranches.lean",
+    "sha256": "3bbc0e8f02177b544499c8c6c0942bc77f883e4d65c084f816ecb30d107dc90b",
+    "roles": {
+      "AUTHORED_PUBLIC_THEOREM": 2,
+      "GENERATED_AUXILIARY": 1,
+      "REGISTERED_TARGET_OR_SUPPORT": 1
+    },
+    "named_targets": [
+      "prior.A402459.local"
+    ],
+    "indirect_registered_targets": [
+      "prior.A402459.local"
+    ]
+  },
+  "PriorA402459SingleRun": {
+    "scope_and_limit": "Excludes explicit one-, two-, three-position and one-run digit patterns. Combining them as restrictions on digit strings uses their elementary positional expansions.",
+    "source": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/PriorA402459SingleRun.lean",
+    "sha256": "950ac47a97d9695a7e06acc051ddeedc385d1b2c98a1438e92412bcc527458a4",
+    "roles": {
+      "REGISTERED_TARGET_OR_SUPPORT": 4,
+      "GENERATED_AUXILIARY": 31,
+      "AUTHORED_PRIVATE_HELPER": 7
+    },
+    "named_targets": [
+      "prior.A402459.sparse"
+    ],
+    "indirect_registered_targets": [
+      "prior.A402459.sparse"
+    ]
+  },
+  "PriorA402459SingleRunAux": {
+    "scope_and_limit": "Auxiliary coprimality, square-factor and power-of-three lemmas. They are necessary ingredients in sparse cases and are not a full digit obstruction.",
+    "source": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/PriorA402459SingleRunAux.lean",
+    "sha256": "528c26373eab2d133c2328956840d6a6c643b14730ca21d69a0a3e77c7639112",
+    "roles": {
+      "AUTHORED_PUBLIC_THEOREM": 2,
+      "GENERATED_AUXILIARY": 8,
+      "AUTHORED_PRIVATE_HELPER": 1
+    },
+    "named_targets": [],
+    "indirect_registered_targets": [
+      "prior.A402459.sparse"
+    ]
+  },
+  "PriorA402459SingularCases": {
+    "scope_and_limit": "Classifies zero-square roots and rules out the indicated odd valuation. A singular residue has to be treated separately from the two simple unit branches.",
+    "source": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/PriorA402459SingularCases.lean",
+    "sha256": "bc58acaaf7894c4ac1aa82a6996c929883232afd8f74ab57c5a71d33f879d312",
+    "roles": {
+      "REGISTERED_TARGET_OR_SUPPORT": 1,
+      "GENERATED_AUXILIARY": 5,
+      "AUTHORED_PUBLIC_THEOREM": 1
+    },
+    "named_targets": [
+      "prior.A402459.local"
+    ],
+    "indirect_registered_targets": [
+      "prior.A402459.local"
+    ]
+  },
+  "PriorA402459TwoOnes": {
+    "scope_and_limit": "Primitive norm descent and the two-one pattern. A valid equation for the shifted word is needed to invoke the exclusion; no statement covers arbitrary sparse words.",
+    "source": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/PriorA402459TwoOnes.lean",
+    "sha256": "a097601fa689c0c3599de5e3b3b32c0a67755838348c405ba7ffa2f0e78fad28",
+    "roles": {
+      "AUTHORED_PUBLIC_THEOREM": 2,
+      "GENERATED_AUXILIARY": 32,
+      "REGISTERED_TARGET_OR_SUPPORT": 1,
+      "AUTHORED_PRIVATE_HELPER": 5
+    },
+    "named_targets": [
+      "prior.A402459.sparse"
+    ],
+    "indirect_registered_targets": [
+      "prior.A402459.sparse"
+    ]
+  },
+  "PriorA402459UnitBranches": {
+    "scope_and_limit": "Two sign branches for square roots with the unit assumptions modulo powers of three. Exact multiplicity fails for singular residues.",
+    "source": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/PriorA402459UnitBranches.lean",
+    "sha256": "a8250c9afee3364ebf9446ab294c3be801d036a65c6ecee2d89d55aa14532d44",
+    "roles": {
+      "REGISTERED_TARGET_OR_SUPPORT": 1,
+      "GENERATED_AUXILIARY": 13,
+      "AUTHORED_PUBLIC_THEOREM": 2,
+      "AUTHORED_PRIVATE_HELPER": 3
+    },
+    "named_targets": [
+      "prior.A402459.local"
+    ],
+    "indirect_registered_targets": [
+      "prior.A402459.local"
+    ]
+  },
+  "PriorA402459UnitLifting": {
+    "scope_and_limit": "Lifts the unit roots coherently and verifies their residues. The output is a 3-adic compatible family and need not be the expansion of a nonnegative integer square root.",
+    "source": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/PriorA402459UnitLifting.lean",
+    "sha256": "1178a49f6303ef9fe4baa96005b54580c19285f7bba59ee45ad796beff0a0d51",
+    "roles": {
+      "GENERATED_AUXILIARY": 9,
+      "AUTHORED_PUBLIC_THEOREM": 5,
+      "AUTHORED_PRIVATE_HELPER": 1
+    },
+    "named_targets": [],
+    "indirect_registered_targets": [
+      "prior.A402459.local"
+    ]
+  },
+  "RecurrenceCertificate": {
+    "scope_and_limit": "Formal algebraic elimination and differential identities with an explicit derivation and gradient-cancellation hypothesis. They are not the full OEIS sequence recurrence; no source conjecture is resolved by this module alone.",
+    "source": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/RecurrenceCertificate.lean",
+    "sha256": "9a09130dacffebafc87cf70a0c7e751d66c938c35127969a8fc6a4568aa18570",
+    "roles": {
+      "AUTHORED_PUBLIC_THEOREM": 2,
+      "GENERATED_AUXILIARY": 4
+    },
+    "named_targets": [],
+    "indirect_registered_targets": []
+  },
+  "SharpArity": {
+    "scope_and_limit": "Exact repunit support classification in a nontrivial ring of prime characteristic, with positive arity. The first obstruction theorem separately identifies a mixed binomial residue.",
+    "source": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/SharpArity.lean",
+    "sha256": "a7f1be5d407910871a5a4a6ac67f2526e1cbcc400e523044bd1a8bbd619e215b",
+    "roles": {
+      "REGISTERED_TARGET_OR_SUPPORT": 3,
+      "GENERATED_AUXILIARY": 8,
+      "AUTHORED_PUBLIC_THEOREM": 1,
+      "AUTHORED_PRIVATE_HELPER": 2
+    },
+    "named_targets": [
+      "core.arity-classification"
+    ],
+    "indirect_registered_targets": [
+      "core.arity-classification",
+      "core.composite-support"
+    ]
+  },
+  "ThetaCatalan": {
+    "scope_and_limit": "Catalan comparison means coefficientwise congruence modulo 8 for the normalized F and G; F’s positive coefficients use a shifted negative Catalan.",
+    "source": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/ThetaCatalan.lean",
+    "sha256": "391f25318e85aadc46bd11bfdcd2e87331c1d9bfb7040205af67dc0c955b6d3a",
+    "roles": {
+      "AUTHORED_PUBLIC_THEOREM": 1,
+      "GENERATED_AUXILIARY": 2,
+      "REGISTERED_TARGET_OR_SUPPORT": 2
+    },
+    "named_targets": [
+      "A268300.mod-eight",
+      "A268301.mod-eight",
+      "core.theta-normalization"
+    ],
+    "indirect_registered_targets": [
+      "A268300.mod-eight",
+      "A268301.mod-eight",
+      "core.theta-normalization"
+    ]
+  },
+  "ThetaExistence": {
+    "scope_and_limit": "Unconditional integral solution and uniqueness for the normalized product/reciprocal pair of sequences. Raw OEIS A(x) is scaled and must first be converted to this normalization.",
+    "source": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/ThetaExistence.lean",
+    "sha256": "291b197271d2ee104462affa689bd6e14f52fe993e13f15f35c3e7222d505c8a",
+    "roles": {
+      "GENERATED_AUXILIARY": 19,
+      "REGISTERED_TARGET_OR_SUPPORT": 5,
+      "AUTHORED_PUBLIC_THEOREM": 1,
+      "AUTHORED_PRIVATE_HELPER": 2
+    },
+    "named_targets": [
+      "A268300.parity",
+      "A268301.parity",
+      "core.theta-normalization"
+    ],
+    "indirect_registered_targets": [
+      "A268300.mod-eight",
+      "A268300.parity",
+      "A268301.mod-eight",
+      "A268301.parity",
+      "core.theta-cross-congruence",
+      "core.theta-normalization"
+    ]
+  },
+  "ThetaIndexDivisibility": {
+    "scope_and_limit": "Proves all n≥1 cross-divisibility and a sharp simultaneous bound at n=2. It does not imply absence of larger factors at particular other indices.",
+    "source": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/ThetaIndexDivisibility.lean",
+    "sha256": "80fc2980325cbe47465df5ea77d4943df46a75894f6bdcbe3b1ac1342aac6f57",
+    "roles": {
+      "GENERATED_AUXILIARY": 12,
+      "AUTHORED_PUBLIC_THEOREM": 1,
+      "REGISTERED_TARGET_OR_SUPPORT": 3,
+      "AUTHORED_PRIVATE_HELPER": 6
+    },
+    "named_targets": [
+      "core.theta-cross-congruence"
+    ],
+    "indirect_registered_targets": [
+      "core.theta-cross-congruence"
+    ]
+  },
+  "ThetaSeriesBridge": {
+    "scope_and_limit": "Connects paired unscaled and normalized series coefficientwise. Multiplying the argument by 4 and the original constant by 2 are crucial.",
+    "source": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/ThetaSeriesBridge.lean",
+    "sha256": "fd58a6cfd4946caf12ac92ee376d2e6fff026d7652fd1d54632376538ddbd61b",
+    "roles": {
+      "AUTHORED_PUBLIC_THEOREM": 10,
+      "GENERATED_AUXILIARY": 12,
+      "REGISTERED_TARGET_OR_SUPPORT": 1,
+      "AUTHORED_PRIVATE_HELPER": 11
+    },
+    "named_targets": [
+      "core.theta-cross-congruence"
+    ],
+    "indirect_registered_targets": [
+      "core.theta-cross-congruence"
+    ]
+  },
+  "TwistedCoefficients": {
+    "scope_and_limit": "Abstract twisted predecessor recursion, with fixed 0/1 conditions for the untwisted reduction. Weighted or general Frobenius series require their own series-to-recurrence derivation.",
+    "source": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/TwistedCoefficients.lean",
+    "sha256": "fea7794e7c4a69d94ffc62b3d504255a51099e6b194e0b28ce15804233d44d87",
+    "roles": {
+      "GENERATED_AUXILIARY": 5,
+      "AUTHORED_PUBLIC_THEOREM": 4,
+      "REGISTERED_TARGET_OR_SUPPORT": 1
+    },
+    "named_targets": [
+      "core.frobenius-support"
+    ],
+    "indirect_registered_targets": [
+      "core.arity-classification",
+      "core.composite-support",
+      "core.frobenius-support",
+      "core.picard-precision"
+    ]
+  },
+  "UnscaledProducts": {
+    "scope_and_limit": "Unique rational S satisfying the paired product at k=−1 and integral coefficients of its auxiliary product at all integer k. This is the symmetric variable; the individual raw OEIS series and analytic products are distinct models.",
+    "source": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/UnscaledProducts.lean",
+    "sha256": "d44a47d944d287b1c90edb349868e312cd3c11023b36b4064d53d97918faeb8f",
+    "roles": {
+      "GENERATED_AUXILIARY": 34,
+      "AUTHORED_PUBLIC_THEOREM": 11,
+      "REGISTERED_TARGET_OR_SUPPORT": 1,
+      "AUTHORED_PRIVATE_HELPER": 11
+    },
+    "named_targets": [
+      "core.theta-normalization"
+    ],
+    "indirect_registered_targets": [
+      "core.theta-cross-congruence",
+      "core.theta-normalization"
+    ]
+  }
+}

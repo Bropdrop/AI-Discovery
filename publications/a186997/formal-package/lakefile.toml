@@ -1,0 +1,12 @@
+name = "bala_a186997"
+defaultTargets = ["A186997"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.33.1"
+
+[[lean_lib]]
+name = "A186997"
+srcDir = "lean"
+roots = ["A186997", "HannaCoefficientValuation", "A186997Arithmetic", "A186997Dominance", "A186997LogDerivative", "A186997Series", "A186997Resolution"]

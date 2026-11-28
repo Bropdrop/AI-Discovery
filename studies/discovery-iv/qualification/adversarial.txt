@@ -1,0 +1,9 @@
+Copying the odd-index Catalan order to p=3 fails at index 5: orders 0 and 1.
+Copying the odd-index Catalan order to p=5 fails at index 3: orders 0 and 1.
+Copying the odd-index Catalan order to p=7 fails at index 5: orders 0 and 1.
+Copying the odd-index Catalan order to p=11 fails at index 7: orders 0 and 1.
+Copying the odd-index Catalan order to p=13 fails at index 7: orders 0 and 1.
+A186997: all 101 published terms, both index formulas through index 384, and all expansion summands in degrees 2 through 192 passed.
+Prefix gcd: 3840 integer identities, including arity one and N larger than d.
+Sharp truncation: at arity 12, N=1,2,3,4 the prefix gcd is 12,6,2,1. An empty prefix has gcd 0.
+Modulo 4 the x^2 coefficient of (1+x)^4 is 2. The unqualified Frobenius substitution fails.

@@ -1,0 +1,13 @@
+{
+  "recorded_at_utc": "2026-11-28T01:46:56.848800+00:00",
+  "remote": "https://github.com/Bropdrop/AI-Discovery.git",
+  "checked_out_sha": "1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d",
+  "tree": "4e0af7d4a373044222822abb4ebc27f20c59066b",
+  "branch": "refs/heads/review/governed-discovery-v0.1.0-rc.1",
+  "remote_readback": [
+    "99922b566b9a19aac86ed630c3dd4fea1819984d\tHEAD",
+    "1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d\trefs/heads/review/governed-discovery-v0.1.0-rc.1"
+  ],
+  "worktree_clean": true,
+  "method": "Fresh HTTPS clone with Git credential helpers, system/global configuration, and interactive credentials disabled. Local checkout detached at the stated SHA."
+}

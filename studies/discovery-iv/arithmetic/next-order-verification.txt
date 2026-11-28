@@ -1,0 +1,5 @@
+Both predicted exact excesses match 640 coefficients of the source quartic.
+Two finite term expansions match 160 independent coefficients.
+Verified 3160 even-degree and 3160 odd-degree individual valuation identities.
+Verified the two-summand exact rational identity at every h from 3 through 80.
+Boundary cases h=1,2,3 and binary carry runs around powers of two are included.

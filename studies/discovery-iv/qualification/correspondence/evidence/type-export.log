@@ -1,0 +1,248 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Compiling HannaCoefficientValuation
+'GovernedDiscovery.Hanna.central_valuation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.Hanna.shifted_choose_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.Hanna.marked_numerator_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.Hanna.marked_coefficient_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling A186997Arithmetic
+'GovernedDiscovery.A186997.even_degree_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.A186997.odd_degree_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling A186997Dominance
+'GovernedDiscovery.A186997.exact_two_adic_dominance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.A186997.exact_dvd_valuation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.A186997.finite_difference_valuation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.A186997.range_difference_valuation' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling A186997LogDerivative
+'GovernedDiscovery.A186997.log_derivative_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.A186997.exponent_dvd_weighted_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.A186997.coeff_one_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.A186997.initial_coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling A186997Series
+'GovernedDiscovery.A186997.series_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.A186997.series_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.A186997.coeff_u' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.A186997.coeff_u_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.A186997.coeff_decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling A186997Resolution
+'GovernedDiscovery.A186997.source_coeff_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.A186997.odd_index_bala' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.A186997.even_index_bala' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.A186997.bala_resolution' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling PointedCoefficients
+'GeneralizedParity.repunitIndex_eq_sum' depends on axioms: [propext, Quot.sound]
+'GeneralizedParity.repunitIndex_mul_add_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedParity.index_iff_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedParity.index_succ_iff' depends on axioms: [propext]
+'GeneralizedParity.coeff_values' depends on axioms: [propext]
+'GeneralizedParity.recurrence_of_coeff_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedParity.coeff_ne_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedParity.coeff_one_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedParity.coeff_one_iff_binary' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling BinaryParity
+'GeneralizedParity.binary_frobenius' depends on axioms: [propext, Quot.sound]
+'GeneralizedParity.parity_iff_reduced_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling AdditionalExamplesDerivative
+'GeneralizedParity.A397588.source_coefficients' depends on axioms: [propext, Quot.sound]
+'GeneralizedParity.A397588.source_iff' depends on axioms: [propext, Quot.sound]
+'GeneralizedParity.A397588.parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedParity.A397588.coeff_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedParity.A397588.first_terms' depends on axioms: [propext, Quot.sound]
+Compiling AdditionalExamplesFactorial
+'GeneralizedParity.FactorialExamples.factorial_exponent_parity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GeneralizedParity.FactorialExamples.a222013_first_terms' depends on axioms: [propext, Quot.sound]
+'GeneralizedParity.FactorialExamples.a222014_first_terms' depends on axioms: [propext, Quot.sound]
+'GeneralizedParity.FactorialExamples.source_iff_unique' depends on axioms: [propext, Quot.sound]
+'GeneralizedParity.FactorialExamples.constructed_a222013_parity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GeneralizedParity.FactorialExamples.constructed_a222014_parity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GeneralizedParity.FactorialExamples.divideUnit_step' depends on axioms: [propext, Quot.sound]
+'GeneralizedParity.FactorialExamples.a222013_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedParity.FactorialExamples.a222014_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling PrimeFrobenius
+'GeneralizedParity.integral_correction_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedParity.prime_pow_eq_subst' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedParity.integral_pow_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedParity.prime_equation_iff_residues' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedParity.prime_equation_iff_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedParity.prime_nondivisibility_iff_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling TwistedCoefficients
+'GeneralizedParity.twisted_orbit_at' depends on axioms: [propext]
+'GeneralizedParity.twisted_zero_off' depends on axioms: [propext]
+'GeneralizedParity.twisted_support_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedParity.twisted_coeff_values' depends on axioms: [propext]
+'GeneralizedParity.twisted_step_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling FrobeniusOverRing
+'GeneralizedParity.primePower_eq_map_expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedParity.ring_equation_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedParity.ring_equation_iff_residues' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedParity.ring_support_iff_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedParity.integral_primePower_iff_residues' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling SharpArity
+'GeneralizedParity.integral_repunit_support_iff_primePower_arity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GeneralizedParity.mixed_arity_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedParity.mixed_arity_before_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedParity.repunit_support_iff_primePower_arity' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling CompositeSupport
+'GovernedDiscovery.gap_successor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.gap_iff_prime_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.integral_composite_support_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling DigitAutomaton
+'GovernedDiscovery.DigitAutomaton.is_solution_iff' depends on axioms: [propext, Quot.sound]
+'GovernedDiscovery.DigitAutomaton.eval_word' depends on axioms: [propext, Quot.sound]
+'GovernedDiscovery.DigitAutomaton.residual_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.DigitAutomaton.residual_state' depends on axioms: [Quot.sound]
+Compiling DigitAutomatonSeries
+'GovernedDiscovery.DigitAutomaton.dilate_eq_expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.DigitAutomaton.digit_series_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling DigitKernel
+'GovernedDiscovery.DigitAutomaton.mem_kernel_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.DigitAutomaton.canonical_accessible' depends on axioms: [Quot.sound]
+'GovernedDiscovery.DigitAutomaton.canonical_generates' depends on axioms: [propext, Quot.sound]
+'GovernedDiscovery.DigitAutomaton.state_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.DigitAutomaton.finite_realization_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling DigitDesign
+'GovernedDiscovery.DigitAutomaton.unique_series_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.DigitAutomaton.incompatible_flip' depends on axioms: [propext, Quot.sound]
+'GovernedDiscovery.DigitAutomaton.unnormalized_not_unique' does not depend on any axioms
+Compiling DigitDesignExample
+'GovernedDiscovery.DigitAutomaton.NoAdjacent.target_language' depends on axioms: [propext, Quot.sound]
+'GovernedDiscovery.DigitAutomaton.NoAdjacent.minimal_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.DigitAutomaton.NoAdjacent.scalar_branches' depends on axioms: [propext, Quot.sound]
+'GovernedDiscovery.DigitAutomaton.NoAdjacent.scalar_series' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.DigitAutomaton.NoAdjacent.first_members' depends on axioms: [propext, Quot.sound]
+Compiling DigitIntegralLift
+'GovernedDiscovery.DigitAutomaton.correction_iff_branches' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.DigitAutomaton.integral_inverse_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling FactorProducts
+Compiling ThetaExistence
+Compiling FactorProductsHigher
+Compiling PicardPrecision
+'GovernedDiscovery.Picard.power_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.Picard.mixed_precision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.Picard.repunit_picard_precision' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling FinitePicard
+'GovernedDiscovery.Picard.finite_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.Picard.finite_residues' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling FussValuations
+'GovernedDiscovery.Fuss.digit_sum_valuation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.Fuss.pow_dvd_iff_digits' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling OEISFamily
+Compiling ModEightCoefficients
+'GeneralizedParity.ModEightCoeff.odd_family_mod_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedParity.ModEightCoeff.even_family_mod_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling ParameterModuli
+'GeneralizedParity.param_moduli_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedParity.a368634_a368635_mod6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedParity.catalan_family_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedParity.a368635_catalan_mod8' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling HannaOddTailSharp
+'GovernedDiscovery.Hanna.doubled_square' depends on axioms: [propext, Quot.sound]
+'GovernedDiscovery.Hanna.odd_difference_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.Hanna.hanna_odd_tail_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling ImplicitCriterion
+'GeneralizedParity.ImplicitCriterion.free_clearing_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedParity.ImplicitCriterion.ideal_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedParity.ImplicitCriterion.clearing_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedParity.ImplicitCriterion.zero_iff_numerator' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling ImplicitCriterionIdeal
+'GeneralizedParity.ImplicitCriterion.dvd_of_zero_numerator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedParity.ImplicitCriterion.eval_zero_of_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling ImplicitCriterionWitness
+'GeneralizedParity.ImplicitCriterion.locate_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling ImplicitCriterionPowerSeries
+'GeneralizedParity.ImplicitCriterion.powerSeries_zero_iff_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GeneralizedParity.ImplicitCriterion.powerSeries_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedParity.ImplicitCriterion.powerSeries_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling PrimePowerGap
+'GovernedDiscovery.primePower_first_after_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling MixedArityGap
+'GovernedDiscovery.binomial_initial_valuation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.mixed_first_after_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling ModEightAlgebra
+'GeneralizedParity.ModEight.odd_series_mod_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedParity.ModEight.even_series_mod_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling OddTailModuli
+'GeneralizedParity.ModEightCoeff.odd_tail_633_634' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedParity.ModEightCoeff.odd_tail_633_635' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedParity.ModEightCoeff.odd_tail_634_635' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling OriginalA368635
+'OMA.S_oeis_a368635.original_eq_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_oeis_a368635.original_parity_from_general' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling PicardSharpness
+'GovernedDiscovery.Picard.repunit_seed_optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.Picard.leading_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.Picard.sharp_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.Picard.sharp_primePower_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling PrescribedCorrection
+'GeneralizedParity.existsUnique_prescribed_correction' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling PriorA131935
+'GovernedDiscovery.Prior.A131935.solution' depends on axioms: [propext, Quot.sound]
+Compiling PriorA267515
+'GovernedDiscovery.Prior.A267515.disproof' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling PriorA389536
+'GovernedDiscovery.Prior.A389536.solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling PriorA402459Reduction
+'A402459.le_repunit_of_digits' depends on axioms: [propext, Quot.sound]
+'A402459.repunit_succ' depends on axioms: [propext, Quot.sound]
+'A402459.shiftDigits_eq' depends on axioms: [propext, Quot.sound]
+'A402459.noDigitwiseSquareShift_of_lowerHalf' depends on axioms: [propext, Quot.sound]
+'A402459.noSquareShift_of_lowerHalf' depends on axioms: [propext, Quot.sound]
+Compiling PriorA402459UnitLifting
+'A402459.Local.unit_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A402459.Local.unitResidue_is_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A402459.Local.unitResidue_compatible' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling PriorA402459LocalObstruction
+'A402459.Local.twice_repunit' depends on axioms: [propext, Quot.sound]
+'A402459.Local.repunit_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A402459.Local.square_gap_mod_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A402459.Local.square_gap_mod_nine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A402459.Local.shiftedRoot_is_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A402459.Local.shiftedRoot_compatible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A402459.Local.pair_for_even_valuation' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling PriorA402459AllLengths
+'A402459.Local.all_lengths_locally_viable' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling PriorA402459Family
+'A402459Divisors.every_family_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling PriorA402459UnitBranches
+'A402459.Local.same_sign_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A402459.Local.unitResidue_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A402459.Local.exactly_two_unit_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling PriorA402459ScaledBranches
+'A402459.Local.scaled_root_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A402459.Local.scaled_root_parameters_unique' depends on axioms: [propext]
+'A402459.Local.scaled_two_families' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling PriorA402459TwoOnes
+Compiling PriorA402459SingleRunAux
+'A402459.Local.coprime_nat_factors_square' depends on axioms: [propext, Quot.sound]
+'A402459.Local.square_power_three_plus_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling PriorA402459SingleRun
+'A402459.Sparse.one_position_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A402459.Sparse.two_positions_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A402459.Sparse.three_ones_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A402459.Sparse.single_run_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling PriorA402459SingularCases
+'A402459.Local.zero_square_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A402459.Local.odd_order_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling RecurrenceCertificate
+'GovernedDiscovery.RecurrenceCertificate.elimination' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.RecurrenceCertificate.euler_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling ThetaCatalan
+Compiling UnscaledProducts
+Compiling ThetaSeriesBridge
+'GovernedDiscovery.Theta.theta_symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.Theta.theta_symmetric_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling ThetaIndexDivisibility
+'GovernedDiscovery.Theta.theta_sharp_index_two' depends on axioms: [propext]
+'GovernedDiscovery.Theta.paired_zero_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.Theta.symmetric_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.Theta.theta_index_divisibility' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK 1564

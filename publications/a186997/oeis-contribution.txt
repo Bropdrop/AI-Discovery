@@ -1,0 +1,13 @@
+Draft contribution to OEIS A186997 (comment or formula). Prepared for owner review.
+
+Let s_2(n) be the number of ones in the binary expansion of n. For n >= 0,
+v_2(a(2*n+1)) = s_2(n+1)-1. For n >= 1, v_2(a(2*n)) = 2+s_2(n-1).
+Since v_2(Catalan(k)) = s_2(k+1)-1, these identities prove both
+conjectures of Peter Bala (Aug 02 2016). The second Catalan expression
+in his comment starts at n=2; a(2)=4. Volkan Yildiz had already proved
+the parity pattern (arXiv:1106.5187, Theorem 2.5).
+
+Proposed reference: Bropdrop, The exact powers of two dividing the
+coefficients of OEIS A186997, research preprint for independent review
+(2026). Lean proof of both statements from A=1+x*A^3+x^2*A^4:
+https://github.com/Bropdrop/AI-Discovery/blob/769c3f82d032df1d0eaa4eb75ddf14d49818ef16/studies/governed-discovery/lean/A186997Resolution.lean

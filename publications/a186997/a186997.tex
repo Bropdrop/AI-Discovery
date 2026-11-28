@@ -1,0 +1,114 @@
+\documentclass[11pt,reqno]{amsart}
+\pdftrailerid{}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,amsmath,amssymb}
+\usepackage[hidelinks]{hyperref}
+\usepackage[margin=1.05in]{geometry}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\ord}{\nu_2}
+\newcommand{\wt}{s_2}
+\newcommand{\coef}[1]{[x^{#1}]}
+\title[The two-adic orders of A186997]{The exact powers of two dividing the coefficients of OEIS A186997}
+\author{Bropdrop}
+\date{November 28, 2026. Research preprint for independent review.}
+\subjclass[2020]{Primary 11B50; Secondary 05A15, 11B65}
+\keywords{Catalan numbers, binary digit sums, formal power series, 2-adic valuation}
+\begin{document}
+\begin{abstract}
+Let $A=1+xA^3+x^2A^4=\sum a_nx^n$ be the integer series recorded as A186997. We prove both conjectures that Peter Bala recorded in 2016 concerning the exact powers of two dividing its coefficients. The odd-index orders are those of the Catalan numbers, while the even-index orders have a different binary digit sum. The proof rewrites $xA$ as a composition of Catalan series and singles out a coefficient summand of strictly least order in each degree $N\ge2$ of $xA$.
+\end{abstract}
+\maketitle
+
+\section{The statement and its indexing}
+Let $C_n=\binom{2n}{n}/(n+1)$, and write $\wt(n)$ for the number of ones in the binary expansion of $n$. For a nonzero integer $b$, let $\ord(b)$ be the largest exponent $e$ with $2^e\mid b$. Paul D. Hanna's series A186997 is specified by
+\begin{equation}\label{eq:hanna} A(x)=1+xA(x)^3+x^2A(x)^4.\end{equation}
+Its constant term is one, and the right side determines each positive-degree coefficient from earlier ones. This gives existence and uniqueness over $\mathbb Z[[x]]$; in fact all coefficients are positive by induction.
+
+\begin{theorem}\label{thm:main}
+Write $A(x)=\sum_{n\ge0}a_nx^n$. For every $n\ge0$,
+\[
+\ord(a_{2n+1})=\wt(n+1)-1=\ord(C_n)=\ord(C_{2n+1}).
+\]
+For every $n\ge1$,
+\[
+\ord(a_{2n})=2+\wt(n-1).
+\]
+In particular $\ord(a_{2n})=3+\ord(C_{n-2})$ for $n\ge2$.
+\end{theorem}
+
+Bala stated the odd-index Catalan formula and the even-index Catalan formula in OEIS revision 51 on August 2, 2016 \cite{oeis}. The even-index digit expression includes $a_2=4$, where $C_{n-2}$ would have negative subscript. Also $a_0=a_1=1$ and $a_4=104$. For example, $\ord(a_4)=3$ and $\ord(a_7)=0$.
+
+Cameron and Yildiz \cite{cy} studied the count $f_N$ of false entries across bracketed implications on $N$ distinct variables. Yildiz identified $f_N=a_{N-1}$ in the OEIS entry \cite{oeis}. Yildiz \cite[Theorem 2.5]{y} proved that this count is odd exactly when $N$ is a power of two. This corresponds to $n+1$ being a power of two for the coefficient $a_n$. Birmajer, Gil, McNamara and Weiner \cite[Example 4.6]{dyck} give an enumeration by Dyck paths. The following argument starts directly from \eqref{eq:hanna} and recovers the order even when the coefficient is highly divisible by two.
+
+\section{An expansion in Catalan series}
+Let $C(z)=\sum_{j\ge0}C_jz^j$, so $C=1+zC^2$. Set
+\[
+u=xC(2x),\qquad D=u^2C(u^2),\qquad f=u-D.
+\]
+These compositions are defined coefficientwise since $u(0)=0$.
+\begin{lemma}\label{lem:series} $f=xA$. For each $N\ge1$,
+\[
+\coef{N} f=U_N-\sum_{k=1}^{\lfloor N/2\rfloor} T_{N,k},\qquad
+U_N=2^{N-1}C_{N-1},\qquad
+T_{N,k}=2^j C_{k-1}[z^j]C(z)^{2k},\quad j=N-2k.
+\]
+\end{lemma}
+\begin{proof}
+The Catalan equation gives $u=x+2u^2$ and $D=u^2+D^2$. Thus $f^2+(1-2u)f=x$. Put $K=f^2+f-x=2uf$. Substituting in $K^2-fK+2xf^2$ gives zero, and expanding yields $f^4+f^3-xf+x^2=0$. Since $f(0)=0$, dividing by $x^2$ shows $f/x$ solves \eqref{eq:hanna}. Uniqueness identifies it with $A$. Finally $D=\sum_{k\ge1} C_{k-1}u^{2k}$ and $u^{2k}=x^{2k}C(2x)^{2k}$, giving the assertion.
+\end{proof}
+
+For $k\ge1$ and $j\ge1$, differentiating a series with integral coefficients gives
+\begin{equation}\label{eq:derivative}
+j[z^j]C(z)^{2k}=2k[z^{j-1}]C(z)^{2k-1}C'(z).
+\end{equation}
+The left coefficient is positive. Consequently
+\[
+\ord([z^j]C(z)^{2k})\ge 1+\ord(k)-\ord(j).
+\]
+This inequality keeps track of powers of two beyond the explicit factor $2^j$ in $T_{N,k}$.
+
+\section{A strict minimum in each degree}
+We use three elementary binary facts. Legendre's formula and binary addition give
+\begin{equation}\label{eq:catval}
+\ord(C_m)=\wt(m)-\ord(m+1)=\wt(m+1)-1,\qquad
+\wt(a+b)\le\wt(a)+\wt(b).
+\end{equation}
+For $l\ge1$ one also has $\wt(l)+\ord(l)\le l$: writing $l=2^ew$ with $w$ odd reduces it to $\wt(w)+e\le w+e\le 2^ew$. We use $\wt(0)=0$. The Catalan order in \eqref{eq:catval} is classical; see \cite{ds}.
+
+\begin{lemma}\label{lem:min}
+For $N\ge2$, the last summand $T_{N,h}$, with $h=\lfloor N/2\rfloor$, has smaller order than $U_N$ and every $T_{N,k}$ with $k<h$. Its order is $\wt(h)-1$ if $N=2h$, and $2+\wt(h-1)$ if $N=2h+1$.
+\end{lemma}
+\begin{proof}
+First take $N=2h$. The last summand is $C_{h-1}$, of order $\wt(h)-1$. For an earlier summand write $k=h-l$ with $l\ge1$. Then $j=2l$. By \eqref{eq:derivative} and \eqref{eq:catval},
+\begin{align*}
+\ord(T_{N,k})-(\wt(h)-1)
+ &\ge 2l+\ord(k)-\ord(l)+\wt(k)-\wt(h)\\
+ &\ge 2l+\ord(k)-\ord(l)-\wt(l)\ge l .
+\end{align*}
+The order of $U_{2h}$ exceeds $\wt(h)-1$ by $2h-1$.
+
+For $N=2h+1$, the last summand is $2C_{h-1}[z]C(z)^{2h}=4hC_{h-1}$. Its order is $2+\wt(h-1)$, since $\wt(h-1)=\wt(h)-1+\ord(h)$. Now an earlier term has $j=2l+1$. The derivative bound gives
+\[
+\ord(T_{N,k})\ge (\wt(k)-1)+(2l+1)+(1+\ord(k))=2l+2+\wt(k-1).
+\]
+Since $h-1=(k-1)+l$, the excess over $2+\wt(h-1)$ is at least $2l-\wt(l)\ge l$. Finally, $\ord(U_{2h+1})=2h+\wt(h)$ exceeds $2+\wt(h-1)$ by $2h-1-\ord(h)>0$. This also covers $h=1$ when there are no earlier summands.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+Divide the expression in Lemma~\ref{lem:series} by the power of two in its last term. Lemma~\ref{lem:min} leaves exactly one odd integer in the signed sum. Therefore the order of $\coef{N}f$ equals that of $T_{N,h}$. As $\coef{N} f=a_{N-1}$, set $h=n+1$ in the even-degree formula and $h=n$ in the odd-degree formula. Identity \eqref{eq:catval} converts both digit expressions to the stated Catalan orders.
+\end{proof}
+
+\section*{Formal verification and attribution}
+The theorem \texttt{GovernedDiscovery.A186997.bala\_resolution} quantifies over integer formal power series satisfying \eqref{eq:hanna}. The proof includes coefficient nonvanishing and both index ranges. The version-pinned Lean sources and verification transcript are available with the research package \cite{proof}. Bropdrop prepared this research with the Codex agent. The historical search located the earlier parity result and the two published conjectures. Priority for the full valuation formulas remains subject to further evidence.
+
+\begin{thebibliography}{9}
+\bibitem{oeis} P. D. Hanna, \textit{A186997}, The On-Line Encyclopedia of Integer Sequences, 2011. Conjectures by P. Bala, August 2, 2016. \href{https://oeis.org/history/view?seq=A186997&v=51}{OEIS revision 51}.
+\bibitem{cy} P. J. Cameron and V. Yildiz, \textit{Counting false entries in truth tables of bracketed formulae connected by implication}, 2011. \href{https://arxiv.org/abs/1106.4443}{arXiv:1106.4443}.
+\bibitem{y} V. Yildiz, \textit{Catalan tree \& parity of some sequences which are related to Catalan numbers}, 2011. \href{https://arxiv.org/abs/1106.5187}{arXiv:1106.5187}.
+\bibitem{dyck} D. Birmajer, J. B. Gil, P. R. W. McNamara and M. D. Weiner, \textit{Enumeration of colored Dyck paths via partial Bell polynomials}, 2016. \href{https://arxiv.org/abs/1602.03550}{arXiv:1602.03550}.
+\bibitem{ds} E. Deutsch and B. E. Sagan, \textit{Congruences for Catalan and Motzkin numbers and related sequences}, 2006. \href{https://arxiv.org/abs/math/0407326}{arXiv:math/0407326}.
+\bibitem{proof} Bropdrop, \textit{Governed Discovery, v0.1.0-rc.1}, 2026.
+\href{https://github.com/Bropdrop/AI-Discovery/blob/769c3f82d032df1d0eaa4eb75ddf14d49818ef16/studies/governed-discovery/lean/A186997Resolution.lean}{Source of the checked theorem} and \href{https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/reviews/v0.1.0-rc.1/public-checkout-replay.txt}{verification transcript}.
+\end{thebibliography}
+\end{document}

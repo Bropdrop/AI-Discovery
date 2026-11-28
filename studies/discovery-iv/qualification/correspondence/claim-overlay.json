@@ -1,0 +1,1491 @@
+{
+  "baseline_sha": "1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d",
+  "axes": [
+    "mathematical_validity",
+    "formal_verification",
+    "independent_reproduction",
+    "historical_originality",
+    "external_submission",
+    "official_acceptance"
+  ],
+  "claims": [
+    {
+      "id": "core.frobenius-support",
+      "original_claim": "The integral fixed-point equation with an arbitrary correction divisible by p is equivalent to residues 1 on the repunit orbit and 0 elsewhere, for arity a power of p. Binary parity is the specialization p=2, arity 2.",
+      "original_scope": "All coefficient indices; prime p, with the characteristic-p ring hypotheses stated in the ring version.",
+      "original_status": {
+        "validity": "FORMALLY_PROVED",
+        "originality": "KNOWN"
+      },
+      "six_axis_overlay": {
+        "mathematical_validity": "SUPPORTED_WITH_LISTED_SCOPE",
+        "formal_verification": "EXACT_LISTED_DECLARATIONS_KERNEL_CHECKED",
+        "independent_reproduction": "FRESH_SOURCE_BUILD_AND_INDEPENDENT_61_MODULE_KERNEL_REPLAY",
+        "historical_originality": "CLASSICAL_COMPONENT_DOCUMENTED_PRIORITY_OF_FULL_GROUP_UNDETERMINED",
+        "external_submission": "UNKNOWN",
+        "official_acceptance": "UNKNOWN"
+      },
+      "correspondence": "direct_equivalence",
+      "source_bridge": "The integer reduction and ring coefficients are separate equivalences. The binary OEIS support form is the specialization p=2 and arity 2.",
+      "necessary_hypotheses_and_nonvacuity": "For the integer series some E is multiplied by the prime p. The ring theorem assumes characteristic p. Exact zero/one coefficient values remain meaningful in a zero ring, whereas nonzero support needs a nontrivial ring.",
+      "adversarial_alternative": "An arbitrary correction E without the factor p can change the constant or the first residue. The unperturbed Catalan example supplies a nonempty instance.",
+      "credit": "Classical Frobenius and coefficient extraction. Stănică gave the unperturbed p-Catalan pattern in 2003.",
+      "sources": [
+        "https://arxiv.org/abs/math/0010148"
+      ],
+      "lean": [
+        {
+          "name": "GeneralizedParity.parity_iff_reduced_square",
+          "url": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/BinaryParity.lean#L99"
+        },
+        {
+          "name": "GeneralizedParity.prime_equation_iff_residues",
+          "url": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/PrimeFrobenius.lean#L105"
+        },
+        {
+          "name": "GeneralizedParity.ring_equation_iff_residues",
+          "url": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/FrobeniusOverRing.lean#L88"
+        },
+        {
+          "name": "GeneralizedParity.integral_primePower_iff_residues",
+          "url": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/FrobeniusOverRing.lean#L106"
+        },
+        {
+          "name": "GeneralizedParity.coeff_values",
+          "url": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/PointedCoefficients.lean#L70"
+        },
+        {
+          "name": "GeneralizedParity.twisted_step_iff",
+          "url": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/TwistedCoefficients.lean#L77"
+        }
+      ],
+      "platform_scope": "No matching proof submission for this exact registry assertion and artifact was established by the recorded scoped search. The project’s public review branch alone is not an external disposition.",
+      "platform_evidence": []
+    },
+    {
+      "id": "core.prescribed-correction",
+      "original_claim": "For a prescribed additive correction E there is a unique solution of A=1+X A^d+mE.",
+      "original_scope": "All coefficients; arbitrary natural arity and modulus in the formal commutative-semiring setting.",
+      "original_status": {
+        "validity": "FORMALLY_PROVED",
+        "originality": "NEW_FORMALIZATION"
+      },
+      "six_axis_overlay": {
+        "mathematical_validity": "SUPPORTED_WITH_LISTED_SCOPE",
+        "formal_verification": "EXACT_LISTED_DECLARATIONS_KERNEL_CHECKED",
+        "independent_reproduction": "FRESH_SOURCE_BUILD_AND_INDEPENDENT_61_MODULE_KERNEL_REPLAY",
+        "historical_originality": "FORMAL_ARTIFACT_PRESENT_PRIORITY_UNDETERMINED",
+        "external_submission": "UNKNOWN",
+        "official_acceptance": "UNKNOWN"
+      },
+      "correspondence": "direct_equivalence",
+      "source_bridge": "The quantifier ∃! A holds for each prescribed E, arity and modulus, even when the modulus is zero.",
+      "necessary_hypotheses_and_nonvacuity": "Fix E before quantifying the solution in the commutative semiring; no positivity or unit assumption on E(0).",
+      "adversarial_alternative": "E=0 provides the usual normalized equation; E=1 can change A(0). Uniqueness for unspecified E would be a different proposition.",
+      "credit": "Degree-triangular fixed-point construction; no historical priority claimed.",
+      "sources": [],
+      "lean": [
+        {
+          "name": "GeneralizedParity.existsUnique_prescribed_correction",
+          "url": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/PrescribedCorrection.lean#L80"
+        }
+      ],
+      "platform_scope": "No matching proof submission for this exact registry assertion and artifact was established by the recorded scoped search. The project’s public review branch alone is not an external disposition.",
+      "platform_evidence": []
+    },
+    {
+      "id": "core.arity-classification",
+      "original_claim": "Over a nontrivial commutative ring of prime characteristic p, exact repunit support for the canonical fixed point holds iff the positive arity is a power of p. A mixed arity has a first obstruction.",
+      "original_scope": "All coefficients for the fixed point. Arity d=1 corresponds to exponent zero.",
+      "original_status": {
+        "validity": "FORMALLY_PROVED",
+        "originality": "NEW_FORMALIZATION"
+      },
+      "six_axis_overlay": {
+        "mathematical_validity": "SUPPORTED_WITH_LISTED_SCOPE",
+        "formal_verification": "EXACT_LISTED_DECLARATIONS_KERNEL_CHECKED",
+        "independent_reproduction": "FRESH_SOURCE_BUILD_AND_INDEPENDENT_61_MODULE_KERNEL_REPLAY",
+        "historical_originality": "FORMAL_ARTIFACT_PRESENT_PRIORITY_UNDETERMINED",
+        "external_submission": "UNKNOWN",
+        "official_acceptance": "UNKNOWN"
+      },
+      "correspondence": "direct_equivalence",
+      "source_bridge": "The finite mixed-arity coefficient obstructs exact support for d off the prime-power list. The prescribed-correction theorem gives a solution for the unperturbed equation.",
+      "necessary_hypotheses_and_nonvacuity": "Nontrivial commutative ring R of characteristic p, prime p, positive d and B satisfying B=1+XB^d. The equality 1=p^0 includes the linear case.",
+      "adversarial_alternative": "In the zero ring “nonzero” has empty support even though the index orbit contains 0. Omitting Nontrivial breaks this inference.",
+      "credit": "Uses the classical characteristic-p Frobenius and the first nonzero mixed binomial coefficient.",
+      "sources": [
+        "https://arxiv.org/abs/math/0010148"
+      ],
+      "lean": [
+        {
+          "name": "GeneralizedParity.mixed_arity_obstruction",
+          "url": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/SharpArity.lean#L25"
+        },
+        {
+          "name": "GeneralizedParity.repunit_support_iff_primePower_arity",
+          "url": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/SharpArity.lean#L63"
+        },
+        {
+          "name": "GeneralizedParity.integral_repunit_support_iff_primePower_arity",
+          "url": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/SharpArity.lean#L90"
+        }
+      ],
+      "platform_scope": "No matching proof submission for this exact registry assertion and artifact was established by the recorded scoped search. The project’s public review branch alone is not an external disposition.",
+      "platform_evidence": []
+    },
+    {
+      "id": "core.composite-support",
+      "original_claim": "For B=1+XB^d over Z/mZ, its nonzero coefficients have exactly the radix-d repunit indices iff m is prime and d is a power of m; the theorem also gives the integer-series statement modulo m.",
+      "original_scope": "Every modulus m>1 and arity d>1; all n≥0.",
+      "original_status": {
+        "validity": "FORMALLY_PROVED",
+        "originality": "NEW_FORMALIZATION"
+      },
+      "six_axis_overlay": {
+        "mathematical_validity": "SUPPORTED_WITH_LISTED_SCOPE",
+        "formal_verification": "EXACT_LISTED_DECLARATIONS_KERNEL_CHECKED",
+        "independent_reproduction": "FRESH_SOURCE_BUILD_AND_INDEPENDENT_61_MODULE_KERNEL_REPLAY",
+        "historical_originality": "FORMAL_ARTIFACT_PRESENT_PRIORITY_UNDETERMINED",
+        "external_submission": "UNKNOWN",
+        "official_acceptance": "UNKNOWN"
+      },
+      "correspondence": "direct_equivalence",
+      "source_bridge": "The finite-prefix theorem gives the initial binomial obstruction; existence of a fixed point follows independently from degree triangularity.",
+      "necessary_hypotheses_and_nonvacuity": "m,d>1 and B a solution over Z/mZ; the integer statement uses an exhibited correction mE. Support means nonzero in Z/mZ.",
+      "adversarial_alternative": "At m=4,d=2, b₂=2 is already nonzero off the binary repunit indices. Testing only b₀=b₁=1 cannot distinguish this.",
+      "credit": "The proof combines the initial binomial prefix with classical binomial divisibility. No global originality claim.",
+      "sources": [
+        "https://arxiv.org/abs/math/0010148",
+        "https://doi.org/10.1007/s00010-025-01195-0"
+      ],
+      "lean": [
+        {
+          "name": "GovernedDiscovery.prefix_iff_binomial",
+          "url": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/CompositeSupport.lean#L61"
+        },
+        {
+          "name": "GovernedDiscovery.gap_iff_prime_power",
+          "url": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/CompositeSupport.lean#L98"
+        },
+        {
+          "name": "GovernedDiscovery.composite_support_iff",
+          "url": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/CompositeSupport.lean#L124"
+        },
+        {
+          "name": "GovernedDiscovery.integral_composite_support_iff",
+          "url": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/CompositeSupport.lean#L138"
+        }
+      ],
+      "platform_scope": "No matching proof submission for this exact registry assertion and artifact was established by the recorded scoped search. The project’s public review branch alone is not an external disposition.",
+      "platform_evidence": []
+    },
+    {
+      "id": "core.first-nonzero-gap",
+      "original_claim": "At precision p^a and arity p^r s with p not dividing s, the first nonzero degree after 1 is 1+p^max(0,r+1−a). Its value is the corresponding binomial coefficient modulo p^a.",
+      "original_scope": "Prime p; positive precision a. Natural-number subtraction is truncated at zero.",
+      "original_status": {
+        "validity": "FORMALLY_PROVED",
+        "originality": "NEW_FORMALIZATION"
+      },
+      "six_axis_overlay": {
+        "mathematical_validity": "SUPPORTED_WITH_LISTED_SCOPE",
+        "formal_verification": "EXACT_LISTED_DECLARATIONS_KERNEL_CHECKED",
+        "independent_reproduction": "FRESH_SOURCE_BUILD_AND_INDEPENDENT_61_MODULE_KERNEL_REPLAY",
+        "historical_originality": "FORMAL_ARTIFACT_PRESENT_PRIORITY_UNDETERMINED",
+        "external_submission": "UNKNOWN",
+        "official_acceptance": "UNKNOWN"
+      },
+      "correspondence": "direct_formula",
+      "source_bridge": "For canonical B=1+XB^(p^r s) the theorem excludes every intermediate term and states that the next binomial residue is nonzero. It gives an initial gap only.",
+      "necessary_hypotheses_and_nonvacuity": "p prime, a>0, r≥0, p∤s. Arithmetic r+1−a is truncated in ℕ.",
+      "adversarial_alternative": "When a>r+1 the first nonzero degree after 1 is 2 rather than a fractional power; at a=1 a long gap is possible.",
+      "credit": "Derived using the first binomial prefix and classical p-adic binomial valuations.",
+      "sources": [
+        "https://arxiv.org/abs/math/0010148",
+        "https://doi.org/10.1007/s00010-025-01195-0"
+      ],
+      "lean": [
+        {
+          "name": "GovernedDiscovery.mixed_first_after_one",
+          "url": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/MixedArityGap.lean#L53"
+        },
+        {
+          "name": "GovernedDiscovery.primePower_first_after_one",
+          "url": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/PrimePowerGap.lean#L9"
+        }
+      ],
+      "platform_scope": "No matching proof submission for this exact registry assertion and artifact was established by the recorded scoped search. The project’s public review branch alone is not an external disposition.",
+      "platform_evidence": []
+    },
+    {
+      "id": "core.implicit-polynomial",
+      "original_claim": "An implicit polynomial vanishes on the canonical fixed point iff the explicit cleared numerator vanishes, equivalently iff the defining polynomial divides it. A leading nonzero numerator coefficient locates a failing coefficient.",
+      "original_scope": "Finite polynomial input over any commutative ring; canonical power series S=1+X S^(q+1).",
+      "original_status": {
+        "validity": "FORMALLY_PROVED",
+        "originality": "NEW_FORMALIZATION"
+      },
+      "six_axis_overlay": {
+        "mathematical_validity": "SUPPORTED_WITH_LISTED_SCOPE",
+        "formal_verification": "EXACT_LISTED_DECLARATIONS_KERNEL_CHECKED",
+        "independent_reproduction": "FRESH_SOURCE_BUILD_AND_INDEPENDENT_61_MODULE_KERNEL_REPLAY",
+        "historical_originality": "FORMAL_ARTIFACT_PRESENT_PRIORITY_UNDETERMINED",
+        "external_submission": "UNKNOWN",
+        "official_acceptance": "UNKNOWN"
+      },
+      "correspondence": "conditional_branch",
+      "source_bridge": "The source expression, cleared numerator and divisibility statements are internal to the polynomial model. Arbitrary external branch-selection requires separate evidence.",
+      "necessary_hypotheses_and_nonvacuity": "The evaluation is at S=1+XS^(q+1), q≥0, over a commutative ring. The coefficient witness identifies the first failure only when c is nonzero.",
+      "adversarial_alternative": "(Y−1)(XY^(q+1)−Y+1) also admits the constant branch Y=1. A zero evaluation on S does not select this branch for an unrelated OEIS definition.",
+      "credit": "Algebraic elimination and a degree-order certificate; no historical priority claim.",
+      "sources": [],
+      "lean": [
+        {
+          "name": "GeneralizedParity.ImplicitCriterion.powerSeries_zero_iff",
+          "url": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/ImplicitCriterionPowerSeries.lean#L27"
+        },
+        {
+          "name": "GeneralizedParity.ImplicitCriterion.powerSeries_zero_iff_dvd",
+          "url": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/ImplicitCriterionPowerSeries.lean#L57"
+        },
+        {
+          "name": "GeneralizedParity.ImplicitCriterion.powerSeries_witness",
+          "url": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/ImplicitCriterionPowerSeries.lean#L41"
+        }
+      ],
+      "platform_scope": "No matching proof submission for this exact registry assertion and artifact was established by the recorded scoped search. The project’s public review branch alone is not an external disposition.",
+      "platform_evidence": []
+    },
+    {
+      "id": "core.hanna-parameter",
+      "original_claim": "The Hanna family with integer parameter t recovers the three OEIS equations at t=3,2,5, respectively. The sequences have Catalan parity and agree at all indices modulo d exactly when d divides 2(s−t).",
+      "original_scope": "All nonnegative indices, all integer parameters.",
+      "original_status": {
+        "validity": "FORMALLY_PROVED",
+        "originality": "NEW_FORMALIZATION"
+      },
+      "six_axis_overlay": {
+        "mathematical_validity": "SUPPORTED_WITH_LISTED_SCOPE",
+        "formal_verification": "EXACT_LISTED_DECLARATIONS_KERNEL_CHECKED",
+        "independent_reproduction": "FRESH_SOURCE_BUILD_AND_INDEPENDENT_61_MODULE_KERNEL_REPLAY",
+        "historical_originality": "FORMAL_ARTIFACT_PRESENT_PRIORITY_UNDETERMINED",
+        "external_submission": "UNKNOWN",
+        "official_acceptance": "UNKNOWN"
+      },
+      "correspondence": "source_coefficients",
+      "source_bridge": "OEISFamily.a368633_iff/a368634_iff/a368635_iff uniquely identify the individual integer coefficient equations. The all-parameter modulus is a new statement about that family, not a claim in the three definitions.",
+      "necessary_hypotheses_and_nonvacuity": "Hanna parameters 3,2,5; A(0)=1. A368634’s denominator 2 is cleared over ℤ before any reduction. d∣2(s−t) is meaningful for arbitrary integer d including zero.",
+      "adversarial_alternative": "At n=2 the coefficients are 2t, forcing the modulus restriction; s=t permits any positive modulus.",
+      "credit": "Hanna posed the individual parity conjectures; Wentao Li had public Lean proofs. The general uniform modulus uses coefficient 2 and convolution parity.",
+      "sources": [
+        "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A368/A368633.seq#L5",
+        "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A368/A368633.seq#L6",
+        "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A368/A368633.seq#L28",
+        "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A368/A368633.seq#L49",
+        "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A368/A368634.seq#L5",
+        "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A368/A368634.seq#L6",
+        "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A368/A368634.seq#L43",
+        "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A368/A368635.seq#L5",
+        "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A368/A368635.seq#L6",
+        "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A368/A368635.seq#L44",
+        "https://oeis.org/A368633",
+        "https://oeis.org/A368634",
+        "https://oeis.org/A368635",
+        "https://github.com/VictorLiwentao/lean-oeis-proofs/commit/9d4a205da2a4094800f9c600a7b0b5223eda51ce",
+        "https://github.com/umaia1234/agentic-conjectures/commit/69a725b5c16a9d95cc5fadc0d122a56d5e2a8a2d",
+        "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/12484",
+        "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/15924"
+      ],
+      "lean": [
+        {
+          "name": "GeneralizedParity.a368633_iff",
+          "url": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/OEISFamily.lean#L128"
+        },
+        {
+          "name": "GeneralizedParity.a368634_iff",
+          "url": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/OEISFamily.lean#L136"
+        },
+        {
+          "name": "GeneralizedParity.a368635_iff",
+          "url": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/OEISFamily.lean#L144"
+        },
+        {
+          "name": "OMA.S_oeis_a368635.original_parity_from_general",
+          "url": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/OriginalA368635.lean#L55"
+        },
+        {
+          "name": "GeneralizedParity.param_moduli_iff",
+          "url": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/ParameterModuli.lean#L37"
+        }
+      ],
+      "platform_scope": "No matching proof submission for this exact registry assertion and artifact was established by the recorded scoped search. The project’s public review branch alone is not an external disposition.",
+      "platform_evidence": []
+    },
+    {
+      "id": "core.hanna-odd-tail",
+      "original_claim": "For odd indices ≥5, uniform agreement modulo d holds exactly for divisors of 4(s−t) when s−t is even and 8(s−t) when it is odd. For m≥2, a_t(2m+1)≡C_m and a_t(2m)≡6t C_(m−1) modulo 8.",
+      "original_scope": "All integer parameters s,t; all m≥2 for split coefficient formulas.",
+      "original_status": {
+        "validity": "FORMALLY_PROVED",
+        "originality": "NEW_FORMALIZATION"
+      },
+      "six_axis_overlay": {
+        "mathematical_validity": "SUPPORTED_WITH_LISTED_SCOPE",
+        "formal_verification": "EXACT_LISTED_DECLARATIONS_KERNEL_CHECKED",
+        "independent_reproduction": "FRESH_SOURCE_BUILD_AND_INDEPENDENT_61_MODULE_KERNEL_REPLAY",
+        "historical_originality": "FORMAL_ARTIFACT_PRESENT_PRIORITY_UNDETERMINED",
+        "external_submission": "UNKNOWN",
+        "official_acceptance": "UNKNOWN"
+      },
+      "correspondence": "formal_refinement",
+      "source_bridge": "The parity-dependent factor follows from hanna_odd_tail_sharp; the signed-family recurrence identifies the three applications.",
+      "necessary_hypotheses_and_nonvacuity": "Odd-tail indices are EXACTLY 2m+1 with m≥2. The two formulas modulo eight are indexed at m≥2 and use familyCoeff 1 as the Catalan normalization.",
+      "adversarial_alternative": "At odd index 3, the generally stronger tail modulus can fail. At equal parameters there is no single greatest positive finite modulus.",
+      "credit": "A formal refinement of the family defined by Hanna. Earlier authors had already established the three individual OEIS parity laws.",
+      "sources": [
+        "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A368/A368633.seq#L5",
+        "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A368/A368633.seq#L6",
+        "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A368/A368633.seq#L28",
+        "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A368/A368633.seq#L49",
+        "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A368/A368634.seq#L5",
+        "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A368/A368634.seq#L6",
+        "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A368/A368634.seq#L43",
+        "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A368/A368635.seq#L5",
+        "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A368/A368635.seq#L6",
+        "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A368/A368635.seq#L44",
+        "https://oeis.org/A368633",
+        "https://oeis.org/A368634",
+        "https://oeis.org/A368635",
+        "https://github.com/VictorLiwentao/lean-oeis-proofs/commit/9d4a205da2a4094800f9c600a7b0b5223eda51ce"
+      ],
+      "lean": [
+        {
+          "name": "GovernedDiscovery.Hanna.hanna_odd_tail_sharp",
+          "url": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/HannaOddTailSharp.lean#L214"
+        },
+        {
+          "name": "GeneralizedParity.ModEightCoeff.odd_family_mod_eight",
+          "url": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/ModEightCoefficients.lean#L223"
+        },
+        {
+          "name": "GeneralizedParity.ModEightCoeff.even_family_mod_eight",
+          "url": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/ModEightCoefficients.lean#L233"
+        }
+      ],
+      "platform_scope": "No matching proof submission for this exact registry assertion and artifact was established by the recorded scoped search. The project’s public review branch alone is not an external disposition.",
+      "platform_evidence": []
+    },
+    {
+      "id": "core.hanna-marked-valuation",
+      "original_claim": "If jU=2^(j+1) binom(2m−j,m−j) binom(2m+j+1,j−1), v₂(U)≥s₂(m)+1+v₂((j−1)!).",
+      "original_scope": "Natural m,j,U with 1≤j≤m and the explicit representation hypothesis.",
+      "original_status": {
+        "validity": "FORMALLY_PROVED",
+        "originality": "NEW_FORMALIZATION"
+      },
+      "six_axis_overlay": {
+        "mathematical_validity": "SUPPORTED_WITH_LISTED_SCOPE",
+        "formal_verification": "EXACT_LISTED_DECLARATIONS_KERNEL_CHECKED",
+        "independent_reproduction": "FRESH_SOURCE_BUILD_AND_INDEPENDENT_61_MODULE_KERNEL_REPLAY",
+        "historical_originality": "FORMAL_ARTIFACT_PRESENT_PRIORITY_UNDETERMINED",
+        "external_submission": "UNKNOWN",
+        "official_acceptance": "UNKNOWN"
+      },
+      "correspondence": "conditional_coefficient",
+      "source_bridge": "The theorem certifies the inequality under a representation; no formal implication in this declaration identifies every coefficient of the actual Hanna polynomial with such a U.",
+      "necessary_hypotheses_and_nonvacuity": "m,j,U natural; 1≤j≤m; require the full displayed numerator identity including the factor j.",
+      "adversarial_alternative": "An arbitrary U need not satisfy the relation. For m=j=1 the representation gives U=4 and the bound is attained.",
+      "credit": "A binomial valuation estimate obtained via the classical Legendre digit formula.",
+      "sources": [
+        "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A368/A368633.seq#L5",
+        "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A368/A368633.seq#L6",
+        "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A368/A368633.seq#L28",
+        "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A368/A368633.seq#L49",
+        "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A368/A368634.seq#L5",
+        "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A368/A368634.seq#L6",
+        "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A368/A368634.seq#L43",
+        "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A368/A368635.seq#L5",
+        "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A368/A368635.seq#L6",
+        "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A368/A368635.seq#L44",
+        "https://oeis.org/A368633",
+        "https://oeis.org/A368634",
+        "https://oeis.org/A368635"
+      ],
+      "lean": [
+        {
+          "name": "GovernedDiscovery.Hanna.central_valuation",
+          "url": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/HannaCoefficientValuation.lean#L43"
+        },
+        {
+          "name": "GovernedDiscovery.Hanna.marked_numerator_bound",
+          "url": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/HannaCoefficientValuation.lean#L69"
+        },
+        {
+          "name": "GovernedDiscovery.Hanna.marked_coefficient_bound",
+          "url": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/HannaCoefficientValuation.lean#L82"
+        }
+      ],
+      "platform_scope": "No matching proof submission for this exact registry assertion and artifact was established by the recorded scoped search. The project’s public review branch alone is not an external disposition.",
+      "platform_evidence": []
+    },
+    {
+      "id": "core.fuss-valuations",
+      "original_claim": "The prime-power-arity Fuss–Catalan closed form satisfies (p−1)v_p(F_q(n))+1=s_p((q−1)n+1). This determines divisibility by every p^k.",
+      "original_scope": "All n,k≥0; q a positive power of the prime p.",
+      "original_status": {
+        "validity": "FORMALLY_PROVED",
+        "originality": "KNOWN"
+      },
+      "six_axis_overlay": {
+        "mathematical_validity": "SUPPORTED_WITH_LISTED_SCOPE",
+        "formal_verification": "EXACT_LISTED_DECLARATIONS_KERNEL_CHECKED",
+        "independent_reproduction": "FRESH_SOURCE_BUILD_AND_INDEPENDENT_61_MODULE_KERNEL_REPLAY",
+        "historical_originality": "PRIOR_RESULT_DOCUMENTED",
+        "external_submission": "UNKNOWN",
+        "official_acceptance": "UNKNOWN"
+      },
+      "correspondence": "closed_form_model",
+      "source_bridge": "The closed-form valuation and divisibility test are formal. Identifying the closed form with coefficients of the series uses the cited Lagrange inversion on paper.",
+      "necessary_hypotheses_and_nonvacuity": "p prime, q=p^(r+1), n≥0. The definition number is a quotient of binomial coefficients; denominator_dvd justifies exact natural division.",
+      "adversarial_alternative": "Perturbing the fixed point by a multiple of p can change higher valuations. The conclusions for the closed form cannot be transferred to arbitrary corrections.",
+      "credit": "Classical Legendre identity and published Fuss–Catalan valuation literature, including Stănică.",
+      "sources": [
+        "https://arxiv.org/abs/math/0010148",
+        "https://youngp.people.charleston.edu/pq-catalan.pdf"
+      ],
+      "lean": [
+        {
+          "name": "GovernedDiscovery.Fuss.digit_sum_valuation",
+          "url": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/FussValuations.lean#L52"
+        },
+        {
+          "name": "GovernedDiscovery.Fuss.pow_dvd_iff_digits",
+          "url": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/FussValuations.lean#L79"
+        }
+      ],
+      "platform_scope": "No matching proof submission for this exact registry assertion and artifact was established by the recorded scoped search. The project’s public review branch alone is not an external disposition.",
+      "platform_evidence": []
+    },
+    {
+      "id": "core.picard-precision",
+      "original_claim": "For the fixed-point iterator of arity p^r s, a p^k X^h error gains a factor p^r X per iteration. Finite coefficient computation preserves this precision; the normalized repunit seed has sharp witnesses simultaneously for every iterate.",
+      "original_scope": "All t≥0, with k≥1 and the primality, seed and fixed-point hypotheses in the declarations.",
+      "original_status": {
+        "validity": "FORMALLY_PROVED",
+        "originality": "NEW_FORMALIZATION"
+      },
+      "six_axis_overlay": {
+        "mathematical_validity": "SUPPORTED_WITH_LISTED_SCOPE",
+        "formal_verification": "EXACT_LISTED_DECLARATIONS_KERNEL_CHECKED",
+        "independent_reproduction": "FRESH_SOURCE_BUILD_AND_INDEPENDENT_61_MODULE_KERNEL_REPLAY",
+        "historical_originality": "FORMAL_ARTIFACT_PRESENT_PRIORITY_UNDETERMINED",
+        "external_submission": "UNKNOWN",
+        "official_acceptance": "UNKNOWN"
+      },
+      "correspondence": "conditional_bound",
+      "source_bridge": "The arbitrary ring theorem is a divisibility statement; the existential integer examples simultaneously attain an explicit nonzero leading coefficient for all t.",
+      "necessary_hypotheses_and_nonvacuity": "Prime p; positive initial p-adic precision k; seed error divisible by p^k X^h; A is a fixed point. Uniform sharpness uses a specific normalized seed and h>0.",
+      "adversarial_alternative": "An already exact seed has zero error forever. It cannot be used to claim that all instances attain the bound.",
+      "credit": "Standard contraction/linearization with an explicit simultaneous sharpness construction. Related prior work treats recursive sequences modulo prime powers.",
+      "sources": [
+        "https://doi.org/10.1007/s00010-025-01195-0"
+      ],
+      "lean": [
+        {
+          "name": "GovernedDiscovery.Picard.mixed_precision",
+          "url": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/PicardPrecision.lean#L66"
+        },
+        {
+          "name": "GovernedDiscovery.Picard.repunit_picard_precision",
+          "url": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/PicardPrecision.lean#L98"
+        },
+        {
+          "name": "GovernedDiscovery.Picard.finite_correct",
+          "url": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/FinitePicard.lean#L28"
+        },
+        {
+          "name": "GovernedDiscovery.Picard.finite_residues",
+          "url": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/FinitePicard.lean#L52"
+        },
+        {
+          "name": "GovernedDiscovery.Picard.repunit_seed_optimal",
+          "url": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/PicardSharpness.lean#L72"
+        }
+      ],
+      "platform_scope": "No matching proof submission for this exact registry assertion and artifact was established by the recorded scoped search. The project’s public review branch alone is not an external disposition.",
+      "platform_evidence": []
+    },
+    {
+      "id": "core.digit-inverse",
+      "original_claim": "Compatible digit-state recursions determine a unique normalized power-series system. A sequence admits a finite digit realization iff its radix kernel is finite. Canonical sections give a minimal realization; coefficientwise integral lifting is equivalent to a compatible correction.",
+      "original_scope": "Radix d≥2; commutative semirings for the series model, arbitrary output types for canonical state counts, Z/mZ for reported lifts.",
+      "original_status": {
+        "validity": "FORMALLY_PROVED",
+        "originality": "KNOWN"
+      },
+      "six_axis_overlay": {
+        "mathematical_validity": "SUPPORTED_WITH_LISTED_SCOPE",
+        "formal_verification": "EXACT_LISTED_DECLARATIONS_KERNEL_CHECKED",
+        "independent_reproduction": "FRESH_SOURCE_BUILD_AND_INDEPENDENT_61_MODULE_KERNEL_REPLAY",
+        "historical_originality": "CLASSICAL_COMPONENT_DOCUMENTED_PRIORITY_OF_FULL_GROUP_UNDETERMINED",
+        "external_submission": "UNKNOWN",
+        "official_acceptance": "UNKNOWN"
+      },
+      "correspondence": "conditional_realization",
+      "source_bridge": "Finite-kernel equivalence concerns maps ℕ→α, the system theorem uses formal power series over a commutative semiring, and the residue lift concerns Z/mZ. These are linked theorems with different hypotheses.",
+      "necessary_hypotheses_and_nonvacuity": "Radix d>1, prescribed output at input zero, compatibility of the zero transition. Use finite state hypothesis for the state-count lower bound; finite kernel is equivalent to existence of some finite realization.",
+      "adversarial_alternative": "Dropping compatibility can destroy existence. Dropping the prescribed constant gives at least two solutions, even with one state.",
+      "credit": "The finite-kernel characterization is classical. The references document the finite-kernel theory; the listed Lean modules also give an explicit inverse and an integral reduction criterion.",
+      "sources": [
+        "https://www.cambridge.org/core/books/automatic-sequences/B092437A099192BA22DE4CF638142558",
+        "https://www.numdam.org/item/BSMF_1980__108__401_0/"
+      ],
+      "lean": [
+        {
+          "name": "GovernedDiscovery.DigitAutomaton.digit_series_iff",
+          "url": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/DigitAutomatonSeries.lean#L50"
+        },
+        {
+          "name": "GovernedDiscovery.DigitAutomaton.unique_series_iff",
+          "url": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/DigitDesign.lean#L14"
+        },
+        {
+          "name": "GovernedDiscovery.DigitAutomaton.finite_realization_iff",
+          "url": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/DigitKernel.lean#L86"
+        },
+        {
+          "name": "GovernedDiscovery.DigitAutomaton.state_lower_bound",
+          "url": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/DigitKernel.lean#L76"
+        },
+        {
+          "name": "GovernedDiscovery.DigitAutomaton.integral_inverse_iff",
+          "url": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/DigitIntegralLift.lean#L46"
+        }
+      ],
+      "platform_scope": "No matching proof submission for this exact registry assertion and artifact was established by the recorded scoped search. The project’s public review branch alone is not an external disposition.",
+      "platform_evidence": []
+    },
+    {
+      "id": "core.digit-inverse-fibbinary",
+      "original_claim": "Binary strings avoiding adjacent ones give a minimal three-state system; its indicator series satisfies C(X)=C(X²)+X C(X⁴).",
+      "original_scope": "All binary words and all coefficient indices.",
+      "original_status": {
+        "validity": "FORMALLY_PROVED",
+        "originality": "KNOWN"
+      },
+      "six_axis_overlay": {
+        "mathematical_validity": "SUPPORTED_WITH_LISTED_SCOPE",
+        "formal_verification": "EXACT_LISTED_DECLARATIONS_KERNEL_CHECKED",
+        "independent_reproduction": "FRESH_SOURCE_BUILD_AND_INDEPENDENT_61_MODULE_KERNEL_REPLAY",
+        "historical_originality": "PRIOR_RESULT_DOCUMENTED",
+        "external_submission": "UNKNOWN",
+        "official_acceptance": "UNKNOWN"
+      },
+      "correspondence": "source_characterization",
+      "source_bridge": "A003714’s binary characterization and the explicit A085357 characteristic-function formula justify identification. The binomial definition of A085357 is not separately formalized by the three-state example.",
+      "necessary_hypotheses_and_nonvacuity": "The explicit three-state system uses least-significant-digit first words and a prescribed starting state. Kernels count distinct reachable residual sequences.",
+      "adversarial_alternative": "A different reading order can change intermediate states. No-adjacent-ones happens to be reversal invariant, while a general language need not be.",
+      "credit": "The Fibbinary set, the characteristic sequence and the scalar equation are previously documented.",
+      "sources": [
+        "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A003/A003714.seq#L5",
+        "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A003/A003714.seq#L18",
+        "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A003/A003714.seq#L48",
+        "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A003/A003714.seq#L174",
+        "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A085/A085357.seq#L5",
+        "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A085/A085357.seq#L17",
+        "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A085/A085357.seq#L39",
+        "https://oeis.org/A003714",
+        "https://oeis.org/A085357"
+      ],
+      "lean": [
+        {
+          "name": "GovernedDiscovery.DigitAutomaton.NoAdjacent.target_language",
+          "url": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/DigitDesignExample.lean#L43"
+        },
+        {
+          "name": "GovernedDiscovery.DigitAutomaton.NoAdjacent.minimal_three",
+          "url": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/DigitDesignExample.lean#L67"
+        },
+        {
+          "name": "GovernedDiscovery.DigitAutomaton.NoAdjacent.scalar_series",
+          "url": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/DigitDesignExample.lean#L121"
+        }
+      ],
+      "platform_scope": "No matching proof submission for this exact registry assertion and artifact was established by the recorded scoped search. The project’s public review branch alone is not an external disposition.",
+      "platform_evidence": []
+    },
+    {
+      "id": "core.theta-normalization",
+      "original_claim": "The normalized integer reciprocal pair F=A268300, G=A268301 exists uniquely; G is Catalan modulo 8 and F is its reciprocal modulo 8. The unscaled symmetric auxiliary equation has a unique rational solution and all integer-parameter product coefficients are integers.",
+      "original_scope": "All coefficient indices; all integer k in the unscaled auxiliary integrality statement.",
+      "original_status": {
+        "validity": "FORMALLY_PROVED",
+        "originality": "NEW_FORMALIZATION"
+      },
+      "six_axis_overlay": {
+        "mathematical_validity": "SUPPORTED_WITH_LISTED_SCOPE",
+        "formal_verification": "EXACT_LISTED_DECLARATIONS_KERNEL_CHECKED",
+        "independent_reproduction": "FRESH_SOURCE_BUILD_AND_INDEPENDENT_61_MODULE_KERNEL_REPLAY",
+        "historical_originality": "FORMAL_ARTIFACT_PRESENT_PRIORITY_UNDETERMINED",
+        "external_submission": "UNKNOWN",
+        "official_acceptance": "UNKNOWN"
+      },
+      "correspondence": "normalized_product_model",
+      "source_bridge": "Pairing uses the relation UV=q and S=U+V. The coefficientwise definitions truncate the formal products by degree, and the bridge theorems relate normalized coefficients to S. This is formal-power-series correspondence, not analytic convergence.",
+      "necessary_hypotheses_and_nonvacuity": "Normalized integer coefficients F,G are reciprocal; F(0)=G(0)=1 follows within the model. The unique unscaled series S is the paired symmetric combination, not either individual original root.",
+      "adversarial_alternative": "Ignoring 2 and the argument 4x changes coefficients and can invalidate integrality conclusions for the wrong series. Distinct F,G can have the same S if one forgets normalization.",
+      "credit": "Hanna’s 2016 theta equations and 2022 bivariate A355870 supply antecedents. The latter implies both parities and yields the reduction modulo eight. The cited paired-product argument establishes the stated integral construction.",
+      "sources": [
+        "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A268/A268300.seq#L5",
+        "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A268/A268300.seq#L28",
+        "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A268/A268300.seq#L34",
+        "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A268/A268301.seq#L5",
+        "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A268/A268301.seq#L27",
+        "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A268/A268301.seq#L32",
+        "https://oeis.org/A268300",
+        "https://oeis.org/A268301",
+        "https://oeis.org/A355870",
+        "https://oeis.org/A268302",
+        "https://dlmf.nist.gov/20.5.E9"
+      ],
+      "lean": [
+        {
+          "name": "GeneralizedParity.Products.theta_equation",
+          "url": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/ThetaExistence.lean#L76"
+        },
+        {
+          "name": "GeneralizedParity.Products.theta_reciprocal",
+          "url": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/ThetaExistence.lean#L93"
+        },
+        {
+          "name": "GeneralizedParity.Products.theta_unique",
+          "url": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/ThetaExistence.lean#L119"
+        },
+        {
+          "name": "GeneralizedParity.Products.thetaG_catalan_mod_eight",
+          "url": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/ThetaCatalan.lean#L27"
+        },
+        {
+          "name": "GeneralizedParity.Products.thetaF_catalan_mod_eight",
+          "url": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/ThetaCatalan.lean#L31"
+        },
+        {
+          "name": "GeneralizedParity.Unscaled.unscaled_integrality",
+          "url": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/UnscaledProducts.lean#L252"
+        }
+      ],
+      "platform_scope": "No matching proof submission for this exact registry assertion and artifact was established by the recorded scoped search. The project’s public review branch alone is not an external disposition.",
+      "platform_evidence": []
+    },
+    {
+      "id": "core.theta-cross-congruence",
+      "original_claim": "4^n divides F_n+G_(n−1), with F=A268300 and G=A268301. At n=2 the sum is 112=7·4².",
+      "original_scope": "All n≥1.",
+      "original_status": {
+        "validity": "FORMALLY_PROVED",
+        "originality": "POTENTIALLY_ORIGINAL"
+      },
+      "six_axis_overlay": {
+        "mathematical_validity": "SUPPORTED_WITH_LISTED_SCOPE",
+        "formal_verification": "EXACT_LISTED_DECLARATIONS_KERNEL_CHECKED",
+        "independent_reproduction": "FRESH_SOURCE_BUILD_AND_INDEPENDENT_61_MODULE_KERNEL_REPLAY",
+        "historical_originality": "TARGETED_SEARCH_ONLY_PRIORITY_UNDETERMINED",
+        "external_submission": "UNKNOWN",
+        "official_acceptance": "UNKNOWN"
+      },
+      "correspondence": "formal_refinement",
+      "source_bridge": "theta_symmetric_coefficient relates both normalized series to the paired S; symmetric_even proves integrality of the quotient. No claim of first publication follows from a failed search.",
+      "necessary_hypotheses_and_nonvacuity": "Positive n, F=A268300 and G=A268301 in the OEIS normalizations; the shifted term is G(n−1), and addition retains its sign.",
+      "adversarial_alternative": "At n=2, F₂=119 and G₁=−7, giving 112; this rejects universal doubling but does not preclude an extra factor at other n.",
+      "credit": "Bilinear theta and Jacobi structures are classical. No explicit public statement of this index-dependent divisibility was found in the targeted sources.",
+      "sources": [
+        "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A268/A268300.seq#L5",
+        "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A268/A268300.seq#L28",
+        "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A268/A268300.seq#L34",
+        "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A268/A268301.seq#L5",
+        "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A268/A268301.seq#L27",
+        "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A268/A268301.seq#L32",
+        "https://oeis.org/A268300",
+        "https://oeis.org/A268301",
+        "https://oeis.org/A355870"
+      ],
+      "lean": [
+        {
+          "name": "GovernedDiscovery.Theta.theta_symmetric_coefficient",
+          "url": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/ThetaSeriesBridge.lean#L202"
+        },
+        {
+          "name": "GovernedDiscovery.Theta.symmetric_even",
+          "url": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/ThetaIndexDivisibility.lean#L79"
+        },
+        {
+          "name": "GovernedDiscovery.Theta.theta_index_divisibility",
+          "url": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/ThetaIndexDivisibility.lean#L97"
+        },
+        {
+          "name": "GovernedDiscovery.Theta.theta_sharp_index_two",
+          "url": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/ThetaIndexDivisibility.lean#L107"
+        }
+      ],
+      "platform_scope": "No matching proof submission for this exact registry assertion and artifact was established by the recorded scoped search. The project’s public review branch alone is not an external disposition.",
+      "platform_evidence": []
+    },
+    {
+      "id": "prior.A131935",
+      "original_claim": "Barker’s order-four recurrence and rational generating function both follow from Samieinia’s four endpoint recurrences.",
+      "original_scope": "All indices specified in the two source statements.",
+      "original_status": {
+        "validity": "FORMALLY_PROVED",
+        "originality": "INDEPENDENTLY_REDISCOVERED"
+      },
+      "six_axis_overlay": {
+        "mathematical_validity": "SUPPORTED_WITH_LISTED_SCOPE",
+        "formal_verification": "EXACT_LISTED_DECLARATIONS_KERNEL_CHECKED",
+        "independent_reproduction": "FRESH_SOURCE_BUILD_AND_INDEPENDENT_61_MODULE_KERNEL_REPLAY",
+        "historical_originality": "PRIOR_RESULT_OR_IMPLICATION_DOCUMENTED",
+        "external_submission": "EXTERNAL_OTHER_PROOF_SUBMITTED",
+        "official_acceptance": "EXTERNAL_OTHER_PROOF_MERGED"
+      },
+      "correspondence": "published_model_bridge",
+      "source_bridge": "Samieinia, Paper B, Thm 4.1 (4.2–4.4), supplies the external counting bridge. The Lean model proves Barker’s recurrence starting at index 5 and all coefficients of the numerator/denominator identity.",
+      "necessary_hypotheses_and_nonvacuity": "a(0)=0 is a generating-function padding convention; source enumeration starts at n=1. Endpoint recurrences assume the four-point codomain and alternate the two domain phases.",
+      "adversarial_alternative": "Arbitrary continuous functions or a different endpoint transition need not have the same counts. The Lean file alone cannot show that its transitions count the topological objects.",
+      "credit": "Samieinia proved the endpoint counting transitions; ecirak42 formalized the statement and published an earlier complete Lean proof.",
+      "sources": [
+        "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A131/A131935.seq#L3",
+        "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A131/A131935.seq#L16",
+        "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A131/A131935.seq#L22",
+        "https://oeis.org/A131935",
+        "https://www2.math.su.se/reports/2007/6/2007-6.pdf",
+        "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/8243",
+        "https://github.com/ecirak42/open-math-agents/blob/f7bd743a15c7caa6b8fcd756a91892bbc07e7648/proofs/oeis-a131935.lean"
+      ],
+      "lean": [
+        {
+          "name": "GovernedDiscovery.Prior.A131935.solution",
+          "url": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/PriorA131935.lean#L88"
+        }
+      ],
+      "platform_scope": "Another author’s proof path concerning this OEIS ID. This evidence does not transfer authorship or approval to the registry artifact.",
+      "platform_evidence": [
+        "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/12912"
+      ]
+    },
+    {
+      "id": "prior.A267515",
+      "original_claim": "The Rule 137 center-column sequence satisfies both of Barker’s proposed identities: the linear recurrence and the stated rational generating function.",
+      "original_scope": "One finite witness suffices to refute the universal conjunction.",
+      "original_status": {
+        "validity": "DISPROVED",
+        "originality": "KNOWN"
+      },
+      "six_axis_overlay": {
+        "mathematical_validity": "REFUTED_WITHIN_STATED_MODEL",
+        "formal_verification": "EXACT_LISTED_DECLARATIONS_KERNEL_CHECKED",
+        "independent_reproduction": "FRESH_SOURCE_BUILD_AND_INDEPENDENT_61_MODULE_KERNEL_REPLAY",
+        "historical_originality": "PRIOR_RESULT_DOCUMENTED",
+        "external_submission": "EXTERNAL_OTHER_PROOF_SUBMITTED",
+        "official_acceptance": "EXTERNAL_OTHER_PROOF_NOT_MERGED_AT_CHECK"
+      },
+      "correspondence": "direct_refutation",
+      "source_bridge": "The two center bits are computed from shrinking the finite light cone. R. J. Mathar’s source note already identifies n=62; Lean checks that exact recurrence instance.",
+      "necessary_hypotheses_and_nonvacuity": "Single ON initial cell, Rule 137 truth table indexed by (left,middle,right), chronological bits, n starting at zero, finite width 2n+1.",
+      "adversarial_alternative": "Reversing the bit order changes the encoded integers. Refuting only the recurrence is sufficient for ¬(recurrence∧GF) and does not prove both conjuncts individually false.",
+      "credit": "R. J. Mathar recorded this counterexample on April 12, 2019. Statement formalization by eliayousf.",
+      "sources": [
+        "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A267/A267515.seq#L5",
+        "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A267/A267515.seq#L16",
+        "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A267/A267515.seq#L43",
+        "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A267/A267515.seq#L47",
+        "https://oeis.org/A267515",
+        "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/8448"
+      ],
+      "lean": [
+        {
+          "name": "GovernedDiscovery.Prior.A267515.disproof",
+          "url": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/PriorA267515.lean#L55"
+        }
+      ],
+      "platform_scope": "Another author’s proof path concerning this OEIS ID. This evidence does not transfer authorship or approval to the registry artifact.",
+      "platform_evidence": [
+        "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/13101"
+      ]
+    },
+    {
+      "id": "prior.A389536",
+      "original_claim": "The residue modulo four is two at n=2^k+1 and zero at every other n>1.",
+      "original_scope": "All n>1.",
+      "original_status": {
+        "validity": "FORMALLY_PROVED",
+        "originality": "INDEPENDENTLY_REDISCOVERED"
+      },
+      "six_axis_overlay": {
+        "mathematical_validity": "SUPPORTED_WITH_LISTED_SCOPE",
+        "formal_verification": "EXACT_LISTED_DECLARATIONS_KERNEL_CHECKED",
+        "independent_reproduction": "FRESH_SOURCE_BUILD_AND_INDEPENDENT_61_MODULE_KERNEL_REPLAY",
+        "historical_originality": "PRIOR_RESULT_OR_IMPLICATION_DOCUMENTED",
+        "external_submission": "EXTERNAL_OTHER_PROOF_SUBMITTED",
+        "official_acceptance": "EXTERNAL_OTHER_PROOF_NOT_MERGED_AT_CHECK"
+      },
+      "correspondence": "source_coefficients",
+      "source_bridge": "The Lean recurrence uses the binomial coefficient of (1+2x)^(k+1). The source-to-coefficient derivation is explained in the module, with no claimed formal theorem for arbitrary compositional PowerSeries objects.",
+      "necessary_hypotheses_and_nonvacuity": "A has first term x and satisfies xA=A(x²+2x³); the coefficient procedure uses B=A/x with b₀=1. The conjecture starts at n>1.",
+      "adversarial_alternative": "The all-zero series satisfies the bare homogeneous equation and fails the proposed residues; the source normalization excludes it.",
+      "credit": "Paul D. Hanna conjectured the result; Trureturing had already published a formal proof.",
+      "sources": [
+        "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A389/A389536.seq#L5",
+        "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A389/A389536.seq#L7",
+        "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A389/A389536.seq#L58",
+        "https://oeis.org/A389536",
+        "https://www.trureturing.org/research/oeis-a389536-substitution-square-cube-mod-four/",
+        "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/12928"
+      ],
+      "lean": [
+        {
+          "name": "GovernedDiscovery.Prior.A389536.solution",
+          "url": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/PriorA389536.lean#L128"
+        }
+      ],
+      "platform_scope": "Another author’s proof path concerning this OEIS ID. This evidence does not transfer authorship or approval to the registry artifact.",
+      "platform_evidence": [
+        "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/16985"
+      ]
+    },
+    {
+      "id": "prior.A402459.open",
+      "original_claim": "Does incrementing every digit of a positive ternary square with only 0/1 digits ever produce another square?",
+      "original_scope": "All positive lower squares of all ternary lengths.",
+      "original_status": {
+        "validity": "OPEN",
+        "originality": "OPEN"
+      },
+      "six_axis_overlay": {
+        "mathematical_validity": "OPEN",
+        "formal_verification": "NO_FULL_DECLARATION",
+        "independent_reproduction": "NOT_APPLICABLE_TO_UNRESOLVED_PROPOSITION",
+        "historical_originality": "SOURCE_CONJECTURE_UNRESOLVED",
+        "external_submission": "UNKNOWN",
+        "official_acceptance": "UNKNOWN"
+      },
+      "correspondence": "open_source_question",
+      "source_bridge": "The open conjecture is the base-three comment of A402459, whose sequence offsets and values for bases ≥4 are a different matter.",
+      "necessary_hypotheses_and_nonvacuity": "Only positive ternary lower squares using digits 0 and 1; upper square must be a natural-number square.",
+      "adversarial_alternative": "Universal congruence viability over ℤ₃, or a denominator-free factorization for a pair with a forbidden digit, cannot decide integer existence.",
+      "credit": "Himesh Neupane posed the question in 2026.",
+      "sources": [
+        "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A402/A402459.seq#L5",
+        "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A402/A402459.seq#L8",
+        "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A402/A402459.seq#L42",
+        "https://oeis.org/A402459"
+      ],
+      "lean": [],
+      "platform_scope": "No matching proof submission for this exact registry assertion and artifact was established by the recorded scoped search. The project’s public review branch alone is not an external disposition.",
+      "platform_evidence": []
+    },
+    {
+      "id": "prior.A402459.sparse",
+      "original_claim": "A square shift would require at least four ones in at least two runs. Incrementing all lower digits adds (3^L−1)/2, so a general lower-half obstruction, if proved, would imply impossibility.",
+      "original_scope": "All lengths, for the stated restricted patterns or conditional hypothesis.",
+      "original_status": {
+        "validity": "FORMALLY_PROVED",
+        "originality": "NEW_FORMALIZATION"
+      },
+      "six_axis_overlay": {
+        "mathematical_validity": "SUPPORTED_WITH_LISTED_SCOPE",
+        "formal_verification": "EXACT_LISTED_DECLARATIONS_KERNEL_CHECKED",
+        "independent_reproduction": "FRESH_SOURCE_BUILD_AND_INDEPENDENT_61_MODULE_KERNEL_REPLAY",
+        "historical_originality": "FORMAL_ARTIFACT_PRESENT_PRIORITY_UNDETERMINED",
+        "external_submission": "UNKNOWN",
+        "official_acceptance": "UNKNOWN"
+      },
+      "correspondence": "restricted_patterns",
+      "source_bridge": "Binary-valued ternary digit strings of one to three ones or one run have the stated elementary place-value representations. The combined structural inference uses those encodings; each named Lean theorem addresses its individual pattern.",
+      "necessary_hypotheses_and_nonvacuity": "The lowerHalfConjecture is an explicit hypothesis in both reduction theorems. The sparse lemmas use explicit sums or single runs of powers of 3 with positional bounds.",
+      "adversarial_alternative": "A four-one number with more than one run is outside these exclusions. No finite test of lengths settles the conjecture.",
+      "credit": "Partial results from the earlier A402459 investigation, included with source correspondence and checksums.",
+      "sources": [
+        "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A402/A402459.seq#L5",
+        "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A402/A402459.seq#L8",
+        "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A402/A402459.seq#L42",
+        "https://oeis.org/A402459"
+      ],
+      "lean": [
+        {
+          "name": "A402459.noDigitwiseSquareShift_of_lowerHalf",
+          "url": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/PriorA402459Reduction.lean#L78"
+        },
+        {
+          "name": "A402459.Digits.shifted_two_ones",
+          "url": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/PriorA402459TwoOnes.lean#L128"
+        },
+        {
+          "name": "A402459.Sparse.three_ones_excluded",
+          "url": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/PriorA402459SingleRun.lean#L64"
+        },
+        {
+          "name": "A402459.Sparse.single_run_excluded",
+          "url": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/PriorA402459SingleRun.lean#L120"
+        },
+        {
+          "name": "A402459.Sparse.two_positions_excluded",
+          "url": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/PriorA402459SingleRun.lean#L159"
+        },
+        {
+          "name": "A402459.Sparse.one_position_excluded",
+          "url": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/PriorA402459SingleRun.lean#L168"
+        }
+      ],
+      "platform_scope": "No matching proof submission for this exact registry assertion and artifact was established by the recorded scoped search. The project’s public review branch alone is not an external disposition.",
+      "platform_evidence": []
+    },
+    {
+      "id": "prior.A402459.local",
+      "original_claim": "A compatible local upper square root exists at all finite 3-adic precisions for a suitable lower square of every length L≥3. The unit and singular root cases have exact classifications. At lengths 132t+66 a separate explicit factor family has a 2 in the fourth ternary position from the right.",
+      "original_scope": "Local assertions include every L≥3, and the explicit integral family covers only the specified arithmetic progression.",
+      "original_status": {
+        "validity": "FORMALLY_PROVED",
+        "originality": "NEW_FORMALIZATION"
+      },
+      "six_axis_overlay": {
+        "mathematical_validity": "SUPPORTED_WITH_LISTED_SCOPE",
+        "formal_verification": "EXACT_LISTED_DECLARATIONS_KERNEL_CHECKED",
+        "independent_reproduction": "FRESH_SOURCE_BUILD_AND_INDEPENDENT_61_MODULE_KERNEL_REPLAY",
+        "historical_originality": "FORMAL_ARTIFACT_PRESENT_PRIORITY_UNDETERMINED",
+        "external_submission": "UNKNOWN",
+        "official_acceptance": "UNKNOWN"
+      },
+      "correspondence": "local_not_global",
+      "source_bridge": "The natural-language classification groups several residue theorems. Their statements retain unit, odd-order and scaling conditions; no unrestricted upper integer y is produced.",
+      "necessary_hypotheses_and_nonvacuity": "The local theorem gives one lower square x for each length L≥3 and a compatible SEQUENCE of modular roots Y(k). The factor-family length is exactly 132t+66.",
+      "adversarial_alternative": "An integer can be a square in ℤ₃ without being a square in ℤ (e.g. 7). A lower number with a 2 in the fourth place cannot witness the original shift.",
+      "credit": "Earlier project partial results.",
+      "sources": [
+        "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A402/A402459.seq#L5",
+        "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A402/A402459.seq#L8",
+        "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A402/A402459.seq#L42",
+        "https://oeis.org/A402459"
+      ],
+      "lean": [
+        {
+          "name": "A402459.Local.all_lengths_locally_viable",
+          "url": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/PriorA402459AllLengths.lean#L54"
+        },
+        {
+          "name": "A402459.Local.pair_for_even_valuation",
+          "url": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/PriorA402459LocalObstruction.lean#L74"
+        },
+        {
+          "name": "A402459.Local.exactly_two_unit_roots",
+          "url": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/PriorA402459UnitBranches.lean#L59"
+        },
+        {
+          "name": "A402459.Local.scaled_two_families",
+          "url": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/PriorA402459ScaledBranches.lean#L49"
+        },
+        {
+          "name": "A402459.Local.odd_order_obstruction",
+          "url": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/PriorA402459SingularCases.lean#L28"
+        },
+        {
+          "name": "A402459Divisors.every_family_length",
+          "url": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/PriorA402459Family.lean#L37"
+        }
+      ],
+      "platform_scope": "No matching proof submission for this exact registry assertion and artifact was established by the recorded scoped search. The project’s public review branch alone is not an external disposition.",
+      "platform_evidence": []
+    },
+    {
+      "id": "core.A186997.bala-resolution",
+      "original_claim": "The unique integer series A=1+XA³+X²A⁴ has nonzero coefficients. For a(n)=[X^n]A, v₂(a(2n+1))=v₂(C_(2n+1))=v₂(C_n). For n≥2, v₂(a(2n))=3+v₂(C_(n−2)).",
+      "original_scope": "Odd formula: all n≥0; even formula: n≥2. C_j is the j-th Catalan number.",
+      "original_status": {
+        "validity": "FORMALLY_PROVED",
+        "originality": "POTENTIALLY_ORIGINAL"
+      },
+      "six_axis_overlay": {
+        "mathematical_validity": "SUPPORTED_WITH_LISTED_SCOPE",
+        "formal_verification": "EXACT_LISTED_DECLARATIONS_KERNEL_CHECKED",
+        "independent_reproduction": "FRESH_SOURCE_BUILD_AND_INDEPENDENT_61_MODULE_KERNEL_REPLAY",
+        "historical_originality": "TARGETED_SEARCH_ONLY_PRIORITY_UNDETERMINED",
+        "external_submission": "UNKNOWN",
+        "official_acceptance": "UNKNOWN"
+      },
+      "correspondence": "exact_source_equation",
+      "source_bridge": "Bala’s database comment states the same pair of Catalan valuation identities with the same index bounds. The defining quartic and exact source text are retained. Yildiz’s older complete parity theorem does not determine all positive valuation levels.",
+      "necessary_hypotheses_and_nonvacuity": "All source coefficients belong to the unique integer solution of the actual quartic. v₂ is used on natAbs; the strengthened theorem proves all coefficients nonzero.",
+      "adversarial_alternative": "The even index n=2 in a(2n) corresponds to a(4). Extending the formula to a(2), with Catalan(−1) or truncated subtraction, is unjustified.",
+      "credit": "Paul D. Hanna supplied the sequence. Cameron and Yildiz derived the generating function, and Yildiz proved the complete parity pattern in 2011. Peter Bala posted these two exact valuation conjectures in OEIS revision 51 on August 2, 2016. The targeted literature and code search found no earlier proof of both valuations.",
+      "sources": [
+        "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A186/A186997.seq#L5",
+        "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A186/A186997.seq#L9",
+        "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A186/A186997.seq#L10",
+        "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A186/A186997.seq#L40",
+        "https://oeis.org/A186997",
+        "https://arxiv.org/abs/1106.5187",
+        "https://arxiv.org/abs/1106.4443",
+        "https://arxiv.org/abs/1602.03550",
+        "https://oeis.org/history?seq=A186997&start=30",
+        "https://lefttosolve.com/p/oeis-a186997"
+      ],
+      "lean": [
+        {
+          "name": "GovernedDiscovery.A186997.odd_index_bala",
+          "url": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/A186997Resolution.lean#L107"
+        },
+        {
+          "name": "GovernedDiscovery.A186997.even_index_bala",
+          "url": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/A186997Resolution.lean#L119"
+        },
+        {
+          "name": "GovernedDiscovery.A186997.source_coeff_ne_zero",
+          "url": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/A186997Resolution.lean#L92"
+        },
+        {
+          "name": "GovernedDiscovery.A186997.bala_resolution",
+          "url": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/A186997Resolution.lean#L129"
+        }
+      ],
+      "platform_scope": "No matching proof submission for this exact registry assertion and artifact was established by the recorded scoped search. The project’s public review branch alone is not an external disposition.",
+      "platform_evidence": []
+    },
+    {
+      "id": "A368633.parity",
+      "original_claim": "a(n) is odd iff n+1 is a power of two.",
+      "original_scope": "All n≥0.",
+      "original_status": {
+        "validity": "FORMALLY_PROVED",
+        "originality": "KNOWN"
+      },
+      "six_axis_overlay": {
+        "mathematical_validity": "SUPPORTED_WITH_LISTED_SCOPE",
+        "formal_verification": "EXACT_LISTED_DECLARATIONS_KERNEL_CHECKED",
+        "independent_reproduction": "FRESH_SOURCE_BUILD_AND_INDEPENDENT_61_MODULE_KERNEL_REPLAY",
+        "historical_originality": "PRIOR_RESULT_DOCUMENTED",
+        "external_submission": "UNKNOWN",
+        "official_acceptance": "UNKNOWN"
+      },
+      "correspondence": "source_coefficients",
+      "source_bridge": "A368633 is identified by its named source equivalence in OEISFamily. For t=2 this uses denominator clearing before reduction. Prior published proofs are independent of the registry implementation.",
+      "necessary_hypotheses_and_nonvacuity": "Signed Hanna family t=3, integer coefficients and a(0)=1. Interpret powers as 2^j with j≥0.",
+      "adversarial_alternative": "The odd index characterization is n+1=2^j; using n=2^j shifts the support and loses a(0).",
+      "credit": "Earlier individual Lean proof by Wentao Li. An August 2026 proof also predates Li.",
+      "sources": [
+        "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A368/A368633.seq#L5",
+        "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A368/A368633.seq#L6",
+        "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A368/A368633.seq#L28",
+        "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A368/A368633.seq#L49",
+        "https://oeis.org/A368633",
+        "https://github.com/VictorLiwentao/lean-oeis-proofs/commit/9d4a205da2a4094800f9c600a7b0b5223eda51ce",
+        "https://github.com/umaia1234/agentic-conjectures/commit/69a725b5c16a9d95cc5fadc0d122a56d5e2a8a2d"
+      ],
+      "lean": [
+        {
+          "name": "GeneralizedParity.a368633_parity",
+          "url": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/OEISFamily.lean#L151"
+        }
+      ],
+      "platform_scope": "No matching proof submission for this exact registry assertion and artifact was established by the recorded scoped search. The project’s public review branch alone is not an external disposition.",
+      "platform_evidence": []
+    },
+    {
+      "id": "A368634.parity",
+      "original_claim": "a(n) is odd iff n+1 is a power of two.",
+      "original_scope": "All n≥0.",
+      "original_status": {
+        "validity": "FORMALLY_PROVED",
+        "originality": "KNOWN"
+      },
+      "six_axis_overlay": {
+        "mathematical_validity": "SUPPORTED_WITH_LISTED_SCOPE",
+        "formal_verification": "EXACT_LISTED_DECLARATIONS_KERNEL_CHECKED",
+        "independent_reproduction": "FRESH_SOURCE_BUILD_AND_INDEPENDENT_61_MODULE_KERNEL_REPLAY",
+        "historical_originality": "PRIOR_RESULT_DOCUMENTED",
+        "external_submission": "UNKNOWN",
+        "official_acceptance": "UNKNOWN"
+      },
+      "correspondence": "source_coefficients",
+      "source_bridge": "A368634 is identified by its named source equivalence in OEISFamily. For t=2 this uses denominator clearing before reduction. Prior published proofs are independent of the registry implementation.",
+      "necessary_hypotheses_and_nonvacuity": "Signed Hanna family t=2, integer coefficients and a(0)=1. Interpret powers as 2^j with j≥0.",
+      "adversarial_alternative": "The odd index characterization is n+1=2^j; using n=2^j shifts the support and loses a(0).",
+      "credit": "Earlier individual Lean proof by Wentao Li.",
+      "sources": [
+        "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A368/A368634.seq#L5",
+        "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A368/A368634.seq#L6",
+        "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A368/A368634.seq#L43",
+        "https://oeis.org/A368634",
+        "https://github.com/VictorLiwentao/lean-oeis-proofs/commit/9d4a205da2a4094800f9c600a7b0b5223eda51ce"
+      ],
+      "lean": [
+        {
+          "name": "GeneralizedParity.a368634_parity",
+          "url": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/OEISFamily.lean#L154"
+        }
+      ],
+      "platform_scope": "No matching proof submission for this exact registry assertion and artifact was established by the recorded scoped search. The project’s public review branch alone is not an external disposition.",
+      "platform_evidence": []
+    },
+    {
+      "id": "A368635.parity",
+      "original_claim": "a(n) is odd iff n+1 is a power of two.",
+      "original_scope": "All n≥0.",
+      "original_status": {
+        "validity": "FORMALLY_PROVED",
+        "originality": "KNOWN"
+      },
+      "six_axis_overlay": {
+        "mathematical_validity": "SUPPORTED_WITH_LISTED_SCOPE",
+        "formal_verification": "EXACT_LISTED_DECLARATIONS_KERNEL_CHECKED",
+        "independent_reproduction": "FRESH_SOURCE_BUILD_AND_INDEPENDENT_61_MODULE_KERNEL_REPLAY",
+        "historical_originality": "PRIOR_RESULT_DOCUMENTED",
+        "external_submission": "OWNER_PLATFORM_PROOF_SUBMITTED",
+        "official_acceptance": "OWNER_PROOF_NOT_MERGED_AT_CHECK"
+      },
+      "correspondence": "source_coefficients",
+      "source_bridge": "A368635 is identified by its named source equivalence in OEISFamily. For t=2 this uses denominator clearing before reduction. Prior published proofs are independent of the registry implementation.",
+      "necessary_hypotheses_and_nonvacuity": "Signed Hanna family t=5, integer coefficients and a(0)=1. Interpret powers as 2^j with j≥0.",
+      "adversarial_alternative": "The odd index characterization is n+1=2^j; using n=2^j shifts the support and loses a(0).",
+      "credit": "Earlier individual Lean proof by Wentao Li.",
+      "sources": [
+        "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A368/A368635.seq#L5",
+        "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A368/A368635.seq#L6",
+        "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A368/A368635.seq#L44",
+        "https://oeis.org/A368635",
+        "https://github.com/VictorLiwentao/lean-oeis-proofs/commit/9d4a205da2a4094800f9c600a7b0b5223eda51ce"
+      ],
+      "lean": [
+        {
+          "name": "GeneralizedParity.a368635_parity",
+          "url": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/OEISFamily.lean#L157"
+        }
+      ],
+      "platform_scope": "Owner Bropdrop’s separately submitted platform file; registry module is a related proof presentation.",
+      "platform_evidence": [
+        "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/15924"
+      ]
+    },
+    {
+      "id": "A268300.parity",
+      "original_claim": "a(n) is odd iff n=0 or n=2^j.",
+      "original_scope": "n,j≥0.",
+      "original_status": {
+        "validity": "FORMALLY_PROVED",
+        "originality": "KNOWN"
+      },
+      "six_axis_overlay": {
+        "mathematical_validity": "SUPPORTED_WITH_LISTED_SCOPE",
+        "formal_verification": "EXACT_LISTED_DECLARATIONS_KERNEL_CHECKED",
+        "independent_reproduction": "FRESH_SOURCE_BUILD_AND_INDEPENDENT_61_MODULE_KERNEL_REPLAY",
+        "historical_originality": "PRIOR_RESULT_DOCUMENTED",
+        "external_submission": "UNKNOWN",
+        "official_acceptance": "UNKNOWN"
+      },
+      "correspondence": "normalized_product_model",
+      "source_bridge": "The finite product-cutoff model matches the original Euler factors after rescaling the argument and the root. The recurrence and reciprocal constraints uniquely determine both normalized arrays. A355870 supplies historical antecedents.",
+      "necessary_hypotheses_and_nonvacuity": "Constant coefficient one in normalized F,G, n≥0, j≥0. The OEIS unnormalized root has constant 2.",
+      "adversarial_alternative": "Mixing the two normalizations exchanges a shifted powers-of-two support with an unshifted one. A constant rescaling generally changes all congruences.",
+      "credit": "Hanna’s 2022 triangle A355870 implies both parity results. The history review found no earlier explicit proof for this pair and does not establish priority.",
+      "sources": [
+        "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A268/A268300.seq#L5",
+        "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A268/A268300.seq#L28",
+        "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A268/A268300.seq#L34",
+        "https://oeis.org/A268300",
+        "https://oeis.org/A355870"
+      ],
+      "lean": [
+        {
+          "name": "GeneralizedParity.Products.thetaF_parity",
+          "url": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/ThetaExistence.lean#L142"
+        }
+      ],
+      "platform_scope": "No matching proof submission for this exact registry assertion and artifact was established by the recorded scoped search. The project’s public review branch alone is not an external disposition.",
+      "platform_evidence": []
+    },
+    {
+      "id": "A268300.mod-eight",
+      "original_claim": "a(n+1)≡−Catalan(n) modulo 8.",
+      "original_scope": "All n≥0.",
+      "original_status": {
+        "validity": "FORMALLY_PROVED",
+        "originality": "INDEPENDENTLY_REDISCOVERED"
+      },
+      "six_axis_overlay": {
+        "mathematical_validity": "SUPPORTED_WITH_LISTED_SCOPE",
+        "formal_verification": "EXACT_LISTED_DECLARATIONS_KERNEL_CHECKED",
+        "independent_reproduction": "FRESH_SOURCE_BUILD_AND_INDEPENDENT_61_MODULE_KERNEL_REPLAY",
+        "historical_originality": "PRIOR_RESULT_OR_IMPLICATION_DOCUMENTED",
+        "external_submission": "UNKNOWN",
+        "official_acceptance": "UNKNOWN"
+      },
+      "correspondence": "formal_refinement",
+      "source_bridge": "The formal comparison sequence is familyCoeff 1, identified as Catalan by its convolution and initial value. The paired identity gives F(n+1)=−C(n) mod 8.",
+      "necessary_hypotheses_and_nonvacuity": "All n≥0. The statement on F(n+1) has n+1≥1; separately F(0)=1.",
+      "adversarial_alternative": "Reducing modulo 2 cannot establish the stronger numerical residue mod 8.",
+      "credit": "The normalized product proof independently obtains the congruence; the 2022 A355870 bilateral formula also gives it by specialization.",
+      "sources": [
+        "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A268/A268300.seq#L5",
+        "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A268/A268300.seq#L28",
+        "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A268/A268300.seq#L34",
+        "https://oeis.org/A268300",
+        "https://oeis.org/A355870"
+      ],
+      "lean": [
+        {
+          "name": "GeneralizedParity.Products.thetaF_catalan_mod_eight",
+          "url": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/ThetaCatalan.lean#L31"
+        }
+      ],
+      "platform_scope": "No matching proof submission for this exact registry assertion and artifact was established by the recorded scoped search. The project’s public review branch alone is not an external disposition.",
+      "platform_evidence": []
+    },
+    {
+      "id": "A268301.parity",
+      "original_claim": "a(n) is odd iff n+1=2^j.",
+      "original_scope": "n,j≥0.",
+      "original_status": {
+        "validity": "FORMALLY_PROVED",
+        "originality": "KNOWN"
+      },
+      "six_axis_overlay": {
+        "mathematical_validity": "SUPPORTED_WITH_LISTED_SCOPE",
+        "formal_verification": "EXACT_LISTED_DECLARATIONS_KERNEL_CHECKED",
+        "independent_reproduction": "FRESH_SOURCE_BUILD_AND_INDEPENDENT_61_MODULE_KERNEL_REPLAY",
+        "historical_originality": "PRIOR_RESULT_DOCUMENTED",
+        "external_submission": "UNKNOWN",
+        "official_acceptance": "UNKNOWN"
+      },
+      "correspondence": "normalized_product_model",
+      "source_bridge": "The finite product-cutoff model matches the original Euler factors after rescaling the argument and the root. The recurrence and reciprocal constraints uniquely determine both normalized arrays. A355870 supplies historical antecedents.",
+      "necessary_hypotheses_and_nonvacuity": "Constant coefficient one in normalized F,G, n≥0, j≥0. The OEIS unnormalized root has constant 1/2.",
+      "adversarial_alternative": "Mixing the two normalizations exchanges a shifted powers-of-two support with an unshifted one. A constant rescaling generally changes all congruences.",
+      "credit": "Hanna’s 2022 triangle A355870 implies both parity results. The history review found no earlier explicit proof for this pair and does not establish priority.",
+      "sources": [
+        "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A268/A268301.seq#L5",
+        "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A268/A268301.seq#L27",
+        "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A268/A268301.seq#L32",
+        "https://oeis.org/A268301",
+        "https://oeis.org/A355870"
+      ],
+      "lean": [
+        {
+          "name": "GeneralizedParity.Products.thetaG_parity",
+          "url": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/ThetaExistence.lean#L146"
+        }
+      ],
+      "platform_scope": "No matching proof submission for this exact registry assertion and artifact was established by the recorded scoped search. The project’s public review branch alone is not an external disposition.",
+      "platform_evidence": []
+    },
+    {
+      "id": "A268301.mod-eight",
+      "original_claim": "a(n)≡Catalan(n) modulo 8.",
+      "original_scope": "All n≥0.",
+      "original_status": {
+        "validity": "FORMALLY_PROVED",
+        "originality": "INDEPENDENTLY_REDISCOVERED"
+      },
+      "six_axis_overlay": {
+        "mathematical_validity": "SUPPORTED_WITH_LISTED_SCOPE",
+        "formal_verification": "EXACT_LISTED_DECLARATIONS_KERNEL_CHECKED",
+        "independent_reproduction": "FRESH_SOURCE_BUILD_AND_INDEPENDENT_61_MODULE_KERNEL_REPLAY",
+        "historical_originality": "PRIOR_RESULT_OR_IMPLICATION_DOCUMENTED",
+        "external_submission": "UNKNOWN",
+        "official_acceptance": "UNKNOWN"
+      },
+      "correspondence": "formal_refinement",
+      "source_bridge": "The formal comparison sequence is familyCoeff 1, identified as Catalan by its convolution and initial value. The quadratic relation and induction give G(n)=C(n) mod 8.",
+      "necessary_hypotheses_and_nonvacuity": "All n≥0. The congruence on G(n) includes n=0.",
+      "adversarial_alternative": "Reducing modulo 2 cannot establish the stronger numerical residue mod 8.",
+      "credit": "The normalized product proof independently obtains the congruence; the 2022 A355870 bilateral formula also gives it by specialization.",
+      "sources": [
+        "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A268/A268301.seq#L5",
+        "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A268/A268301.seq#L27",
+        "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A268/A268301.seq#L32",
+        "https://oeis.org/A268301",
+        "https://oeis.org/A355870"
+      ],
+      "lean": [
+        {
+          "name": "GeneralizedParity.Products.thetaG_catalan_mod_eight",
+          "url": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/ThetaCatalan.lean#L27"
+        }
+      ],
+      "platform_scope": "No matching proof submission for this exact registry assertion and artifact was established by the recorded scoped search. The project’s public review branch alone is not an external disposition.",
+      "platform_evidence": []
+    },
+    {
+      "id": "A222013.parity",
+      "original_claim": "a(n) is odd iff n+1 is a power of two.",
+      "original_scope": "All n≥0.",
+      "original_status": {
+        "validity": "FORMALLY_PROVED",
+        "originality": "KNOWN"
+      },
+      "six_axis_overlay": {
+        "mathematical_validity": "SUPPORTED_WITH_LISTED_SCOPE",
+        "formal_verification": "EXACT_LISTED_DECLARATIONS_KERNEL_CHECKED",
+        "independent_reproduction": "FRESH_SOURCE_BUILD_AND_INDEPENDENT_61_MODULE_KERNEL_REPLAY",
+        "historical_originality": "PRIOR_RESULT_DOCUMENTED",
+        "external_submission": "UNKNOWN",
+        "official_acceptance": "UNKNOWN"
+      },
+      "correspondence": "coefficientwise_model",
+      "source_bridge": "SourceEquation and source_iff_unique identify the coefficientwise product/inverse recursion and establish existence. The main parity theorem is for that constructed sequence, and the source correspondence is coefficientwise. The Omega Institute supplied earlier separate proofs.",
+      "necessary_hypotheses_and_nonvacuity": "The source factorial sum in integer formal series has numerator exponent n(n+1)/2, and exponent k within the k-th denominator factor. Its denominator factors have constant one.",
+      "adversarial_alternative": "Naive reduction of a rational coefficient with even denominator would be invalid. The coefficient construction instead inverts each unit series and truncates at each degree.",
+      "credit": "Hanna recorded the parity conjecture; The Omega Institute published an earlier proof of this exact statement.",
+      "sources": [
+        "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A222/A222013.seq#L5",
+        "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A222/A222013.seq#L9",
+        "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A222/A222013.seq#L20",
+        "https://oeis.org/A222013",
+        "https://www.trureturing.org/research/oeis-a222013-factorial-product-sum-catalan-parity/"
+      ],
+      "lean": [
+        {
+          "name": "GeneralizedParity.FactorialExamples.constructed_a222013_parity",
+          "url": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/AdditionalExamplesFactorial.lean#L243"
+        }
+      ],
+      "platform_scope": "No matching proof submission for this exact registry assertion and artifact was established by the recorded scoped search. The project’s public review branch alone is not an external disposition.",
+      "platform_evidence": []
+    },
+    {
+      "id": "A222014.parity",
+      "original_claim": "a(n) is odd iff n+1 is a power of two.",
+      "original_scope": "All n≥0.",
+      "original_status": {
+        "validity": "FORMALLY_PROVED",
+        "originality": "KNOWN"
+      },
+      "six_axis_overlay": {
+        "mathematical_validity": "SUPPORTED_WITH_LISTED_SCOPE",
+        "formal_verification": "EXACT_LISTED_DECLARATIONS_KERNEL_CHECKED",
+        "independent_reproduction": "FRESH_SOURCE_BUILD_AND_INDEPENDENT_61_MODULE_KERNEL_REPLAY",
+        "historical_originality": "PRIOR_RESULT_DOCUMENTED",
+        "external_submission": "UNKNOWN",
+        "official_acceptance": "UNKNOWN"
+      },
+      "correspondence": "coefficientwise_model",
+      "source_bridge": "SourceEquation and source_iff_unique identify the coefficientwise product/inverse recursion and establish existence. The main parity theorem is for that constructed sequence, and the source correspondence is coefficientwise. The Omega Institute supplied earlier separate proofs.",
+      "necessary_hypotheses_and_nonvacuity": "The source factorial sum in integer formal series has numerator exponent n², and exponent n in every factor of the n-th denominator product. Its denominator factors have constant one.",
+      "adversarial_alternative": "Naive reduction of a rational coefficient with even denominator would be invalid. The coefficient construction instead inverts each unit series and truncates at each degree.",
+      "credit": "Hanna recorded the parity conjecture; The Omega Institute published an earlier proof of this exact statement.",
+      "sources": [
+        "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A222/A222014.seq#L5",
+        "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A222/A222014.seq#L9",
+        "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A222/A222014.seq#L18",
+        "https://oeis.org/A222014",
+        "https://www.trureturing.org/research/oeis-a222014-factorial-square-exponent-sum-parity/"
+      ],
+      "lean": [
+        {
+          "name": "GeneralizedParity.FactorialExamples.constructed_a222014_parity",
+          "url": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/AdditionalExamplesFactorial.lean#L246"
+        }
+      ],
+      "platform_scope": "No matching proof submission for this exact registry assertion and artifact was established by the recorded scoped search. The project’s public review branch alone is not an external disposition.",
+      "platform_evidence": []
+    },
+    {
+      "id": "A397588.parity",
+      "original_claim": "a(n) is odd iff n is a power of two.",
+      "original_scope": "All n≥0.",
+      "original_status": {
+        "validity": "FORMALLY_PROVED",
+        "originality": "KNOWN"
+      },
+      "six_axis_overlay": {
+        "mathematical_validity": "SUPPORTED_WITH_LISTED_SCOPE",
+        "formal_verification": "EXACT_LISTED_DECLARATIONS_KERNEL_CHECKED",
+        "independent_reproduction": "FRESH_SOURCE_BUILD_AND_INDEPENDENT_61_MODULE_KERNEL_REPLAY",
+        "historical_originality": "PRIOR_RESULT_DOCUMENTED",
+        "external_submission": "EXTERNAL_OTHER_PROOF_SUBMITTED",
+        "official_acceptance": "EXTERNAL_OTHER_PROOF_NOT_MERGED_AT_CHECK"
+      },
+      "correspondence": "source_offset_extension",
+      "source_bridge": "The public source conjecture covers n≥1. The all-n registry wording additionally includes the formal zero constant, which is not an indexed OEIS term. The degree-one coefficient and the coefficientwise derivative follow from source_iff.",
+      "necessary_hypotheses_and_nonvacuity": "The OEIS starts at n=1; the ordinary generating function therefore has a(0)=0. Lean explicitly includes a(0)=0 in SourceEquation.",
+      "adversarial_alternative": "The constant equation from A=x+(xA²)' alone is a₀=a₀². In degree zero this permits a₀=0 or 1. For the second branch degree one forces −3a₁=1, impossible over ℤ but soluble over ℚ; reading the unsigned equation over ℚ would lose the normalization.",
+      "credit": "Hanna recorded the parity conjecture; Wentao Li had an earlier Lean proof.",
+      "sources": [
+        "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A397/A397588.seq#L5",
+        "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A397/A397588.seq#L6",
+        "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A397/A397588.seq#L33",
+        "https://oeis.org/A397588",
+        "https://github.com/VictorLiwentao/lean-oeis-proofs/blob/0a23974e54b90afd1453ef02c27cf8f617bad940/LeanOeisProofs/NewFormalization/A397588.lean"
+      ],
+      "lean": [
+        {
+          "name": "GeneralizedParity.A397588.coeff_parity",
+          "url": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/AdditionalExamplesDerivative.lean#L131"
+        }
+      ],
+      "platform_scope": "Another author’s proof path concerning this OEIS ID. This evidence does not transfer authorship or approval to the registry artifact.",
+      "platform_evidence": [
+        "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/13790"
+      ]
+    },
+    {
+      "id": "failed.digit-incompatible-zero",
+      "original_claim": "Every binary two-state transition system with prescribed state outputs admits a normalized coefficient realization.",
+      "original_scope": "Universal existence claim, even for Boolean output.",
+      "original_status": {
+        "validity": "DISPROVED",
+        "originality": "NEW_FORMALIZATION"
+      },
+      "six_axis_overlay": {
+        "mathematical_validity": "REFUTED_WITHIN_STATED_MODEL",
+        "formal_verification": "EXACT_LISTED_DECLARATIONS_KERNEL_CHECKED",
+        "independent_reproduction": "FRESH_SOURCE_BUILD_AND_INDEPENDENT_61_MODULE_KERNEL_REPLAY",
+        "historical_originality": "FORMAL_ARTIFACT_PRESENT_PRIORITY_UNDETERMINED",
+        "external_submission": "UNKNOWN",
+        "official_acceptance": "UNKNOWN"
+      },
+      "correspondence": "direct_refutation",
+      "source_bridge": "The negated existential for one explicit machine refutes universal solvability. Compatible machines are untouched.",
+      "necessary_hypotheses_and_nonvacuity": "The purported universal claim allows arbitrary prescribed outputs on two Boolean states, radix 2.",
+      "adversarial_alternative": "Taking the zero digit to negate the state requires output(false)=output(true), contradicting the prescribed output id. The counterexample uses one transition cycle, not an exhaustive enumeration.",
+      "credit": "Elementary counterexample to dropping compatibility at digit zero.",
+      "sources": [],
+      "lean": [
+        {
+          "name": "GovernedDiscovery.DigitAutomaton.incompatible_flip",
+          "url": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/DigitDesign.lean#L39"
+        }
+      ],
+      "platform_scope": "No matching proof submission for this exact registry assertion and artifact was established by the recorded scoped search. The project’s public review branch alone is not an external disposition.",
+      "platform_evidence": []
+    },
+    {
+      "id": "failed.digit-unnormalized-uniqueness",
+      "original_claim": "With no prescribed constant outputs, the homogeneous branch equations define at most one coefficient sequence.",
+      "original_scope": "Universal uniqueness claim, already in a one-state binary system.",
+      "original_status": {
+        "validity": "DISPROVED",
+        "originality": "NEW_FORMALIZATION"
+      },
+      "six_axis_overlay": {
+        "mathematical_validity": "REFUTED_WITHIN_STATED_MODEL",
+        "formal_verification": "EXACT_LISTED_DECLARATIONS_KERNEL_CHECKED",
+        "independent_reproduction": "FRESH_SOURCE_BUILD_AND_INDEPENDENT_61_MODULE_KERNEL_REPLAY",
+        "historical_originality": "FORMAL_ARTIFACT_PRESENT_PRIORITY_UNDETERMINED",
+        "external_submission": "UNKNOWN",
+        "official_acceptance": "UNKNOWN"
+      },
+      "correspondence": "direct_refutation",
+      "source_bridge": "One explicit pair refutes universal uniqueness. It makes no statement against uniqueness after fixing appropriate outputs.",
+      "necessary_hypotheses_and_nonvacuity": "The universal claim omits prescribed constants. A single state with self-loops and radix two is allowed.",
+      "adversarial_alternative": "The all-zero and the all-one sequences are different and both obey the same branch equations.",
+      "credit": "Elementary counterexample to dropping the constant-term condition.",
+      "sources": [],
+      "lean": [
+        {
+          "name": "GovernedDiscovery.DigitAutomaton.unnormalized_not_unique",
+          "url": "https://github.com/Bropdrop/AI-Discovery/blob/1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d/studies/governed-discovery/lean/DigitDesign.lean#L46"
+        }
+      ],
+      "platform_scope": "No matching proof submission for this exact registry assertion and artifact was established by the recorded scoped search. The project’s public review branch alone is not an external disposition.",
+      "platform_evidence": []
+    }
+  ]
+}

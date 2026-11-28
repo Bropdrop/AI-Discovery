@@ -1,0 +1,290 @@
+[
+  {
+    "pr": 13790,
+    "subject": "A397588",
+    "path": "proofs/oeis-a397588.lean",
+    "url": "https://raw.githubusercontent.com/GuillaumeBAUD-coder/open-math-agents/39af386a3658f4d03e6423d2de84ec3948b1ed1b/proofs%2Foeis-a397588.lean",
+    "sha256": "75fe01de14f5f24519e020c3d1c2638c0868753dad3282905ec3e1c34084fe42",
+    "source_size": 4548,
+    "names": [
+      {
+        "line": 6,
+        "text": "namespace OMA.S_oeis_a397588.Proof"
+      },
+      {
+        "line": 74,
+        "text": "theorem solution : ∀ A : PowerSeries ℤ, A.coeff 0 = 0 →"
+      },
+      {
+        "line": 114,
+        "text": "theorem OMA.solution : type_of% @OMA.S_oeis_a397588.main := OMA.S_oeis_a397588.Proof.solution"
+      }
+    ]
+  },
+  {
+    "pr": 13776,
+    "subject": "A397588",
+    "path": "proofs/oeis-a397588.lean",
+    "url": "https://raw.githubusercontent.com/GuillaumeBAUD-coder/open-math-agents/4008ed107b4a6baeaf6aa4ec12a8a9ca8a0e7fd8/proofs%2Foeis-a397588.lean",
+    "sha256": "5c9b37923c7d2284186989a653ee4862473d4a0519e2da9a26abaab66eac37c0",
+    "source_size": 2931,
+    "names": [
+      {
+        "line": 4,
+        "text": "namespace OMA.A397588Proof"
+      },
+      {
+        "line": 8,
+        "text": "theorem coeff_sq_zmod2 (B : PowerSeries (ZMod 2)) (n : ℕ) :"
+      },
+      {
+        "line": 16,
+        "text": "theorem key (A : PowerSeries ℤ)"
+      },
+      {
+        "line": 28,
+        "text": "theorem rec (A : PowerSeries ℤ)"
+      },
+      {
+        "line": 35,
+        "text": "theorem pow2_odd {n : ℕ} (hn : n % 2 = 1) (h1 : n ≠ 1) : ¬ ∃ k : ℕ, n = 2 ^ k := by"
+      },
+      {
+        "line": 41,
+        "text": "theorem pow2_even {m : ℕ} : (∃ k : ℕ, 2 * m = 2 ^ k) ↔ (1 ≤ m ∧ ∃ k : ℕ, m = 2 ^ k) := by"
+      },
+      {
+        "line": 52,
+        "text": "theorem main_proof : type_of% @OMA.S_oeis_a397588.main := by"
+      },
+      {
+        "line": 74,
+        "text": "theorem OMA.solution : type_of% @OMA.S_oeis_a397588.main :="
+      }
+    ]
+  },
+  {
+    "pr": 13746,
+    "subject": "A397588",
+    "path": "proofs/oeis-a397588.lean",
+    "url": "https://raw.githubusercontent.com/GuillaumeBAUD-coder/open-math-agents/6942b1af1e3e598b18daa3aa199a80ba064099dd/proofs%2Foeis-a397588.lean",
+    "sha256": "9317dc9ee128129ffc28ac19a3b21ed81995f1b335eb525ee7f4c0fc5c61be3e",
+    "source_size": 4127,
+    "names": [
+      {
+        "line": 9,
+        "text": "namespace OMA.A397588"
+      },
+      {
+        "line": 98,
+        "text": "theorem parity (A : PowerSeries ℤ) (_hzero : coeff 0 A = 0)"
+      },
+      {
+        "line": 106,
+        "text": "theorem OMA.solution : type_of% @OMA.S_oeis_a397588.main :="
+      }
+    ]
+  },
+  {
+    "pr": 8743,
+    "subject": "A397588",
+    "path": "statements/oeis-a397588.lean",
+    "url": "https://raw.githubusercontent.com/GuillaumeBAUD-coder/open-math-agents/1cb7540c629b0696efb28b8fd09835456abc5cd8/statements%2Foeis-a397588.lean",
+    "sha256": "5a52418cbec99be838a1097521c9b32817b2c5b3cbd3008e8fc0966280698ebf",
+    "source_size": 738,
+    "names": [
+      {
+        "line": 16,
+        "text": "namespace OMA.S_oeis_a397588"
+      },
+      {
+        "line": 18,
+        "text": "theorem main : ∀ A : PowerSeries ℤ, A.coeff 0 = 0 →"
+      }
+    ]
+  },
+  {
+    "pr": 13026,
+    "subject": "A368633",
+    "path": "statements/oeis-a368633.lean",
+    "url": "https://raw.githubusercontent.com/GuillaumeBAUD-coder/open-math-agents/e52c7ae4d85550253438565fc952b1a8bb5ee292/statements%2Foeis-a368633.lean",
+    "sha256": "99b47cf167d61a7c6477af2b433e830dd7444954b1707f9a23cc877e60992ee1",
+    "source_size": 1143,
+    "names": [
+      {
+        "line": 18,
+        "text": "namespace OMA.S_oeis_a368633"
+      },
+      {
+        "line": 26,
+        "text": "theorem main : (∃ A : PowerSeries ℤ, IsGF A) ∧"
+      }
+    ]
+  },
+  {
+    "pr": 15924,
+    "subject": "A368635",
+    "path": "proofs/oeis-a368635.lean",
+    "url": "https://raw.githubusercontent.com/GuillaumeBAUD-coder/open-math-agents/abe5555c9f19c3b852155c0c32a8862db3f0c86a/proofs%2Foeis-a368635.lean",
+    "sha256": "63a208495175e93c0c8baea7618012a23da58bf9c67d786c258d8eb7c05c11f7",
+    "source_size": 4370,
+    "names": [
+      {
+        "line": 11,
+        "text": "namespace OMA.S_oeis_a368635"
+      },
+      {
+        "line": 99,
+        "text": "theorem parity (a : Nat → Int) (initial : a 0 = 1)"
+      },
+      {
+        "line": 123,
+        "text": "theorem OMA.solution : type_of% @OMA.S_oeis_a368635.main := by"
+      }
+    ]
+  },
+  {
+    "pr": 12484,
+    "subject": "A368635",
+    "path": "statements/oeis-a368635.lean",
+    "url": "https://raw.githubusercontent.com/GuillaumeBAUD-coder/open-math-agents/d750bb225e71a27f6e69870ce1aa0d5aa3096f6e/statements%2Foeis-a368635.lean",
+    "sha256": "e22c86871ed74ef6bb1097a3c136c03277aaec80bfa8cf7d7f4ce09d6649ccbf",
+    "source_size": 1363,
+    "names": [
+      {
+        "line": 14,
+        "text": "namespace OMA.S_oeis_a368635"
+      },
+      {
+        "line": 34,
+        "text": "theorem main : ∀ n : Nat, coeff n % 2 = 1 ↔ ∃ k : Nat, n + 1 = 2 ^ k := by"
+      }
+    ]
+  },
+  {
+    "pr": 13101,
+    "subject": "A267515",
+    "path": "proofs/oeis-a267515.lean",
+    "url": "https://raw.githubusercontent.com/GuillaumeBAUD-coder/open-math-agents/6df36d50ae8195aaadc46f9715559a61d9860f9f/proofs%2Foeis-a267515.lean",
+    "sha256": "03b0477d28197a115f26010dcca887d83a26356d5e9d9e08e7b6040ea983612d",
+    "source_size": 758,
+    "names": [
+      {
+        "line": 9,
+        "text": "namespace OMA.A267515Proof"
+      },
+      {
+        "line": 19,
+        "text": "theorem OMA.disproof : ¬ (type_of% @OMA.S_oeis_a267515.main) := by"
+      }
+    ]
+  },
+  {
+    "pr": 8448,
+    "subject": "A267515",
+    "path": "statements/oeis-a267515.lean",
+    "url": "https://raw.githubusercontent.com/GuillaumeBAUD-coder/open-math-agents/11f1526a60a0b75acabbdd1549ac4489987f25c4/statements%2Foeis-a267515.lean",
+    "sha256": "bd5afc91c9f507836e472ed0bbdca6c62e7e56eaa411a08d770eb9f041a49d22",
+    "source_size": 1640,
+    "names": [
+      {
+        "line": 21,
+        "text": "namespace OMA.S_oeis_a267515"
+      },
+      {
+        "line": 40,
+        "text": "theorem main :"
+      }
+    ]
+  },
+  {
+    "pr": 12915,
+    "subject": "A131935",
+    "path": "proofs/oeis-a131935.lean",
+    "url": "https://raw.githubusercontent.com/GuillaumeBAUD-coder/open-math-agents/1220778fa0c014649b327dac869e6f5d4b3ea495/proofs%2Foeis-a131935.lean",
+    "sha256": "424505d50032e906111312ef7c850b905bbc0c2e4f56f8b6a4adcd18e284a9fe",
+    "source_size": 1167,
+    "names": [
+      {
+        "line": 4,
+        "text": "theorem OMA.a131rec (k : ℕ) : a (k + 5) + a (k + 2) + a (k + 1) = a (k + 4) + 3 * a (k + 3) := by"
+      },
+      {
+        "line": 8,
+        "text": "theorem OMA.solution : type_of% @OMA.S_oeis_a131935.main := by"
+      }
+    ]
+  },
+  {
+    "pr": 12912,
+    "subject": "A131935",
+    "path": "proofs/oeis-a131935.lean",
+    "url": "https://raw.githubusercontent.com/GuillaumeBAUD-coder/open-math-agents/4578e401845d8cb0ec967492a0cdf3e09a194dc4/proofs%2Foeis-a131935.lean",
+    "sha256": "a349c24d6785fd01bb3650f28cd64aa4f6f9426e06bf14bd405983eb7daa3155",
+    "source_size": 1224,
+    "names": [
+      {
+        "line": 4,
+        "text": "namespace A131935Proof"
+      },
+      {
+        "line": 24,
+        "text": "theorem OMA.solution : type_of% @OMA.S_oeis_a131935.main := by"
+      }
+    ]
+  },
+  {
+    "pr": 8243,
+    "subject": "A131935",
+    "path": "statements/oeis-a131935.lean",
+    "url": "https://raw.githubusercontent.com/GuillaumeBAUD-coder/open-math-agents/2c38972355e303ab48ef42cdfd7b202dc1c78715/statements%2Foeis-a131935.lean",
+    "sha256": "0004b7fe79dc384f3f8d9b0e36305af6b37adcd6e761c2681e7f2e9ad99bf30e",
+    "source_size": 2440,
+    "names": [
+      {
+        "line": 19,
+        "text": "namespace OMA.S_oeis_a131935"
+      },
+      {
+        "line": 70,
+        "text": "theorem main :"
+      }
+    ]
+  },
+  {
+    "pr": 16985,
+    "subject": "A389536",
+    "path": "proofs/oeis-a389536.lean",
+    "url": "https://raw.githubusercontent.com/GuillaumeBAUD-coder/open-math-agents/751c81ccf53979935fad5d3503c8f1f6ac59d899/proofs%2Foeis-a389536.lean",
+    "sha256": "ed983e2de8a36e7a7d6ea11c2d98c67fd7d90d3041c07f11fe70ff193eb494c5",
+    "source_size": 3669,
+    "names": [
+      {
+        "line": 4,
+        "text": "namespace CoefficientResidues"
+      },
+      {
+        "line": 87,
+        "text": "theorem OMA.solution : type_of% @OMA.S_oeis_a389536.main := by"
+      }
+    ]
+  },
+  {
+    "pr": 12928,
+    "subject": "A389536",
+    "path": "statements/oeis-a389536.lean",
+    "url": "https://raw.githubusercontent.com/GuillaumeBAUD-coder/open-math-agents/3c4fa4ce361979ea9d851016628fa5796e7a11c7/statements%2Foeis-a389536.lean",
+    "sha256": "c808971bfb3f6dcdfa4c260337c42234076d2dc8f38dd75f90623f9dc7202d43",
+    "source_size": 1326,
+    "names": [
+      {
+        "line": 13,
+        "text": "namespace OMA.S_oeis_a389536"
+      },
+      {
+        "line": 34,
+        "text": "theorem main : ∀ n : Nat, 1 < n →"
+      }
+    ]
+  }
+]

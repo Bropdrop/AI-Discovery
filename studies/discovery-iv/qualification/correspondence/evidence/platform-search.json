@@ -1,0 +1,214 @@
+{
+  "at": "2026-11-28T01:38:26.600533+00:00",
+  "results": [
+    {
+      "id": "A268300",
+      "query": "https://api.github.com/search/issues?q=repo%3AGuillaumeBAUD-coder%2Fopen-math-agents+is%3Apr+%22a268300%22+in%3Atitle&per_page=100",
+      "total": 0,
+      "items": [],
+      "incomplete": false
+    },
+    {
+      "id": "A268301",
+      "query": "https://api.github.com/search/issues?q=repo%3AGuillaumeBAUD-coder%2Fopen-math-agents+is%3Apr+%22a268301%22+in%3Atitle&per_page=100",
+      "total": 0,
+      "items": [],
+      "incomplete": false
+    },
+    {
+      "id": "A222013",
+      "query": "https://api.github.com/search/issues?q=repo%3AGuillaumeBAUD-coder%2Fopen-math-agents+is%3Apr+%22a222013%22+in%3Atitle&per_page=100",
+      "total": 0,
+      "items": [],
+      "incomplete": false
+    },
+    {
+      "id": "A222014",
+      "query": "https://api.github.com/search/issues?q=repo%3AGuillaumeBAUD-coder%2Fopen-math-agents+is%3Apr+%22a222014%22+in%3Atitle&per_page=100",
+      "total": 0,
+      "items": [],
+      "incomplete": false
+    },
+    {
+      "id": "A397588",
+      "query": "https://api.github.com/search/issues?q=repo%3AGuillaumeBAUD-coder%2Fopen-math-agents+is%3Apr+%22a397588%22+in%3Atitle&per_page=100",
+      "total": 4,
+      "items": [
+        {
+          "number": 13790,
+          "title": "oeis-a397588",
+          "author": "luciusacarr",
+          "state": "open",
+          "merged_at": null,
+          "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/13790"
+        },
+        {
+          "number": 13776,
+          "title": "oeis-a397588",
+          "author": "Mapika",
+          "state": "open",
+          "merged_at": null,
+          "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/13776"
+        },
+        {
+          "number": 13746,
+          "title": "oeis-a397588",
+          "author": "willperacchio",
+          "state": "open",
+          "merged_at": null,
+          "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/13746"
+        },
+        {
+          "number": 8743,
+          "title": "oeis-a397588",
+          "author": "ecirak42",
+          "state": "closed",
+          "merged_at": "2026-11-27T22:44:40Z",
+          "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/8743"
+        }
+      ],
+      "incomplete": false
+    },
+    {
+      "id": "A368633",
+      "query": "https://api.github.com/search/issues?q=repo%3AGuillaumeBAUD-coder%2Fopen-math-agents+is%3Apr+%22a368633%22+in%3Atitle&per_page=100",
+      "total": 1,
+      "items": [
+        {
+          "number": 13026,
+          "title": "oeis-a368633",
+          "author": "caa1982",
+          "state": "closed",
+          "merged_at": "2026-11-28T01:32:16Z",
+          "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/13026"
+        }
+      ],
+      "incomplete": false
+    },
+    {
+      "id": "A368634",
+      "query": "https://api.github.com/search/issues?q=repo%3AGuillaumeBAUD-coder%2Fopen-math-agents+is%3Apr+%22a368634%22+in%3Atitle&per_page=100",
+      "total": 0,
+      "items": [],
+      "incomplete": false
+    },
+    {
+      "id": "A368635",
+      "query": "https://api.github.com/search/issues?q=repo%3AGuillaumeBAUD-coder%2Fopen-math-agents+is%3Apr+%22a368635%22+in%3Atitle&per_page=100",
+      "total": 2,
+      "items": [
+        {
+          "number": 15924,
+          "title": "oeis-a368635",
+          "author": "Bropdrop",
+          "state": "open",
+          "merged_at": null,
+          "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/15924"
+        },
+        {
+          "number": 12484,
+          "title": "oeis-a368635",
+          "author": "Bropdrop",
+          "state": "closed",
+          "merged_at": "2026-11-28T00:17:52Z",
+          "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/12484"
+        }
+      ],
+      "incomplete": false
+    },
+    {
+      "id": "A186997",
+      "query": "https://api.github.com/search/issues?q=repo%3AGuillaumeBAUD-coder%2Fopen-math-agents+is%3Apr+%22a186997%22+in%3Atitle&per_page=100",
+      "total": 0,
+      "items": [],
+      "incomplete": false
+    },
+    {
+      "id": "A267515",
+      "query": "https://api.github.com/search/issues?q=repo%3AGuillaumeBAUD-coder%2Fopen-math-agents+is%3Apr+%22a267515%22+in%3Atitle&per_page=100",
+      "total": 2,
+      "items": [
+        {
+          "number": 13101,
+          "title": "oeis-a267515",
+          "author": "JamesSlash",
+          "state": "open",
+          "merged_at": null,
+          "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/13101"
+        },
+        {
+          "number": 8448,
+          "title": "oeis-a267515",
+          "author": "eliayousf",
+          "state": "closed",
+          "merged_at": "2026-11-27T22:01:24Z",
+          "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/8448"
+        }
+      ],
+      "incomplete": false
+    },
+    {
+      "id": "A131935",
+      "query": "https://api.github.com/search/issues?q=repo%3AGuillaumeBAUD-coder%2Fopen-math-agents+is%3Apr+%22a131935%22+in%3Atitle&per_page=100",
+      "total": 3,
+      "items": [
+        {
+          "number": 12915,
+          "title": "oeis-a131935",
+          "author": "caa1982",
+          "state": "open",
+          "merged_at": null,
+          "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/12915"
+        },
+        {
+          "number": 12912,
+          "title": "oeis-a131935",
+          "author": "justusklocke-cloud",
+          "state": "closed",
+          "merged_at": "2026-11-28T01:18:13Z",
+          "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/12912"
+        },
+        {
+          "number": 8243,
+          "title": "oeis-a131935",
+          "author": "ecirak42",
+          "state": "closed",
+          "merged_at": "2026-11-27T21:51:57Z",
+          "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/8243"
+        }
+      ],
+      "incomplete": false
+    },
+    {
+      "id": "A389536",
+      "query": "https://api.github.com/search/issues?q=repo%3AGuillaumeBAUD-coder%2Fopen-math-agents+is%3Apr+%22a389536%22+in%3Atitle&per_page=100",
+      "total": 2,
+      "items": [
+        {
+          "number": 16985,
+          "title": "oeis-a389536",
+          "author": "Genbox",
+          "state": "open",
+          "merged_at": null,
+          "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/16985"
+        },
+        {
+          "number": 12928,
+          "title": "oeis-a389536",
+          "author": "Bropdrop",
+          "state": "closed",
+          "merged_at": "2026-11-28T01:22:06Z",
+          "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/12928"
+        }
+      ],
+      "incomplete": false
+    },
+    {
+      "id": "A402459",
+      "query": "https://api.github.com/search/issues?q=repo%3AGuillaumeBAUD-coder%2Fopen-math-agents+is%3Apr+%22a402459%22+in%3Atitle&per_page=100",
+      "total": 0,
+      "items": [],
+      "incomplete": false
+    }
+  ]
+}

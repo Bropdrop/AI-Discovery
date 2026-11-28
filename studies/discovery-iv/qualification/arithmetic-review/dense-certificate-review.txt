@@ -1,0 +1,7 @@
+q 3 states 15 gcd labels [1, 3] absorption ['1/2', '1/2']
+q 9 states 174 gcd labels [1, 3, 9] absorption ['1/2', '1/3', '1/6']
+q 5 states 34 gcd labels [1, 5] absorption ['41/60', '19/60']
+q 7 states 49 gcd labels [7] absorption ['1']
+q 11 states 137 gcd labels [11] absorption ['1']
+q 13 states 186 gcd labels [13] absorption ['1']
+PASS | all dense polynomial transitions, graph, harmonic, aperiodicity and symmetry certificates

@@ -1,0 +1,2528 @@
+{
+  "title": "A186997 bounded historical priority check",
+  "checked_at_utc": "2026-11-28T01:47:28+00:00",
+  "scope": "Public records as observed on the stated date. A negative search is coverage of a query and corpus, not proof of nonpublication. Dated observations are preserved even if an upstream search result subsequently changes.",
+  "claims": [
+    {
+      "subsequence": "OEIS odd index, n >= 0",
+      "statement": "v2(a[2n+1]) = v2(Catalan[2n+1]) = v2(Catalan[n])",
+      "shifted_form": "v2(f[2h]) = popcount(h)-1, h=n+1 >= 1",
+      "first_explicit_source_located": "Peter Bala, OEIS A186997 revision 51, August 2, 2016, at 11:52:04 EDT",
+      "earlier_result": "Yildiz 2011 establishes oddness iff n+1 is a power of two for this subsequence.",
+      "prior_independent_proof_located": false
+    },
+    {
+      "subsequence": "OEIS even index, n >= 2",
+      "statement": "v2(a[2n]) = 3 + v2(Catalan[n-2])",
+      "shifted_form": "v2(f[2h+1]) = 2+popcount(h-1), h=n >= 2",
+      "first_explicit_source_located": "Peter Bala, same revision 51",
+      "earlier_result": "Yildiz 2011 establishes that these terms are even.",
+      "prior_independent_proof_located": false
+    }
+  ],
+  "present_project": "Bropdrop/AI-Discovery PR 1 contains both exact statements and proof; direct review record dated November 28, 2026, 01:27:27 UTC. The prior-independent-proof search excludes this project’s own filing.",
+  "failure_notes": [
+    "The standalone revision 51 view returned HTTP 403; both public history pagination URLs provided its actual insertion diff.",
+    "Two Crossref broad-title requests returned HTTP 429 in the primary batch. A published DOI, arXiv paper or exact-ID result was obtained separately where reported.",
+    "The first forum batch used an invalid filter and returned HTTP 400; follow-up queries with an API-generated filter returned actual item counts and titles. The HTTP 400 responses are not zero results.",
+    "In legacy GitHub code search the is:public qualifier gave zero. The unqualified language search was then inspected locally, discarding private repositories. It found two public incidental hex substrings and no lexical target matches. The known proof was verified through its PR directly.",
+    "The Semantic Scholar title-and-abstract expansion returned HTTP 429. A narrower citation request succeeded. The previously unmapped title was verified on the actual arXiv v1 PDF, distinct in title from v2.",
+    "The publisher PDF for the generalized Narayana work could not be read as a PDF. The publisher HTML yielded an inspectable abstract; this work was not full-text screened.",
+    "Search counts describe each index at its check time; an arXiv/PDF term scan can miss formulas expressed with different notation or symbols. Results of general web batches are pooled, and URL summaries retain only target-relevant sources."
+  ],
+  "attribution": "OEIS Foundation Inc., The On-Line Encyclopedia of Integer Sequences, entry A186997 and cited relatives. OEIS sequence data and history text are attributed under CC BY-SA 4.0 (https://oeis.org/wiki/The_OEIS_End-User_License_Agreement). Third-party papers are identified and linked, not reproduced.",
+  "corpus": {
+    "indexed-queries": {
+      "checked_utc": "2026-11-28T01:39:58+00:00",
+      "selection": "Only publicly relevant sources retained. Title metadata of forward citations to the four mathematical papers is retained for screening. Hashes cover returned HTTP bodies or the JSON bytes returned by gh. For search endpoints a digest identifies a dated response, not immutable future search results.",
+      "requests": [
+        {
+          "kind": "OEIS revision page",
+          "label": "A186997 history 0",
+          "url": "https://oeis.org/history?seq=A186997&start=0",
+          "checked_utc": "2026-11-28T01:39:54+00:00",
+          "status": "OK",
+          "bytes": 21998,
+          "sha256": "c5fc166493550d18dfb371c81a8884112331e62c9301643bf7a91e89be578229",
+          "revisions": [
+            85,
+            84,
+            83,
+            82,
+            81,
+            80,
+            79,
+            78,
+            77,
+            76
+          ],
+          "selected_diffs": []
+        },
+        {
+          "kind": "OEIS revision page",
+          "label": "A186997 history 10",
+          "url": "https://oeis.org/history?seq=A186997&start=10",
+          "checked_utc": "2026-11-28T01:39:54+00:00",
+          "status": "OK",
+          "bytes": 22711,
+          "sha256": "438f31c56dd60abe20ede9a22d34f955323ece661a61f747e220fc0678f68fee",
+          "revisions": [
+            75,
+            74,
+            73,
+            72,
+            71,
+            70,
+            69,
+            68,
+            67,
+            66
+          ],
+          "selected_diffs": []
+        },
+        {
+          "kind": "OEIS revision page",
+          "label": "A186997 history 20",
+          "url": "https://oeis.org/history?seq=A186997&start=20",
+          "checked_utc": "2026-11-28T01:39:54+00:00",
+          "status": "OK",
+          "bytes": 22942,
+          "sha256": "6fe041de5768c18fa3b76e2e6376f8d2815d83711f5074c136915b6b072687d4",
+          "revisions": [
+            65,
+            64,
+            63,
+            62,
+            61,
+            60,
+            59,
+            58,
+            57,
+            56
+          ],
+          "selected_diffs": []
+        },
+        {
+          "kind": "OEIS revision page",
+          "label": "A186997 history 30",
+          "url": "https://oeis.org/history?seq=A186997&start=30",
+          "checked_utc": "2026-11-28T01:39:54+00:00",
+          "status": "OK",
+          "bytes": 24294,
+          "sha256": "bfc60b584d254fb9edeb5d795b9459e576f10c59a92dceb203d7f5d6d84a04af",
+          "revisions": [
+            55,
+            54,
+            53,
+            52,
+            51,
+            50,
+            49,
+            48,
+            47,
+            46
+          ],
+          "selected_diffs": [
+            {
+              "rev": 52,
+              "editor": "Peter Bala",
+              "timestamp": "Tue Aug 02 11:52:39 EDT 2016",
+              "subjects_of_insertions": []
+            },
+            {
+              "rev": 51,
+              "editor": "Peter Bala",
+              "timestamp": "Tue Aug 02 11:52:04 EDT 2016",
+              "insertions_selected": [
+                "From Peter Bala , Aug 02 2016: (Start)",
+                "Conjectures (both checked up to n = 100):",
+                "2-adic valuation of a(2*n+1) = 2-adic valuation of Catalan(2*n+1) (= 2-adic valuation of Catalan(n));",
+                "2-adic valuation of a(2*n) = 3 + 2-adic valuation of Catalan(n-2) for n >= 2, where Catalan(n) = A000108 (n). (End)",
+                "O.g.f. satisfies A(x^2) = 1/x * Series_Reversion( x*(1 - x^2)/(1 + x^4) ). - Peter Bala , Aug 02 2016"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "OEIS revision page",
+          "label": "A186997 history 40",
+          "url": "https://oeis.org/history?seq=A186997&start=40",
+          "checked_utc": "2026-11-28T01:39:54+00:00",
+          "status": "OK",
+          "bytes": 22841,
+          "sha256": "1f45b35adefa6412db9610f6e5d4f024dfc351c624890e39eaad838de2e0501c",
+          "revisions": [
+            45,
+            44,
+            43,
+            42,
+            41,
+            40,
+            39,
+            38,
+            37,
+            36
+          ],
+          "selected_diffs": []
+        },
+        {
+          "kind": "OEIS revision page",
+          "label": "A186997 history 50",
+          "url": "https://oeis.org/history?seq=A186997&start=50",
+          "checked_utc": "2026-11-28T01:39:54+00:00",
+          "status": "OK",
+          "bytes": 25680,
+          "sha256": "690a20abef477ce313cf363b39ca3b3cc96f6ad04d65dd106f8e582ada0ceb6a",
+          "revisions": [
+            35,
+            34,
+            33,
+            32,
+            31,
+            30,
+            29,
+            28,
+            27,
+            26
+          ],
+          "selected_diffs": []
+        },
+        {
+          "kind": "OEIS revision page",
+          "label": "A186997 history 60",
+          "url": "https://oeis.org/history?seq=A186997&start=60",
+          "checked_utc": "2026-11-28T01:39:54+00:00",
+          "status": "OK",
+          "bytes": 24442,
+          "sha256": "b7903beb3776c8363d675f619469c639b4e9ff4cbd018aa1a9e94bb3d4e54c41",
+          "revisions": [
+            25,
+            24,
+            23,
+            22,
+            21,
+            20,
+            19,
+            18,
+            17,
+            16
+          ],
+          "selected_diffs": []
+        },
+        {
+          "kind": "OEIS revision page",
+          "label": "A186997 history 70",
+          "url": "https://oeis.org/history?seq=A186997&start=70",
+          "checked_utc": "2026-11-28T01:39:54+00:00",
+          "status": "OK",
+          "bytes": 38707,
+          "sha256": "9ddc9959feb1ddd9675d217c601430e4ce1921c808ef3549d11f979e32d93d69",
+          "revisions": [
+            15,
+            14,
+            13,
+            12,
+            11,
+            10,
+            9,
+            8,
+            7,
+            6
+          ],
+          "selected_diffs": [
+            {
+              "rev": 12,
+              "editor": "Volkan Yildiz",
+              "timestamp": "Sun Jul 03 17:35:20 EDT 2011",
+              "insertions_selected": [
+                "The sequence {f_n} with {n>= 1} is the number of rows with the value false in the truth tables of all bracketed implications with n distinct variables."
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "OEIS revision page",
+          "label": "A186997 history 80",
+          "url": "https://oeis.org/history?seq=A186997&start=80",
+          "checked_utc": "2026-11-28T01:39:54+00:00",
+          "status": "OK",
+          "bytes": 20001,
+          "sha256": "c8b5e906840cd596a45a298f3cfb982ff9c3dfb4b7a384a16e9c1110470d528f",
+          "revisions": [
+            5,
+            4,
+            3,
+            2,
+            1
+          ],
+          "selected_diffs": [
+            {
+              "rev": 2,
+              "editor": "Paul D. Hanna",
+              "timestamp": "Tue Mar 01 20:52:22 EST 2011",
+              "insertions_selected": [
+                "G.f. satisfies: A(x) = 1 + x*A(x)^3 + x^2*A(x)^4.",
+                "G.f.: A(x) = (1/x)*Series_Reversion[x*(1+sqrt(1-4*x-4*x^2))/2]."
+              ]
+            },
+            {
+              "rev": 1,
+              "editor": "Paul D. Hanna",
+              "timestamp": "Tue Mar 01 20:16:14 EST 2011",
+              "insertions_selected": [
+                "allocated for Paul D. Hanna"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "OEIS revision page",
+          "label": "A186997 history 30 alternate",
+          "url": "https://oeis.org/history?start=30&seq=A186997",
+          "checked_utc": "2026-11-28T01:39:54+00:00",
+          "status": "OK",
+          "bytes": 24294,
+          "sha256": "429b528993d41fb81274515108ae8490c0c0e87806333509385c9a5c41cb0247",
+          "revisions": [
+            55,
+            54,
+            53,
+            52,
+            51,
+            50,
+            49,
+            48,
+            47,
+            46
+          ],
+          "selected_diffs": [
+            {
+              "rev": 52,
+              "editor": "Peter Bala",
+              "timestamp": "Tue Aug 02 11:52:39 EDT 2016",
+              "subjects_of_insertions": []
+            },
+            {
+              "rev": 51,
+              "editor": "Peter Bala",
+              "timestamp": "Tue Aug 02 11:52:04 EDT 2016",
+              "insertions_selected": [
+                "From Peter Bala , Aug 02 2016: (Start)",
+                "Conjectures (both checked up to n = 100):",
+                "2-adic valuation of a(2*n+1) = 2-adic valuation of Catalan(2*n+1) (= 2-adic valuation of Catalan(n));",
+                "2-adic valuation of a(2*n) = 3 + 2-adic valuation of Catalan(n-2) for n >= 2, where Catalan(n) = A000108 (n). (End)",
+                "O.g.f. satisfies A(x^2) = 1/x * Series_Reversion( x*(1 - x^2)/(1 + x^4) ). - Peter Bala , Aug 02 2016"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "OEIS revision snapshot",
+          "label": "OEIS revision 51 direct",
+          "url": "https://oeis.org/history/view?seq=A186997&v=51",
+          "checked_utc": "2026-11-28T01:39:54+00:00",
+          "status": "HTTPError HTTP Error 403: Forbidden"
+        },
+        {
+          "kind": "OEIS public record",
+          "label": "A186997",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/main/seq/A186/A186997.seq",
+          "checked_utc": "2026-11-28T01:39:54+00:00",
+          "status": "OK",
+          "bytes": 4221,
+          "sha256": "7e03dbf56b034d638a7bde9225c2535183327da9dd12cbf82517989b91e9b0dc",
+          "title": "G.f. satisfies: A(x) = 1 + x*A(x)^3 + x^2*A(x)^4.",
+          "offset": "0,3",
+          "target_mentions": 1,
+          "order_word_in_comments": true
+        },
+        {
+          "kind": "OEIS public record",
+          "label": "A192479",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/main/seq/A192/A192479.seq",
+          "checked_utc": "2026-11-28T01:39:54+00:00",
+          "status": "OK",
+          "bytes": 1689,
+          "sha256": "de1bafef7fc81104f2c29352ac9ca4dd357e30382b2c87f05cf6d31738112770",
+          "title": "a(n) = 2^n*C(n-1) - A186997(n-1), where C(n) are the Catalan numbers (A000108).",
+          "offset": "1,2",
+          "target_mentions": 3,
+          "order_word_in_comments": false
+        },
+        {
+          "kind": "OEIS public record",
+          "label": "A218045",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/main/seq/A218/A218045.seq",
+          "checked_utc": "2026-11-28T01:39:54+00:00",
+          "status": "OK",
+          "bytes": 2624,
+          "sha256": "440cbeb7354ecfca077a122e13e2cc7752bf9e5d6fc915bacc47d7a5d1f17946",
+          "title": "Number of truth tables of bracketed formulas (case 3).",
+          "offset": "0,4",
+          "target_mentions": 2,
+          "order_word_in_comments": false
+        },
+        {
+          "kind": "OEIS public record",
+          "label": "A378290",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/main/seq/A378/A378290.seq",
+          "checked_utc": "2026-11-28T01:39:54+00:00",
+          "status": "OK",
+          "bytes": 1627,
+          "sha256": "0377e3f44efb14aca9a45d7e9ab232389d6ab595d44102664d2e14910d9215e4",
+          "title": "Square array T(n,k), n >= 0, k >= 0, read by antidiagonals downwards, where T(n,0) = 0^n and T(n,k) = k * Sum_{r=0..n} binomial(n+2*r+k,r) * binomial(r,n-r)/(n+2*r+k) for k > 0.",
+          "offset": "0,8",
+          "target_mentions": 2,
+          "order_word_in_comments": false
+        },
+        {
+          "kind": "OEIS public record",
+          "label": "A240722",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/main/seq/A240/A240722.seq",
+          "checked_utc": "2026-11-28T01:39:54+00:00",
+          "status": "OK",
+          "bytes": 2180,
+          "sha256": "849f27c8e02607f4a383d8be91504c3b1b84e822b91b535f27b1ac3d6754466f",
+          "title": "Expansion of log'((-1-sqrt(1-8*x)+sqrt(2+2*sqrt(1-8*x)+8*x))/(4*x)).",
+          "offset": "0,2",
+          "target_mentions": 2,
+          "order_word_in_comments": false
+        },
+        {
+          "kind": "OEIS public record",
+          "label": "A000108",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/main/seq/A000/A000108.seq",
+          "checked_utc": "2026-11-28T01:39:54+00:00",
+          "status": "OK",
+          "bytes": 129653,
+          "sha256": "89be2ae0fe440cb0ef6a0ecf807c89a936d64f7ad10cfee4760373c1db3b7d79",
+          "title": "Catalan numbers: C(n) = binomial(2n,n)/(n+1) = (2n)!/(n!(n+1)!).",
+          "offset": "0,3",
+          "target_mentions": 0,
+          "order_word_in_comments": false
+        },
+        {
+          "kind": "GitHub public file",
+          "label": "current OEIS record blob",
+          "url": "https://api.github.com/repos/oeis/oeisdata/contents/seq/A186/A186997.seq",
+          "checked_utc": "2026-11-28T01:39:54+00:00",
+          "status": "OK",
+          "bytes": 6617,
+          "sha256": "26600b8325f695fff50beac37595f7b4c4962c35c5bb468fb299a15e089865f3",
+          "git_blob_sha": "319ebb9cf28a9643138adad6847fcc66b7464065"
+        },
+        {
+          "kind": "full-text paper",
+          "label": "1106.4443",
+          "url": "https://arxiv.org/pdf/1106.4443",
+          "checked_utc": "2026-11-28T01:39:54+00:00",
+          "status": "OK",
+          "bytes": 113410,
+          "sha256": "43d7646147c28022eb8a4df9182de084b2dffa60f3520fbd4aa1998b387428e0",
+          "pdf_pages": 9,
+          "pages_with_term": {
+            "A186997": [],
+            "2-adic|p-adic": [],
+            "divisib": [],
+            "congruen": [],
+            "parity": [],
+            "valuations?": [
+              2,
+              3
+            ],
+            "Theorem 2.5": [],
+            "Example 4.6": [],
+            "Proposition 2.1": [
+              5
+            ],
+            "Proposition 2.3": [
+              6
+            ]
+          }
+        },
+        {
+          "kind": "full-text paper",
+          "label": "1106.5187",
+          "url": "https://arxiv.org/pdf/1106.5187",
+          "checked_utc": "2026-11-28T01:39:54+00:00",
+          "status": "OK",
+          "bytes": 378836,
+          "sha256": "1a54eaa189327cc9588c21a9d5de0e06de3989c8208669914a6150230b6ac4ef",
+          "pdf_pages": 8,
+          "pages_with_term": {
+            "A186997": [],
+            "2-adic|p-adic": [],
+            "divisib": [],
+            "congruen": [],
+            "parity": [
+              1,
+              2,
+              4,
+              5,
+              6,
+              8
+            ],
+            "valuations?": [],
+            "Theorem 2.5": [
+              5,
+              6
+            ],
+            "Example 4.6": [],
+            "Proposition 2.1": [],
+            "Proposition 2.3": []
+          }
+        },
+        {
+          "kind": "full-text paper",
+          "label": "1203.4645",
+          "url": "https://arxiv.org/pdf/1203.4645",
+          "checked_utc": "2026-11-28T01:39:55+00:00",
+          "status": "OK",
+          "bytes": 139597,
+          "sha256": "5b266ae39f816a478c323a903f0de8247d7c1a5ced6b93dce4fa85f33e8cfcac",
+          "pdf_pages": 13,
+          "pages_with_term": {
+            "A186997": [],
+            "2-adic|p-adic": [],
+            "divisib": [],
+            "congruen": [],
+            "parity": [
+              1,
+              10,
+              11,
+              13
+            ],
+            "valuations?": [
+              2
+            ],
+            "Theorem 2.5": [],
+            "Example 4.6": [],
+            "Proposition 2.1": [
+              6
+            ],
+            "Proposition 2.3": []
+          }
+        },
+        {
+          "kind": "full-text paper",
+          "label": "1205.5595",
+          "url": "https://arxiv.org/pdf/1205.5595",
+          "checked_utc": "2026-11-28T01:39:55+00:00",
+          "status": "OK",
+          "bytes": 895611,
+          "sha256": "3527330d593ccdf8a530665ea60b9527712390ffae5c79a94b54fefccdf04302",
+          "pdf_pages": 27,
+          "pages_with_term": {
+            "A186997": [],
+            "2-adic|p-adic": [],
+            "divisib": [],
+            "congruen": [],
+            "parity": [
+              1,
+              2,
+              3,
+              6,
+              14,
+              25,
+              26,
+              27
+            ],
+            "valuations?": [
+              3,
+              5,
+              6,
+              7,
+              8,
+              9,
+              13,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21
+            ],
+            "Theorem 2.5": [],
+            "Example 4.6": [],
+            "Proposition 2.1": [
+              4
+            ],
+            "Proposition 2.3": []
+          }
+        },
+        {
+          "kind": "full-text paper",
+          "label": "1602.03550",
+          "url": "https://arxiv.org/pdf/1602.03550",
+          "checked_utc": "2026-11-28T01:39:55+00:00",
+          "status": "OK",
+          "bytes": 155354,
+          "sha256": "c1575e6302c3d0fb56ac15cf2a0e5fe2ee8426d651e98c894f9c7de98b1bb8d3",
+          "pdf_pages": 10,
+          "pages_with_term": {
+            "A186997": [
+              8
+            ],
+            "2-adic|p-adic": [],
+            "divisib": [],
+            "congruen": [],
+            "parity": [],
+            "valuations?": [],
+            "Theorem 2.5": [],
+            "Example 4.6": [
+              8
+            ],
+            "Proposition 2.1": [],
+            "Proposition 2.3": []
+          }
+        },
+        {
+          "kind": "full-text paper",
+          "label": "2010.10303",
+          "url": "https://arxiv.org/pdf/2010.10303",
+          "checked_utc": "2026-11-28T01:39:55+00:00",
+          "status": "OK",
+          "bytes": 91190,
+          "sha256": "44f8299ee03f75fa1aaa4175f84bee353c4cd045631f199c54f91cf26d77f633",
+          "pdf_pages": 6,
+          "pages_with_term": {
+            "A186997": [],
+            "2-adic|p-adic": [],
+            "divisib": [],
+            "congruen": [],
+            "parity": [],
+            "valuations?": [
+              2,
+              5
+            ],
+            "Theorem 2.5": [],
+            "Example 4.6": [],
+            "Proposition 2.1": [],
+            "Proposition 2.3": []
+          }
+        },
+        {
+          "kind": "full-text paper",
+          "label": "2106.04728",
+          "url": "https://arxiv.org/pdf/2106.04728",
+          "checked_utc": "2026-11-28T01:39:55+00:00",
+          "status": "OK",
+          "bytes": 339968,
+          "sha256": "a5f5c5fda0962b95ab67974d63a76bc7650e8fa82b1d1a04968649905b1cc26e",
+          "pdf_pages": 6,
+          "pages_with_term": {
+            "A186997": [],
+            "2-adic|p-adic": [],
+            "divisib": [],
+            "congruen": [],
+            "parity": [],
+            "valuations?": [
+              2
+            ],
+            "Theorem 2.5": [],
+            "Example 4.6": [],
+            "Proposition 2.1": [],
+            "Proposition 2.3": []
+          }
+        },
+        {
+          "kind": "full-text paper",
+          "label": "math/0407326",
+          "url": "https://arxiv.org/pdf/math/0407326",
+          "checked_utc": "2026-11-28T01:39:55+00:00",
+          "status": "OK",
+          "bytes": 182636,
+          "sha256": "415163c31ed065b17c5860d024dd9af13d2e1af84e0a61c774d667005c44fae0",
+          "pdf_pages": 22,
+          "pages_with_term": {
+            "A186997": [],
+            "2-adic|p-adic": [],
+            "divisib": [
+              1,
+              2,
+              16,
+              20,
+              21
+            ],
+            "congruen": [
+              1,
+              2,
+              9,
+              10,
+              11,
+              12,
+              16,
+              19,
+              20,
+              22
+            ],
+            "parity": [
+              2,
+              6,
+              7,
+              8,
+              9,
+              10,
+              21
+            ],
+            "valuations?": [],
+            "Theorem 2.5": [],
+            "Example 4.6": [],
+            "Proposition 2.1": [],
+            "Proposition 2.3": []
+          }
+        },
+        {
+          "kind": "full-text paper",
+          "label": "Queen Mary author preprint",
+          "url": "https://webspace.maths.qmul.ac.uk/p.j.cameron/preprints/asim2.pdf",
+          "checked_utc": "2026-11-28T01:39:55+00:00",
+          "status": "OK",
+          "bytes": 130638,
+          "sha256": "1b7fd69703919b9693232e623ae0322a4873aa74d66ff40b1bff202d930fd92c",
+          "pdf_pages": 7,
+          "pages_with_term": {
+            "A186997": [],
+            "2-adic|p-adic": [],
+            "divisib": [],
+            "congruen": [],
+            "parity": [],
+            "valuations?": [
+              2
+            ],
+            "Theorem 2.5": [],
+            "Example 4.6": [],
+            "Proposition 2.1": [
+              3,
+              4
+            ],
+            "Proposition 2.3": []
+          }
+        },
+        {
+          "kind": "OpenAlex search",
+          "label": "A186997",
+          "url": "https://api.openalex.org/works?search=A186997&per_page=10",
+          "checked_utc": "2026-11-28T01:39:55+00:00",
+          "status": "OK",
+          "bytes": 16402,
+          "sha256": "ddb0b16da6f85014abd870582f5d253d2f6746aabde52c0f09ec8bb8c4ca49cf",
+          "total": 1,
+          "relevant_works": [
+            {
+              "work": "W2271898593",
+              "title": "Enumeration of Colored Dyck Paths Via Partial Bell Polynomials",
+              "doi": "https://doi.org/10.1007/978-3-030-11102-1_8"
+            }
+          ]
+        },
+        {
+          "kind": "Crossref search",
+          "label": "A186997",
+          "url": "https://api.crossref.org/works?query.bibliographic=A186997&rows=10",
+          "checked_utc": "2026-11-28T01:39:55+00:00",
+          "status": "OK",
+          "bytes": 187,
+          "sha256": "631741b644264a9413e700f64582f80dae531a9632b752c5fb855d0fca1a91d1",
+          "total": 0,
+          "relevant": []
+        },
+        {
+          "kind": "OpenAlex search",
+          "label": "Counting false entries in truth tables of bracketed formulae connected by implication",
+          "url": "https://api.openalex.org/works?search=Counting+false+entries+in+truth+tables+of+bracketed+formulae+connected+by+implication&per_page=10",
+          "checked_utc": "2026-11-28T01:39:55+00:00",
+          "status": "OK",
+          "bytes": 144920,
+          "sha256": "a61e8ed52447c535651093a3e9074c2308c0c5efe55bbd8949fcc8dbef84cc6f",
+          "total": 392,
+          "relevant_works": [
+            {
+              "work": "W4394671233",
+              "title": "Counting false entries in truth tables of bracketed formulae connected by implication",
+              "doi": "https://doi.org/10.48550/arxiv.1106.4443"
+            },
+            {
+              "work": "W4300666030",
+              "title": "Counting false entries in truth tables of bracketed formulae connected by m-implication",
+              "doi": "https://doi.org/10.48550/arxiv.1203.4645"
+            },
+            {
+              "work": "W3094143746",
+              "title": "Counting with 3-valued truth tables of bracketed formulae connected by implication",
+              "doi": "https://doi.org/10.48550/arxiv.2010.10303"
+            },
+            {
+              "work": "W1888178381",
+              "title": "General combinatorical structure of truth tables of bracketed formulae connected by implication",
+              "doi": "https://doi.org/10.48550/arxiv.1205.5595"
+            },
+            {
+              "work": "W3170459629",
+              "title": "Notes on algebraic structure of truth tables of bracketed formulae connected by implications",
+              "doi": "https://doi.org/10.48550/arxiv.2106.04728"
+            }
+          ]
+        },
+        {
+          "kind": "Crossref search",
+          "label": "Counting false entries in truth tables of bracketed formulae connected by implication",
+          "url": "https://api.crossref.org/works?query.bibliographic=Counting+false+entries+in+truth+tables+of+bracketed+formulae+connected+by+implication&rows=10",
+          "checked_utc": "2026-11-28T01:39:55+00:00",
+          "status": "OK",
+          "bytes": 23851,
+          "sha256": "1f406e78a3077c475f9a8e467d9f6c5f3c41751d351a187859387229c9c3e802",
+          "total": 501293,
+          "relevant": []
+        },
+        {
+          "kind": "OpenAlex search",
+          "label": "Catalan tree parity of some sequences which are related to Catalan numbers",
+          "url": "https://api.openalex.org/works?search=Catalan+tree+parity+of+some+sequences+which+are+related+to+Catalan+numbers&per_page=10",
+          "checked_utc": "2026-11-28T01:39:55+00:00",
+          "status": "OK",
+          "bytes": 144740,
+          "sha256": "538fd61913c655ae092be0d7409e27154cd890b8d877fc3255764a701460a75d",
+          "total": 655,
+          "relevant_works": [
+            {
+              "work": "W1939691896",
+              "title": "Catalan Tree & Parity of some sequences which are related to Catalan numbers",
+              "doi": "https://doi.org/10.48550/arxiv.1106.5187"
+            },
+            {
+              "work": "W2121206741",
+              "title": "Congruences for Catalan and Motzkin numbers and related sequences",
+              "doi": "https://doi.org/10.1016/j.jnt.2005.06.005"
+            }
+          ]
+        },
+        {
+          "kind": "Crossref search",
+          "label": "Catalan tree parity of some sequences which are related to Catalan numbers",
+          "url": "https://api.crossref.org/works?query.bibliographic=Catalan+tree+parity+of+some+sequences+which+are+related+to+Catalan+numbers&rows=10",
+          "checked_utc": "2026-11-28T01:39:55+00:00",
+          "status": "HTTPError HTTP Error 429: Too Many Requests"
+        },
+        {
+          "kind": "OpenAlex search",
+          "label": "Enumeration of colored Dyck paths via partial Bell polynomials",
+          "url": "https://api.openalex.org/works?search=Enumeration+of+colored+Dyck+paths+via+partial+Bell+polynomials&per_page=10",
+          "checked_utc": "2026-11-28T01:39:55+00:00",
+          "status": "OK",
+          "bytes": 154751,
+          "sha256": "59dfe1d713d0d06f7bb5b9e1d21d8c45c9705cc1768d16724570718b2b64aa90",
+          "total": 47,
+          "relevant_works": [
+            {
+              "work": "W2271898593",
+              "title": "Enumeration of Colored Dyck Paths Via Partial Bell Polynomials",
+              "doi": "https://doi.org/10.1007/978-3-030-11102-1_8"
+            }
+          ]
+        },
+        {
+          "kind": "Crossref search",
+          "label": "Enumeration of colored Dyck paths via partial Bell polynomials",
+          "url": "https://api.crossref.org/works?query.bibliographic=Enumeration+of+colored+Dyck+paths+via+partial+Bell+polynomials&rows=10",
+          "checked_utc": "2026-11-28T01:39:55+00:00",
+          "status": "HTTPError HTTP Error 429: Too Many Requests"
+        },
+        {
+          "kind": "OpenAlex search",
+          "label": "bracketed implication 2-adic valuation",
+          "url": "https://api.openalex.org/works?search=bracketed+implication+2-adic+valuation&per_page=10",
+          "checked_utc": "2026-11-28T01:39:56+00:00",
+          "status": "OK",
+          "bytes": 175439,
+          "sha256": "1dd4049488e72f118c7a4e246eb86fa6bf1068c97ed183f512336223ed7836c1",
+          "total": 361,
+          "relevant_works": []
+        },
+        {
+          "kind": "Crossref search",
+          "label": "bracketed implication 2-adic valuation",
+          "url": "https://api.crossref.org/works?query.bibliographic=bracketed+implication+2-adic+valuation&rows=10",
+          "checked_utc": "2026-11-28T01:39:56+00:00",
+          "status": "OK",
+          "bytes": 56644,
+          "sha256": "6bed8199fb160043aca5e0e826dcfbdf37aab1a76acfe2ed9336d17eb8f06d1d",
+          "total": 104783,
+          "relevant": []
+        },
+        {
+          "kind": "OpenAlex citations",
+          "label": "Cameron and Yildiz",
+          "url": "https://api.openalex.org/works?filter=cites%3AW4394671233&per_page=100",
+          "checked_utc": "2026-11-28T01:39:56+00:00",
+          "status": "OK",
+          "bytes": 76741,
+          "sha256": "69a90a30d8c5e963d50fcb1f754724d3a97d147855e2b1a783ff2479b6729c6c",
+          "total": 6,
+          "works": [
+            {
+              "work": "W1888178381",
+              "title": "General combinatorical structure of truth tables of bracketed formulae connected by implication",
+              "year": 2012,
+              "doi": "https://doi.org/10.48550/arxiv.1205.5595"
+            },
+            {
+              "work": "W1939691896",
+              "title": "Catalan Tree & Parity of some sequences which are related to Catalan numbers",
+              "year": 2011,
+              "doi": "https://doi.org/10.48550/arxiv.1106.5187"
+            },
+            {
+              "work": "W3170459629",
+              "title": "Notes on algebraic structure of truth tables of bracketed formulae connected by implications",
+              "year": 2021,
+              "doi": "https://doi.org/10.48550/arxiv.2106.04728"
+            },
+            {
+              "work": "W4300666030",
+              "title": "Counting false entries in truth tables of bracketed formulae connected by m-implication",
+              "year": 2012,
+              "doi": "https://doi.org/10.48550/arxiv.1203.4645"
+            },
+            {
+              "work": "W7130537316",
+              "title": "Gödel Implication on Finite Chains: Catalan Enumeration and a Continuum Limit Law",
+              "year": 2026,
+              "doi": "https://doi.org/10.48550/arxiv.2602.16135"
+            },
+            {
+              "work": "W7225159613",
+              "title": "The Scope Grammar of Natural-Language Rules: Counting and Enumerating Readings modulo Logical Equivalence",
+              "year": 2026,
+              "doi": "https://doi.org/10.48550/arxiv.2611.01825"
+            }
+          ]
+        },
+        {
+          "kind": "OpenAlex citations",
+          "label": "Yildiz parity note",
+          "url": "https://api.openalex.org/works?filter=cites%3AW1939691896&per_page=100",
+          "checked_utc": "2026-11-28T01:39:56+00:00",
+          "status": "OK",
+          "bytes": 21333,
+          "sha256": "6a6cdef066a67fd6c1ca473c2dc29b0dc18299c955f300978324778af2a624bd",
+          "total": 2,
+          "works": [
+            {
+              "work": "W1888178381",
+              "title": "General combinatorical structure of truth tables of bracketed formulae connected by implication",
+              "year": 2012,
+              "doi": "https://doi.org/10.48550/arxiv.1205.5595"
+            },
+            {
+              "work": "W4300666030",
+              "title": "Counting false entries in truth tables of bracketed formulae connected by m-implication",
+              "year": 2012,
+              "doi": "https://doi.org/10.48550/arxiv.1203.4645"
+            }
+          ]
+        },
+        {
+          "kind": "OpenAlex citations",
+          "label": "Birmajer et al.",
+          "url": "https://api.openalex.org/works?filter=cites%3AW2271898593&per_page=100",
+          "checked_utc": "2026-11-28T01:39:56+00:00",
+          "status": "OK",
+          "bytes": 123569,
+          "sha256": "f5bd3d41252fd04fc88af66a878562a890d017e5419ba81f9265def3d313aee7",
+          "total": 8,
+          "works": [
+            {
+              "work": "W2743369469",
+              "title": "From Dyck Paths to Standard Young Tableaux",
+              "year": 2020,
+              "doi": "https://doi.org/10.1007/s00026-019-00482-3"
+            },
+            {
+              "work": "W2791051766",
+              "title": "A family of Bell transformations",
+              "year": 2018,
+              "doi": "https://doi.org/10.1016/j.disc.2018.09.011"
+            },
+            {
+              "work": "W3175782841",
+              "title": "Some properties of degenerate complete and partial Bell polynomials",
+              "year": 2021,
+              "doi": "https://doi.org/10.1186/s13662-021-03460-3"
+            },
+            {
+              "work": "W2419336617",
+              "title": "On rational Dyck paths and the enumeration of factor-free Dyck words",
+              "year": 2018,
+              "doi": "https://doi.org/10.1016/j.dam.2018.02.020"
+            },
+            {
+              "work": "W4414448095",
+              "title": "Generalized Narayana Polynomials and Dyck Paths with Coloured Ascents",
+              "year": 2025,
+              "doi": "https://doi.org/10.1007/s00373-025-02955-0"
+            },
+            {
+              "work": "W2798487324",
+              "title": "On factor-free Dyck words with half-integer slope",
+              "year": 2018,
+              "doi": "https://doi.org/10.1016/j.aam.2018.04.005"
+            },
+            {
+              "work": "W2969632281",
+              "title": "Schröder Coloring and Applications",
+              "year": 2019,
+              "doi": "https://doi.org/10.48550/arxiv.1908.08103"
+            },
+            {
+              "work": "W7161694106",
+              "title": "Rooted Bicubic Planar Maps via Dyck Paths",
+              "year": 2026,
+              "doi": "https://doi.org/10.1007/s44007-026-00231-y"
+            }
+          ]
+        },
+        {
+          "kind": "OpenAlex citations",
+          "label": "Yildiz general combinatorical structure",
+          "url": "https://api.openalex.org/works?filter=cites%3AW1888178381&per_page=100",
+          "checked_utc": "2026-11-28T01:39:56+00:00",
+          "status": "OK",
+          "bytes": 63131,
+          "sha256": "f247fb1ca4ba68b0ae9f9b8cb643e5928412f51a975039e12836d45263b74798",
+          "total": 5,
+          "works": [
+            {
+              "work": "W3094143746",
+              "title": "Counting with 3-valued truth tables of bracketed formulae connected by implication",
+              "year": 2020,
+              "doi": "https://doi.org/10.48550/arxiv.2010.10303"
+            },
+            {
+              "work": "W3170459629",
+              "title": "Notes on algebraic structure of truth tables of bracketed formulae connected by implications",
+              "year": 2021,
+              "doi": "https://doi.org/10.48550/arxiv.2106.04728"
+            },
+            {
+              "work": "W7130537316",
+              "title": "Gödel Implication on Finite Chains: Catalan Enumeration and a Continuum Limit Law",
+              "year": 2026,
+              "doi": "https://doi.org/10.48550/arxiv.2602.16135"
+            },
+            {
+              "work": "W4312046450",
+              "title": "Some divisibility properties of Jacobsthal numbers",
+              "year": 2022,
+              "doi": "https://doi.org/10.48550/arxiv.2212.08814"
+            },
+            {
+              "work": "W7225159613",
+              "title": "The Scope Grammar of Natural-Language Rules: Counting and Enumerating Readings modulo Logical Equivalence",
+              "year": 2026,
+              "doi": "https://doi.org/10.48550/arxiv.2611.01825"
+            }
+          ]
+        },
+        {
+          "kind": "Stack Exchange public search",
+          "label": "mathoverflow A186997",
+          "url": "https://api.stackexchange.com/2.3/search/advanced?site=mathoverflow&q=A186997&filter=withtotal&pagesize=30",
+          "checked_utc": "2026-11-28T01:39:56+00:00",
+          "status": "HTTPError HTTP Error 400: Bad Request"
+        },
+        {
+          "kind": "Stack Exchange public search",
+          "label": "mathoverflow bracketed implication",
+          "url": "https://api.stackexchange.com/2.3/search/advanced?site=mathoverflow&q=bracketed+implication&filter=withtotal&pagesize=30",
+          "checked_utc": "2026-11-28T01:39:56+00:00",
+          "status": "HTTPError HTTP Error 400: Bad Request"
+        },
+        {
+          "kind": "Stack Exchange public search",
+          "label": "mathoverflow false entries",
+          "url": "https://api.stackexchange.com/2.3/search/advanced?site=mathoverflow&q=false+entries&filter=withtotal&pagesize=30",
+          "checked_utc": "2026-11-28T01:39:56+00:00",
+          "status": "HTTPError HTTP Error 400: Bad Request"
+        },
+        {
+          "kind": "Stack Exchange public search",
+          "label": "mathoverflow Catalan number 2-adic valuation",
+          "url": "https://api.stackexchange.com/2.3/search/advanced?site=mathoverflow&q=Catalan+number+2-adic+valuation&filter=withtotal&pagesize=30",
+          "checked_utc": "2026-11-28T01:39:56+00:00",
+          "status": "HTTPError HTTP Error 400: Bad Request"
+        },
+        {
+          "kind": "Stack Exchange public search",
+          "label": "math A186997",
+          "url": "https://api.stackexchange.com/2.3/search/advanced?site=math&q=A186997&filter=withtotal&pagesize=30",
+          "checked_utc": "2026-11-28T01:39:56+00:00",
+          "status": "HTTPError HTTP Error 400: Bad Request"
+        },
+        {
+          "kind": "Stack Exchange public search",
+          "label": "math bracketed implication",
+          "url": "https://api.stackexchange.com/2.3/search/advanced?site=math&q=bracketed+implication&filter=withtotal&pagesize=30",
+          "checked_utc": "2026-11-28T01:39:56+00:00",
+          "status": "HTTPError HTTP Error 400: Bad Request"
+        },
+        {
+          "kind": "Stack Exchange public search",
+          "label": "math false entries",
+          "url": "https://api.stackexchange.com/2.3/search/advanced?site=math&q=false+entries&filter=withtotal&pagesize=30",
+          "checked_utc": "2026-11-28T01:39:56+00:00",
+          "status": "HTTPError HTTP Error 400: Bad Request"
+        },
+        {
+          "kind": "Stack Exchange public search",
+          "label": "math Catalan number 2-adic valuation",
+          "url": "https://api.stackexchange.com/2.3/search/advanced?site=math&q=Catalan+number+2-adic+valuation&filter=withtotal&pagesize=30",
+          "checked_utc": "2026-11-28T01:39:56+00:00",
+          "status": "HTTPError HTTP Error 400: Bad Request"
+        },
+        {
+          "kind": "GitHub public code",
+          "label": "A186997 language:Lean is:public",
+          "url": "https://api.github.com/search/code?q=A186997+language%3ALean+is%3Apublic&per_page=10",
+          "checked_utc": "2026-11-28T01:39:56+00:00",
+          "status": "OK",
+          "bytes": 55,
+          "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+          "total": 0,
+          "incomplete": false,
+          "retained_current_project": []
+        },
+        {
+          "kind": "GitHub public code",
+          "label": "A186997 repo:leanprover-community/mathlib4",
+          "url": "https://api.github.com/search/code?q=A186997+repo%3Aleanprover-community%2Fmathlib4&per_page=10",
+          "checked_utc": "2026-11-28T01:39:56+00:00",
+          "status": "OK",
+          "bytes": 55,
+          "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+          "total": 0,
+          "incomplete": false,
+          "retained_current_project": []
+        },
+        {
+          "kind": "GitHub public code",
+          "label": "A186997 repo:google-deepmind/formal-conjectures",
+          "url": "https://api.github.com/search/code?q=A186997+repo%3Agoogle-deepmind%2Fformal-conjectures&per_page=10",
+          "checked_utc": "2026-11-28T01:39:56+00:00",
+          "status": "OK",
+          "bytes": 55,
+          "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+          "total": 0,
+          "incomplete": false,
+          "retained_current_project": []
+        },
+        {
+          "kind": "GitHub public code",
+          "label": "A186997 repo:GuillaumeBAUD-coder/open-math-agents",
+          "url": "https://api.github.com/search/code?q=A186997+repo%3AGuillaumeBAUD-coder%2Fopen-math-agents&per_page=10",
+          "checked_utc": "2026-11-28T01:39:56+00:00",
+          "status": "OK",
+          "bytes": 55,
+          "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+          "total": 0,
+          "incomplete": false,
+          "retained_current_project": []
+        },
+        {
+          "kind": "GitHub public code",
+          "label": "A186997 repo:Bropdrop/AI-Discovery",
+          "url": "https://api.github.com/search/code?q=A186997+repo%3ABropdrop%2FAI-Discovery&per_page=10",
+          "checked_utc": "2026-11-28T01:39:56+00:00",
+          "status": "OK",
+          "bytes": 54,
+          "sha256": "715c8ec822e91115573715cd88b7104d3f672a3dc7a97450663bfa88ef2ecc21",
+          "total": 0,
+          "incomplete": true,
+          "retained_current_project": []
+        },
+        {
+          "kind": "GitHub public PR",
+          "label": "A186997 is:pr is:public",
+          "url": "https://api.github.com/search/issues?q=A186997+is%3Apr+is%3Apublic&per_page=10",
+          "checked_utc": "2026-11-28T01:39:57+00:00",
+          "status": "OK",
+          "bytes": 5636,
+          "sha256": "28625b9b955f6999efca6797147bb894968d1ad2bd7faf2244cbc9475e5c222b",
+          "total": 1,
+          "incomplete": false,
+          "retained_current_project": [
+            "https://github.com/Bropdrop/AI-Discovery/pull/1"
+          ]
+        },
+        {
+          "kind": "GitHub public PR",
+          "label": "A186997 is:issue is:public",
+          "url": "https://api.github.com/search/issues?q=A186997+is%3Aissue+is%3Apublic&per_page=10",
+          "checked_utc": "2026-11-28T01:39:57+00:00",
+          "status": "OK",
+          "bytes": 79,
+          "sha256": "c9938edecb99d754b2d039ac9eec320a94c769b6a6417921e2dcbef9e2fe01a0",
+          "total": 0,
+          "incomplete": false,
+          "retained_current_project": []
+        },
+        {
+          "kind": "GitHub public PR",
+          "label": "\"A186997\" \"valuation\" is:pr is:public",
+          "url": "https://api.github.com/search/issues?q=%22A186997%22+%22valuation%22+is%3Apr+is%3Apublic&per_page=10",
+          "checked_utc": "2026-11-28T01:39:57+00:00",
+          "status": "OK",
+          "bytes": 5636,
+          "sha256": "28625b9b955f6999efca6797147bb894968d1ad2bd7faf2244cbc9475e5c222b",
+          "total": 1,
+          "incomplete": false,
+          "retained_current_project": [
+            "https://github.com/Bropdrop/AI-Discovery/pull/1"
+          ]
+        },
+        {
+          "kind": "GitHub public PR detail",
+          "label": "current review PR",
+          "url": "https://api.github.com/repos/Bropdrop/AI-Discovery/pulls/1",
+          "checked_utc": "2026-11-28T01:39:57+00:00",
+          "status": "OK",
+          "bytes": 16902,
+          "sha256": "5e4af6fe1427614f33072f1777805a6a501bd90dffebd0bbcee21046870added",
+          "public_url": "https://github.com/Bropdrop/AI-Discovery/pull/1",
+          "created_at": "2026-11-28T01:27:27Z",
+          "state": "open",
+          "head": "1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d"
+        },
+        {
+          "kind": "Left to Solve catalog",
+          "label": "A186997 listing",
+          "url": "https://lefttosolve.com/p/oeis-a186997",
+          "checked_utc": "2026-11-28T01:39:57+00:00",
+          "status": "OK",
+          "bytes": 36310,
+          "sha256": "5ed0be7caceb4fcec494fe69eab1de805c7e45328a2e00619bafeaef8e45edc5",
+          "contains_both_claims": true,
+          "contains_unformalized": true
+        },
+        {
+          "kind": "arXiv metadata",
+          "label": "all:A186997",
+          "url": "https://export.arxiv.org/api/query?search_query=all%3AA186997&start=0&max_results=10",
+          "checked_utc": "2026-11-28T01:39:57+00:00",
+          "status": "OK",
+          "bytes": 696,
+          "sha256": "a20cc4e1eda4fa616da6164da22bb9c621095ddbbc8cae32d6f66db2a28cb86e",
+          "total": 0,
+          "relevant_arxiv_ids": []
+        },
+        {
+          "kind": "arXiv metadata",
+          "label": "ti:\"Counting false entries\"",
+          "url": "https://export.arxiv.org/api/query?search_query=ti%3A%22Counting+false+entries%22&start=0&max_results=10",
+          "checked_utc": "2026-11-28T01:39:57+00:00",
+          "status": "OK",
+          "bytes": 3179,
+          "sha256": "badf4af7e20031d70232625f41d0f744f6642dfcf18d2810b1d6d9b7e73cb835",
+          "total": 2,
+          "relevant_arxiv_ids": [
+            "1106.4443v1",
+            "1203.4645v1"
+          ]
+        },
+        {
+          "kind": "arXiv metadata",
+          "label": "ti:\"Catalan tree\" AND all:parity",
+          "url": "https://export.arxiv.org/api/query?search_query=ti%3A%22Catalan+tree%22+AND+all%3Aparity&start=0&max_results=10",
+          "checked_utc": "2026-11-28T01:39:57+00:00",
+          "status": "OK",
+          "bytes": 1645,
+          "sha256": "2e1976fefe9ea052205ad56c1d3cae7bf5e34344333c6d6a635418fa41a99c39",
+          "total": 1,
+          "relevant_arxiv_ids": [
+            "1106.5187v1"
+          ]
+        },
+        {
+          "kind": "arXiv metadata",
+          "label": "all:\"bracketed implication\" AND all:\"2-adic\"",
+          "url": "https://export.arxiv.org/api/query?search_query=all%3A%22bracketed+implication%22+AND+all%3A%222-adic%22&start=0&max_results=10",
+          "checked_utc": "2026-11-28T01:39:57+00:00",
+          "status": "OK",
+          "bytes": 770,
+          "sha256": "6ffbc9f0478b08e9ee140f6221360f2dcf3cf3bbf92a8e6b08afb3ee93ec8f38",
+          "total": 0,
+          "relevant_arxiv_ids": []
+        },
+        {
+          "kind": "Semantic Scholar lookup",
+          "label": "Cameron and Yildiz",
+          "url": "https://api.semanticscholar.org/graph/v1/paper/ARXIV:1106.4443?fields=title,citationCount",
+          "checked_utc": "2026-11-28T01:39:58+00:00",
+          "status": "OK",
+          "bytes": 174,
+          "sha256": "656c5916ca280da720f5241fe86fa4a88033f9ee60632c30a2e96f8524117b43"
+        }
+      ]
+    },
+    "followups": {
+      "checked_utc": "2026-11-28T01:41:38+00:00",
+      "requests": [
+        {
+          "kind": "Stack Exchange public search",
+          "label": "mathoverflow A186997",
+          "url": "https://api.stackexchange.com/2.3/search/advanced?site=mathoverflow&q=A186997&filter=%21SyjNqbwGU2NWZ210M0&pagesize=30",
+          "checked_utc": "2026-11-28T01:41:36+00:00",
+          "status": "OK",
+          "bytes": 77,
+          "sha256": "3eda2ae1d4143314b9408089403c0761629bf5880ce421096cfc9e5753165418",
+          "total": 0,
+          "screened_titles": 0,
+          "exact_identifier_matches": [],
+          "title_keywords": []
+        },
+        {
+          "kind": "Stack Exchange public search",
+          "label": "mathoverflow bracketed implication",
+          "url": "https://api.stackexchange.com/2.3/search/advanced?site=mathoverflow&q=bracketed+implication&filter=%21SyjNqbwGU2NWZ210M0&pagesize=30",
+          "checked_utc": "2026-11-28T01:41:36+00:00",
+          "status": "OK",
+          "bytes": 3891,
+          "sha256": "3db99e08609333d14ee2f3f4b7666daadfa17ae4d89314139f8011907902b00b",
+          "total": 5,
+          "screened_titles": 5,
+          "exact_identifier_matches": [],
+          "title_keywords": []
+        },
+        {
+          "kind": "Stack Exchange public search",
+          "label": "mathoverflow false entries",
+          "url": "https://api.stackexchange.com/2.3/search/advanced?site=mathoverflow&q=false+entries&filter=%21SyjNqbwGU2NWZ210M0&pagesize=30",
+          "checked_utc": "2026-11-28T01:41:36+00:00",
+          "status": "OK",
+          "bytes": 23082,
+          "sha256": "a3316562d5c39ff4209947b1b49aff3b8bbc731cf169738bcb81aabdae3619e7",
+          "total": 46,
+          "screened_titles": 30,
+          "exact_identifier_matches": [],
+          "title_keywords": []
+        },
+        {
+          "kind": "Stack Exchange public search",
+          "label": "mathoverflow Catalan number 2-adic valuation",
+          "url": "https://api.stackexchange.com/2.3/search/advanced?site=mathoverflow&q=Catalan+number+2-adic+valuation&filter=%21SyjNqbwGU2NWZ210M0&pagesize=30",
+          "checked_utc": "2026-11-28T01:41:36+00:00",
+          "status": "OK",
+          "bytes": 1440,
+          "sha256": "d10ada516b15c203becce841d4e424e21c350a07b5f6a705df1bc0b75fc42a65",
+          "total": 2,
+          "screened_titles": 2,
+          "exact_identifier_matches": [],
+          "title_keywords": []
+        },
+        {
+          "kind": "Stack Exchange public search",
+          "label": "math A186997",
+          "url": "https://api.stackexchange.com/2.3/search/advanced?site=math&q=A186997&filter=%21SyjNqbwGU2NWZ210M0&pagesize=30",
+          "checked_utc": "2026-11-28T01:41:36+00:00",
+          "status": "OK",
+          "bytes": 77,
+          "sha256": "3eda2ae1d4143314b9408089403c0761629bf5880ce421096cfc9e5753165418",
+          "total": 0,
+          "screened_titles": 0,
+          "exact_identifier_matches": [],
+          "title_keywords": []
+        },
+        {
+          "kind": "Stack Exchange public search",
+          "label": "math bracketed implication",
+          "url": "https://api.stackexchange.com/2.3/search/advanced?site=math&q=bracketed+implication&filter=%21SyjNqbwGU2NWZ210M0&pagesize=30",
+          "checked_utc": "2026-11-28T01:41:36+00:00",
+          "status": "OK",
+          "bytes": 22985,
+          "sha256": "22b2c1377d7a876b2f8e2251cc7378681b0d05b91f318c9bb271dd8f56ea904a",
+          "total": 43,
+          "screened_titles": 30,
+          "exact_identifier_matches": [],
+          "title_keywords": []
+        },
+        {
+          "kind": "Stack Exchange public search",
+          "label": "math false entries",
+          "url": "https://api.stackexchange.com/2.3/search/advanced?site=math&q=false+entries&filter=%21SyjNqbwGU2NWZ210M0&pagesize=30",
+          "checked_utc": "2026-11-28T01:41:36+00:00",
+          "status": "OK",
+          "bytes": 23529,
+          "sha256": "f4ff2ea7cf0dfc35dc027dd2f1154f3273327e593f698a0675c2602ab9dde6de",
+          "total": 240,
+          "screened_titles": 30,
+          "exact_identifier_matches": [],
+          "title_keywords": []
+        },
+        {
+          "kind": "Stack Exchange public search",
+          "label": "math Catalan number 2-adic valuation",
+          "url": "https://api.stackexchange.com/2.3/search/advanced?site=math&q=Catalan+number+2-adic+valuation&filter=%21SyjNqbwGU2NWZ210M0&pagesize=30",
+          "checked_utc": "2026-11-28T01:41:36+00:00",
+          "status": "OK",
+          "bytes": 910,
+          "sha256": "cb5d03f6df79babc0ed6f160a567c52e809f1c17e77b52fc6f3ad3b678ecd97a",
+          "total": 1,
+          "screened_titles": 1,
+          "exact_identifier_matches": [],
+          "title_keywords": []
+        },
+        {
+          "kind": "full-text paper",
+          "label": "2602.16135",
+          "url": "https://arxiv.org/pdf/2602.16135",
+          "checked_utc": "2026-11-28T01:41:36+00:00",
+          "status": "OK",
+          "bytes": 441555,
+          "sha256": "f1b4a9d289079a5096fc4f4d686e16a6fac1a6e37673d5204149d5ef73def780",
+          "pdf_pages": 36,
+          "pages_with_term": {
+            "A186997": [],
+            "2-adic|p-adic": [],
+            "divisib": [],
+            "congruen": [],
+            "parity": [],
+            "valuations?": [
+              1,
+              3,
+              5,
+              6,
+              11,
+              15,
+              27
+            ],
+            "Theorem 2.5": [],
+            "Example 4.6": [],
+            "Proposition 2.1": [],
+            "Proposition 2.3": []
+          }
+        },
+        {
+          "kind": "full-text paper",
+          "label": "2611.01825",
+          "url": "https://arxiv.org/pdf/2611.01825",
+          "checked_utc": "2026-11-28T01:41:36+00:00",
+          "status": "OK",
+          "bytes": 546542,
+          "sha256": "27d470f729f9d2b1611f81126c468ec12d0bd03e65e68658e3320d64947e9c48",
+          "pdf_pages": 13,
+          "pages_with_term": {
+            "A186997": [],
+            "2-adic|p-adic": [],
+            "divisib": [],
+            "congruen": [],
+            "parity": [
+              8,
+              9,
+              10
+            ],
+            "valuations?": [],
+            "Theorem 2.5": [],
+            "Example 4.6": [],
+            "Proposition 2.1": [],
+            "Proposition 2.3": []
+          }
+        },
+        {
+          "kind": "full-text paper",
+          "label": "2212.08814",
+          "url": "https://arxiv.org/pdf/2212.08814",
+          "checked_utc": "2026-11-28T01:41:36+00:00",
+          "status": "OK",
+          "bytes": 87700,
+          "sha256": "a1a0b76e704a68e6cf102ebd4965aa3ed1002b29d5b0c7ca0ff79ebfb69f0116",
+          "pdf_pages": 5,
+          "pages_with_term": {
+            "A186997": [],
+            "2-adic|p-adic": [],
+            "divisib": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "congruen": [],
+            "parity": [],
+            "valuations?": [],
+            "Theorem 2.5": [],
+            "Example 4.6": [],
+            "Proposition 2.1": [],
+            "Proposition 2.3": []
+          }
+        },
+        {
+          "kind": "full-text paper",
+          "label": "1908.08103",
+          "url": "https://arxiv.org/pdf/1908.08103",
+          "checked_utc": "2026-11-28T01:41:37+00:00",
+          "status": "OK",
+          "bytes": 182388,
+          "sha256": "097bd69d34ff05895b471a15f0a6eb48c4b22c62f8fbb3050f9a7a13644bf448",
+          "pdf_pages": 12,
+          "pages_with_term": {
+            "A186997": [],
+            "2-adic|p-adic": [],
+            "divisib": [],
+            "congruen": [],
+            "parity": [],
+            "valuations?": [
+              1
+            ],
+            "Theorem 2.5": [
+              1,
+              4
+            ],
+            "Example 4.6": [],
+            "Proposition 2.1": [],
+            "Proposition 2.3": []
+          }
+        },
+        {
+          "kind": "OEIS public record",
+          "label": "A218182",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/main/seq/A218/A218182.seq",
+          "checked_utc": "2026-11-28T01:41:37+00:00",
+          "status": "OK",
+          "bytes": 1173,
+          "sha256": "a5d7147241075bd171af44c5c5a0a4d4dd88a5c66999ec3e8c6410852bd96737",
+          "title": "Number of truth tables of bracketed formulas (case 1).",
+          "offset": "0,4",
+          "target_mentions": 1,
+          "order_word_in_comments": false
+        },
+        {
+          "kind": "OEIS public record",
+          "label": "A288470",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/main/seq/A288/A288470.seq",
+          "checked_utc": "2026-11-28T01:41:37+00:00",
+          "status": "OK",
+          "bytes": 2560,
+          "sha256": "ff3ca0f95b03bfacb30d4cdb5e3dc25dae3d1c2201444ebbc36808c4882363be",
+          "title": "a(n) = Sum_{k=0..n} binomial(n,k)*binomial(2*n,2*k).",
+          "offset": "0,2",
+          "target_mentions": 0,
+          "order_word_in_comments": false
+        },
+        {
+          "kind": "GitHub Lean classification",
+          "label": "A186997 language:Lean",
+          "url": "https://api.github.com/search/code?q=A186997+language%3ALean&per_page=100",
+          "checked_utc": "2026-11-28T01:41:37+00:00",
+          "incomplete": false,
+          "public_hits_examined": 2,
+          "incidental_hex_substring": 2,
+          "lexical_target_matches": 0,
+          "unclassified": 0,
+          "project_urls": [],
+          "status": "OK"
+        }
+      ]
+    },
+    "web-queries": {
+      "checked_utc_date": "2026-11-28",
+      "engine": "web search, eleven pooled four-query requests; the result count refers to response sections per batch, not each individual query or a total index count",
+      "selection": "Retained links identify the target, closely related OEIS entries, or screened mathematical papers. Unrelated hits omitted.",
+      "batches": [
+        {
+          "batch": 1,
+          "queries": [
+            "\"A186997\" \"2-adic\" proof Catalan 2*n+1 Bala",
+            "\"A186997\" Catalan(n-2) valuation 3 proof Peter Bala",
+            "\"false entries\" \"2-adic\" bracketed implication Catalan valuation",
+            "\"A186997\" parity 2-adic orders mathematical proof"
+          ],
+          "returned_sections": 24,
+          "retained_urls": [
+            "https://oeis.org/A186997",
+            "https://oeis.org/A240722",
+            "https://oeis.org/A192479",
+            "https://oeis.org/A378290"
+          ]
+        },
+        {
+          "batch": 2,
+          "queries": [
+            "\"bracketed formulae\" implication \"valuation\" Catalan divisibility power of two",
+            "\"false entries\" truth tables \"powers of 2\" Catalan parity Yildiz",
+            "\"1, 1, 4, 19, 104, 614\" valuation Catalan powers of two",
+            "colored Dyck paths A186997 powers of 2 divisibility 2-adic order"
+          ],
+          "returned_sections": 33,
+          "retained_urls": [
+            "https://oeis.org/A186997"
+          ]
+        },
+        {
+          "batch": 3,
+          "queries": [
+            "\"A192479\" OR \"A218045\" OR \"A378290\" 2-adic valuation A186997 Catalan proof implication",
+            "\"bracketed implications\" \"2-adic\" false entries congruences Cameron Yildiz",
+            "\"A186997\" \"Lean\" proof Bala odd even Catalan conjecture formalization",
+            "\"A186997\" site:mathoverflow.net OR site:math.stackexchange.com OR site:arxiv.org"
+          ],
+          "returned_sections": 31,
+          "retained_urls": [
+            "https://oeis.org/A192479",
+            "https://oeis.org/A218045",
+            "https://oeis.org/A378290/internal",
+            "https://oeis.org/A186997",
+            "https://oeis.org/A218045/list",
+            "https://oeis.org/A378290/list"
+          ]
+        },
+        {
+          "batch": 4,
+          "queries": [
+            "\"f_n\" 2-adic \"false entries\" implication even odd Catalan",
+            "\"2-adic\" \"bracketed\" implication Catalan Peter Bala valuation powers of 2",
+            "\"v_2\" \"false entries\" truth tables implication Catalan numbers counting divisibility",
+            "\"false entries\" Catalan \"divisibility\" bracketings truth tables 2-adic"
+          ],
+          "returned_sections": 30,
+          "retained_urls": [
+            "https://webspace.maths.qmul.ac.uk/p.j.cameron/preprints/asim2.pdf",
+            "https://oeis.org/A186997"
+          ]
+        },
+        {
+          "batch": 5,
+          "queries": [
+            "\"Peter Bala\" \"A186997\" \"proof\" 2-adic",
+            "\"A186997\" \"a(2*n)\" valuation proof arXiv forum",
+            "\"A186997\" \"a(2*n+1)\" valuation proof odd index Catalan",
+            "\"104, 614, 3816\" \"valuation\" implication even odd Catalan integer sequence"
+          ],
+          "returned_sections": 18,
+          "retained_urls": [
+            "https://oeis.org/A186997"
+          ]
+        },
+        {
+          "batch": 6,
+          "queries": [
+            "extended Dyck paths \"A186997\" congruences 2-adic powers of two Stanley",
+            "\"bracketed formulae\" implication Catalan parity valuations cited Yildiz 2-adic counts dyck words",
+            "P J Cameron Volkan Yildiz asymptotics of the number false truth tables 2-adic valuation congruence False entries bracketings",
+            "\"A186997\" theorem valuation proofs site:github.com OR site:leanprover-community.github.io OR site:trureturing.org"
+          ],
+          "returned_sections": 35,
+          "retained_urls": [
+            "https://arxiv.org/abs/1106.4443",
+            "https://oeis.org/A186997",
+            "https://webspace.maths.qmul.ac.uk/p.j.cameron/preprints/asim2.pdf",
+            "https://oeis.org/A192479",
+            "https://oeis.org/A240722",
+            "https://oeis.org/A378290"
+          ]
+        },
+        {
+          "batch": 7,
+          "queries": [
+            "Catalan \"bracketed\" \"sum of binary digits\" false entries implication divisibility f(2n)",
+            "\"false entries\" \"2-adic order\" Catalan f(2n+1) number of ones binary",
+            "\"extended Dyck words\" \"2-adic valuation\" A186997 binary digit sum",
+            "\"A186997\" \"binary weight\" OR \"binary expansion\" OR \"Hamming weight\""
+          ],
+          "returned_sections": 31,
+          "retained_urls": []
+        },
+        {
+          "batch": 8,
+          "queries": [
+            "\"2-adic\" \"colored Dyck paths\" Catalan odd even 2-adic valuation generalized trees false entries",
+            "\"nombre\" valuations 2-adiques nombres de Catalan implications parenthésées A186997",
+            "\"2-adic valuation\" binomial \"A186997\" ternary quaternary trees 1+xA^3+x^2A^4",
+            "\"A186997\" \"conjecture\" Bala odd even valued implication proof -oeis.org"
+          ],
+          "returned_sections": 35,
+          "retained_urls": [
+            "https://oeis.org/A186997",
+            "https://oeis.org/A240722",
+            "https://oeis.org/A218045",
+            "https://oeis.org/A218045/internal"
+          ]
+        },
+        {
+          "batch": 9,
+          "queries": [
+            "\"A186997\" \"Kruchinin\" congruences Catalan 2-adic valuation divisibility",
+            "binomial(k,n-k) binomial(n+2*k,n+k) powers of 2 Catalan valuation Dyck paths",
+            "\"(4,2)\" \"(9,3)\" Dyck paths \"valuation\" powers of two",
+            "\"1 + x\" \"A186997\" congruence automatic sequences Rowland Yassawi powers of 2 algebraic series"
+          ],
+          "returned_sections": 37,
+          "retained_urls": [
+            "https://oeis.org/A186997",
+            "https://oeis.org/A192479",
+            "https://oeis.org/A378290",
+            "https://oeis.org/A240722",
+            "https://oeis.org/A378290/internal",
+            "https://oeis.org/A218045"
+          ]
+        },
+        {
+          "batch": 10,
+          "queries": [
+            "\"A186997\" 2-adic OEIS mailing list seqfan powers of two",
+            "\"A186997\" valuation Catalan proof site:oeis.org/mailman OR site:list.seqfan.eu OR site:groups.google.com",
+            "\"A186997\" 2-adic orders arxiv.org zbmath.org semanticscholar.org projecteuclid.org",
+            "\"A186997\" site:mathlib.org OR site:isabelle.in.tum.de OR site:rocq-prover.org OR site:github.com/leanprover-community"
+          ],
+          "returned_sections": 22,
+          "retained_urls": [
+            "https://oeis.org/A186997",
+            "https://oeis.org/A192479",
+            "https://oeis.org/A378290",
+            "https://oeis.org/A240722",
+            "https://oeis.org/A378290/internal",
+            "https://oeis.org/A218045"
+          ]
+        },
+        {
+          "batch": 11,
+          "queries": [
+            "\"Truth Tables and Catalan-Bracketing Enumerations\" Yildiz",
+            "\"Generalized Narayana Polynomials and Dyck Paths with Coloured Ascents\" abstract divisibility parity",
+            "\"Gödel Implication on Finite Chains\" \"2-adic\" Yildiz conjecture even false entries",
+            "\"Truth Tables and Catalan-Bracketing Enumerations\" exact valuations false entries Catalan"
+          ],
+          "returned_sections": 30,
+          "retained_urls": [
+            "https://www.alphaxiv.org/abs/2602.16135",
+            "https://arxiv.org/abs/2602.16135"
+          ]
+        }
+      ]
+    },
+    "citation-details": {
+      "checked_utc": "2026-11-28T01:42:53+00:00",
+      "selection": "All distinct works returned by the four OpenAlex forward-citation queries, one hop.",
+      "works": [
+        {
+          "url": "https://api.openalex.org/works/W1888178381",
+          "title": "General combinatorical structure of truth tables of bracketed formulae connected by implication",
+          "checked_utc": "2026-11-28T01:42:50+00:00",
+          "status": "OK",
+          "metadata_sha256": "3544c01672a0b33b190eb226121478bc7a8704e18f1023e97baed268b1e57652",
+          "abstract_available": true,
+          "abstract_terms": [
+            "implication"
+          ],
+          "pdf": {
+            "kind": "full-text paper",
+            "label": "1205.5595",
+            "url": "https://arxiv.org/pdf/1205.5595",
+            "checked_utc": "2026-11-28T01:42:50+00:00",
+            "status": "OK",
+            "bytes": 895611,
+            "sha256": "3527330d593ccdf8a530665ea60b9527712390ffae5c79a94b54fefccdf04302",
+            "pdf_pages": 27,
+            "pages_with_term": {
+              "A186997": [],
+              "2-adic|p-adic": [],
+              "divisib": [],
+              "congruen": [],
+              "parity": [
+                1,
+                2,
+                3,
+                6,
+                14,
+                25,
+                26,
+                27
+              ],
+              "valuations?": [
+                3,
+                5,
+                6,
+                7,
+                8,
+                9,
+                13,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20,
+                21
+              ],
+              "Theorem 2.5": [],
+              "Example 4.6": [],
+              "Proposition 2.1": [
+                4
+              ],
+              "Proposition 2.3": []
+            }
+          }
+        },
+        {
+          "url": "https://api.openalex.org/works/W1939691896",
+          "title": "Catalan Tree & Parity of some sequences which are related to Catalan numbers",
+          "checked_utc": "2026-11-28T01:42:50+00:00",
+          "status": "OK",
+          "metadata_sha256": "3382c2770fa73eb26923dec8374427e65784f8259394b0471f573bce855a2737",
+          "abstract_available": true,
+          "abstract_terms": [
+            "parity"
+          ],
+          "pdf": {
+            "kind": "full-text paper",
+            "label": "1106.5187",
+            "url": "https://arxiv.org/pdf/1106.5187",
+            "checked_utc": "2026-11-28T01:42:50+00:00",
+            "status": "OK",
+            "bytes": 378836,
+            "sha256": "1a54eaa189327cc9588c21a9d5de0e06de3989c8208669914a6150230b6ac4ef",
+            "pdf_pages": 8,
+            "pages_with_term": {
+              "A186997": [],
+              "2-adic|p-adic": [],
+              "divisib": [],
+              "congruen": [],
+              "parity": [
+                1,
+                2,
+                4,
+                5,
+                6,
+                8
+              ],
+              "valuations?": [],
+              "Theorem 2.5": [
+                5,
+                6
+              ],
+              "Example 4.6": [],
+              "Proposition 2.1": [],
+              "Proposition 2.3": []
+            }
+          }
+        },
+        {
+          "url": "https://api.openalex.org/works/W3170459629",
+          "title": "Notes on algebraic structure of truth tables of bracketed formulae connected by implications",
+          "checked_utc": "2026-11-28T01:42:50+00:00",
+          "status": "OK",
+          "metadata_sha256": "38f117312f65e0797933b9708745fd83ac7a79fda3650d53c5d3aca1c6f61f1b",
+          "abstract_available": true,
+          "abstract_terms": [
+            "implication"
+          ],
+          "pdf": {
+            "kind": "full-text paper",
+            "label": "2106.04728",
+            "url": "https://arxiv.org/pdf/2106.04728",
+            "checked_utc": "2026-11-28T01:42:50+00:00",
+            "status": "OK",
+            "bytes": 339968,
+            "sha256": "a5f5c5fda0962b95ab67974d63a76bc7650e8fa82b1d1a04968649905b1cc26e",
+            "pdf_pages": 6,
+            "pages_with_term": {
+              "A186997": [],
+              "2-adic|p-adic": [],
+              "divisib": [],
+              "congruen": [],
+              "parity": [],
+              "valuations?": [
+                2
+              ],
+              "Theorem 2.5": [],
+              "Example 4.6": [],
+              "Proposition 2.1": [],
+              "Proposition 2.3": []
+            }
+          }
+        },
+        {
+          "url": "https://api.openalex.org/works/W4300666030",
+          "title": "Counting false entries in truth tables of bracketed formulae connected by m-implication",
+          "checked_utc": "2026-11-28T01:42:51+00:00",
+          "status": "OK",
+          "metadata_sha256": "bfcc24b021406646de2c5d5e2c328c5b3195a1a429ac8e2d3a504d6c085968c5",
+          "abstract_available": true,
+          "abstract_terms": [
+            "parity",
+            "implication"
+          ],
+          "pdf": {
+            "kind": "full-text paper",
+            "label": "1203.4645",
+            "url": "https://arxiv.org/pdf/1203.4645",
+            "checked_utc": "2026-11-28T01:42:51+00:00",
+            "status": "OK",
+            "bytes": 139597,
+            "sha256": "5b266ae39f816a478c323a903f0de8247d7c1a5ced6b93dce4fa85f33e8cfcac",
+            "pdf_pages": 13,
+            "pages_with_term": {
+              "A186997": [],
+              "2-adic|p-adic": [],
+              "divisib": [],
+              "congruen": [],
+              "parity": [
+                1,
+                10,
+                11,
+                13
+              ],
+              "valuations?": [
+                2
+              ],
+              "Theorem 2.5": [],
+              "Example 4.6": [],
+              "Proposition 2.1": [
+                6
+              ],
+              "Proposition 2.3": []
+            }
+          }
+        },
+        {
+          "url": "https://api.openalex.org/works/W7130537316",
+          "title": "Gödel Implication on Finite Chains: Catalan Enumeration and a Continuum Limit Law",
+          "checked_utc": "2026-11-28T01:42:51+00:00",
+          "status": "OK",
+          "metadata_sha256": "6ba32eb8e124df0d4ebbacddd210bc2701b55d31e8aaa5d4e83acc5898a699b2",
+          "abstract_available": true,
+          "abstract_terms": [
+            "implication"
+          ],
+          "pdf": {
+            "kind": "full-text paper",
+            "label": "2602.16135",
+            "url": "https://arxiv.org/pdf/2602.16135",
+            "checked_utc": "2026-11-28T01:42:51+00:00",
+            "status": "OK",
+            "bytes": 441555,
+            "sha256": "f1b4a9d289079a5096fc4f4d686e16a6fac1a6e37673d5204149d5ef73def780",
+            "pdf_pages": 36,
+            "pages_with_term": {
+              "A186997": [],
+              "2-adic|p-adic": [],
+              "divisib": [],
+              "congruen": [],
+              "parity": [],
+              "valuations?": [
+                1,
+                3,
+                5,
+                6,
+                11,
+                15,
+                27
+              ],
+              "Theorem 2.5": [],
+              "Example 4.6": [],
+              "Proposition 2.1": [],
+              "Proposition 2.3": []
+            }
+          }
+        },
+        {
+          "url": "https://api.openalex.org/works/W7225159613",
+          "title": "The Scope Grammar of Natural-Language Rules: Counting and Enumerating Readings modulo Logical Equivalence",
+          "checked_utc": "2026-11-28T01:42:51+00:00",
+          "status": "OK",
+          "metadata_sha256": "9e644eef2323a5cbcc4113253694be2e689b45acb9b45caedd846d32faf8ce96",
+          "abstract_available": true,
+          "abstract_terms": [],
+          "pdf": {
+            "kind": "full-text paper",
+            "label": "2611.01825",
+            "url": "https://arxiv.org/pdf/2611.01825",
+            "checked_utc": "2026-11-28T01:42:51+00:00",
+            "status": "OK",
+            "bytes": 546542,
+            "sha256": "27d470f729f9d2b1611f81126c468ec12d0bd03e65e68658e3320d64947e9c48",
+            "pdf_pages": 13,
+            "pages_with_term": {
+              "A186997": [],
+              "2-adic|p-adic": [],
+              "divisib": [],
+              "congruen": [],
+              "parity": [
+                8,
+                9,
+                10
+              ],
+              "valuations?": [],
+              "Theorem 2.5": [],
+              "Example 4.6": [],
+              "Proposition 2.1": [],
+              "Proposition 2.3": []
+            }
+          }
+        },
+        {
+          "url": "https://api.openalex.org/works/W2743369469",
+          "title": "From Dyck Paths to Standard Young Tableaux",
+          "checked_utc": "2026-11-28T01:42:51+00:00",
+          "status": "OK",
+          "metadata_sha256": "1979133588f5cdf2099e6c583ef7a5dd9d794d5ac1bf2f57abb165e3590e795f",
+          "abstract_available": false,
+          "abstract_terms": [],
+          "pdf": {
+            "kind": "full-text paper",
+            "label": "1708.00513",
+            "url": "https://arxiv.org/pdf/1708.00513",
+            "checked_utc": "2026-11-28T01:42:51+00:00",
+            "status": "OK",
+            "bytes": 307733,
+            "sha256": "ae9990799c50f0ad5ad12c99a7522c30cf9944d58253b7f09389eb027a539ec0",
+            "pdf_pages": 21,
+            "pages_with_term": {
+              "A186997": [],
+              "2-adic|p-adic": [],
+              "divisib": [],
+              "congruen": [],
+              "parity": [],
+              "valuations?": [],
+              "Theorem 2.5": [],
+              "Example 4.6": [],
+              "Proposition 2.1": [
+                4
+              ],
+              "Proposition 2.3": [
+                5,
+                6,
+                7
+              ]
+            }
+          }
+        },
+        {
+          "url": "https://api.openalex.org/works/W2791051766",
+          "title": "A family of Bell transformations",
+          "checked_utc": "2026-11-28T01:42:51+00:00",
+          "status": "OK",
+          "metadata_sha256": "d6943cd49130c588cafed5e8116bd50f8b494f348761e0111414038aad6a9bac",
+          "abstract_available": false,
+          "abstract_terms": [],
+          "pdf": {
+            "kind": "full-text paper",
+            "label": "1803.07727",
+            "url": "https://arxiv.org/pdf/1803.07727",
+            "checked_utc": "2026-11-28T01:42:52+00:00",
+            "status": "OK",
+            "bytes": 269357,
+            "sha256": "99efda2749a7d4bc1f7c60b6ce0b02d9ad008325ea15ce61212580767aa6c94a",
+            "pdf_pages": 22,
+            "pages_with_term": {
+              "A186997": [],
+              "2-adic|p-adic": [],
+              "divisib": [
+                12
+              ],
+              "congruen": [],
+              "parity": [],
+              "valuations?": [
+                13
+              ],
+              "Theorem 2.5": [],
+              "Example 4.6": [],
+              "Proposition 2.1": [],
+              "Proposition 2.3": []
+            }
+          }
+        },
+        {
+          "url": "https://api.openalex.org/works/W3175782841",
+          "title": "Some properties of degenerate complete and partial Bell polynomials",
+          "checked_utc": "2026-11-28T01:42:51+00:00",
+          "status": "OK",
+          "metadata_sha256": "592bdc81e068ae1a4cb26dbc31d07aadcc42dbfb01fb9c0d408af83458f99306",
+          "abstract_available": true,
+          "abstract_terms": [],
+          "arxiv_title_query": "https://export.arxiv.org/api/query?search_query=ti%3A%22Some+properties+of+degenerate+complete+and+partial+Bell+polynomials%22&start=0&max_results=5",
+          "arxiv_title_sha256": "0014dd2895541418d7f6671f1d667486d42a0dde4d81cf453a29c581a90a3c6f",
+          "arxiv_title_results": 0,
+          "pdf_availability": "No arXiv full text identified from these metadata/title queries"
+        },
+        {
+          "url": "https://api.openalex.org/works/W2419336617",
+          "title": "On rational Dyck paths and the enumeration of factor-free Dyck words",
+          "checked_utc": "2026-11-28T01:42:51+00:00",
+          "status": "OK",
+          "metadata_sha256": "753bc5182290414fd5ec1cf9e9483166f898e8a4ba58e70c554e30f2b7f6179b",
+          "abstract_available": false,
+          "abstract_terms": [],
+          "pdf": {
+            "kind": "full-text paper",
+            "label": "1606.02183",
+            "url": "https://arxiv.org/pdf/1606.02183",
+            "checked_utc": "2026-11-28T01:42:51+00:00",
+            "status": "OK",
+            "bytes": 156511,
+            "sha256": "1820031aa4e75c2a630783ce4cbb45e1d671d2ed4e3fdbdfc3fdc6115fb304d3",
+            "pdf_pages": 10,
+            "pages_with_term": {
+              "A186997": [],
+              "2-adic|p-adic": [],
+              "divisib": [],
+              "congruen": [],
+              "parity": [],
+              "valuations?": [
+                1,
+                2
+              ],
+              "Theorem 2.5": [],
+              "Example 4.6": [],
+              "Proposition 2.1": [],
+              "Proposition 2.3": []
+            }
+          }
+        },
+        {
+          "url": "https://api.openalex.org/works/W4414448095",
+          "title": "Generalized Narayana Polynomials and Dyck Paths with Coloured Ascents",
+          "checked_utc": "2026-11-28T01:42:52+00:00",
+          "status": "OK",
+          "metadata_sha256": "0869f990b6fbda3a196ff39f2ec05d20ddf9267a7ccfcf70cd1b45cbe5528e79",
+          "abstract_available": false,
+          "abstract_terms": [],
+          "arxiv_title_query": "https://export.arxiv.org/api/query?search_query=ti%3A%22Generalized+Narayana+Polynomials+and+Dyck+Paths+with+Coloured+Ascents%22&start=0&max_results=5",
+          "arxiv_title_sha256": "9a21b3b24df2844090c8e09a1b04c7d7525ef252a39dd53cee9943c6d0307dd5",
+          "arxiv_title_results": 0,
+          "pdf_availability": "No arXiv full text identified from these metadata/title queries"
+        },
+        {
+          "url": "https://api.openalex.org/works/W2798487324",
+          "title": "On factor-free Dyck words with half-integer slope",
+          "checked_utc": "2026-11-28T01:42:52+00:00",
+          "status": "OK",
+          "metadata_sha256": "b2d3cc67b6bdf8ed987f13673aaa3799a0bf1dbc148e8ae1da9ee1b39b6671e5",
+          "abstract_available": false,
+          "abstract_terms": [],
+          "pdf": {
+            "kind": "full-text paper",
+            "label": "1804.11244",
+            "url": "https://arxiv.org/pdf/1804.11244",
+            "checked_utc": "2026-11-28T01:42:52+00:00",
+            "status": "OK",
+            "bytes": 166169,
+            "sha256": "19a5e177d8969edb7cc599e8172e4bbcca43f160190620957a10978a259717fd",
+            "pdf_pages": 13,
+            "pages_with_term": {
+              "A186997": [],
+              "2-adic|p-adic": [],
+              "divisib": [],
+              "congruen": [],
+              "parity": [],
+              "valuations?": [
+                1,
+                2,
+                5
+              ],
+              "Theorem 2.5": [],
+              "Example 4.6": [],
+              "Proposition 2.1": [],
+              "Proposition 2.3": []
+            }
+          }
+        },
+        {
+          "url": "https://api.openalex.org/works/W2969632281",
+          "title": "Schröder Coloring and Applications",
+          "checked_utc": "2026-11-28T01:42:52+00:00",
+          "status": "OK",
+          "metadata_sha256": "2a6d4db0322849fe0fe194ed804dc3700f90717b0e2a8f9dbb950c8ce239db63",
+          "abstract_available": true,
+          "abstract_terms": [],
+          "pdf": {
+            "kind": "full-text paper",
+            "label": "1908.08103",
+            "url": "https://arxiv.org/pdf/1908.08103",
+            "checked_utc": "2026-11-28T01:42:52+00:00",
+            "status": "OK",
+            "bytes": 182388,
+            "sha256": "097bd69d34ff05895b471a15f0a6eb48c4b22c62f8fbb3050f9a7a13644bf448",
+            "pdf_pages": 12,
+            "pages_with_term": {
+              "A186997": [],
+              "2-adic|p-adic": [],
+              "divisib": [],
+              "congruen": [],
+              "parity": [],
+              "valuations?": [
+                1
+              ],
+              "Theorem 2.5": [
+                1,
+                4
+              ],
+              "Example 4.6": [],
+              "Proposition 2.1": [],
+              "Proposition 2.3": []
+            }
+          }
+        },
+        {
+          "url": "https://api.openalex.org/works/W7161694106",
+          "title": "Rooted Bicubic Planar Maps via Dyck Paths",
+          "checked_utc": "2026-11-28T01:42:52+00:00",
+          "status": "OK",
+          "metadata_sha256": "21120cc4346cf818d46d9c792ea72301c32c47047745b7bbcce2487652fd780a",
+          "abstract_available": true,
+          "abstract_terms": [
+            "Dyck"
+          ],
+          "pdf": {
+            "kind": "full-text paper",
+            "label": "2605.17515",
+            "url": "https://arxiv.org/pdf/2605.17515",
+            "checked_utc": "2026-11-28T01:42:52+00:00",
+            "status": "OK",
+            "bytes": 477515,
+            "sha256": "176de907cd74bc1581f62b0aa215d6d026f715eb94ad6a32e658b66e1e19493d",
+            "pdf_pages": 17,
+            "pages_with_term": {
+              "A186997": [],
+              "2-adic|p-adic": [],
+              "divisib": [
+                1
+              ],
+              "congruen": [],
+              "parity": [],
+              "valuations?": [],
+              "Theorem 2.5": [],
+              "Example 4.6": [],
+              "Proposition 2.1": [],
+              "Proposition 2.3": []
+            }
+          }
+        },
+        {
+          "url": "https://api.openalex.org/works/W3094143746",
+          "title": "Counting with 3-valued truth tables of bracketed formulae connected by implication",
+          "checked_utc": "2026-11-28T01:42:52+00:00",
+          "status": "OK",
+          "metadata_sha256": "82479db5380e93e91d3f191a81b23f676f6845e10a77e59dc3846ee2c1c9e29f",
+          "abstract_available": true,
+          "abstract_terms": [
+            "implication"
+          ],
+          "pdf": {
+            "kind": "full-text paper",
+            "label": "2010.10303",
+            "url": "https://arxiv.org/pdf/2010.10303",
+            "checked_utc": "2026-11-28T01:42:52+00:00",
+            "status": "OK",
+            "bytes": 91190,
+            "sha256": "44f8299ee03f75fa1aaa4175f84bee353c4cd045631f199c54f91cf26d77f633",
+            "pdf_pages": 6,
+            "pages_with_term": {
+              "A186997": [],
+              "2-adic|p-adic": [],
+              "divisib": [],
+              "congruen": [],
+              "parity": [],
+              "valuations?": [
+                2,
+                5
+              ],
+              "Theorem 2.5": [],
+              "Example 4.6": [],
+              "Proposition 2.1": [],
+              "Proposition 2.3": []
+            }
+          }
+        },
+        {
+          "url": "https://api.openalex.org/works/W4312046450",
+          "title": "Some divisibility properties of Jacobsthal numbers",
+          "checked_utc": "2026-11-28T01:42:52+00:00",
+          "status": "OK",
+          "metadata_sha256": "9681497674d832b264c289d19e8517220559fcd770eded572b10790e3a7070a5",
+          "abstract_available": true,
+          "abstract_terms": [
+            "divisibility",
+            "Jacobsthal"
+          ],
+          "pdf": {
+            "kind": "full-text paper",
+            "label": "2212.08814",
+            "url": "https://arxiv.org/pdf/2212.08814",
+            "checked_utc": "2026-11-28T01:42:52+00:00",
+            "status": "OK",
+            "bytes": 87700,
+            "sha256": "a1a0b76e704a68e6cf102ebd4965aa3ed1002b29d5b0c7ca0ff79ebfb69f0116",
+            "pdf_pages": 5,
+            "pages_with_term": {
+              "A186997": [],
+              "2-adic|p-adic": [],
+              "divisib": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "congruen": [],
+              "parity": [],
+              "valuations?": [],
+              "Theorem 2.5": [],
+              "Example 4.6": [],
+              "Proposition 2.1": [],
+              "Proposition 2.3": []
+            }
+          }
+        }
+      ]
+    },
+    "provenance": {
+      "checked_utc": "2026-11-28T01:44:02+00:00",
+      "requests": [
+        {
+          "label": "latest commit touching the OEIS record",
+          "url": "https://api.github.com/repos/oeis/oeisdata/commits?path=seq%2FA186%2FA186997.seq&per_page=1",
+          "checked_utc": "2026-11-28T01:43:55+00:00",
+          "status": "OK",
+          "sha256": "608c7cd2f762eb06165c13082e25231d2ebb760019dc39c13e2d3ca1760c1f7f",
+          "bytes": 3170,
+          "commit": "ba8580c292f2c51dd0dc3ae2f3ba052c7f17c7d3",
+          "committed_at": "2026-09-14T07:03:34Z"
+        },
+        {
+          "label": "review PR file inventory first 100 entries",
+          "url": "https://api.github.com/repos/Bropdrop/AI-Discovery/pulls/1/files?per_page=100",
+          "checked_utc": "2026-11-28T01:43:55+00:00",
+          "status": "OK",
+          "sha256": "97184d4cdf3cf34e0da5850d701493c6f3c0431060f6222e346ed6dbb97f262f",
+          "bytes": 578821,
+          "proof_files": [
+            {
+              "path": "studies/governed-discovery/lean/A186997Resolution.lean",
+              "git_blob": "9871e4785c770e12c4627367fc06d758587ab134"
+            },
+            {
+              "path": "studies/governed-discovery/lean/A186997Series.lean",
+              "git_blob": "255214b4fbb99fabdf91d125eb877d9f269b574d"
+            }
+          ]
+        },
+        {
+          "label": "Semantic Scholar preprint",
+          "url": "https://api.semanticscholar.org/graph/v1/paper/ARXIV:1106.4443?fields=title%2CcitationCount",
+          "checked_utc": "2026-11-28T01:43:55+00:00",
+          "status": "OK",
+          "sha256": "656c5916ca280da720f5241fe86fa4a88033f9ee60632c30a2e96f8524117b43",
+          "bytes": 174,
+          "citation_count": 7
+        },
+        {
+          "label": "OEIS lookup 1,1,4,19,104,614,3816",
+          "url": "https://oeis.org/search?q=1%2C1%2C4%2C19%2C104%2C614%2C3816&fmt=json",
+          "checked_utc": "2026-11-28T01:43:55+00:00",
+          "status": "OK",
+          "sha256": "7ce3c28a9850b33c941d79f4e9a83778b82819a70651313e19ca34b81d4f4a12",
+          "bytes": 4454,
+          "results": [
+            186997
+          ]
+        },
+        {
+          "label": "OEIS lookup 0,0,2,0,3,1,3,0,4,1,3,1,4,2,4,0",
+          "url": "https://oeis.org/search?q=0%2C0%2C2%2C0%2C3%2C1%2C3%2C0%2C4%2C1%2C3%2C1%2C4%2C2%2C4%2C0&fmt=json",
+          "checked_utc": "2026-11-28T01:43:55+00:00",
+          "status": "OK",
+          "sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "bytes": 4,
+          "results": []
+        },
+        {
+          "label": "publisher metadata 10.1186/s13662-021-03460-3",
+          "url": "https://api.crossref.org/works/10.1186/s13662-021-03460-3",
+          "checked_utc": "2026-11-28T01:43:55+00:00",
+          "status": "OK",
+          "sha256": "39f16f454dbfca2677a9b05d7e2a72f2bafd8cb38ec9e44682ae672d64348a77",
+          "bytes": 13016,
+          "title": [
+            "Some properties of degenerate complete and partial Bell polynomials"
+          ],
+          "abstract_available": true
+        },
+        {
+          "label": "publisher metadata 10.1007/s00373-025-02955-0",
+          "url": "https://api.crossref.org/works/10.1007/s00373-025-02955-0",
+          "checked_utc": "2026-11-28T01:43:56+00:00",
+          "status": "OK",
+          "sha256": "d260c4543a2a11a2534d7695c40e5b29584d68b4b42f661181e4f1ee695623ad",
+          "bytes": 16085,
+          "title": [
+            "Generalized Narayana Polynomials and Dyck Paths with Coloured Ascents"
+          ],
+          "abstract_available": false
+        },
+        {
+          "kind": "full-text paper",
+          "label": "10.1186/s13662-021-03460-3",
+          "url": "https://link.springer.com/content/pdf/10.1186/s13662-021-03460-3.pdf",
+          "checked_utc": "2026-11-28T01:43:56+00:00",
+          "status": "OK",
+          "bytes": 1348432,
+          "sha256": "e96e395a89469d9cffab8c9368f472f91a8da253c0bb65be0155e79346cc8b29",
+          "pdf_pages": 12,
+          "pages_with_term": {
+            "A186997": [],
+            "2-adic|p-adic": [],
+            "divisib": [],
+            "congruen": [],
+            "parity": [],
+            "valuations?": [],
+            "Theorem 2.5": [],
+            "Example 4.6": [],
+            "Proposition 2.1": [],
+            "Proposition 2.3": []
+          }
+        },
+        {
+          "kind": "full-text paper",
+          "label": "10.1007/s00373-025-02955-0",
+          "url": "https://link.springer.com/content/pdf/10.1007/s00373-025-02955-0.pdf",
+          "checked_utc": "2026-11-28T01:43:59+00:00",
+          "status": "CalledProcessError Command '['pdftotext', '-layout', '-', '-']' returned non-zero exit status 1.",
+          "bytes": 327067,
+          "sha256": "d90a5b29a6dd9b2a4d5eebf4480548bdd1c8244d5d9c35f70593c626860ec25a"
+        }
+      ]
+    },
+    "semantic-citations": {
+      "url": "https://api.semanticscholar.org/graph/v1/paper/ARXIV:1106.4443/citations?fields=title%2CexternalIds&limit=100",
+      "checked_utc": "2026-11-28T01:44:12+00:00",
+      "sha256": "20457941cd8b1fc3815f7569f6212f7b9587ba8106850d1e82b003f4b227ff22",
+      "status": "OK",
+      "citing": [
+        {
+          "title": "The Scope Grammar of Natural-Language Rules: Counting and Enumerating Readings modulo Logical Equivalence",
+          "arxiv": "2611.01825"
+        },
+        {
+          "title": "G\\\"odel Implication on Finite Chains: Catalan Enumeration and a Continuum Limit Law",
+          "arxiv": "2602.16135"
+        },
+        {
+          "title": "Notes on algebraic structure of truth tables of bracketed formulae connected by implications",
+          "arxiv": "2106.04728"
+        },
+        {
+          "title": "General combinatorical structure of truth tables of bracketed formulae connected by implication",
+          "arxiv": "1205.5595"
+        },
+        {
+          "title": "Catalan Tree & Parity of some sequences which are related to Catalan numbers",
+          "arxiv": "1106.5187"
+        },
+        {
+          "title": "Counting false entries in truth tables of bracketed formulae connected by m-implication",
+          "arxiv": "1203.4645"
+        },
+        {
+          "title": "G¨odel Implication on Finite Chains: Truth Tables and Catalan-Bracketing Enumerations",
+          "arxiv": null
+        }
+      ]
+    },
+    "semantic-citations-detail": {
+      "url": "https://api.semanticscholar.org/graph/v1/paper/ARXIV:1106.4443/citations?fields=title%2CexternalIds%2Curl%2CopenAccessPdf%2Cabstract&limit=100",
+      "checked_utc": "2026-11-28T01:44:22+00:00",
+      "status": "HTTP Error 429: Too Many Requests"
+    },
+    "additional-citing-record": {
+      "timestamp": "2026-11-28T01:44:34+00:00",
+      "seed_url": "https://api.semanticscholar.org/graph/v1/paper/ARXIV:1106.4443/citations?fields=title%2CexternalIds&limit=100",
+      "candidate": {
+        "paperId": "6d23663db2cac1da952d921401a9d975d441f82b",
+        "externalIds": {
+          "CorpusId": 292898136
+        },
+        "title": "G¨odel Implication on Finite Chains: Truth Tables and Catalan-Bracketing Enumerations"
+      },
+      "status": "HTTP Error 429: Too Many Requests"
+    },
+    "godel-versions": {
+      "checked_utc": "2026-11-28T01:44:50+00:00",
+      "requests": [
+        {
+          "kind": "full-text paper",
+          "label": "2602.16135v1",
+          "url": "https://arxiv.org/pdf/2602.16135v1",
+          "checked_utc": "2026-11-28T01:44:49+00:00",
+          "status": "OK",
+          "bytes": 490465,
+          "sha256": "d5fff15be5ff62dc4468f2a0582ca1dee33935cd4b6b69eae86769b78069a937",
+          "pdf_pages": 34,
+          "pages_with_term": {
+            "A186997": [],
+            "2-adic|p-adic": [],
+            "divisib": [],
+            "congruen": [],
+            "parity": [],
+            "valuations?": [
+              3,
+              4,
+              5,
+              8,
+              12,
+              28,
+              29
+            ],
+            "Theorem 2.5": [],
+            "Example 4.6": [],
+            "Proposition 2.1": [],
+            "Proposition 2.3": []
+          }
+        },
+        {
+          "kind": "full-text paper",
+          "label": "2602.16135v2",
+          "url": "https://arxiv.org/pdf/2602.16135v2",
+          "checked_utc": "2026-11-28T01:44:49+00:00",
+          "status": "OK",
+          "bytes": 441555,
+          "sha256": "f1b4a9d289079a5096fc4f4d686e16a6fac1a6e37673d5204149d5ef73def780",
+          "pdf_pages": 36,
+          "pages_with_term": {
+            "A186997": [],
+            "2-adic|p-adic": [],
+            "divisib": [],
+            "congruen": [],
+            "parity": [],
+            "valuations?": [
+              1,
+              3,
+              5,
+              6,
+              11,
+              15,
+              27
+            ],
+            "Theorem 2.5": [],
+            "Example 4.6": [],
+            "Proposition 2.1": [],
+            "Proposition 2.3": []
+          }
+        }
+      ]
+    },
+    "narayana-abstract": {
+      "url": "https://link.springer.com/article/10.1007/s00373-025-02955-0",
+      "checked_utc": "2026-11-28T01:45:01+00:00",
+      "status": "OK",
+      "bytes": 327101,
+      "sha256": "025d486a4e7bd7950a1b8de776a40a7eeccc11a38e838662690cbe9a9c51ff7a",
+      "abstract_available": true,
+      "subjects": [
+        "Dyck",
+        "Narayana",
+        "generating function"
+      ]
+    }
+  }
+}
