@@ -1,0 +1,71 @@
+{
+  "checked_utc": "2026-11-28T06:35:27.529778+00:00",
+  "public_prs_at_packaging": {
+    "5": {
+      "head": "a1456a3eeb0752a9063a23261ed51f987e6c989c",
+      "draft": true,
+      "state": "open",
+      "url": "https://github.com/Bropdrop/AI-Discovery/pull/5"
+    },
+    "6": {
+      "head": "90bf6b6c3a27110a0fba75a56585f044e27d44e1",
+      "draft": true,
+      "state": "open",
+      "url": "https://github.com/Bropdrop/AI-Discovery/pull/6"
+    },
+    "7": {
+      "head": "b386846c6a618a22a751763ec4792969fb4b2637",
+      "draft": true,
+      "state": "open",
+      "url": "https://github.com/Bropdrop/AI-Discovery/pull/7"
+    },
+    "8": {
+      "head": "24563732cf8b6939de39d0f9ebb8750a52723ca9",
+      "draft": true,
+      "state": "open",
+      "url": "https://github.com/Bropdrop/AI-Discovery/pull/8"
+    }
+  },
+  "files": {
+    "RULE30-004-evidence.zip": {
+      "url": "https://raw.githubusercontent.com/Bropdrop/AI-Discovery/24563732cf8b6939de39d0f9ebb8750a52723ca9/releases/RULE30-004/RULE30-004-evidence.zip",
+      "bytes": 1287998,
+      "sha256": "b66ebae25ddbb94828fbb0e0ef3adac34b8f24122dacdb88e7c1e66be265a4f0"
+    },
+    "RULE30-004.bundle": {
+      "url": "https://raw.githubusercontent.com/Bropdrop/AI-Discovery/24563732cf8b6939de39d0f9ebb8750a52723ca9/releases/RULE30-004/RULE30-004.bundle",
+      "bytes": 3526800,
+      "sha256": "f91dd7a55d39cd258b86979c6336b83cf4dd33c5c5e4b817d26e06c26032ef98"
+    },
+    "SHA256SUMS": {
+      "url": "https://raw.githubusercontent.com/Bropdrop/AI-Discovery/24563732cf8b6939de39d0f9ebb8750a52723ca9/releases/RULE30-004/SHA256SUMS",
+      "bytes": 254,
+      "sha256": "cd4c5061cbf61dd908595b148a63b10ada6dcdd3e2450faa9aff4ecc4e2cc1cf"
+    },
+    "SOURCE_COMMIT": {
+      "url": "https://raw.githubusercontent.com/Bropdrop/AI-Discovery/24563732cf8b6939de39d0f9ebb8750a52723ca9/releases/RULE30-004/SOURCE_COMMIT",
+      "bytes": 41,
+      "sha256": "4ded4c16aaa8dbe9d5e96610a609adee3957920804e8078953349ade45ebd606"
+    }
+  },
+  "source_commit": "e9d90f835afa6ceb2f8b6ebe0bc88b1f0600b55a",
+  "anonymous_https_clone": "24563732cf8b6939de39d0f9ebb8750a52723ca9",
+  "restored_from_bundle": "e9d90f835afa6ceb2f8b6ebe0bc88b1f0600b55a",
+  "manifest_entries_verified_in_public_clone_bundle_and_zip": {
+    "rule30-001": 13,
+    "rule30-002": 18,
+    "rule30-003": 16,
+    "rule30-004": 14
+  },
+  "prior_study_trees_exact": true,
+  "replay_from_public_zip": {
+    "verdict": "pass",
+    "headlines": 94,
+    "audited_local_declarations": 706,
+    "verified_prize_targets": [],
+    "replay": {
+      "constants": 706,
+      "ok": true
+    }
+  }
+}
