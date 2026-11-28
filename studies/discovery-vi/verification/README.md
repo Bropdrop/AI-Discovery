@@ -16,3 +16,11 @@ A fresh temporary directory holds all selected sources, objects and the Mathlib 
 A dependency-aware scheduler runs at most two compiler subprocesses by default, capped at three with `--jobs 3`, and limits each project compiler to one Lean task thread. The transitive axiom audit uses the public baseline verifier’s audited theorem collector and rejects custom project axioms. Every compiled module then receives its own leanchecker process. Independent outputs are printed in a stable topological order. Pinned heads and source hashes are part of the transcript. A change to the staged proof sources or their set invalidates the run.
 
 Use `--only MODULE [MODULE ...]` for a smaller run that builds the complete local import closure. The PASS count at the end is the number actually checked. The first smoke run compiled two independent roots plus one dependency and checked 49 project theorem constants. A separate smoke run selected ForeignBaseBound and exercised a genuinely absent Mathlib.Computability.DFA cache object. [Concurrent smoke test](smoke-replay.txt) · [Missing-import smoke test](smoke-overlay-replay.txt)
+
+The independent public checkout is identified in [full-replay-identity.txt](full-replay-identity.txt). The complete compiler, axiom and kernel output is in [full-replay.txt](full-replay.txt).
+
+To check the blind input commitments, replay the frozen scanner, reproduce both scores, and rerun the numeric witnesses and support-class tests, use the command below. It works from temporary copies and checks the original input hashes again on exit. [Companion transcript](companion-replay.txt)
+
+```sh
+python3 -I -B studies/discovery-vi/verification/verify_companions.py
+```

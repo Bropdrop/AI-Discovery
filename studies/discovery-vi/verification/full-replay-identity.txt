@@ -1,0 +1,13 @@
+Release repository https://github.com/Bropdrop/AI-Discovery.git, branch research/governed-discovery-v0.4.0-rc.1.
+Checked out commit f71ced2aa83a14ef4ab9f4292b37ba172761e9e8, detached HEAD. Working tree and index clean.
+Clone and checkout used env -i, no GitHub credentials or CLI tokens, no system Git config, /dev/null global Git config, credential.helper cleared, interactive prompts disabled and askpass /bin/false. Required credential-free HTTPS network proxy and CA path supplied.
+Verification started UTC 2026-11-28T03:32:48Z
+Fresh checkout and project objects, separate Mathlib overlay, three concurrent compiler or replay workers.
+Command: python3 studies/discovery-vi/verification/replay_all.py --project PINNED_PROJECT --lean-bin PINNED_LEAN_BIN --jobs 3 --require-blind
+Driver and overlay hashes:
+ec913761561e7907886f71495fe82175cee7e0aa715fd65533e2ffe55fceb7b4  studies/discovery-vi/verification/replay_all.py
+85b04ebccfd0bbad3c670c963c9fb61daae846b8c3558baed4537522d0d3f47c  studies/discovery-vi/verification/prepare_overlay.py
+Verification completed UTC 2026-11-28T03:40:23Z, exit 0
+4c69cb952248571290dd3af2a359a391d3f01c72999d12767d36bc4d241b84fc  full-replay.txt
+Post-replay working tree and index were clean. The public source checkout stayed detached at the recorded SHA.
+The complete transcript records each of the ten dependency pins, the exact compiler build, 201 source hashes, the 6,044 allowed-axiom rows and individual kernel replays.
