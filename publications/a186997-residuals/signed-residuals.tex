@@ -1,0 +1,149 @@
+\documentclass[11pt,reqno]{amsart}
+\pdftrailerid{}
+\pdfinfoomitdate=1
+\pdfsuppressptexinfo=15
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,amsmath,amssymb}
+\usepackage[margin=1.17in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Exact signed Catalan congruences for the coefficients of OEIS A186997},pdfauthor={Bropdrop},pdfsubject={Two-adic orders of signed residuals},pdfkeywords={Catalan numbers, algebraic series, 2-adic order, A186997}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\val}{\nu}
+\newcommand{\wt}{s}
+\newcommand{\fall}[2]{(#1)_{\underline{#2}}}
+\title[Signed Catalan congruences for A186997]{Exact signed Catalan congruences for the coefficients of OEIS A186997}
+\author{Bropdrop}
+\date{November 28, 2026}
+\subjclass[2020]{Primary 11B50; Secondary 05A15, 11B65}
+\keywords{Catalan number, 2-adic order, algebraic generating function, bracketed implication}
+\begin{document}
+\begin{abstract}
+Let $A=1+xA^3+x^2A^4=\sum_{n\ge0}a_nx^n$ and let $C_j$ denote the $j$th Catalan number. We determine the exact powers of two dividing $a_{2h-1}+C_{h-1}$ and $a_{2h}+4hC_{h-1}$. The first answer is governed by $h(h-1)$. In the second, for odd $h\ge5$, two summands of the same order cancel through two further binary places, giving the excess $3+\nu_2(h^2-1)$ over $\nu_2(4hC_{h-1})$. The exceptional index $h=3$ comes from a different term of the generating function. These identities refine the two individual coefficient orders conjectured by Peter Bala in 2016.
+\end{abstract}
+\maketitle
+\section{Two signed congruences}
+Write $C_j=\binom{2j}{j}/(j+1)$, and let $\val$ be the exponent of two in a nonzero rational number. Paul Hanna's sequence A186997 begins $1,1,4,19,104,614,3816,\ldots$ and is defined by
+\begin{equation}\label{eq:source}
+ A(x)=\sum_{n\ge0} a_n x^n=1+xA(x)^3+x^2 A(x)^4.
+\end{equation}
+The coefficient of $x^n$ on the right depends only on coefficients of lower degree for $n\ge1$, so the equation determines a unique integral series. Cameron and Yildiz obtained the sequence in their enumeration of false rows in truth tables of bracketed implications, with their $f_n=a_{n-1}$ \cite{cy}. Yildiz determined all its odd terms \cite{y}. Birmajer, Gil, McNamara and Weiner obtained an explicit enumeration from colored Dyck paths \cite[Example 4.6]{dyck}.
+
+Bala conjectured the exact orders of $a_{2n+1}$ and $a_{2n}$ in 2016 \cite{oeis}. A previous note proves them by isolating a term of strictly least order in a Catalan expansion \cite{previous}. Each such term enters the expansion with a minus sign. Here we determine how many binary places the coefficient agrees with this signed term when both are taken modulo powers of two.
+\begin{theorem}\label{thm:main}
+For $h\ge2$,
+\begin{equation}\label{eq:oddindex}
+ \val(a_{2h-1}+C_{h-1})-\val(C_{h-1})=1+\val\bigl(h(h-1)\bigr).
+\end{equation}
+At $h=1$ the sum on the left before taking its order is $a_1+C_0=2$.
+For $h\ge1$ set $L_h=4hC_{h-1}$. Then
+\begin{equation}\label{eq:evenindex}
+ \val(a_{2h}+L_h)-\val(L_h)=
+ \begin{cases}
+  1,&h=1\text{ or }h\text{ even},\\
+  5,&h=3,\\
+  3+\val(h^2-1),& h\ge5\text{ odd}.
+ \end{cases}
+\end{equation}
+\end{theorem}
+For example, $a_3+C_1=20$ has order two. At $h=3$, $a_6+12C_2=3840$ has order eight, five above $\val(12C_2)$. At $h=5$, $a_{10}+20C_4=7\,581\,184$ has order nine, six above $\val(20C_4)$. If the order of a sum is $e$, the coefficient agrees with its negative Catalan comparison term modulo $2^e$ and differs modulo $2^{e+1}$.
+
+All excesses in the theorem are positive. Thus it also gives $\val(a_{2h-1})=\val(C_{h-1})$ and $\val(a_{2h})=\val(4hC_{h-1})$. In Bala's notation the latter is $3+\val(C_{h-2})$ for $h\ge2$, by the Catalan recurrence. For the former, $\val(C_{h-1})=\val(C_{2h-1})$ follows from $\val(C_j)=\wt(j+1)-1$, where $\wt(n)$ counts ones in the binary expansion of $n$ \cite[Theorem 2.1]{ds}.
+
+\section{A common coefficient expansion}
+Let $C(z)=\sum C_jz^j=1+zC(z)^2$, $u=xC(2x)$ and $D=u^2C(u^2)$. Then $u=x+2u^2$ and $D=u^2+D^2$. For $f=u-D$, direct substitution gives
+\[
+ f^2+(1-2u)f=x.
+\]
+The same quadratic follows from the false-row recurrence of Cameron and Yildiz \cite[(1)--(2)]{cy}. To check the branch against \eqref{eq:source}, write $K=f^2+f-x=2uf$. Then $K^2-fK+2xf^2=f^2(4u^2-2u+2x)=0$. Expanding gives $f^4+f^3-xf+x^2=0$. As $f=x+O(x^2)$, division by $x^2$ gives \eqref{eq:source} for $f/x$. Uniqueness now yields
+\[
+ xA(x)=u-\sum_{k\ge1}C_{k-1}u^{2k}.
+\]
+Set $N=2h+r$ with $h\ge1$ and $r\in\{0,1\}$. Reading the coefficient of $x^N$ and putting $k=h-\ell$ gives
+\begin{equation}\label{eq:decomp}
+ a_{N-1}=U_N-\sum_{\ell=0}^{h-1} T_\ell,\quad
+ U_N=2^{N-1}C_{N-1},\quad
+ T_\ell=C_{h-\ell-1}\,2^{2\ell+r}[z^{2\ell+r}]C(z)^{2(h-\ell)}.
+\end{equation}
+The terms $T_\ell$ depend on $h$ and $r$. For $m\ge1$ and $j\ge0$, the Lagrange formula applied to $C-1=z(1+(C-1))^2$ gives
+\begin{equation}\label{eq:ballot}
+ [z^j]C(z)^m=\frac{m}{2j+m}\binom{2j+m}{j}.
+\end{equation}
+See \cite{gessel} for the inversion formula. In particular, $T_0=C_{h-1}$ when $r=0$ and $T_0=L_h$ when $r=1$. In each case we must determine the order of $U_N-\sum_{\ell\ge1}T_\ell$.
+
+\section{Orders of the summands}
+Write $\fall{b}{j}=b(b-1)\cdots(b-j+1)$ with $\fall{b}{0}=1$. We use Legendre's binary formula $\val(j!)=j-\wt(j)$, hence $\val\binom bc=\wt(c)+\wt(b-c)-\wt(b)$ for $0\le c\le b$.
+\begin{lemma}\label{lem:ratios}
+For $1\le\ell<h$ the order relative to $T_0$ is as follows. In even degree $N=2h$ it is
+\begin{equation}\label{eq:ratio0}
+ \val(T_\ell/T_0)=\ell+\val(\fall{h}{\ell+1})-\val(\ell)+\val\binom{h+\ell-1}{\ell-1}.
+\end{equation}
+In odd degree $N=2h+1$ it is
+\begin{align}
+ \val(T_\ell/T_0)
+ &=\ell+\val(\fall{h-1}{\ell})+\val\binom{h+\ell}{\ell}\label{eq:ratio1}\\
+ &=\wt(\ell)+\sum_{i=1}^{\ell}\val(h^2-i^2).\label{eq:pairs}
+\end{align}
+\end{lemma}
+\begin{proof}
+The Catalan recurrence gives
+\[
+ \frac{C_{h-\ell-1}}{C_{h-1}}=
+ \prod_{i=0}^{\ell-1}\frac{h-i}{2(2h-3-2i)}.
+\]
+For $r=0$, \eqref{eq:ballot} gives the remaining coefficient as
+$\frac{h-\ell}{h+\ell}\binom{2(h+\ell)}{2\ell}$.
+The order of the binomial equals that of $\binom{h+\ell}{\ell}$ by the binary factorial formula. Combining the factors, then using $\binom{h+\ell}{\ell}/(h+\ell)=\binom{h+\ell-1}{\ell-1}/\ell$, proves \eqref{eq:ratio0}.
+
+For $r=1$ put $X=h+\ell+1$. The coefficient in \eqref{eq:ballot} equals
+\[
+ \frac{h-\ell}{X}\binom{2X}{2\ell+1}
+ =\frac{2(h-\ell)}{2\ell+1}\binom{2X-1}{2\ell}.
+\]
+Now $\val\binom{2X-1}{2\ell}=\val\binom{X-1}{\ell}$, again by binary digit sums. Substituting, and dividing by $4hC_{h-1}$, gives \eqref{eq:ratio1}. The numerator of $\binom{h+\ell}{\ell}$ contributes $\prod_{i=1}^{\ell}(h+i)$ and its denominator contributes $\ell!$. Pair with $\fall{h-1}{\ell}$ and use $\ell-\val(\ell!)=\wt(\ell)$ to obtain \eqref{eq:pairs}.
+\end{proof}
+
+\section{The minimum and the tied pair}
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+For even degree $N=2h$, assume $h\ge2$. Equation \eqref{eq:ratio0} gives $\val(T_1/T_0)=1+\val(h(h-1))$. For $\ell\ge3$ the factor $\fall{h}{\ell+1}$ contains $h(h-1)$ and $\ell-\val(\ell)\ge2$, so the order is strictly larger. When $\ell=2<h$, the excess above the $\ell=1$ order is $\val((h-2)(h+1))\ge1$. Finally,
+\[
+ \val(U_{2h}/T_0)=2h-1,
+\]
+because $\wt(2h)=\wt(h)$. Only one of $h,h-1$ is even, and its order is at most $h-1$. Thus $2h-1>1+\val(h(h-1))$ for $h\ge2$. The unique minimum at $\ell=1$ gives \eqref{eq:oddindex}. At $h=1$ use $a_1=1$.
+
+For odd degree $N=2h+1$, the same Catalan order formula gives
+\begin{equation}\label{eq:un}
+ \val(U_{2h+1}/T_0)=2h-1-\val(h).
+\end{equation}
+If $h\ge2$ is even, \eqref{eq:ratio1} equals one at $\ell=1$ and is at least two for $\ell\ge2$. Equation \eqref{eq:un} is at least $h$ because $\val(h)\le h-1$. This proves the even-$h$ case of \eqref{eq:evenindex}. The $h=1$ case follows from $a_2=4$.
+
+Suppose $h\ge3$ is odd. Equation \eqref{eq:pairs} puts the two terms $\ell=1,2$ at the same relative order $1+\val(h^2-1)$, since $h^2-4$ is odd. Substituting in \eqref{eq:decomp} and \eqref{eq:ballot} gives
+\[
+ \frac{T_1}{T_0}=\frac{2(h^2-1)(2h+3)}{3(2h-3)},\qquad
+ \frac{T_2}{T_1}=\frac{(h^2-4)(2h+5)}{5(2h-5)}.
+\]
+Consequently
+\begin{equation}\label{eq:cubic}
+ \frac{T_1+T_2}{T_0}=
+ \frac{2(h^2-1)(2h+3)(2h^3+5h^2+2h-45)}{15(2h-5)(2h-3)}.
+\end{equation}
+For odd $h$, $h^2\equiv1\pmod8$ and $h^3\equiv h\pmod8$. The cubic is therefore $4\pmod8$. The denominator is odd, so the pair has relative order $3+\val(h^2-1)$. Each remaining term $3\le\ell<h$ in \eqref{eq:pairs} includes both $h^2-1$ and $h^2-9$; the latter is divisible by eight. Together with $\wt(\ell)\ge1$ this gives relative order at least $4+\val(h^2-1)$.
+
+For odd $h\ge5$, one of $h-1,h+1$ has order one, and the other is at most $h+1\le2^{h-2}$. Hence $\val(h^2-1)\le h-1$ and $2h-1>3+\val(h^2-1)$. By \eqref{eq:un}, the combined pair determines the order. At $h=3$ the pair has relative order six while $U_7$ has relative order five; there are no further summands. This gives the remaining case.
+\end{proof}
+
+\section*{Relation to earlier congruences}
+The Catalan valuations in \cite{ds} and the residue formulas for ordinary Catalan numbers modulo powers of two in \cite{ly} concern $C_n$ itself. The two integers in Theorem~\ref{thm:main} also include coefficients of the algebraic series \eqref{eq:source}. For the individual orders, logarithmic differentiation bounds
+$\val([z^j]C^m)\ge\val(m)-\val(j)$ when $j>0$ \cite{previous}. The bound does not resolve the tied terms in odd degree. Equations \eqref{eq:pairs} and \eqref{eq:cubic} give that resolution by keeping their relative signs. A dated literature search located the source conjectures, their earlier proof and related Catalan congruences. It located no independent earlier statement of either signed residual formula; historical priority remains unverified.
+
+\begin{thebibliography}{9}
+\bibitem{dyck} D. Birmajer, J. B. Gil, P. R. W. McNamara and M. D. Weiner, \emph{Enumeration of colored Dyck paths via partial Bell polynomials}, \href{https://arxiv.org/abs/1602.03550}{arXiv:1602.03550} (2016), Example 4.6.
+\bibitem{previous} Bropdrop, \emph{The exact powers of two dividing the coefficients of OEIS A186997}, 2026. \href{https://github.com/Bropdrop/AI-Discovery/blob/3044e70a63ba1ac106d5c50f94761af2780886f3/publications/a186997/a186997.pdf}{Base preprint}. The two residuals and the tied-pair computation appeared in the companion \href{https://github.com/Bropdrop/AI-Discovery/blob/3044e70a63ba1ac106d5c50f94761af2780886f3/studies/discovery-iv/arithmetic/next-binary-order.md}{research note}.
+\bibitem{cy} P. J. Cameron and V. Yildiz, \emph{Counting false entries in truth tables of bracketed formulae connected by implication}, \href{https://arxiv.org/abs/1106.4443}{arXiv:1106.4443} (2011), Proposition 2.1.
+\bibitem{ds} E. Deutsch and B. E. Sagan, \emph{Congruences for Catalan and Motzkin numbers and related sequences}, J. Number Theory \textbf{117} (2006), 191--215. \href{https://doi.org/10.1016/j.jnt.2005.06.005}{DOI}.
+\bibitem{gessel} I. M. Gessel, \emph{Lagrange inversion}, J. Combin. Theory Ser. A \textbf{144} (2016), 212--249. \href{https://doi.org/10.1016/j.jcta.2016.06.018}{DOI}.
+\bibitem{ly} S.-C. Liu and J. C.-C. Yeh, \emph{Catalan numbers modulo $2^k$}, J. Integer Seq. \textbf{13} (2010), Article 10.5.4. \href{https://cs.uwaterloo.ca/journals/JIS/VOL13/Liu2/liu6.html}{Journal}.
+\bibitem{oeis} OEIS Foundation Inc., \emph{A186997}, submitted by P. D. Hanna (2011); two valuation conjectures by P. Bala, revision 51 (August 2, 2016). \href{https://oeis.org/history?seq=A186997&start=30}{Revision history}.
+\bibitem{y} V. Yildiz, \emph{Catalan tree \& parity of some sequences which are related to Catalan numbers}, \href{https://arxiv.org/abs/1106.5187}{arXiv:1106.5187} (2011), Theorem 2.5.
+\end{thebibliography}
+\end{document}

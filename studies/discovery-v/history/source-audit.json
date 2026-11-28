@@ -1,0 +1,707 @@
+{
+  "checked_utc": "2026-11-28T02:23:09+00:00",
+  "locator_unit": "PDF page, HTML record number one, or Stack Exchange answer order. At most twelve locators per term.",
+  "sources": [
+    {
+      "id": "stanica-manuscript",
+      "url": "https://arxiv.org/pdf/math/0010148",
+      "requested_utc": "2026-11-28T02:21:50+00:00",
+      "bytes": 164541,
+      "sha256": "c32fddfad5fd366099fefb9116a6975ee2e57b835ccbc3e702625354e8c093c0",
+      "pages": 19,
+      "locators": {
+        "prime power": [
+          4,
+          17
+        ],
+        "congruence": [
+          2
+        ],
+        "Lemma 5.": [
+          6
+        ],
+        "Theorem 4.": [
+          5
+        ]
+      },
+      "status": "ok"
+    },
+    {
+      "id": "gessel-manuscript",
+      "url": "https://arxiv.org/pdf/1609.05988",
+      "requested_utc": "2026-11-28T02:21:50+00:00",
+      "bytes": 592157,
+      "sha256": "d233acf41264be0f67db15d883be22c94c26f835bfdde342a01684fc403c8b7e",
+      "pages": 32,
+      "locators": {
+        "Lagrange inversion": [
+          1,
+          2,
+          4,
+          5,
+          6,
+          7,
+          9,
+          10,
+          11,
+          16,
+          17,
+          20
+        ],
+        "Fuss": [
+          16,
+          18,
+          20,
+          21,
+          29,
+          30,
+          31
+        ],
+        "power series": [
+          1,
+          2,
+          3,
+          5,
+          7,
+          8,
+          9,
+          11,
+          16,
+          22,
+          23,
+          24
+        ],
+        "Theorem 2.1": [
+          2,
+          3,
+          5,
+          8
+        ],
+        "Theorem 4.": [
+          22,
+          23,
+          27,
+          28
+        ]
+      },
+      "status": "ok"
+    },
+    {
+      "id": "sambale-manuscript",
+      "url": "https://arxiv.org/pdf/2205.00879",
+      "requested_utc": "2026-11-28T02:21:50+00:00",
+      "bytes": 876439,
+      "sha256": "1202275b6646d51c3b249458bed3534abe8381b2d385a448ce4c7b516ca90e1a",
+      "pages": 73,
+      "locators": {
+        "valuation": [
+          15,
+          60,
+          73
+        ],
+        "Lagrange inversion": [
+          68
+        ],
+        "greatest common divisor": [
+          61
+        ],
+        "congruence": [
+          1,
+          2,
+          31,
+          32,
+          68
+        ],
+        "power series": [
+          1,
+          2,
+          3,
+          4,
+          6,
+          7,
+          9,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "Theorem 3.4": [
+          9,
+          13,
+          51,
+          52
+        ],
+        "Lemma 5.": [
+          17,
+          22,
+          23,
+          25
+        ],
+        "Theorem 4.": [
+          10,
+          15,
+          16,
+          52,
+          64
+        ]
+      },
+      "status": "ok"
+    },
+    {
+      "id": "granville-html",
+      "url": "https://www.cecm.sfu.ca/organics/papers/granville/paper/binomial/html/binomial.html",
+      "requested_utc": "2026-11-28T02:21:50+00:00",
+      "bytes": 3169,
+      "sha256": "1b63492a631d16749c20ce30aa85c3dc19725d03e7a4e891d5f746a0465f7469",
+      "locators": {
+        "prime power": [
+          1
+        ],
+        "congruence": [
+          1
+        ]
+      },
+      "status": "ok"
+    },
+    {
+      "id": "cameron-yildiz",
+      "url": "https://arxiv.org/pdf/1106.4443",
+      "requested_utc": "2026-11-28T02:21:50+00:00",
+      "bytes": 113410,
+      "sha256": "43d7646147c28022eb8a4df9182de084b2dffa60f3520fbd4aa1998b387428e0",
+      "pages": 9,
+      "locators": {
+        "bracketed impli": [
+          2,
+          3,
+          4,
+          5,
+          7,
+          8
+        ],
+        "false entries": [
+          1
+        ],
+        "valuation": [
+          2,
+          3
+        ]
+      },
+      "status": "ok"
+    },
+    {
+      "id": "yildiz-parity",
+      "url": "https://arxiv.org/pdf/1106.5187",
+      "requested_utc": "2026-11-28T02:21:50+00:00",
+      "bytes": 378836,
+      "sha256": "1a54eaa189327cc9588c21a9d5de0e06de3989c8208669914a6150230b6ac4ef",
+      "pages": 8,
+      "locators": {
+        "false entries": [
+          8
+        ],
+        "Theorem 2.5": [
+          5,
+          6
+        ]
+      },
+      "status": "ok"
+    },
+    {
+      "id": "colored-dyck",
+      "url": "https://arxiv.org/pdf/1602.03550",
+      "requested_utc": "2026-11-28T02:21:50+00:00",
+      "bytes": 155354,
+      "sha256": "c1575e6302c3d0fb56ac15cf2a0e5fe2ee8426d651e98c894f9c7de98b1bb8d3",
+      "pages": 10,
+      "locators": {
+        "A186997": [
+          8
+        ],
+        "Fuss": [
+          9
+        ],
+        "Theorem 2.1": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "Example 4.6": [
+          8
+        ]
+      },
+      "status": "ok"
+    },
+    {
+      "id": "deutsch-sagan",
+      "url": "https://arxiv.org/pdf/math/0407326",
+      "requested_utc": "2026-11-28T02:21:50+00:00",
+      "bytes": 182636,
+      "sha256": "415163c31ed065b17c5860d024dd9af13d2e1af84e0a61c774d667005c44fae0",
+      "pages": 22,
+      "locators": {
+        "prime power": [
+          1,
+          15,
+          21
+        ],
+        "congruence": [
+          1,
+          2,
+          9,
+          10,
+          11,
+          12,
+          16,
+          19,
+          20,
+          22
+        ],
+        "power series": [
+          16
+        ],
+        "Theorem 2.1": [
+          3,
+          5,
+          11,
+          15
+        ],
+        "Theorem 4.": [
+          11,
+          12,
+          13,
+          14,
+          16,
+          18,
+          19
+        ]
+      },
+      "status": "ok"
+    },
+    {
+      "id": "gessel",
+      "url": "https://peeps.unet.brandeis.edu/~gessel/homepage/papers/Lagrange.pdf",
+      "requested_utc": "2026-11-28T02:21:50+00:00",
+      "status": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "id": "liu-yeh",
+      "url": "https://jeanyeh.github.io/publication/2010Catalan%20Numbers%20Modulo%202%5Ek.pdf",
+      "requested_utc": "2026-11-28T02:21:50+00:00",
+      "bytes": 297635,
+      "sha256": "706fac765b11d9aef57817d908656f81557daf1f24db53a4307cec9cab334b3e",
+      "pages": 26,
+      "locators": {
+        "weighted Catalan": [
+          2,
+          26
+        ],
+        "valuation": [
+          3
+        ],
+        "prime power": [
+          1,
+          2,
+          8,
+          24,
+          25,
+          26
+        ],
+        "congruence": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          12,
+          14,
+          18,
+          19,
+          20,
+          22,
+          23
+        ],
+        "Theorem 2.5": [
+          2,
+          7
+        ],
+        "Lemma 5.": [
+          16,
+          19
+        ],
+        "Theorem 4.": [
+          3,
+          12,
+          13,
+          14,
+          18,
+          19,
+          20
+        ]
+      },
+      "status": "ok"
+    },
+    {
+      "id": "rowland-yassawi",
+      "url": "https://ericrowland.github.io/papers/Automatic_congruences_for_diagonals_of_rational_functions.pdf",
+      "requested_utc": "2026-11-28T02:21:50+00:00",
+      "bytes": 565306,
+      "sha256": "dead801d15518bc2d71ed9fccbfea05e43ee5f83e4356eb9df6ac8a682d64437",
+      "pages": 42,
+      "locators": {
+        "valuation": [
+          18,
+          19
+        ],
+        "prime power": [
+          1,
+          2,
+          3,
+          4,
+          23,
+          25,
+          26,
+          38,
+          40,
+          41
+        ],
+        "congruence": [
+          1,
+          2,
+          3,
+          4,
+          12,
+          13,
+          16,
+          40,
+          41,
+          42
+        ],
+        "power series": [
+          1,
+          3,
+          5,
+          6,
+          7,
+          10,
+          13,
+          16,
+          29,
+          35,
+          40
+        ],
+        "Theorem 2.1": [
+          7,
+          8,
+          10,
+          12,
+          23,
+          31,
+          35
+        ],
+        "Theorem 3.4": [
+          15
+        ],
+        "Theorem 4.": [
+          30,
+          37
+        ]
+      },
+      "status": "ok"
+    },
+    {
+      "id": "konvalinka",
+      "url": "https://users.fmf.uni-lj.si/konvalinka/wcatalan.pdf",
+      "requested_utc": "2026-11-28T02:21:50+00:00",
+      "bytes": 188996,
+      "sha256": "91fe47d199840c17e122c854f3dc72436132e2be1e66457d09c00633bb97e9f8",
+      "pages": 13,
+      "locators": {
+        "weighted Catalan": [
+          1,
+          2
+        ],
+        "prime power": [
+          5,
+          10,
+          13
+        ],
+        "congruence": [
+          13
+        ],
+        "Theorem 2.1": [
+          1
+        ]
+      },
+      "status": "ok"
+    },
+    {
+      "id": "postnikov-sagan",
+      "url": "https://arxiv.org/pdf/math/0601339",
+      "requested_utc": "2026-11-28T02:21:50+00:00",
+      "bytes": 131161,
+      "sha256": "13f51b745ce389bc3455cc91c3264756e7e54022482822ef3fd033f36d18b4f1",
+      "pages": 9,
+      "locators": {
+        "weighted Catalan": [
+          1,
+          2,
+          3
+        ],
+        "prime power": [
+          8,
+          9
+        ],
+        "congruence": [
+          9
+        ],
+        "Theorem 2.1": [
+          3,
+          4,
+          7
+        ]
+      },
+      "status": "ok"
+    },
+    {
+      "id": "granville",
+      "url": "https://www.sas.rochester.edu/mth/sites/doug-ravenel/otherpapers/granville.pdf",
+      "requested_utc": "2026-11-28T02:21:50+00:00",
+      "bytes": 355076,
+      "sha256": "b18bc6079cab58ce31e0f7c77aaa264423987822484d074e390cda83b54cd66a",
+      "pages": 24,
+      "locators": {},
+      "status": "ok"
+    },
+    {
+      "id": "sury",
+      "url": "https://cs.uwaterloo.ca/journals/JIS/VOL12/Sury/sury31.html",
+      "requested_utc": "2026-11-28T02:21:50+00:00",
+      "bytes": 3022,
+      "sha256": "fdc6b6dd2517df115ad61af26afdc40d20becdea7122b9a1265a6b3f42677d37",
+      "locators": {},
+      "status": "ok"
+    },
+    {
+      "id": "kaplan-levy",
+      "url": "https://math.colgate.edu/~integers/e14/e14.pdf",
+      "requested_utc": "2026-11-28T02:21:50+00:00",
+      "bytes": 416028,
+      "sha256": "49b5b57f6b8a7d65898b40cf47831bbb62253081f7bbec1af8a0007a31831037",
+      "pages": 20,
+      "locators": {
+        "prime power": [
+          1,
+          3,
+          5,
+          13
+        ],
+        "greatest common divisor": [
+          2
+        ]
+      },
+      "status": "ok"
+    },
+    {
+      "id": "stanica-publisher",
+      "url": "https://doi.org/10.1016/S0022-314X(02)00125-7",
+      "requested_utc": "2026-11-28T02:21:50+00:00",
+      "status": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+    },
+    {
+      "id": "gcd-segments",
+      "url": "https://api.crossref.org/works/10.1016/0022-314X(85)90013-7",
+      "requested_utc": "2026-11-28T02:21:51+00:00",
+      "bytes": 3688,
+      "sha256": "344c0bf438c4552a8baed5353082bdefbd43d92aae00bb1f511c89873f555353",
+      "title": "The greatest common divisor of certain sets of binomial coefficients",
+      "doi": "10.1016/0022-314x(85)90013-7",
+      "locators": {},
+      "status": "ok"
+    },
+    {
+      "id": "power-series-exposition",
+      "url": "https://link.springer.com/article/10.1365/s13291-022-00256-6",
+      "requested_utc": "2026-11-28T02:21:51+00:00",
+      "bytes": 698341,
+      "sha256": "50668451f386a268c11775abbbd0b2850a84d9aa42c5c9401bfa0c573ef7eb0d",
+      "locators": {
+        "valuation": [
+          1
+        ],
+        "Lagrange inversion": [
+          1
+        ],
+        "congruence": [
+          1
+        ],
+        "power series": [
+          1
+        ],
+        "Theorem 3.4": [
+          1
+        ],
+        "Theorem 4.": [
+          1
+        ]
+      },
+      "status": "ok"
+    },
+    {
+      "id": "ram",
+      "url": "https://api.crossref.org/works/10.1016/j.crma.2016.06.001",
+      "requested_utc": "2026-11-28T02:21:51+00:00",
+      "bytes": 14166,
+      "sha256": "234d31f3ec88be1a900d4e450edd594e58b66688473a9a8557f2d22099431ed7",
+      "title": "The greatest common divisor of certain binomial coefficients",
+      "doi": "10.1016/j.crma.2016.06.001",
+      "locators": {},
+      "status": "ok"
+    },
+    {
+      "id": "mo-catalan-parity",
+      "url": "https://api.stackexchange.com/2.3/questions/324816/answers?site=mathoverflow&filter=withbody",
+      "requested_utc": "2026-11-28T02:21:51+00:00",
+      "bytes": 5929,
+      "sha256": "02685c7fcda760b5084d59b6851a22266e9292f3bc4e6146a9410d233ab53712",
+      "locators": {},
+      "status": "ok"
+    },
+    {
+      "id": "mo-catalan-other",
+      "url": "https://api.stackexchange.com/2.3/questions/409735/answers?site=mathoverflow&filter=withbody",
+      "requested_utc": "2026-11-28T02:21:51+00:00",
+      "bytes": 2992,
+      "sha256": "852173a30ce1d4c8ca3564df24b4aff073beb176619af9c9b92e4ea9aa93e2fc",
+      "locators": {
+        "prime power": [
+          1
+        ],
+        "congruence": [
+          1
+        ]
+      },
+      "status": "ok"
+    },
+    {
+      "id": "implicit-scheme",
+      "url": "https://algo.inria.fr/flajolet/Publications/book.pdf",
+      "requested_utc": "2026-11-28T02:21:51+00:00",
+      "bytes": 12141468,
+      "sha256": "f7bc98dfbfbc99716e19a0a0aa6f1750fb62acbf50b58d65731aabf161dccace",
+      "pages": 826,
+      "locators": {
+        "valuation": [
+          129,
+          143,
+          167,
+          174,
+          175,
+          251,
+          285,
+          301,
+          466,
+          493,
+          505,
+          527
+        ],
+        "Lagrange inversion": [
+          9,
+          80,
+          82,
+          84,
+          85,
+          92,
+          142,
+          143,
+          144,
+          146,
+          190,
+          196
+        ],
+        "greatest common divisor": [
+          482,
+          679,
+          820,
+          821
+        ],
+        "congruence": [
+          73,
+          84,
+          280,
+          282,
+          307,
+          318,
+          352,
+          357,
+          358,
+          416,
+          714,
+          802
+        ],
+        "power series": [
+          9,
+          31,
+          35,
+          37,
+          39,
+          40,
+          44,
+          45,
+          49,
+          50,
+          95,
+          105
+        ],
+        "Theorem 4.": [
+          727
+        ]
+      },
+      "status": "ok"
+    },
+    {
+      "id": "oeis-2016",
+      "url": "https://oeis.org/history?seq=A186997&start=30",
+      "requested_utc": "2026-11-28T02:21:51+00:00",
+      "bytes": 24294,
+      "sha256": "6e7c6b8bf633887d643a49306ff558dac2a0cc16dd41e72e72a9ec92627f8aa7",
+      "locators": {
+        "A186997": [
+          1
+        ],
+        "false entries": [
+          1
+        ],
+        "valuation": [
+          1
+        ]
+      },
+      "status": "ok"
+    },
+    {
+      "id": "oeis-entry",
+      "url": "https://raw.githubusercontent.com/oeis/oeisdata/ba8580c292f2c51dd0dc3ae2f3ba052c7f17c7d3/seq/A186/A186997.seq",
+      "requested_utc": "2026-11-28T02:21:51+00:00",
+      "bytes": 4221,
+      "sha256": "7e03dbf56b034d638a7bde9225c2535183327da9dd12cbf82517989b91e9b0dc",
+      "locators": {
+        "A186997": [
+          1
+        ],
+        "bracketed impli": [
+          1
+        ],
+        "false entries": [
+          1
+        ],
+        "valuation": [
+          1
+        ]
+      },
+      "status": "ok"
+    }
+  ]
+}
