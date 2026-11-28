@@ -1,0 +1,81 @@
+{
+  "scale_transfer": {
+    "lengths": [
+      132,
+      324,
+      1092
+    ],
+    "base_lag": 384,
+    "ratio": 4,
+    "old_residual": 1,
+    "earlier_blocks": 0,
+    "observation_drift": 1,
+    "new_residual": 0
+  },
+  "triangle_probes": [
+    {
+      "lengths": [
+        132,
+        324,
+        1092
+      ],
+      "defect": 0
+    },
+    {
+      "lengths": [
+        132,
+        324,
+        4164
+      ],
+      "defect": 0
+    },
+    {
+      "lengths": [
+        132,
+        1092,
+        4164
+      ],
+      "defect": 0
+    },
+    {
+      "lengths": [
+        324,
+        1092,
+        4164
+      ],
+      "defect": 0
+    },
+    {
+      "lengths": [
+        516,
+        1284,
+        4356
+      ],
+      "defect": 0
+    },
+    {
+      "lengths": [
+        196,
+        580,
+        2116
+      ],
+      "defect": 0
+    },
+    {
+      "lengths": [
+        0,
+        1,
+        2
+      ],
+      "defect": 0
+    },
+    {
+      "lengths": [
+        0,
+        516,
+        1284
+      ],
+      "defect": 1
+    }
+  ]
+}
