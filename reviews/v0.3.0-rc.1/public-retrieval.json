@@ -1,0 +1,46 @@
+{
+  "started_utc": "2026-11-28T02:55:14+00:00",
+  "completed_utc": "2026-11-28T02:55:19+00:00",
+  "public_repository": "https://github.com/Bropdrop/AI-Discovery.git",
+  "packaging_commit": "37b7a1d4b6f509bc1453cb3bcbea25224cd8cda4",
+  "evidence_source_commit": "614f584aafad816550c1456042113ca44f346fd4",
+  "artifacts": {
+    "releases/v0.3.0-rc.1/AI-Discovery-v0.3.0-rc.1.zip": {
+      "sha256": "a8f394c36b48f8d34f3769643aced046fd2e7ce17749acc5c545ff675089ad81",
+      "bytes": 8385986,
+      "public_url": "https://raw.githubusercontent.com/Bropdrop/AI-Discovery/37b7a1d4b6f509bc1453cb3bcbea25224cd8cda4/releases/v0.3.0-rc.1/AI-Discovery-v0.3.0-rc.1.zip"
+    },
+    "releases/v0.3.0-rc.1/Discovery-V-Evidence-v0.3.0-rc.1.zip": {
+      "sha256": "cbfad1de3b1a7d41092fd1efec4a91944831f458998ff924288a56b1c22dc936",
+      "bytes": 1268683,
+      "public_url": "https://raw.githubusercontent.com/Bropdrop/AI-Discovery/37b7a1d4b6f509bc1453cb3bcbea25224cd8cda4/releases/v0.3.0-rc.1/Discovery-V-Evidence-v0.3.0-rc.1.zip"
+    },
+    "releases/v0.3.0-rc.1/AI-Discovery-v0.3.0-rc.1.bundle": {
+      "sha256": "fe14fb7db4a8f13992ddd641c0287ddbc719e83072cde5e7222cd5ee0e7b6f2f",
+      "bytes": 7490801,
+      "public_url": "https://raw.githubusercontent.com/Bropdrop/AI-Discovery/37b7a1d4b6f509bc1453cb3bcbea25224cd8cda4/releases/v0.3.0-rc.1/AI-Discovery-v0.3.0-rc.1.bundle"
+    },
+    "releases/v0.3.0-rc.1/SOURCE_COMMIT": {
+      "sha256": "094ae80a65932c72902a6bddfba1cd9a979b6946ed334c898161949cadc055a6",
+      "bytes": 41,
+      "public_url": "https://raw.githubusercontent.com/Bropdrop/AI-Discovery/37b7a1d4b6f509bc1453cb3bcbea25224cd8cda4/releases/v0.3.0-rc.1/SOURCE_COMMIT"
+    },
+    "releases/v0.3.0-rc.1/LIGHTWEIGHT.sha256": {
+      "sha256": "6ba07f9732336b43fa8d14de84451684140171d7fadfe38668853c9b335ae923",
+      "bytes": 34171,
+      "public_url": "https://raw.githubusercontent.com/Bropdrop/AI-Discovery/37b7a1d4b6f509bc1453cb3bcbea25224cd8cda4/releases/v0.3.0-rc.1/LIGHTWEIGHT.sha256"
+    },
+    "releases/v0.3.0-rc.1/SHA256SUMS": {
+      "sha256": "bef2421212ad18fc4750b376a092f4510e4960e3c4ba1a0b6cf063cf43540e7c",
+      "bytes": 60175,
+      "public_url": "https://raw.githubusercontent.com/Bropdrop/AI-Discovery/37b7a1d4b6f509bc1453cb3bcbea25224cd8cda4/releases/v0.3.0-rc.1/SHA256SUMS"
+    }
+  },
+  "full_zip_and_bundle_source_files": 500,
+  "focused_zip_source_files": 285,
+  "manifest_rows": [
+    499,
+    284
+  ],
+  "result": "PASS: anonymous direct downloads, Git bundle, ZIP CRCs, embedded source hashes, complete per-file manifests and source equality"
+}
