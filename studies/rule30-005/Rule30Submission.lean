@@ -1,4 +1,5 @@
 import Ruliology.CellularAutomata.Rule30Prize
+import Ruliology.CellularAutomata.Rule30CenterRuns
 import Ruliology.CellularAutomata.Rule30ControlledResponse
 import Ruliology.CellularAutomata.Rule30FiniteDiagonals
 
@@ -648,9 +649,9 @@ private theorem survivor_sound {b : Nat → Bool} {k : Nat} (h : Budget b k) (n 
   obtain ⟨u,size,rfl⟩ := h
   exact ⟨_,survivor_row u size n⟩
 
-private def fromAge (a : Nat) (t : Nat) := Rule30Prize.center (a+t)
-private def ageThree : List Int := [-3,-2,0,1,2,3]
-private def ageFour : List Int := [-4,-3,0,4]
+def fromAge (a : Nat) (t : Nat) := Rule30Prize.center (a+t)
+def ageThree : List Int := [-3,-2,0,1,2,3]
+def ageFour : List Int := [-4,-3,0,4]
 
 private theorem age_trace (a : Nat) (s : List Int)
     (bounded : ∀ i ∈ s, -(a:Int)≤i ∧ i≤a)
@@ -745,8 +746,8 @@ private theorem complete_pair {s v u : List Int} {n : Nat}
   · exact Or.inl (saturates ns size (extend _ a))
   · exact Or.inr (saturates nv (len ▸ size) (extend _ b))
 
-private def ageTwo : List Int := [-2,-1,2]
-private def ageThreeTwin : List Int := [-3,-2,0,1,2,4]
+def ageTwo : List Int := [-2,-1,2]
+def ageThreeTwin : List Int := [-3,-2,0,1,2,4]
 
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 20000000 in
@@ -809,5 +810,621 @@ theorem exact_minimizer_two (u : List Int) (small : u.length≤3) :
   · intro h
     rcases complete_pair (by decide) (by decide) rfl small h single_cert2 with a|a <;> exact a
   · intro h; rw [h]
+
+private theorem sites_length (t : Nat) : (sites t).length = 2*t+1 := by
+  induction t with
+  | zero => rfl
+  | succ t ih => simp [sites,shell,ih]; omega
+
+private theorem actual_budget (t : Nat) : Budget (fromAge t) (2*t+1) := by
+  let s := (sites t).filter (Rule30Jen.cell t)
+  have size : s.length ≤ 2*t+1 := by rw [← sites_length]; exact List.length_filter_le _ _
+  refine ⟨s,size,age_trace t s ?_ ?_⟩
+  · intro i hi; exact (sites_mem t i).mp (List.mem_filter.mp hi).1
+  · apply List.all_eq_true.mpr
+    intro i hi
+    simp [line,s,hi]
+
+/-- Intrinsic minimum for the temporal tail at age t of the official seed. -/
+noncomputable def singletonCost (t : Nat) : Nat := K (fromAge t) ⟨_,actual_budget t⟩
+
+theorem singleton_cost_spec (t : Nat) : IsCost (fromAge t) (singletonCost t) :=
+  K_spec _ _
+
+private theorem singleton_cost_le {t k : Nat} (h : Budget (fromAge t) k) : singletonCost t≤k := by
+  by_cases le : singletonCost t≤k
+  · exact le
+  · exact ((singleton_cost_spec t).2 k (by omega) h).elim
+
+/-- Explicitly choose a representative before T+P for every temporal tail. -/
+theorem periodic_cost_classes (T P : Nat) (hp : 0<P)
+    (h : ∀ t, T≤t → Rule30Prize.center (t+P)=Rule30Prize.center t) (a : Nat) :
+    ∃ j, j<T+P ∧ fromAge a=fromAge j ∧ singletonCost a=singletonCost j := by
+  by_cases early : a<T
+  · exact ⟨a,by omega,rfl,rfl⟩
+  let r := (a-T)%P
+  let q := (a-T)/P
+  have hr : r<P := Nat.mod_lt _ hp
+  have split : T+r+q*P=a := by
+    have e := Nat.mod_add_div (a-T) P
+    rw [Nat.mul_comm P] at e
+    dsimp [r,q]; omega
+  have eq : fromAge a=fromAge (T+r) := by
+    funext t
+    have e := Rule30Jen.periodic_mul h q (T+r+t) (by omega)
+    simpa [fromAge,show T+r+t+q*P=a+t by omega] using e
+  have left := singleton_cost_spec a
+  rw [eq] at left
+  exact ⟨T+r,by omega,eq,cost_unique left (singleton_cost_spec _)⟩
+
+/-- An unconditional sufficient criterion for exactly the official target.
+The unboundedness assumption itself is the outstanding arithmetic question. -/
+theorem problem1_of_unbounded_minimum (unbounded : ∀ k, ∃ a, k<singletonCost a) :
+    Rule30Prize.Problem1 := by
+  intro ⟨T,P,hp,per⟩
+  obtain ⟨a,large⟩ := unbounded (2*(T+P)-1)
+  obtain ⟨j,small,_,eq⟩ := periodic_cost_classes T P hp per a
+  have bound := singleton_cost_le (actual_budget j)
+  omega
+
+open Ruliology.CellularAutomata Rule30Realization Rule30CenterRuns
+
+/-- A solid black temporal prefix forces, and is forced by, a left
+checkerboard. The right initial half is completely free. -/
+theorem black_prefix_iff (x : Int → Bool) (L : Nat) :
+    (∀ t, t<L → trace x t=true) ↔ (∀ j, j<L → x (-(j:Int))=ev j) := by
+  constructor
+  · intro h j hj
+    have e := black_triangle_evol x 0 0 L (by simpa [trace] using h) j 0 (by omega) (by omega)
+    simpa [evol] using e
+  · intro start
+    have layer (t : Nat) : ∀ j, t+j<L → evol x t (-(j:Int))=ev j := by
+      induction t with
+      | zero => exact fun j hj => start j (by omega)
+      | succ t ih =>
+        intro j hj
+        change Rule30Jen.rule (evol x t (-↑j-1)) (evol x t (-↑j)) (evol x t (-↑j+1))=ev j
+        rw [show -(j:Int)-1= -((j+1:Nat):Int) by omega,ih (j+1) (by omega),ih j (by omega),ev_succ]
+        cases j with
+        | zero => rfl
+        | succ j =>
+          rw [show -((j+1:Nat):Int)+1= -(j:Int) by omega,ih j (by omega),ev_succ]
+          cases ev j <;> rfl
+    intro t ht
+    exact layer t 0 (by omega)
+
+private def leftStripe : Nat → List Int
+  | 0 => []
+  | m+1 => -(2*(m:Int)) :: leftStripe m
+
+private theorem stripe_mem (m : Nat) (p : Int) :
+    p∈leftStripe m ↔ ∃ j : Nat, j<m ∧ p= -(2*(j:Int)) := by
+  induction m with
+  | zero => simp [leftStripe]
+  | succ m ih =>
+    rw [leftStripe,List.mem_cons,ih]
+    constructor
+    · rintro (h|⟨j,h,e⟩)
+      · exact ⟨m,by omega,h⟩
+      · exact ⟨j,by omega,e⟩
+    · rintro ⟨j,h,e⟩
+      by_cases eq : j=m
+      · exact Or.inl (eq ▸ e)
+      · exact Or.inr ⟨j,by omega,e⟩
+
+private theorem stripe_count (m : Nat) : (leftStripe m).Nodup ∧ (leftStripe m).length=m := by
+  induction m with
+  | zero => exact ⟨List.nodup_nil,rfl⟩
+  | succ m ih =>
+    refine ⟨List.nodup_cons.mpr ⟨?_,ih.1⟩,by simp [leftStripe,ih.2]⟩
+    intro h
+    obtain ⟨_,_,_⟩ := (stripe_mem _ _).mp h
+    omega
+
+/-- Exact minimum population for L consecutive black readings. -/
+theorem sharp_black_prefix (L k : Nat) :
+    (∃ s : List Int, s.length≤k ∧ ∀ t, t<L → trace (line s) t=true) ↔ (L+1)/2≤k := by
+  let m := (L+1)/2
+  constructor
+  · rintro ⟨s,cap,run⟩
+    have forced := (black_prefix_iff (line s) L).mp run
+    have incl : leftStripe m ⊆ s := by
+      intro p mem
+      obtain ⟨j,hj,rfl⟩ := (stripe_mem _ _).mp mem
+      have e := forced (2*j) (by dsimp [m] at hj; omega)
+      simpa [line,ev] using e
+    have size := List.Nodup.length_le_of_subset (stripe_count m).1 incl
+    rw [(stripe_count m).2] at size
+    exact Nat.le_trans size cap
+  · intro bound
+    refine ⟨leftStripe m,by simpa [(stripe_count m).2] using bound,(black_prefix_iff _ L).mpr ?_⟩
+    intro j hj
+    by_cases even : j%2=0
+    · have mem := (stripe_mem m (-(j:Int))).mpr ⟨j/2,by dsimp [m]; omega,by omega⟩
+      simp [line,ev,even,mem]
+    · have no : -(j:Int)∉leftStripe m := by
+        intro mem
+        obtain ⟨_,_,e⟩ := (stripe_mem _ _).mp mem
+        omega
+      simp [line,ev,even,no]
+
+theorem singleton_black_run_cost (a L : Nat) (h : ∀ t, t<L → Rule30Prize.center (a+t)=true) :
+    (L+1)/2≤singletonCost a := by
+  obtain ⟨s,size,eq⟩ := (singleton_cost_spec a).1
+  exact (sharp_black_prefix L _).mp ⟨s,size,fun t ht => (congrFun eq t).trans (h t ht)⟩
+
+
+open Ruliology.CellularAutomata Rule30Realization
+
+/-- Number of binary words of length n with at most k ones. -/
+private def lanes : Nat → Nat → Nat
+  | 0,_ => 1
+  | _+1,0 => 1
+  | n+1,k+1 => lanes n (k+1) + lanes n k
+
+/-- The j-th coordinate of all such words, transposed into a bit plane.
+The lower lanes have top spatial bit zero; the upper lanes have it one. -/
+private def axis : Nat → Nat → Nat → Nat
+  | 0,_,_ => 0
+  | _+1,0,_ => 0
+  | n+1,k+1,j =>
+    if j=n then (2^(lanes n k)-1) <<< lanes n (k+1)
+    else axis n (k+1) j ||| (axis n k j <<< lanes n (k+1))
+
+private theorem axis_bound (n k j : Nat) : axis n k j < 2^(lanes n k) := by
+  induction n generalizing k with
+  | zero => simp [axis,lanes]
+  | succ n ih =>
+    cases k with
+    | zero => simp [axis,lanes]
+    | succ k =>
+      apply Nat.lt_pow_two_of_testBit
+      intro u hu
+      change lanes n (k+1)+lanes n k ≤ u at hu
+      have upper : u-lanes n (k+1) ≥ lanes n k := by omega
+      have lower : u≥lanes n (k+1) := by omega
+      simp only [axis]
+      split
+      · simp [Nat.testBit_shiftLeft,show ¬u-lanes n (k+1)<lanes n k by omega]
+      · simp [Nat.testBit_shiftLeft,Nat.testBit_lt_two_pow (Nat.lt_of_lt_of_le (ih (k+1))
+            (Nat.pow_le_pow_right (by decide) lower)),
+          Nat.testBit_lt_two_pow (Nat.lt_of_lt_of_le (ih k) (Nat.pow_le_pow_right (by decide) upper))]
+
+private def space (i : Int) : Nat → List Int
+  | 0 => []
+  | n+1 => (i+n)::space i n
+
+private theorem space_lt {i j : Int} {n : Nat} (h : j ∈ space i n) : j<i+n := by
+  induction n with
+  | zero => simp [space] at h
+  | succ n ih => rcases List.mem_cons.mp h with eq|h <;> first | omega | (have := ih h; omega)
+
+private theorem space_nd (i : Int) (n : Nat) : (space i n).Nodup := by
+  induction n with
+  | zero => exact List.nodup_nil
+  | succ n ih => exact List.nodup_cons.mpr ⟨fun h => (Int.lt_irrefl _) (space_lt h),ih⟩
+
+private theorem some_lane (x : Int → Bool) (i : Int) (n k : Nat)
+    (cap : ((space i n).filter x).length≤k) :
+    ∃ q, q<lanes n k ∧ ∀ j, j<n → (axis n k j).testBit q=x (i+j) := by
+  induction n generalizing k with
+  | zero => exact ⟨0,by simp [lanes],by omega⟩
+  | succ n ih =>
+    cases b : x (i+n) with
+    | false =>
+      simp [space,b] at cap
+      obtain ⟨q,hq,h⟩ := ih k cap
+      cases k with
+      | zero =>
+        refine ⟨0,by simp [lanes],fun j hj => ?_⟩
+        by_cases eq : j=n
+        · simp [axis,eq,b]
+        · have prev := h j (by omega)
+          cases n <;> simpa [axis] using prev
+      | succ k =>
+        refine ⟨q,by simp only [lanes]; omega,fun j hj => ?_⟩
+        by_cases eq : j=n
+        · simp [axis,eq,b,Nat.testBit_shiftLeft,show ¬q≥lanes n (k+1) by omega]
+        · simp [axis,eq,Nat.testBit_shiftLeft,show ¬q≥lanes n (k+1) by omega,h j (by omega)]
+    | true =>
+      simp [space,b] at cap
+      cases k with
+      | zero => omega
+      | succ k =>
+        obtain ⟨q,hq,h⟩ := ih k (by omega)
+        let a := lanes n (k+1)
+        refine ⟨a+q,by simp [lanes,a]; omega,fun j hj => ?_⟩
+        have sub : a+q-lanes n (k+1)=q := by dsimp [a]; omega
+        have le : lanes n (k+1)≤a+q := by dsimp [a]; omega
+        by_cases eq : j=n
+        · simp [axis,eq,b,Nat.testBit_shiftLeft,sub,le,Nat.testBit_two_pow_sub_one,hq]
+        · have lo : (axis n (k+1) j).testBit (a+q)=false :=
+            Nat.testBit_lt_two_pow (Nat.lt_of_lt_of_le (axis_bound n (k+1) j) (Nat.pow_le_pow_right (by decide) le))
+          simp [axis,eq,Nat.testBit_shiftLeft,sub,le,lo,h j (by omega)]
+
+def readingBlock (b : Nat → Bool) : Nat → List Bool
+  | 0 => []
+  | n+1 => b 0 :: readingBlock (shift b) n
+
+/-- Pack the spatial coordinate as a block index and the candidate as a bit
+inside that block. One integer update advances every candidate simultaneously. -/
+private def board (plane : Nat → Nat) (stride : Nat) : Nat → Nat
+  | 0 => 0
+  | n+1 => (board plane stride n <<< stride) ||| plane n
+
+/-- In this packing the last added coordinate is the low block. -/
+private theorem board_bit (plane : Nat → Nat) (s n j q : Nat) (hj : j<n) (hq : q<s)
+    (cap : ∀ i, plane i < 2^s) :
+    (board plane s n).testBit ((n-1-j)*s+q) = (plane j).testBit q := by
+  induction n with
+  | zero => omega
+  | succ n ih =>
+    by_cases eq : j=n
+    · subst j; simp [board,Nat.testBit_shiftLeft,show ¬q≥s by omega]
+    · have lt : j<n := by omega
+      have off : (n+1-1-j)*s+q=s+((n-1-j)*s+q) := by
+        rw [show n+1-1-j=(n-1-j)+1 by omega,Nat.succ_mul]; omega
+      have clear : (plane n).testBit (s+((n-1-j)*s+q))=false :=
+        Nat.testBit_lt_two_pow (Nat.lt_of_lt_of_le (cap n) (Nat.pow_le_pow_right (by decide) (by omega)))
+      simp only [board,off,Nat.testBit_or,Nat.testBit_shiftLeft,clear,Bool.or_false]
+      simp [ih lt]
+
+private def initial (r k : Nat) :=
+  let n := 2*r+1
+  board (fun j => axis n k (n-1-j)) (lanes n k) n
+
+private def sweep (s w : Nat) := w ^^^ ((w >>> s) ||| (w >>> (s+s)))
+
+private def boardTrace (s : Nat) : Nat → Nat → List Nat
+  | 0,w => [w &&& (2^s-1)]
+  | r+1,w => ((w >>> ((r+1)*s)) &&& (2^s-1)) :: boardTrace s r (sweep s w)
+
+private theorem board_sound (x : Int → Bool) (r s q : Nat) (i : Int) (w : Nat) (hq : q<s)
+    (agree : ∀ j, j<2*r+1 → w.testBit (j*s+q)=x (i+j)) :
+    (boardTrace s r w).map (·.testBit q) = readingBlock (fun t => evol x t (i+r)) (r+1) := by
+  induction r generalizing x i w with
+  | zero => simpa [boardTrace,readingBlock,evol,hq] using (congrArg (fun b => [b]) (agree 0 (by omega)))
+  | succ r ih =>
+    rw [boardTrace,List.map_cons,readingBlock]
+    apply List.cons_eq_cons.mpr
+    constructor
+    · simp [evol,Nat.testBit_shiftRight,hq,agree (r+1) (by omega)]
+    · rw [ih (evol x 1) (i+1) _ (by
+        intro j hj
+        simp only [sweep,Nat.testBit_xor,Nat.testBit_or,Nat.testBit_shiftRight,evol,Rule30Jen.rule]
+        rw [show s+(j*s+q)=(j+1)*s+q by rw [Nat.succ_mul]; omega,
+          show s+s+(j*s+q)=(j+2)*s+q by rw [Nat.add_mul]; omega,
+          agree j (by omega),agree (j+1) (by omega),agree (j+2) (by omega),
+          show i+1+(j:Int)-1=i+j by omega,show i+((j+1:Nat):Int)=i+1+j by omega,
+          show i+((j+2:Nat):Int)=i+1+j+1 by omega])]
+      apply congrArg (fun f => readingBlock f (r+1)); funext t
+      change evol (evol x 1) t (i+1+r)=evol x (t+1) (i+(r+1:Nat))
+      rw [Rule30ZeroBoundaryBarriers.evol_restart,Nat.add_comm 1 t,show i+1+(r:Int)=i+((r+1:Nat):Int) by omega]
+
+/-- Partition candidate lanes by each successive center bit. -/
+private def visit (accept : Nat → Bool) : List Nat → Nat → Nat → Bool
+  | [],pool,w => pool==0 || accept w
+  | p::ps,pool,w => pool==0 ||
+    (visit accept ps (pool ^^^ (pool &&& p)) (2*w) && visit accept ps (pool &&& p) (2*w+1))
+
+private def pushBit (a : Nat) (b : Bool) := 2*a+(if b then 1 else 0)
+private def label (bits : List Bool) := bits.foldl pushBit 0
+
+private theorem visit_sound (accept : Nat → Bool) (ps : List Nat) (pool w q : Nat)
+    (h : visit accept ps pool w=true) (inside : pool.testBit q=true) :
+    accept ((ps.map (·.testBit q)).foldl pushBit w)=true := by
+  have nonzero : pool≠0 := by intro e; simp [e] at inside
+  induction ps generalizing pool w with
+  | nil => simpa [visit,nonzero] using h
+  | cons p ps ih =>
+    simp [visit,nonzero] at h
+    cases bit : p.testBit q with
+    | false =>
+      have member : (pool ^^^ (pool &&& p)).testBit q=true := by simp [inside,bit]
+      simpa [bit,pushBit] using ih _ (2*w) h.1 member (fun e => by simp [e] at member)
+    | true =>
+      have member : (pool &&& p).testBit q=true := by simp [inside,bit]
+      exact (by simpa [bit,pushBit] using ih _ (2*w+1) h.2 member (fun e => by simp [e] at member))
+
+private theorem seg_snoc (b : Nat → Bool) (n : Nat) : readingBlock b (n+1)=readingBlock b n ++ [b n] := by
+  induction n generalizing b with
+  | zero => rfl
+  | succ n ih => exact congrArg (b 0 :: ·) (ih (shift b))
+
+private theorem from_acc (bs : List Bool) (a : Nat) :
+    bs.foldl pushBit a = a*2^bs.length + label bs := by
+  induction bs generalizing a with
+  | nil => simp [label]
+  | cons b bs ih =>
+    change bs.foldl pushBit (pushBit a b) = a*2^(bs.length+1)+bs.foldl pushBit (pushBit 0 b)
+    rw [ih (pushBit a b),ih (pushBit 0 b),Nat.pow_succ]
+    simp only [pushBit,Nat.mul_zero,Nat.zero_add,Nat.add_mul]
+    rw [Nat.mul_assoc,Nat.mul_comm 2,Nat.mul_assoc]
+    omega
+
+private theorem seg_len (b : Nat → Bool) (n : Nat) : (readingBlock b n).length=n := by
+  induction n generalizing b with
+  | zero => rfl
+  | succ n ih => simp [readingBlock,ih]
+
+private theorem label_bound (b : Nat → Bool) (n : Nat) : label (readingBlock b n)<2^n := by
+  induction n with
+  | zero => exact Nat.zero_lt_one
+  | succ n ih =>
+    rw [seg_snoc,Nat.pow_succ]; simp only [label,List.foldl_append,List.foldl_cons,List.foldl_nil,pushBit]
+    change 2*label (readingBlock b n)+(if b n then 1 else 0)<2^n*2
+    split <;> omega
+
+private def allowed (r : Nat) (rank : Nat → Nat) (v : Nat) :=
+  decide ((if 2^r≤v then 1 else 0) + rank (v%2^r) ≤ rank (v/2))
+
+private theorem edge_step (b : Nat → Bool) (r : Nat) (rank : Nat → Nat)
+    (ok : allowed r rank (label (readingBlock b (r+1)))=true) :
+    (if b 0 then 1 else 0)+rank (label (readingBlock (shift b) r)) ≤ rank (label (readingBlock b r)) := by
+  have last : label (readingBlock b (r+1))/2 = label (readingBlock b r) := by
+    rw [seg_snoc]; unfold label
+    simp only [List.foldl_append,List.foldl_cons,List.foldl_nil,pushBit]
+    split <;> omega
+  have first : label (readingBlock b (r+1)) = (if b 0 then 1 else 0)*2^r+label (readingBlock (shift b) r) := by
+    change (readingBlock (shift b) r).foldl pushBit (pushBit 0 (b 0)) = _
+    rw [from_acc,seg_len]; simp [pushBit]
+  have bound := label_bound (shift b) r
+  have pos := Nat.two_pow_pos r
+  simp only [allowed,decide_eq_true_eq,last] at ok
+  rw [first] at ok
+  cases h : b 0 <;> simp_all [Nat.add_mod_left,Nat.mod_eq_of_lt,show ¬2^r≤label (readingBlock (shift b) r) by omega]
+
+private def rankCertificate (r k : Nat) (rank : Nat → Nat) :=
+  visit (allowed r rank) (boardTrace (lanes (2*r+1) k) r (initial r k)) (2^(lanes (2*r+1) k)-1) 0
+
+private theorem rank_step (b : Nat → Bool) (r k : Nat) (rank : Nat → Nat)
+    (cert : rankCertificate r k rank=true) (cheap : Budget b k) :
+    (if b 0 then 1 else 0) + rank (label (readingBlock (shift b) r)) ≤ rank (label (readingBlock b r)) := by
+  obtain ⟨s,hs,rfl⟩ := cheap
+  let box := space (-(r:Int)) (2*r+1)
+  have sub : box.filter (line s) ⊆ s := fun _ hi => by simpa [line] using (List.mem_filter.mp hi).2
+  have size := List.Nodup.length_le_of_subset (List.Pairwise.filter (line s) (space_nd _ _)) sub
+  obtain ⟨q,hq,agree⟩ := some_lane (line s) _ _ _ (Nat.le_trans size hs)
+  let n := 2*r+1
+  let d := lanes n k
+  have init (j : Nat) (hj : j<n) : (initial r k).testBit (j*d+q) = line s (-(r:Int)+j) := by
+    let p := n-1-j
+    have rev : n-1-p=j := by dsimp [p]; omega
+    have e := board_bit (fun z => axis n k (n-1-z)) d n p q (by dsimp [p]; omega) hq
+      (fun z => axis_bound n k _)
+    rw [rev] at e
+    exact e.trans (agree j hj)
+  have eq := board_sound (line s) r d q (-(r:Int)) (initial r k) hq init
+  have good := visit_sound _ _ _ 0 q cert (by simpa using hq)
+  rw [eq,show -(r:Int)+(r:Int)=0 by omega] at good
+  exact edge_step _ r rank good
+
+private def packedRanks : Nat → Nat
+  | 0 => 0x20000000000000000000001804000000000000000000000000000000000000000000000001801000000804005125901856200000000100800006104321100144824920920844a2592d948c4930814002402490000002094890000030000000000000000000000010000020000000120000000000010080000410010000000000000000000000000080000000000000400000000000182410000582410400000010402000000000000000000000000000410410100020000200000000000080000000000c800000000000000000000000308004828b0ec00004100c2ca0512492522db5134502090002510030000000000010020000800000410090400000000000010000002000000c900b2480010080000000000002490820040000010000190000000000034094dd00911a28929b8d22402830000010804002412000000000080190090410000002521000400c00000d17418d14e22130014102480000430490002a021801aa6270b0522402c90142c3b232886446ec45c754b2d
+  | 1 => 0x20000000000000008000000000000000000000000000060000900000000000000000000000000000000000000000000000000000000000904000000008000000000000000000000000060000008000000000004000c0000082880480c10000c04958920000000000000000010000400000000088480090190404890000082812402082482402092402000892420492c925968848a26049249a01000908000020800020924800000000000004020928a24900000000401800000000000000000000000000020000200000000000000800000000000200000000000000049000000000020000000000000100020000000000100100020a000000000000000000000000000000000000000000000000000200000000000000000000000000008000000000010000000000000680288041008000008640248008001000000000000001008000040000000000000000000000000000000000000000000000000000001009008001000408000010000000000102000000000000
+  | 2 => 0x2000000000100000000000000000000000000002000000000000000000000000100000000000000000000000000000000824000000000000000000000400000000000000000000000000010000000400000000000000000000080000410000002000420000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000400000000000000000000000000000000000000000000000000000010490000000000000000000004000000000010000000000000006100002422000080080000400000000002000c9001248240000240000009000000000000000000000000000001000041000000008000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000209000240000001000000400040000000000400000000000000000000020010000000000000000000000000
+  | 3 => 0x400000000000000000000000000000120000000000000000000000000000000000000000000000000000000000c00000002090000000000000000000000000000002000000400010000000000000000000000000000000000000000000000000000000000000000000000000002080010000000000000000100000000000000000000000000000000000000000000000000000c000000000001000000000000000000000000800000020400000000004024204000920101820900000100b2010922955112910000000000000490000000400000000000490000010080000000020000000002001082000000480000c900900009004800020000020021120920100020004920124a2090002402082080000400000120480482110090490592412496080d10402910512488804914124924d0000400000208012000000000040040000000040249048200000000000200000000000000001000040248202210241041000008000003000004000600
+  | 4 => 0x800124900000000000000000000000000000000000000000008000004000000000000000100000000008108204200000000000268140000004044929024020000004000020000000900100000000000100000024824904101b241008241049200209001000040049008048001000208001000000200000008000000009001000400000000408280000000000001000040008041001241000008000048000000000000000040000000000001000000000000040049200000000004000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000220009041001240041000000209000000000000008000000000040448000001000000000000000000000080000000000248040040000000000000000000000000800000400000000000000000000011018000000000000000000000000
+  | 5 => 0x28000000000000000000000000000004000000000000000000008000000000000000000100000000000000000000000000000000100004000000000000000000000000000000000000000000000000048000000000000000000000000000000000000000000000000000000000000000a0104800000000000000000000000000000000000000000010000000000000000000000000000000000000000000000000000000080084090000000010000000000000000000000000000000000006180000400400000490010080002c9041040040008242000000000000000400000008040009008000249049001609008040009449000040000001000000000000000000000000000000000000000000000000000000280000000000000000000000000000210008200000000000000000000000000000000000000000001000000008000000040000000000000000000000000000000000000000
+  | 6 => 0x2080002410100080000002412400010006002002480000000000080002592000080124922024a94a244920a44800000000000000020000000000124800000000000000100000000000000100000000104900000000000800104000000000000000824200000000000000000020100020c20004000000000000104000000001924824028900000025109000824100000020000000000004000020044124004804000800000020000000120820000804820204020800000024900024004004020000000000100000000000045220804a00120024040900020100924900164804900924124960020000340800100020a2892010892482001020004924894004124904824030800010000884580006002002000000820000000000000000000080000010000000000000000080002490410082402400002010000000000000002000000000000000000000000000000000080000000090080410400400116482802480490080480800000002000000000010180000000000040000000c0000
+  | 7 => 0x80000000000000000000000000000000000008000000000000000000000000000000000000000000000000000000000000452000000000000000000000000000000000000040000000000000000000000000000000000000000000000000000000040000000000000000000003000000000000000200048000000000000000000000000040000000000000008000000000000000000200000000000001000000001000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000010000000000000000000000200000000000200310000201400000012003000000000000000000000080040003090210400000000000000000000000000000000000000000400000000000000000000000000000000000000000000000018000008000000000000001288492000000000000000000000040000000000000000000000040000000001000240014000000000000
+  | 8 => 0x100000000000000000000000000800000924804000000000000000000002000000000000000000000000004000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000000000000000000000000000000000000000800000000004010000804920924900904920900000121100000000000004020800000000000000400004000001804c0010000000000000000010002880400000080000090000000000000000000000000000000000000000000100000000000002000000002092000010000080000000000000000000000000000000000000000000000000001000000000000800000000000002000002000000000000000080000000880404c1000000000000000000000000000002000000000000000000
+  | 9 => 0x20000000000000000000000000020020000924104800000000000000000000020000000000000000000000000000000000000000100000000000000000000000a0000000000080000000000000000000000000010000010522000000020000000100010520120090100000000000000000000000106c20010800000000000010004512410504902482002000000080004c1010000000208000000001009249000001000000000000000000000008000000000000208040049249008009200619241048248200241249249249249448040249000001001450249249049241049249209040241249249249249249249249049449249049249249000000000040000000000000200249000008240000400000000000200080411200202040000000001000000000000008000000209008040200001049000048241008000000000200000000001200008650008000008249008000209200249049
+  | 10 => 0x2000000404402490080000000000000080000000000080000000080000000000000000002180000000000000000000000000000000c060000000000800000800000004000824100000800020000000021a2010010090080400010002002000490020000000400000000000000000000000800000000000002000010002002490002000000002490490082480000080c024800020000100020124928104800000000100000000000000800000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000000000000000020200000000000000000000000000000000000000000100000000000000220028a000040210000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000000000000200000000000000001000000000000000000000000000000000000000000000000000000000000000000000000000000000
+  | 11 => 0x24000000000000000000000000000000800020105b00800000000004000000000000020000004920000000000000100000000000800020000000000000000000004200000000000000000000000000000000000000000000000000000000000100000000000000000000004004900800000000001000000000000900000000400000000100004920124924924824900824900820000900110000000900941b008001000000000000001200049008000008000000000000000040000000000000000000000000000000000000000000000000000000000000000000000000000090000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000040000000000000000040290000080410000000000000000000000000600000000000000000000000000000000000000000000000000000000000008000000000000000000000000000000000000000000000000000000000000000000
+  | 12 => 0x100024120024000000000024924920024124844924924020920044a4920400400012512482482492492492482892492010002002492002092482490000094c12002092080002090492082410410c004020000000001848120100000820000020021224a24924800824a2412480502000000040020000004924924502482800004002822900804820024000180100000000012000000102004416000000016c00d104000020000000000001000200000000020000000000000000000020000000824900800000000100000000000020100000000000000000020800124904924920900900824920100024100820800004900104000000004000000000000100824120924924920900000028004004000100000024904924824904004020000900000000004000020000000020024900104024900900100028924904028168120020a000049040008249000240008200211008001200000000200000000000008000000048040641000000000000000000000020008001000001003000000000
+  | 13 => 0x20900124924920020020900124124925150a2492512492490000002010082492482512080082480c00402002412492480492492492492492492492494422892492c924928924d24928949249249229229128aa4928a70a28924924a2522892892492414482410400002092010000082480010010000002002492492092490492492492490402492492092492492482490000400010400400000c90482480080082402492492492410082090482480010000000412490012492490482490490000000400000000002482092100000000000000000400000000000000000000400080000002000610400000080000000000002000c020a00000800100000004020904920964924925120921025124908025220001024928905240000020004900924924824924924904124924a2482490402492492492492092490494c820824800800804000900020924b0002000c820004800024120020120924104920000000924920a040249251249249209248200000048241049049041209209001009040
+  | 14 => 0x80000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000800000000000000000000000000000000000000000002000000000000000000000802400002224000000000400014000000000000024120000030000000000800000000000810000000000000000000020000080000000030024902000800800000020000000000000000000000000000000000000000000000000000000000000000008000000000800000000000000000000000000000000000000000000000000000000000000006000000002000c06410000000004000000c300000000004000000000000000000800800024024825020049228a00000148800820a040040000200000000000000000008000000000000000000000000000000000000000000000008000000000000000000001000000248001002420040000000000000000000000
+  | 15 => 0x2000000000000000000000000000082c800100100000000000000000000000000001000000000000000000000024100100020000004000000024804000000824165b04824800020000000000000000000000020008900100100000000000000000000000000000000000000000000000008000000000000000000020000000000000004040129220000000000000000000000000000000000000001000000000000000000000000000000000100000000000000000000000000000000000100000824100924924124920000000000000124100100100800000000020000004920800000000100000020000000000000000800000000004000000001800000000000000000004300020000004000020904100100000004421b4186080002492412412480080002012482410412692496090082482002410402402410400002000000080000000000080002000002492492090404d16db249049000001009209209008249249249249248240008000240241000200000000000001241208
+  | _ => 0
+private def score5 (i : Nat) := min 5 ((packedRanks (i >>> 10) >>> (3*(i%1024))) % 8)
+
+set_option exponentiation.threshold 200000 in
+set_option maxRecDepth 10000 in
+set_option maxHeartbeats 20000000 in
+private theorem rank_certificate_five : rankCertificate 14 5 score5=true := by decide
+/-- Count black center readings in a specified temporal interval. -/
+def blackReadings (b : Nat → Bool) (a : Nat) : Nat → Nat
+  | 0 => 0
+  | n+1 => blackReadings b a n + (if b (a+n) then 1 else 0)
+
+private theorem rank_telescope (b : Nat → Bool) (r k : Nat) (rank : Nat → Nat)
+    (cert : rankCertificate r k rank=true) (a n : Nat)
+    (cheap : ∀ t, a≤t → t<a+n → Budget (fun j => b (t+j)) k) :
+    blackReadings b a n + rank (label (readingBlock (fun j => b (a+n+j)) r)) ≤
+      rank (label (readingBlock (fun j => b (a+j)) r)) := by
+  induction n with
+  | zero => simp [blackReadings]
+  | succ n ih =>
+    have here := rank_step _ r k rank cert (cheap (a+n) (by omega) (by omega))
+    have prior := ih (fun t low high => cheap t low (by omega))
+    have shifts : shift (fun j => b (a+n+j)) = fun j => b (a+(n+1)+j) := by
+      funext j; exact congrArg b (show a+n+(j+1)=a+(n+1)+j by omega)
+    change (if b (a+n) then 1 else 0) + rank (label (readingBlock (shift (fun j => b (a+n+j))) r))
+      ≤ rank (label (readingBlock (fun j => b (a+n+j)) r)) at here
+    rw [shifts] at here
+    rw [blackReadings]; omega
+
+private theorem cofinal_blacks (b : Nat → Bool)
+    (more : ∀ A, ∃ t, A≤t ∧ b t=true) (a m : Nat) : ∃ n, m≤blackReadings b a n := by
+  have monotone (n d : Nat) : blackReadings b a n ≤ blackReadings b a (n+d) := by
+    induction d with
+    | zero => exact Nat.le_refl _
+    | succ d ih => rw [Nat.add_succ,blackReadings]; omega
+  induction m with
+  | zero => exact ⟨0,Nat.zero_le _⟩
+  | succ m ih =>
+    obtain ⟨n,bound⟩ := ih
+    obtain ⟨t,late,black⟩ := more (a+n)
+    let d := t-(a+n)
+    have eq : a+(n+d)=t := by dsimp [d]; omega
+    refine ⟨(n+d)+1,?_⟩
+    rw [blackReadings,eq,black]; simp only [ite_true]
+    have := monotone n d
+    omega
+
+private theorem escape_of_rank (b : Nat → Bool) (r k : Nat) (rank : Nat → Nat)
+    (cert : rankCertificate r k rank=true)
+    (more : ∀ A, ∃ t, A≤t ∧ b t=true) (a : Nat) :
+    ∃ t, a≤t ∧ ¬Budget (fun j => b (t+j)) k := by
+  apply Classical.byContradiction
+  intro fail
+  have cheap (t : Nat) (late : a≤t) : Budget (fun j => b (t+j)) k :=
+    Classical.byContradiction (fun no => fail ⟨t,late,no⟩)
+  obtain ⟨n,large⟩ := cofinal_blacks b more a (rank (label (readingBlock (fun j => b (a+j)) r))+1)
+  have := rank_telescope b r k rank cert a n (fun t ht _ => cheap t ht)
+  omega
+
+/-- Any finite nonzero Rule 30 orbit escapes the five-cell trace budget
+arbitrarily late. This applies to minimum realizing population, independently
+of the population of the observed orbit. -/
+theorem cofinal_budget_escape {x : Int → Bool}
+    (fin : Rule30PeriodTwoSideways.FinConfig x) (nz : ∃ p, x p=true) (a : Nat) :
+    ∃ t, a≤t ∧ ¬Budget (fun j => trace x (t+j)) 5 := by
+  apply escape_of_rank (trace x) 14 5 score5 rank_certificate_five _ a
+  intro A
+  apply Classical.byContradiction
+  intro bad
+  apply Rule30FiniteConfigs.no_column_eventually_constant_finite fin nz 0
+  refine ⟨A,false,fun t ht => ?_⟩
+  cases eq : evol x t 0 with
+  | false => rfl
+  | true => exact (bad ⟨t,ht,eq⟩).elim
+
+theorem cofinal_singleton_minimum_six (a : Nat) : ∃ t, a≤t ∧ 6≤singletonCost t := by
+  have more (A : Nat) : ∃ t, A≤t ∧ Rule30Prize.center t=true := by
+    apply Classical.byContradiction
+    intro bad
+    apply Rule30Prize.no_column_eventually_constant 0
+    refine ⟨A,false,fun t ht => ?_⟩
+    cases e : Rule30Jen.cell t 0 with
+    | false => rfl
+    | true => exact (bad ⟨t,ht,e⟩).elim
+  obtain ⟨t,ht,no⟩ := escape_of_rank _ 14 5 score5 rank_certificate_five more a
+  refine ⟨t,ht,?_⟩
+  have cost := (singleton_cost_spec t).1
+  by_cases h : singletonCost t≤5
+  · obtain ⟨s,size,eq⟩ := cost
+    exact (no ⟨s,Nat.le_trans size h,eq⟩).elim
+  · omega
+
+/-- A quantitative choice of the subsequence. Every interval containing
+six black center readings contains an age whose entire tail costs at least six. -/
+theorem six_black_force_six (a n : Nat) (black : 6≤blackReadings Rule30Prize.center a n) :
+    ∃ t, a≤t ∧ t<a+n ∧ 6≤singletonCost t := by
+  apply Classical.byContradiction
+  intro no
+  have cheap (t : Nat) (lo : a≤t) (hi : t<a+n) :
+      Budget (fun j => Rule30Prize.center (t+j)) 5 := by
+    obtain ⟨s,size,eq⟩ := (singleton_cost_spec t).1
+    have small : singletonCost t≤5 := by
+      by_cases v : 6≤singletonCost t
+      · exact (no ⟨t,lo,hi,v⟩).elim
+      · omega
+    exact ⟨s,Nat.le_trans size small,eq⟩
+  have bound := rank_telescope _ 14 5 score5 rank_certificate_five a n cheap
+  have cap (i : Nat) : score5 i ≤ 5 := Nat.min_le_left _ _
+  have := cap (label (readingBlock (fun j => Rule30Prize.center (a+j)) 14))
+  omega
+
+
+/-- A local potential on temporal words. The condition quantifies over all
+realizations, with no requirement that successive minimizers evolve into each other. -/
+def WindowRank (k : Nat) : Prop :=
+  ∃ (r : Nat) (potential : List Bool → Nat) (C : Nat), (∀ w, potential w≤C) ∧
+    ∀ b, Budget b k → (if b 0 then 1 else 0)+potential (readingBlock (shift b) r)≤potential (readingBlock b r)
+
+theorem ranked_intervals (k : Nat) (ranked : WindowRank k) :
+    ∃ C, ∀ b a n, (∀ t, a≤t → t<a+n → Budget (fun j => b (t+j)) k) →
+      blackReadings b a n ≤ C := by
+  obtain ⟨r,F,C,cap,step⟩ := ranked
+  refine ⟨C,fun b a n cheap => ?_⟩
+  have telescopes : blackReadings b a n + F (readingBlock (fun j => b (a+n+j)) r)≤F (readingBlock (fun j => b (a+j)) r) := by
+    induction n with
+    | zero => simp [blackReadings]
+    | succ n ih =>
+      have left := ih (fun t l u => cheap t l (by omega))
+      have right := step _ (cheap (a+n) (by omega) (by omega))
+      change (if b (a+n) then 1 else 0)+F (readingBlock (shift (fun j => b (a+n+j))) r)≤_ at right
+      have eq : shift (fun j => b (a+n+j))=fun j => b (a+(n+1)+j) := by
+        funext j; exact congrArg b (show a+n+(j+1)=a+(n+1)+j by omega)
+      rw [eq] at right
+      rw [blackReadings]; omega
+  have := cap (readingBlock (fun j => b (a+j)) r)
+  omega
+
+theorem five_has_window_rank : WindowRank 5 := by
+  exact ⟨14,fun w => score5 (label w),5,fun _ => Nat.min_le_left _ _,
+    fun b => rank_step b 14 5 score5 rank_certificate_five⟩
+
+/-- A separate unconditional fact about the official singleton. -/
+theorem singleton_black_cofinal (A : Nat) : ∃ t, A≤t ∧ Rule30Prize.center t=true := by
+  apply Classical.byContradiction
+  intro bad
+  apply Rule30Prize.no_column_eventually_constant 0
+  refine ⟨A,false,fun t ht => ?_⟩
+  cases e : Rule30Jen.cell t 0 with
+  | false => rfl
+  | true => exact (bad ⟨t,ht,e⟩).elim
+
+theorem singleton_arbitrarily_many_black (a m : Nat) :
+    ∃ n, m≤blackReadings Rule30Prize.center a n := cofinal_blacks _ singleton_black_cofinal _ _
+
+/-- Every certified budget is exceeded arbitrarily late in the singleton. -/
+theorem cofinal_cost_of_rank {k : Nat} (ranked : WindowRank k) (a : Nat) :
+    ∃ t, a≤t ∧ k<singletonCost t := by
+  obtain ⟨C,bound⟩ := ranked_intervals k ranked
+  obtain ⟨n,large⟩ := singleton_arbitrarily_many_black a (C+1)
+  apply Classical.byContradiction
+  intro none
+  have cheap (t : Nat) (low : a≤t) (_ : t<a+n) : Budget (fun j => Rule30Prize.center (t+j)) k := by
+    obtain ⟨s,sz,eq⟩ := (singleton_cost_spec t).1
+    have h : singletonCost t≤k := by
+      by_cases v : k<singletonCost t
+      · exact (none ⟨t,low,v⟩).elim
+      · omega
+    exact ⟨s,Nat.le_trans sz h,eq⟩
+  have := bound _ a n cheap
+  omega
+
+theorem all_ranks_suffice (h : ∀ k, WindowRank k) : Rule30Prize.Problem1 := by
+  apply problem1_of_unbounded_minimum
+  intro k
+  obtain ⟨a,_,large⟩ := cofinal_cost_of_rank (h k) 0
+  exact ⟨a,large⟩
+
+/-- Sharp sufficient family, with the run hypothesis made explicit. -/
+theorem all_black_runs_suffice
+    (runs : ∀ m, ∃ a, ∀ j, j<2*m+1 → Rule30Prize.center (a+j)=true) : Rule30Prize.Problem1 := by
+  apply problem1_of_unbounded_minimum
+  intro m
+  obtain ⟨a,run⟩ := runs m
+  have bound := singleton_black_run_cost a _ run
+  exact ⟨a,by omega⟩
+
+private theorem block_congr (f g : Nat → Bool) (n : Nat) (h : ∀ j, j<n → f j=g j) :
+    readingBlock f n=readingBlock g n := by
+  induction n generalizing f g with
+  | zero => rfl
+  | succ n ih =>
+    rw [readingBlock,readingBlock,h 0 (by omega)]
+    exact congrArg (_ :: ·) (ih (shift f) (shift g) (fun j hj => h (j+1) (by omega)))
+
+/-- The black self-loop forces the required memory to grow with the budget.
+Every rank satisfying the local condition must inspect at least 2k previous bits. -/
+theorem rank_radius_lower (k r : Nat) (F : List Bool → Nat)
+    (step : ∀ b, Budget b k → (if b 0 then 1 else 0)+F (readingBlock (shift b) r)≤F (readingBlock b r)) :
+    2*k≤r := by
+  apply Classical.byContradiction
+  intro short
+  obtain ⟨s,size,run⟩ := (sharp_black_prefix (r+1) k).mpr (by omega)
+  let b := trace (line s)
+  have e : readingBlock (shift b) r=readingBlock b r := by
+    apply block_congr
+    intro j hj
+    exact (run (j+1) (by omega)).trans (run j (by omega)).symm
+  have bound := step b ⟨s,size,rfl⟩
+  have black : b 0=true := run 0 (by omega)
+  rw [e,black] at bound; simp at bound; omega
 
 end Rule30Submission.AncestralRigidity

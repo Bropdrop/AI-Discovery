@@ -1,0 +1,113 @@
+{
+  "14": {
+    "budget": 5,
+    "distinct_edges": 7078,
+    "obstructing_cycle": [
+      {
+        "readings": "00000000110000",
+        "seed": [
+          -11,
+          -8,
+          11
+        ]
+      },
+      {
+        "readings": "00000001100000",
+        "seed": [
+          -13,
+          -11,
+          7
+        ]
+      },
+      {
+        "readings": "00000011000000",
+        "seed": [
+          -13,
+          -12,
+          -6,
+          9
+        ]
+      },
+      {
+        "readings": "00000110000000",
+        "seed": [
+          -13,
+          -11,
+          -9,
+          5
+        ]
+      },
+      {
+        "readings": "00001100000000",
+        "seed": [
+          -13,
+          -10,
+          -9,
+          -4,
+          5
+        ]
+      },
+      {
+        "readings": "00011000000001",
+        "seed": [
+          -11,
+          -9,
+          -7,
+          3
+        ]
+      },
+      {
+        "readings": "00110000000011",
+        "seed": [
+          -11,
+          -8,
+          -7,
+          -2
+        ]
+      },
+      {
+        "readings": "01100000000110",
+        "seed": [
+          -12,
+          -9,
+          -7,
+          -5,
+          1
+        ]
+      },
+      {
+        "readings": "11000000001100",
+        "seed": [
+          -6,
+          -5,
+          -4,
+          -3,
+          0
+        ]
+      },
+      {
+        "readings": "10000000011000",
+        "seed": [
+          -7,
+          -5,
+          -3,
+          -1,
+          0
+        ]
+      }
+    ],
+    "readings_per_edge": 14,
+    "seeds": 101584,
+    "vertices": 8192
+  },
+  "15": {
+    "budget": 5,
+    "distinct_edges": 11035,
+    "lean_lookup_identical": true,
+    "maximum_rank": 5,
+    "readings_per_edge": 15,
+    "seeds": 146596,
+    "verified_every_edge": true,
+    "vertices": 16384
+  }
+}

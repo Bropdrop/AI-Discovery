@@ -10,7 +10,7 @@ test "$(cat "$kit/lean-toolchain")" = leanprover/lean4:v4.35.0
 work=$(mktemp -d)
 trap 'rm -rf "$work"' EXIT
 cd "$kit/lean"
-lake build +Ruliology.CellularAutomata.Rule30Prize +Ruliology.CellularAutomata.Rule30FiniteDiagonals +Ruliology.CellularAutomata.Rule30ControlledResponse
+lake build +Ruliology.CellularAutomata.Rule30Prize +Ruliology.CellularAutomata.Rule30CenterRuns +Ruliology.CellularAutomata.Rule30FiniteDiagonals +Ruliology.CellularAutomata.Rule30ControlledResponse
 compiler="$(lake env lean --print-prefix)/bin/lean"
 "$compiler" --version | tee "$work/version"
 grep -q 'version 4.35.0,.*eb6cafb7290e8bd5f2937522d8d804f58f02bafc' "$work/version"
@@ -41,4 +41,6 @@ open Lean in
 LEAN
 "$compiler" Audit.lean
 python3 "$study/check_examples.py" | diff - "$study/evidence/examples.json"
+python3 "$study/rank_certificate.py" | diff - "$study/evidence/rank.json"
+echo 'Budget-five graph, rank table and radius-13 obstruction independently reproduced.'
 echo 'Independent finite light-cone implementation agreed with all example receipts.'

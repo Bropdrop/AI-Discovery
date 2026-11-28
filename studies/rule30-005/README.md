@@ -2,6 +2,8 @@
 
 David Boyd (Bropdrop), research direction. OpenAI Codex, mathematical investigation, Lean proofs and reproducibility. Partial research for independent review.
 
+**Every interval with six black singleton center readings contains an age whose minimum ancestral cost is at least six.** Such ages occur arbitrarily late. The proof uses a finite graph of realizable windows. A rank construction for every budget would imply the prize theorem; the all-budget construction remains open. [Parameterized theorem, sharpness and mathematical obstruction](parameterized-cost.md)
+
 For the single black cell under Rule 30, the least population of any finite seed giving its entire center history takes the values **1, 3, 3, 6, 4** at ages 0 through 4. At age 3 there are exactly two minimum seeds. At age 4 there is exactly one. The two age-3 minimizers evolve to rows of different populations, even though their center histories remain equal forever.
 
 A second theorem concerns every nonempty finite seed. On every arithmetic progression of times, the times when the population is at most any fixed budget have **zero upper Banach density**. The estimate is uniform over the starting point of the counting interval. It even holds after discarding any fixed number of cells behind the moving right boundary.
@@ -12,6 +14,7 @@ Wolfram’s Problem 1 asks whether the official singleton center disagrees with 
 
 - [Mathematical proofs, exact minimum seeds and counterexamples](manuscript.md)
 - [Lean source with all declarations](Rule30Submission.lean)
+- [Budget-five rank generator](rank_certificate.py) and [the ten-window obstruction at the preceding depth](evidence/rank.json)
 - [Official checker headlines](headlines.txt)
 - [Pinned sources, credits and scope of the priority search](sources.md)
 - [Earlier baseline integrity and both preserved 706-declaration receipts](evidence/baseline.json)
