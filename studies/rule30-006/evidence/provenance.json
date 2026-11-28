@@ -1,0 +1,37 @@
+{
+  "utc": "2026-11-28T13:39:23.960700+00:00",
+  "branch": "research/rule30-006",
+  "parent": "2c58ab374341bdcd2b96801f9a9dd521fd4ea336",
+  "original_RULE30_005_source": "b325acd222b8d8f77857461285fccea3fa9382ed",
+  "credits": [
+    "David Boyd (Bropdrop / The Wolfpack), research direction",
+    "OpenAI Codex, mathematics, implementation and verification",
+    "Wolfram Rule30PrizeKit and earlier contributors, imported foundations"
+  ],
+  "verification": {
+    "primary": {
+      "claim": "partial",
+      "verdict": "pass",
+      "headlines": 80,
+      "kernel_replay": {
+        "constants": 792,
+        "ok": true
+      },
+      "prize_targets": [],
+      "new_axioms": [],
+      "assembled_source_sha256": "313706496a9dfc388cbba02eec54c3c8d23b1d256f87954b544f57a2a448eed8"
+    },
+    "independent": {
+      "claim": "partial",
+      "verdict": "pass",
+      "headlines": 80,
+      "kernel_replay": {
+        "constants": 792,
+        "ok": true
+      },
+      "prize_targets": [],
+      "new_axioms": [],
+      "assembled_source_sha256": "313706496a9dfc388cbba02eec54c3c8d23b1d256f87954b544f57a2a448eed8"
+    }
+  }
+}

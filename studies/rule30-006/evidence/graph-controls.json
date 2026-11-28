@@ -1,0 +1,35 @@
+[
+  {
+    "budget": 0,
+    "ticks_per_window": 1,
+    "edge_words": 1,
+    "reachable_counts": [
+      0,
+      0
+    ],
+    "certified": true
+  },
+  {
+    "budget": 1,
+    "ticks_per_window": 2,
+    "edge_words": 5,
+    "reachable_counts": [
+      1,
+      1,
+      1
+    ],
+    "certified": false
+  },
+  {
+    "budget": 1,
+    "ticks_per_window": 3,
+    "edge_words": 7,
+    "reachable_counts": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "certified": true
+  }
+]

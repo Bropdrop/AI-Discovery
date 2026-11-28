@@ -1,0 +1,195 @@
+{
+  "cross_period_control": {
+    "age": 2,
+    "candidate": "001001...",
+    "failure": [
+      3,
+      "across isolated black"
+    ]
+  },
+  "finite_projection_lengths": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "passing_words": [
+    1,
+    3,
+    8,
+    20,
+    50,
+    126
+  ],
+  "five_tick_cone": {
+    "11011": [
+      "0000",
+      "0001",
+      "0010",
+      "0011",
+      "0100",
+      "0101",
+      "0110",
+      "0111",
+      "1000",
+      "1001"
+    ],
+    "11001": [
+      "1010",
+      "1011",
+      "1100",
+      "1101",
+      "1110",
+      "1111"
+    ]
+  },
+  "singleton_controls": [
+    {
+      "age": 0,
+      "period": 2,
+      "word": "11",
+      "first_failed_transition": [
+        1,
+        "black"
+      ]
+    },
+    {
+      "age": 0,
+      "period": 3,
+      "word": "110",
+      "first_failed_transition": [
+        4,
+        "black"
+      ]
+    },
+    {
+      "age": 0,
+      "period": 5,
+      "word": "11011",
+      "first_failed_transition": [
+        5,
+        "black"
+      ]
+    },
+    {
+      "age": 0,
+      "period": 7,
+      "word": "1101110",
+      "first_failed_transition": [
+        7,
+        "black"
+      ]
+    },
+    {
+      "age": 1,
+      "period": 2,
+      "word": "10",
+      "first_failed_transition": [
+        2,
+        "black"
+      ]
+    },
+    {
+      "age": 1,
+      "period": 3,
+      "word": "101",
+      "first_failed_transition": [
+        3,
+        "black"
+      ]
+    },
+    {
+      "age": 1,
+      "period": 5,
+      "word": "10111",
+      "first_failed_transition": [
+        4,
+        "black"
+      ]
+    },
+    {
+      "age": 1,
+      "period": 7,
+      "word": "1011100",
+      "first_failed_transition": [
+        7,
+        "black"
+      ]
+    },
+    {
+      "age": 2,
+      "period": 2,
+      "word": "01",
+      "first_failed_transition": [
+        1,
+        "black"
+      ]
+    },
+    {
+      "age": 2,
+      "period": 3,
+      "word": "011",
+      "first_failed_transition": [
+        2,
+        "black"
+      ]
+    },
+    {
+      "age": 2,
+      "period": 5,
+      "word": "01110",
+      "first_failed_transition": [
+        7,
+        "black"
+      ]
+    },
+    {
+      "age": 2,
+      "period": 7,
+      "word": "0111001",
+      "first_failed_transition": [
+        6,
+        "black"
+      ]
+    },
+    {
+      "age": 3,
+      "period": 2,
+      "word": "11",
+      "first_failed_transition": [
+        2,
+        "black"
+      ]
+    },
+    {
+      "age": 3,
+      "period": 3,
+      "word": "111",
+      "first_failed_transition": [
+        2,
+        "black"
+      ]
+    },
+    {
+      "age": 3,
+      "period": 5,
+      "word": "11100",
+      "first_failed_transition": [
+        6,
+        "black"
+      ]
+    },
+    {
+      "age": 3,
+      "period": 7,
+      "word": "1110011",
+      "first_failed_transition": [
+        6,
+        "black"
+      ]
+    }
+  ],
+  "controls_horizon_transitions": 48
+}
