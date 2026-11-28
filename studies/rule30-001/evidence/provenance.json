@@ -1,0 +1,85 @@
+{
+  "observed_utc": "2026-11-28T05:13:05.876752+00:00",
+  "project": "RULE30-001",
+  "scope": "local partial results",
+  "lean": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "python": "3.12.14",
+  "agent": "OpenAI Codex, GPT-6 family",
+  "direction": "Bropdrop / The Wolfpack",
+  "research_base": "99922b566b9a19aac86ed630c3dd4fea1819984d",
+  "ai_discovery_release": "6e32164d250196d5267163ababf02c85a4f86f6e",
+  "verifier_image": "rule30-verifier:18",
+  "agent_instructions": "1.17.5",
+  "historical_kit_head": "ea5d70e876555d4dc858551efc504c1673cf969c",
+  "external_packages": [
+    {
+      "package": "Cli",
+      "commit": "c24fe6078c630e89b489bffe59b3e20ac30d12c8",
+      "tracked_changes": ""
+    },
+    {
+      "package": "LeanSearchClient",
+      "commit": "d6b4c7be5be75ec4917c873ac50c756dc1436372",
+      "tracked_changes": ""
+    },
+    {
+      "package": "Qq",
+      "commit": "dce0ad79c486cb1fb504af04f953c3466b0c6db8",
+      "tracked_changes": ""
+    },
+    {
+      "package": "aesop",
+      "commit": "4a174c490d8707121c4a9290800489f105d85e07",
+      "tracked_changes": ""
+    },
+    {
+      "package": "batteries",
+      "commit": "66e469188fe07963e5cf666c7d4433f45b8131c5",
+      "tracked_changes": ""
+    },
+    {
+      "package": "importGraph",
+      "commit": "a41f0e9a4dea23188ea9cc1c41ac9f8bbafe0b93",
+      "tracked_changes": ""
+    },
+    {
+      "package": "mathlib",
+      "commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "tracked_changes": ""
+    },
+    {
+      "package": "plausible",
+      "commit": "dfa4f38190d07c37e315953e08b90fe2d95b3c24",
+      "tracked_changes": ""
+    },
+    {
+      "package": "proofwidgets",
+      "commit": "df72b022e558978a1c50264cfc4d7fec86fa8e04",
+      "tracked_changes": ""
+    }
+  ],
+  "checkouts": [
+    {
+      "checkout": "Rule30PrizeKit",
+      "commit": "5fb591588cfa869bfdc47946799b5ddd70a903d1",
+      "source_sha256": "08a5142f0bc8ab23c18fcf9ecd59db5269e95e9c590e01a4a3aa11c319525e41",
+      "tracked_changes": "Rule30Submission.lean",
+      "compiled_object_sha256": "67ac25ef673a288e19fd52d79911712965f4b2ddb7a25533c6927cbea1363c3d"
+    },
+    {
+      "checkout": "replay-rule30",
+      "commit": "5fb591588cfa869bfdc47946799b5ddd70a903d1",
+      "source_sha256": "08a5142f0bc8ab23c18fcf9ecd59db5269e95e9c590e01a4a3aa11c319525e41",
+      "tracked_changes": "Rule30Submission.lean",
+      "compiled_object_sha256": "67ac25ef673a288e19fd52d79911712965f4b2ddb7a25533c6927cbea1363c3d"
+    }
+  ],
+  "independence": "Two public kit checkouts with separate local build trees on the same computer. Both used the same official compiler and shared pinned external package cache.",
+  "upstream_snapshot_archive": {
+    "filename": "RULE30-001-source-snapshots.tar.gz",
+    "sha256": "adc4f84e352343a197699240b43fba4ceb87853fc459bba475ec393fcf406658"
+  },
+  "wolfram_execution": "Free remote MCP for the finite cross-check. No local Wolfram Engine/LeanLink notebook evaluation or Wolfram submission.",
+  "prize_target_proved": false,
+  "external_paid_api_calls": 0
+}

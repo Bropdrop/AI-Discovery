@@ -1,6 +1,7 @@
 {
   "chronological_ascii_sha256": "2f88380b4e7e0ab5e8d826539bf49acf12dc0543d1e7efad69f009deda13f111",
   "center_bits": 2048,
+  "half_line_parity_steps": 2047,
   "literal_rows": 129,
   "finite_window_checks": 45135,
   "rational_inverse_rank": [

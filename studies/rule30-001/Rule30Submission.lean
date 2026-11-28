@@ -1,4 +1,6 @@
 import Rule30PrizeKit
+import Mathlib.Algebra.AlgebraicCard
+import Mathlib.Data.Finsupp.Encodable
 import Mathlib.FieldTheory.RatFunc.IntermediateField
 import Mathlib.RingTheory.LaurentSeries
 import Ruliology.CellularAutomata.Rule30MaskedJen
@@ -432,5 +434,187 @@ theorem no_power_quotient_inverse (A B : Polynomial (ZMod 2)) (d : Nat) (hd : 2 
   have one : d ∣ 1 := (Nat.dvd_add_iff_left (dvd_mul_right d n)).2 dvd
   have := Nat.le_of_dvd (by decide : 0 < 1) one
   omega
+
+
+/-- Every precision of the normalized center admits a completion transcendental over F₂[x].
+Such completions serve as tests of implications deduced solely from finite observations. -/
+theorem transcendental_completion (N : Nat) :
+    ∃ V : PowerSeries (ZMod 2),
+      (∀ i < N, PowerSeries.coeff i V = PowerSeries.coeff i normalizedCenter) ∧
+      ¬ IsAlgebraic (Polynomial (ZMod 2)) V := by
+  classical
+  let K := ZMod 2
+  let A := PowerSeries K
+  let _ : Countable (Polynomial K) :=
+    (show Function.Injective (fun p : Polynomial K => p.toFinsupp) from
+      fun _ _ h => Polynomial.toFinsupp_injective h).countable
+  let _ : Module.IsTorsionFree (Polynomial K) A :=
+    (show Function.Injective (algebraMap (Polynomial K) A) from Polynomial.coe_injective K) |>
+      Module.isTorsionFree_iff_algebraMap_injective.mpr
+  let family (w : Set Nat) : A := normalizedCenter +
+    PowerSeries.mk (fun n => if n ∈ w then (1:K) else 0) * PowerSeries.X^N
+  have inj : Function.Injective family := by
+    intro v w eq
+    have equal := (mul_left_inj' (pow_ne_zero N PowerSeries.X_ne_zero)).mp (add_left_cancel eq)
+    ext i
+    have bit := congrArg (PowerSeries.coeff i) equal
+    simp only [PowerSeries.coeff_mk] at bit
+    by_cases hv : i ∈ v <;> by_cases hw : i ∈ w <;> simp_all
+  have existsNonAlg : ∃ w, ¬ IsAlgebraic (Polynomial K) (family w) := by
+    by_contra! allAlg
+    let suspects := {x : A | IsAlgebraic (Polynomial K) x}
+    let _ : Countable suspects := Algebraic.countable (Polynomial K) A
+    let embed (w : Set Nat) : suspects := ⟨family w, allAlg w⟩
+    have ct : Countable (Set Nat) :=
+      (show Function.Injective embed from fun _ _ h => inj (congrArg Subtype.val h)).countable
+    obtain ⟨g, onto⟩ := countable_iff_exists_surjective.mp ct
+    exact Function.cantor_surjective g onto
+  obtain ⟨w,hw⟩ := existsNonAlg
+  exact ⟨family w, fun i hi => by simp [family, PowerSeries.coeff_mul_X_pow', Nat.not_le_of_gt hi], hw⟩
+
+/-- Every exact forward fraction or rational inverse is algebraic over F₂[x]. -/
+theorem algebraic_of_either_relation (V : PowerSeries (ZMod 2)) (A B : Polynomial (ZMod 2))
+    (hb : B ≠ 0)
+    (h : (B : PowerSeries (ZMod 2)) * V = (A : PowerSeries (ZMod 2)) ∨
+      aeval V A = PowerSeries.X * aeval V B) :
+    IsAlgebraic (Polynomial (ZMod 2)) V := by
+  let K := ZMod 2
+  let R := Polynomial K
+  rcases h with h | h
+  · refine ⟨C B * X - C A, ?_, ?_⟩
+    · intro eq
+      have term := congrArg (fun p : Polynomial R => p.coeff 1) (sub_eq_zero.mp eq)
+      exact hb (by simpa using term)
+    · rw [map_sub, map_mul, aeval_C, aeval_X, aeval_C, sub_eq_zero]
+      exact h
+  · refine ⟨A.map C - C (X : R) * B.map C, ?_, ?_⟩
+    · intro eq
+      apply hb
+      ext n
+      have term := congrArg (fun p : Polynomial R => (p.coeff n).coeff 1) (sub_eq_zero.mp eq)
+      have e : (C (B.coeff n) : R).coeff 0 = (C (A.coeff n) : R).coeff 1 := by
+        simpa only [coeff_C_mul, coeff_map, mul_comm (X : R), coeff_mul_X] using term.symm
+      rw [Polynomial.coeff_C_zero, Polynomial.coeff_C_of_ne_zero (by decide : (1:Nat) ≠ 0)] at e
+      simpa using e
+    · have comp (p : R) :
+          aeval V (p.map (C : K →+* R)) = aeval V p := by
+        simp only [aeval_def, eval₂_map]
+        rw [RingHom.ext_zmod ((algebraMap R (PowerSeries K)).comp C) (algebraMap K (PowerSeries K))]
+      rw [map_sub, map_mul, aeval_C, comp, comp, sub_eq_zero]
+      change aeval V A = ((X : R) : PowerSeries K) * aeval V B
+      rw [Polynomial.coe_X]
+      exact h
+
+/-- No finite prefix distinguishes the actual trace from a completion with neither rational
+orientation. These completions need not satisfy the Rule 30 evolution. -/
+theorem every_prefix_allows_neither_relation (N : Nat) :
+    ∃ V : PowerSeries (ZMod 2),
+      (∀ i < N, PowerSeries.coeff i V = PowerSeries.coeff i normalizedCenter) ∧
+      ∀ A B : Polynomial (ZMod 2), B ≠ 0 →
+        (B : PowerSeries (ZMod 2)) * V ≠ (A : PowerSeries (ZMod 2)) ∧
+        aeval V A ≠ PowerSeries.X * aeval V B := by
+  obtain ⟨V,hpref,htr⟩ := transcendental_completion N
+  exact ⟨V,hpref,fun A B hb =>
+    ⟨fun h => htr (algebraic_of_either_relation V A B hb (.inl h)),
+     fun h => htr (algebraic_of_either_relation V A B hb (.inr h))⟩⟩
+
+/- The approximation, gain-of-one and limit arguments in this section are adapted from
+Bropdrop/AI-Discovery v0.4.0-rc.1, studies/discovery-v/lean/PointedPolynomialExistence.lean. -/
+namespace DriverCompletion
+
+open PowerSeries
+variable {R : Type*} [CommRing R]
+
+private noncomputable def approximation (P : Polynomial R) : ℕ → PowerSeries R
+  | 0 => 0
+  | n+1 => PowerSeries.X * P.eval₂ PowerSeries.C (approximation P n)
+
+/-- One application of the implicit operator gains one power of PowerSeries.X. -/
+private theorem gains_one (P : Polynomial R) (U V : PowerSeries R) (n : ℕ)
+    (h : PowerSeries.X^n ∣ U-V) :
+    PowerSeries.X^(n+1) ∣ PowerSeries.X*P.eval₂ PowerSeries.C U - PowerSeries.X*P.eval₂ PowerSeries.C V := by
+  obtain ⟨B,hB⟩ := h
+  have he : U-V ∣ P.eval₂ PowerSeries.C U - P.eval₂ PowerSeries.C V := by
+    simpa only [Polynomial.eval_map] using Polynomial.sub_dvd_eval_sub U V (P.map PowerSeries.C)
+  obtain ⟨W,hW⟩ := he
+  use B*W
+  rw [← mul_sub,hW,hB,pow_succ]
+  ring
+
+private theorem approximation_step (P : Polynomial R) (n : ℕ) :
+    PowerSeries.X^n ∣ approximation P (n+1)-approximation P n := by
+  induction n with
+  | zero => simp
+  | succ n ih => exact gains_one P _ _ n ih
+
+private theorem coefficient_stable (P : Polynomial R) (i m : ℕ) (hm : i+1≤m) :
+    coeff i (approximation P m) = coeff i (approximation P (i+1)) := by
+  induction m, hm using Nat.le_induction with
+  | base => rfl
+  | succ m hm ih =>
+    have h := PowerSeries.X_pow_dvd_iff.mp (approximation_step P m) i (by omega)
+    rw [map_sub, sub_eq_zero] at h
+    exact h.trans ih
+
+private noncomputable def solution (P : Polynomial R) : PowerSeries R :=
+  PowerSeries.mk fun i => coeff i (approximation P (i+1))
+
+private theorem solution_accuracy (P : Polynomial R) (n : ℕ) :
+    PowerSeries.X^n ∣ solution P - approximation P n := by
+  apply PowerSeries.X_pow_dvd_iff.mpr
+  intro i hi
+  rw [map_sub,sub_eq_zero,solution,coeff_mk]
+  exact (coefficient_stable P i n (by omega)).symm
+
+private theorem solution_equation (P : Polynomial R) :
+    solution P = PowerSeries.X * P.eval₂ PowerSeries.C (solution P) := by
+  ext i
+  have delta := gains_one P (solution P) (approximation P i) i (solution_accuracy P i)
+  have h := PowerSeries.X_pow_dvd_iff.mp delta i (by omega)
+  rw [map_sub,sub_eq_zero] at h
+  simpa only [solution, coeff_mk, approximation] using h.symm
+
+
+/-- Every tested prefix is compatible with an infinite exact polynomial-driver solution of
+each prescribed degree strictly higher than the precision. -/
+theorem every_higher_degree_completion (N m : Nat) (hm : N < m) :
+    ∃ (P : Polynomial (ZMod 2)) (V : PowerSeries (ZMod 2)), P.natDegree = m ∧
+      V = PowerSeries.X * Polynomial.aeval V P ∧
+      ∀ i < N, coeff i V = coeff i normalizedCenter := by
+  obtain ⟨Q, hQ, fit⟩ := every_prefix_has_driver N
+  let P := Q + Polynomial.X^m
+  have deg : P.natDegree = m := by
+    dsimp [P]
+    rw [Polynomial.natDegree_add_eq_right_of_natDegree_lt (by simpa using lt_of_le_of_lt hQ hm),
+      Polynomial.natDegree_X_pow]
+  let V := solution P
+  have fixed : V = PowerSeries.X * Polynomial.aeval V P := solution_equation P
+  have truncated : PowerSeries.X^N ∣ series center - Polynomial.aeval normalizedCenter P := by
+    apply PowerSeries.X_pow_dvd_iff.mpr
+    intro i hi
+    rw [map_sub, sub_eq_zero]
+    simp only [P, map_add, map_pow, Polynomial.aeval_X]
+    rw [fit i hi]
+    have shift : normalizedCenter ^ m = (series center)^m * PowerSeries.X^m := by
+      rw [normalizedCenter, mul_comm, mul_pow]
+    rw [shift, PowerSeries.coeff_mul_X_pow', ite_eq_right (by omega), add_zero]
+  have residual : PowerSeries.X^N ∣ normalizedCenter - PowerSeries.X * Polynomial.aeval normalizedCenter P := by
+    rw [normalizedCenter, ← mul_sub]
+    exact dvd_mul_of_dvd_right truncated _
+  have close (k : Nat) (hk : k ≤ N) : PowerSeries.X^k ∣ normalizedCenter - V := by
+    induction k with
+    | zero => simp
+    | succ k ih =>
+      have more := gains_one P normalizedCenter V k (ih (by omega))
+      change PowerSeries.X^(k+1) ∣ PowerSeries.X * Polynomial.aeval normalizedCenter P -
+        PowerSeries.X * Polynomial.aeval V P at more
+      rw [← fixed] at more
+      have sum := dvd_add ((pow_dvd_pow PowerSeries.X hk).trans residual) more
+      simpa using sum
+  refine ⟨P,V,deg,fixed,fun i hi => ?_⟩
+  have h := PowerSeries.X_pow_dvd_iff.mp (close N le_rfl) i hi
+  exact (sub_eq_zero.mp (by simpa only [map_sub] using h)).symm
+
+end DriverCompletion
 
 end Rule30Submission

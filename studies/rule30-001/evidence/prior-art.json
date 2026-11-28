@@ -1,0 +1,107 @@
+{
+  "snapshot": "2026-11-28T04:41:39Z",
+  "registry_fields": [
+    "title",
+    "abstract",
+    "headlines"
+  ],
+  "match_rule": "case-insensitive literal substring",
+  "registry_matches": {
+    "rational inverse": [],
+    "series reversion": [],
+    "compositional inverse": [],
+    "polynomial driver": [],
+    "repunit": [],
+    "masked jen": [
+      "R30-20261023-7a9ed3",
+      "R30-20261026-c389d5",
+      "R30-20261026-4d375d",
+      "R30-20261026-196859",
+      "R30-20261026-d611aa",
+      "R30-20261027-c137e0",
+      "R30-20261027-317c64",
+      "R30-20261112-c97d56",
+      "R30-20261122-a963b5",
+      "R30-20261122-f1c87a",
+      "R30-20261124-6af182",
+      "R30-20261023-521830",
+      "R30-20261123-e99565",
+      "R30-20261127-20bf8c"
+    ],
+    "run-end": [
+      "R30-20261110-21dc25",
+      "R30-20261111-15cfcd",
+      "R30-20261123-b2be99",
+      "R30-20261126-744811",
+      "R30-20261126-97edd5"
+    ],
+    "dyadic pulse": [
+      "R30-20261120-7d87d3"
+    ],
+    "source arrivals": [
+      "R30-20261124-6af182"
+    ],
+    "transient + period": [
+      "R30-20261125-8d0638"
+    ],
+    "linear recurrence": [
+      "R30-20261125-3041db"
+    ],
+    "weighted automaton": [
+      "R30-20261125-742d30"
+    ]
+  },
+  "kit_matches": {
+    "5fb591588cfa869bfdc47946799b5ddd70a903d1": {
+      "compositional inverse": [],
+      "polynomial driver": [],
+      "repunit": [],
+      "run-end": [],
+      "run end": [
+        "equivalents/Rule30Equivalents/OneTapeRegular.lean"
+      ],
+      "dyadic center pulses": []
+    },
+    "ea5d70e876555d4dc858551efc504c1673cf969c": {
+      "compositional inverse": [],
+      "polynomial driver": [],
+      "repunit": [],
+      "run-end": [
+        "lean/README.md",
+        "lean/Ruliology/CellularAutomata/Rule30DensityMixtures.lean",
+        "lean/Ruliology/CellularAutomata/Rule30DensityOneHistory.lean",
+        "lean/Ruliology/CellularAutomata/Rule30DensityPolygon.lean",
+        "lean/Ruliology/CellularAutomata/Rule30DensitySharpness.lean",
+        "lean/Ruliology/CellularAutomata/Rule30SourceDensityCorners.lean",
+        "lean/Ruliology/CellularAutomata/Rule30SourceDensityRegion.lean",
+        "lean/Ruliology/CellularAutomata/Rule30SourceObservables.lean"
+      ],
+      "run end": [
+        "equivalents/Rule30Equivalents/OneTapeRegular.lean",
+        "lean/README.md",
+        "lean/Ruliology/CellularAutomata/Rule30DensityPolygon.lean",
+        "lean/Ruliology/CellularAutomata/Rule30FlankingSources.lean",
+        "lean/Ruliology/CellularAutomata/Rule30SourceDensityCorners.lean"
+      ],
+      "dyadic center pulses": [
+        "lean/Ruliology/CellularAutomata/Rule30EdgeSourcePulse.lean"
+      ]
+    }
+  },
+  "web_queries": [
+    "Rule 30 center column compositional inverse generating function rational reversion",
+    "Rule 30 half-line parity run ends right neighbor parity source",
+    "rational function field extension degree degree-one compositional inverse",
+    "formal power series compositional inverse f=xP(f) Lagrange inversion",
+    "Erica Jen aperiodicity Rule 30 Rowland and Yassawi linear cellular automata"
+  ],
+  "literature": [
+    "https://doi.org/10.1007/BF01010579",
+    "https://doi.org/10.1016/0167-2789(90)90169-P",
+    "https://ericrowland.github.io/papers/Local_nested_structure_in_rule_30.pdf",
+    "https://doi.org/10.1016/j.aam.2014.10.002",
+    "https://doi.org/10.1007/s00605-020-01393-9",
+    "https://pages.stat.wisc.edu/~callan/notes/lagrange_schroder/lagrange_schroder.pdf"
+  ],
+  "scope": "Selected search terms, catalog comparisons and public sources. This record cannot certify historical priority."
+}

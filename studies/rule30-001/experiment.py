@@ -107,6 +107,10 @@ def main():
     center = [(row >> t) & 1 for t, row in enumerate(rows)]
     assert center[:20] == [1,1,0,1,1,1,0,0,1,1,0,0,0,1,0,1,1,0,0,1]
     assert all(row & 2 for row in rows[1:])
+    for t, (row, following) in enumerate(zip(rows, rows[1:])):
+        future_left = (following & ((1 << (t+2))-1)).bit_count() % 2
+        internal_ends = (row & ~(row >> 1) & ((1 << t)-1)).bit_count() % 2
+        assert future_left ^ internal_ends == (1-center[t]) * ((row >> (t+1)) & 1)
     series = sum(bit << t for t, bit in enumerate(center))
     fits = []
     for n in [8, 16, 32, 64, 128, 256, 512, 1024]:
@@ -139,7 +143,7 @@ def main():
                     count += 1
     print(json.dumps(dict(chronological_ascii_sha256=hashlib.sha256(
         ''.join(map(str, center)).encode('ascii')).hexdigest(),
-        center_bits=len(rows), literal_rows=129, finite_window_checks=count,
+        center_bits=len(rows), half_line_parity_steps=len(rows)-1, literal_rows=129, finite_window_checks=count,
         rational_inverse_rank=rank_checks, polynomial_driver_fits=fits), indent=2))
 
 
