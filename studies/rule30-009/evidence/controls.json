@@ -1,0 +1,60 @@
+[
+  {
+    "I": 8,
+    "J": 8,
+    "B": 10,
+    "cut": 4,
+    "strip_lengths": [
+      132,
+      324
+    ],
+    "post_cut_parities": [
+      1,
+      0
+    ],
+    "actual_late_shell": 0,
+    "first_local_mismatches": [
+      87,
+      88
+    ],
+    "gate_values": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ]
+  },
+  {
+    "I": 10,
+    "J": 10,
+    "B": 12,
+    "cut": 7,
+    "strip_lengths": [
+      516,
+      1284
+    ],
+    "post_cut_parities": [
+      1,
+      1
+    ],
+    "actual_late_shell": 1,
+    "first_local_mismatches": [
+      324,
+      329
+    ],
+    "gate_values": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        1
+      ]
+    ]
+  }
+]

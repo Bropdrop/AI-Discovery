@@ -14,6 +14,7 @@ David Boyd (GitHub Bropdrop) directed this research. OpenAI Codex developed the 
 | [006](../rule30-006/README.md) and [its addendum](../rule30-006-transfer/README.md) | All-budget constraints on an enriched trace, plus cross-period white-run restrictions at a fixed west half. | A center prefix fails to determine the masked right trace. The manuscripts preserve counterexamples, including periodic candidates satisfying the local conditions. |
 | [007](../rule30-007/README.md) | Finite Hankel rank, rationality and eventual periodicity coincide. Infinitely many distinct dyadic discrepancy streams suffice. The singleton supplies a lower triangular spatial matrix on selected scales. A future-cone rank deficit forces actual distinct center streams. | A genuine subsequent nonlinear layer can cancel infinitely many candidate comparisons simultaneously. |
 | [008](../rule30-008/README.md) | Principal restriction, shortest-cycle singularity, extraction of a singular singleton by changing the reference, and the even-gap late-cone identity. | The causal source intervals could still have the odd-first, even-later parity pattern. An odd-gap counterexample and the matched boundary probes of Rule 102 delimit the argument. |
+| [009](README.md) | Rule-specific two-tick gate, explicit onset for the short left-diagonal clock and a pointwise common prefix for two source-reading strips. | An actual unmatched gate can still cancel in the total parity of the remaining strips. |
 
 Each linked study retains its sources, chronology, controls, qualified statements and failed routes. The individual study manuscripts give the provenance of imported facts and the limits of historical originality. The cumulative Git bundle preserves the reachable Git history of this research branch, including older archive objects.
 
@@ -28,16 +29,18 @@ flowchart TD
   T["Five taps of three dyadic Rule 150 strides"] --> L
   X["OPEN: even first shell or odd later shell for each onset and period test"] --> S["Same-class zero diagonal after choosing reference"]
   L --> S
-  G["Change of reference; shortest cycle on a principal submatrix"] --> S
+  G["Change of reference and shortest cycle on a principal submatrix"] --> S
   S --> Q["Singular selected source matrix"]
   Q --> D["Full cancellation contradicts selected-scale rank bound"]
   D --> F["Dyadic discrepancies cannot form the finite family required by periodicity"]
   F --> P["Official singleton center nonperiodicity"]
 ```
 
-The graph certificate is an alternative route to a zero diagonal. The formal shell implication uses the change-of-reference identity directly. A collision of two complete dyadic discrepancy streams gives a temporal period on a tail; conversely, eventual periodicity yields a late periodic exponent class. The algebraic and ancestral branches supply independent restrictions and adversarial controls. Their theorems need no invented implication to the open shell assertion.
+The 009 reduction puts the unproved input into two strips. The two-tick Rule 30 factorization transports each ray sample. The short-period onset synchronizes a growing prefix. The surviving tail parities give the shell bit after adding the known diagonal indicator. [Full 009 proof and dependency map](README.md)
 
-The [machine-readable dependency index](evidence/dependencies.json) records **every local declaration** of four maximal preserved Lean assemblies. Keys 004, 006, 006-transfer and 008 cover studies 001–004, 005–006, the 006 addendum, and 007–008 respectively. Each node identifies whether it is a theorem and lists its local dependencies in both its type and proof or defining expression. Private lemmas and generated declarations are included. Dependencies belonging to the imported Wolfram kit and Mathlib are covered by the historical transitive axiom audits. The [theorem index](evidence/theorem-index.tsv) identifies the theorems used transitively by the verified shell-to-prize implication and the side results retained for alternative routes and controls. [Index builder](index_baselines.py) · [Lean extractor](DependencyIndex.lean)
+The graph certificate is an alternative route to a zero diagonal. The formal shell implication uses the change-of-reference identity directly. A collision of two complete dyadic discrepancy streams gives a temporal period on a tail. Conversely, eventual periodicity yields a late periodic exponent class. The algebraic and ancestral branches supply independent restrictions and adversarial controls. Their theorems need no invented implication to the open shell assertion.
+
+The [machine-readable dependency index](evidence/dependencies.json) records **every local declaration** of four maximal preserved Lean assemblies. Keys 004, 006, 006-transfer and 008 cover studies 001–004, 005–006, the 006 addendum, and 007–008 respectively. Each node identifies whether it is a theorem and lists its local dependencies in both its type and proof or defining expression. Private lemmas and generated declarations are included. Dependencies belonging to the imported Wolfram kit and Mathlib are covered by the historical transitive axiom audits. The [theorem index](evidence/theorem-index.tsv) identifies the theorems used transitively by the verified shell-to-prize implication and the side results retained for alternative routes and controls. Its 009 entries are classified against the strip-mismatch implication. The [009 assembly](evidence/dependencies-009.json) adds the full type-and-proof graph for that stage. [Index builder](index_baselines.py) · [Lean extractor](DependencyIndex.lean)
 
 ## Preservation and reproduction
 
