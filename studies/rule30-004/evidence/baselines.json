@@ -1,0 +1,32 @@
+{
+  "checked_utc": "2026-11-28T06:31:27.733811+00:00",
+  "baselines": [
+    {
+      "pr": "https://github.com/Bropdrop/AI-Discovery/pull/5",
+      "head": "a1456a3eeb0752a9063a23261ed51f987e6c989c",
+      "tree": "e119b4b05b2526ea446f1b201abf244e9286f99d",
+      "status": "open draft",
+      "manifest_url": "https://raw.githubusercontent.com/Bropdrop/AI-Discovery/a1456a3eeb0752a9063a23261ed51f987e6c989c/studies/rule30-001/SHA256SUMS",
+      "manifest_sha256": "a5ef309ed4011ea5be023354de5c911273794fa308ef1cf45073b064c38a7cd7",
+      "entries": 13
+    },
+    {
+      "pr": "https://github.com/Bropdrop/AI-Discovery/pull/6",
+      "head": "90bf6b6c3a27110a0fba75a56585f044e27d44e1",
+      "tree": "7018b5bb3b3b6534724ec61567b81221426bb4c4",
+      "status": "open draft",
+      "manifest_url": "https://raw.githubusercontent.com/Bropdrop/AI-Discovery/90bf6b6c3a27110a0fba75a56585f044e27d44e1/studies/rule30-002/SHA256SUMS",
+      "manifest_sha256": "c0a16a6dcdc3ced1c4e463bcf9da126a70b22913eb094fd36654efaa5c3a04e5",
+      "entries": 18
+    },
+    {
+      "pr": "https://github.com/Bropdrop/AI-Discovery/pull/7",
+      "head": "b386846c6a618a22a751763ec4792969fb4b2637",
+      "tree": "22737bff026518a0e3d958ac5adf8c5749fcbbe8",
+      "status": "open draft",
+      "manifest_url": "https://raw.githubusercontent.com/Bropdrop/AI-Discovery/b386846c6a618a22a751763ec4792969fb4b2637/studies/rule30-003/SHA256SUMS",
+      "manifest_sha256": "f568a9df77a317d13343104344bf87671a7d99396b7b75ef90edf559b13900d5",
+      "entries": 16
+    }
+  ]
+}
