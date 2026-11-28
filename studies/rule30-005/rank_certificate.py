@@ -20,7 +20,7 @@ def window(seed, radius):
 
 def graph(budget, radius):
     witnesses = {}
-    for n in range(budget + 1):
+    for n in range(min(budget, 2 * radius + 1) + 1):
         for seed in combinations(range(2 * radius + 1), n):
             word = window(seed, radius)
             witnesses.setdefault(word, tuple(i - radius for i in seed))
@@ -68,7 +68,30 @@ def obstruction(outgoing, live, radius, witnesses):
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--source", type=Path, default=Path(__file__).with_name("Rule30Submission.lean"))
+    parser.add_argument("--classify", nargs=2, type=int, metavar=("BUDGET", "MEMORY"),
+                        help="construct a rank or return a positive-weight cycle at this depth")
     args = parser.parse_args()
+    if args.classify is not None:
+        budget, radius = args.classify
+        if budget < 0 or radius < 0:
+            parser.error("budget and memory must be nonnegative")
+        if radius == 0:
+            result = {"budget": budget, "memory": 0}
+            if budget == 0:
+                result["rank"] = [0]
+            else:
+                result["obstructing_cycle"] = [{"readings": "1", "seed": [0]}]
+        else:
+            words, outgoing, incoming = graph(budget, radius)
+            ranks, live = potential(outgoing, incoming, radius)
+            result = {"budget": budget, "memory": radius, "distinct_edges": len(words)}
+            if live:
+                result["obstructing_cycle"] = obstruction(outgoing, live, radius, words)
+            else:
+                assert all(ranks[w >> 1] >= (w >> radius) + ranks[w % (1 << radius)] for w in words)
+                result.update(maximum_rank=max(ranks), rank=ranks)
+        print(json.dumps(result, sort_keys=True))
+        return
     receipt = {}
     for r in (13, 14):
         words, outgoing, incoming = graph(5, r)
