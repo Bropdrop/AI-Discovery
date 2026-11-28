@@ -1,0 +1,15 @@
+two_tick_gate
+identifies_rule
+gate_characterizes_rule
+controls_fail_gate
+gate_transport
+ray_step
+ray_segment
+short_clock_onset
+shared_short_clock
+shared_boundary_sample
+shared_gate_prefix
+readout_without_prefix
+shell_strip_identity
+problem1_of_strip_mismatch
+local_difference_can_cancel

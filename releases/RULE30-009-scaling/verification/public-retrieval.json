@@ -1,0 +1,30 @@
+{
+  "checked_utc": "2026-11-28T16:41:57.743669+00:00",
+  "source_commit": "967b4909220650c2e2aaa96716ae7ce425ee66d7",
+  "archive_commit": "91677cde06fa3a1c8f9506d7adc4b2363375693d",
+  "files": {
+    "SHA256SUMS": {
+      "bytes": 270,
+      "sha256": "97a58b7c2d58c07a1dcbe4313d3666dee0ff4d6edc87ead576d4357467799c24",
+      "url": "https://raw.githubusercontent.com/Bropdrop/AI-Discovery/91677cde06fa3a1c8f9506d7adc4b2363375693d/releases/RULE30-009-scaling/SHA256SUMS"
+    },
+    "RULE30-009-scaling.bundle": {
+      "bytes": 28301165,
+      "sha256": "57d0c8954e4532c1d1e16d3fd28cfb04ed2981886b466d9d523a031da4b8629c",
+      "url": "https://raw.githubusercontent.com/Bropdrop/AI-Discovery/91677cde06fa3a1c8f9506d7adc4b2363375693d/releases/RULE30-009-scaling/RULE30-009-scaling.bundle"
+    },
+    "RULE30-009-scaling-evidence.zip": {
+      "bytes": 3260584,
+      "sha256": "473b43090ee5ba9cbcf4eb3ce5c46ee1e4708c6dcd87d1048219b8915b6ddad7",
+      "url": "https://raw.githubusercontent.com/Bropdrop/AI-Discovery/91677cde06fa3a1c8f9506d7adc4b2363375693d/releases/RULE30-009-scaling/RULE30-009-scaling-evidence.zip"
+    },
+    "SOURCE_COMMIT": {
+      "bytes": 41,
+      "sha256": "48954f342ff987113a007214bdb1f1509f92d8838b9eb505473da0db92eaf680",
+      "url": "https://raw.githubusercontent.com/Bropdrop/AI-Discovery/91677cde06fa3a1c8f9506d7adc4b2363375693d/releases/RULE30-009-scaling/SOURCE_COMMIT"
+    }
+  },
+  "restored_head": "967b4909220650c2e2aaa96716ae7ce425ee66d7",
+  "fsck": true,
+  "all_study_manifests_verified_in_both_archives": true
+}

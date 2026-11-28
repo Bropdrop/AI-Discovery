@@ -1,0 +1,40 @@
+{
+  "checked_utc": "2026-11-28T15:51:29.707019+00:00",
+  "parent": "73565e7ebdf5952b5974c9b13ad8b55a3899a63f",
+  "preservation_before_new_research": "68da19aba2734a96579fa6bffe494730350f39fe",
+  "assembled_sha256": "7c4d32d07b8b63829ceb132d4fab63747000b257e02e1165352356b79646481f",
+  "lean": "4.35.0",
+  "kit": "5fb591588cfa869bfdc47946799b5ddd70a903d1",
+  "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "verification": {
+    "primary": {
+      "claim": "partial",
+      "verdict": "pass",
+      "headlines": 15,
+      "replay": {
+        "constants": 547,
+        "ok": true
+      },
+      "verifiedTargets": [],
+      "newAxioms": [],
+      "standalone_kernel": true
+    },
+    "independent": {
+      "claim": "partial",
+      "verdict": "pass",
+      "headlines": 15,
+      "replay": {
+        "constants": 547,
+        "ok": true
+      },
+      "verifiedTargets": [],
+      "newAxioms": [],
+      "standalone_kernel": true
+    }
+  },
+  "credits": [
+    "David Boyd (Bropdrop), research direction",
+    "OpenAI Codex, mathematical investigation, code, verification and preservation",
+    "Wolfram Rule30PrizeKit and cited contributors, established results and verifier"
+  ]
+}

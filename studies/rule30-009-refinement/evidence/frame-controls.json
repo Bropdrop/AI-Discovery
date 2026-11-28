@@ -1,0 +1,56 @@
+[
+  {
+    "exponents": [
+      8,
+      8,
+      10
+    ],
+    "lengths": [
+      132,
+      324
+    ],
+    "lag": 384,
+    "short_endpoint": 0,
+    "bridge": 0,
+    "long_endpoint": 1,
+    "overlap": 0,
+    "residual": 1,
+    "total": 1
+  },
+  {
+    "exponents": [
+      10,
+      10,
+      12
+    ],
+    "lengths": [
+      516,
+      1284
+    ],
+    "lag": 1536,
+    "short_endpoint": 0,
+    "bridge": 1,
+    "long_endpoint": 0,
+    "overlap": 1,
+    "residual": 1,
+    "total": 0
+  },
+  {
+    "exponents": [
+      8,
+      10,
+      12
+    ],
+    "lengths": [
+      324,
+      1092
+    ],
+    "lag": 1536,
+    "short_endpoint": 1,
+    "bridge": 1,
+    "long_endpoint": 1,
+    "overlap": 0,
+    "residual": 0,
+    "total": 0
+  }
+]
