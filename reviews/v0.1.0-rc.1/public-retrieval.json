@@ -1,0 +1,33 @@
+{
+  "review_version": "v0.1.0-rc.1",
+  "recorded_utc": "2026-11-28T01:31:35+00:00",
+  "repository": "https://github.com/Bropdrop/AI-Discovery",
+  "review_branch": "review/governed-discovery-v0.1.0-rc.1",
+  "public_checkout": "3d558da9173adafd342611f00404bda14d2bcfb7",
+  "bundled_source": "769c3f82d032df1d0eaa4eb75ddf14d49818ef16",
+  "retrieval": "HTTPS clone with Git credential helpers disabled. Separate HTTPS GETs downloaded both evidence assets without an Authorization header.",
+  "assets": [
+    {
+      "file": "AI-Discovery-v0.1.0-rc.1.zip",
+      "bytes": 562338,
+      "sha256": "a0c016866b6f3e795ac93e2e1f881506650c40c9c9987795b070a7734858b619",
+      "retrieved_utc": "2026-11-28T01:28:08+00:00",
+      "url": "https://raw.githubusercontent.com/Bropdrop/AI-Discovery/3d558da9173adafd342611f00404bda14d2bcfb7/releases/v0.1.0-rc.1/AI-Discovery-v0.1.0-rc.1.zip"
+    },
+    {
+      "file": "AI-Discovery-v0.1.0-rc.1.bundle",
+      "bytes": 515969,
+      "sha256": "4942739c43060d293ef5f2dae3548bfe49085159789f4a9b0117030a47ae66bb",
+      "retrieved_utc": "2026-11-28T01:28:08+00:00",
+      "url": "https://raw.githubusercontent.com/Bropdrop/AI-Discovery/3d558da9173adafd342611f00404bda14d2bcfb7/releases/v0.1.0-rc.1/AI-Discovery-v0.1.0-rc.1.bundle"
+    }
+  ],
+  "archive_files_compared_to_bundle": 137,
+  "replay_input": "The source files from the anonymous public checkout and the same pinned compiled Mathlib dependencies used for the first run.",
+  "lean_version": "4.33.1",
+  "replay_start_utc": "2026-11-28T01:27:26+00:00",
+  "replay_end_utc": "2026-11-28T01:31:27+00:00",
+  "modules_replayed": 61,
+  "theorem_declarations_audited": 1564,
+  "transitive_axioms_match_original_audit": true
+}
