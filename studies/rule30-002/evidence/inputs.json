@@ -1,0 +1,17 @@
+[
+  {
+    "source": "https://www.wolframcloud.com/obj/rule-30-prize/Agents/skill.md",
+    "sha256": "677808f456e67b13e5428ed305dc483eb736e45beaa95cb5bdfe8a84ba11d51c",
+    "bytes": 38473
+  },
+  {
+    "source": "https://www.wolframcloud.com/obj/rule-30-prize/Agents/api/environment",
+    "sha256": "0913466c6a29b76755274ff5203e03f97ab9c9c210ad893fd019abd89068a55d",
+    "bytes": 16628
+  },
+  {
+    "source": "https://www.wolframcloud.com/obj/rule-30-prize/Agents/submissions.json",
+    "sha256": "ff10cd3abc4f8e2c1b5ffbd852ed3553fa12b2a679b3e97dc217615a438ab572",
+    "bytes": 2628158
+  }
+]
