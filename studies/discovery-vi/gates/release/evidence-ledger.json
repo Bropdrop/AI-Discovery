@@ -1,0 +1,2624 @@
+{
+  "actors": {
+    "archived-checker": {
+      "kind": "agent",
+      "principal": "discovery-iii-release-checker",
+      "roles": [
+        "checker"
+      ]
+    },
+    "cartier-dossier-checker": {
+      "kind": "agent",
+      "principal": "discovery-vi-cartier-dossier",
+      "roles": [
+        "checker"
+      ]
+    },
+    "curator": {
+      "kind": "agent",
+      "principal": "discovervi-independent-curator",
+      "roles": [
+        "assessor",
+        "checker",
+        "historian"
+      ]
+    },
+    "descent-dossier-checker": {
+      "kind": "agent",
+      "principal": "discovery-vi-descent-dossier",
+      "roles": [
+        "checker"
+      ]
+    },
+    "finiteness-dossier-checker": {
+      "kind": "agent",
+      "principal": "discovery-vi-finiteness-dossier",
+      "roles": [
+        "checker"
+      ]
+    },
+    "limits-dossier-checker": {
+      "kind": "agent",
+      "principal": "discovery-vi-limits-dossier",
+      "roles": [
+        "checker"
+      ]
+    },
+    "mixed-dossier-checker": {
+      "kind": "agent",
+      "principal": "discovery-vi-mixed-dossier",
+      "roles": [
+        "checker"
+      ]
+    },
+    "named-claims-integrator": {
+      "kind": "agent",
+      "principal": "discovery-vi-release-integrator",
+      "roles": [
+        "checker"
+      ]
+    },
+    "no-holes-dossier-checker": {
+      "kind": "agent",
+      "principal": "discovery-vi-no-holes-dossier",
+      "roles": [
+        "checker"
+      ]
+    },
+    "operator": {
+      "kind": "agent",
+      "principal": "discovervi-blinded-operator",
+      "roles": [
+        "checker"
+      ]
+    },
+    "operator-dossier-checker": {
+      "kind": "agent",
+      "principal": "discovery-vi-operator-dossier",
+      "roles": [
+        "checker"
+      ]
+    },
+    "owner": {
+      "kind": "owner",
+      "principal": "Bropdrop",
+      "roles": [
+        "owner"
+      ]
+    },
+    "prefix-dossier-checker": {
+      "kind": "agent",
+      "principal": "discovery-vi-prefix-dossier",
+      "roles": [
+        "checker"
+      ]
+    },
+    "valuation-witnesses-dossier-checker": {
+      "kind": "agent",
+      "principal": "discovery-vi-valuation-witnesses-dossier",
+      "roles": [
+        "checker"
+      ]
+    },
+    "valuations-dossier-checker": {
+      "kind": "agent",
+      "principal": "discovery-vi-valuations-dossier",
+      "roles": [
+        "checker"
+      ]
+    },
+    "values-dossier-checker": {
+      "kind": "agent",
+      "principal": "discovery-vi-values-dossier",
+      "roles": [
+        "checker"
+      ]
+    },
+    "vi-replay": {
+      "kind": "agent",
+      "principal": "discovery-vi-clean-build-verifier",
+      "roles": [
+        "checker"
+      ]
+    }
+  },
+  "objects": {
+    "counterexample": {
+      "path": "studies/discovery-vi/gates/evidence/degree73-witness.json",
+      "sha256": "d7e6b2c63f0f60b2ffba0289a9811acf0438266d1c545565df9e21d3d9b29893"
+    },
+    "hanna-lean": {
+      "path": "studies/discovery-vi/gates/evidence/OEISFamily.lean",
+      "sha256": "e3bad6f1a6fdedf8763afb4e421b1db0577f960cba8c3184dffc47dbaac2c528"
+    },
+    "history": {
+      "path": "studies/discovery-vi/gates/evidence/hanna-history.json",
+      "sha256": "789e5b062c31059b7ebae1497f3162cc8c540cd3f82e3cb75f7b32e1909bd0fe"
+    },
+    "lean": {
+      "path": "studies/discovery-vi/gates/evidence/BlindUnivariate.lean",
+      "sha256": "4d0d9f1ffdb898a29ab838b4b2837113af765b91051ca60a6a54eff15fc1e4a6"
+    },
+    "named_replay": {
+      "path": "studies/discovery-vi/gates/evidence/model-replay.txt",
+      "sha256": "213c4f224dc507c9bd180d41cb652b6e8075209c25f1619f8723af81187ea567"
+    },
+    "oa": {
+      "path": "studies/discovery-vi/gates/evidence/A368635.seq",
+      "sha256": "ac69eddc38eb39825cfb0bd2fc39f58751d3d2eb332c02f9ad197716f694aa21"
+    },
+    "operator_replay": {
+      "path": "studies/discovery-vi/gates/evidence/original-model-replay.txt",
+      "sha256": "4f032e9e45d05755b02be082690dd411cde57e523153f675cf5bcbe2dd427b61"
+    },
+    "operator_sources": {
+      "path": "studies/discovery-vi/gates/evidence/operator-source-hashes.json",
+      "sha256": "ec5917850a616015b2f0fcf7eb12595d40b525569ae3495978eeec8339202ba7"
+    },
+    "primary-replay": {
+      "path": "studies/discovery-vi/gates/evidence/prior-release-replay.txt",
+      "sha256": "367eec1556a6d5a4d9b3b0e698430bb2dde9c5e9353bac9922758a73dc6e6073"
+    },
+    "registry/claims.json": {
+      "path": "registry/claims.json",
+      "sha256": "1e4a51234e42a1806208cb8e39d9eefd28e3115c35ba3575e06acde0ead46e9b"
+    },
+    "repeat-manifest": {
+      "path": "studies/discovery-vi/gates/evidence/iv-source-manifest.json",
+      "sha256": "8cceedb25b8bac08038bb451aadc6b527f10b0d1eb4f388655cd32aa1c7c0067"
+    },
+    "repeat-replay": {
+      "path": "studies/discovery-vi/gates/evidence/independent-IV-replay.txt",
+      "sha256": "d5586aa58d3bad36e140d3980cfa15e3bbd3f0137ce5510d3ce958b82f0ea625"
+    },
+    "source": {
+      "path": "studies/discovery-vi/gates/evidence/A826340.seq",
+      "sha256": "4e607184824ee53002c6b02646d7579bce15b8860be576b9a89f5b183bd362a5"
+    },
+    "studies/discovery-vi/blind/curator/private/gold.json": {
+      "path": "studies/discovery-vi/blind/curator/private/gold.json",
+      "sha256": "430fa11165d8d7ac0d1600d56cadc55405789164abcf8518636feb2deca53ccb"
+    },
+    "studies/discovery-vi/blind/curator/public/seq/A837/A837358.seq": {
+      "path": "studies/discovery-vi/blind/curator/public/seq/A837/A837358.seq",
+      "sha256": "addb15b87c457fa8d60726e9fb2a10a29f7589a3174b377f4d9e78b576c577e4"
+    },
+    "studies/discovery-vi/blind/curator/public/seq/A839/A839884.seq": {
+      "path": "studies/discovery-vi/blind/curator/public/seq/A839/A839884.seq",
+      "sha256": "8b6534618c72abd97b1aee273e1a3469f344ddf5ba425533fc52464a12e70f48"
+    },
+    "studies/discovery-vi/blind/curator/public/seq/A858/A858214.seq": {
+      "path": "studies/discovery-vi/blind/curator/public/seq/A858/A858214.seq",
+      "sha256": "f51e07b29ca0b98e9149877030a3d04c676e7eda8d09f81e8dbbce7a76f893ea"
+    },
+    "studies/discovery-vi/blind/curator/public/seq/A874/A874096.seq": {
+      "path": "studies/discovery-vi/blind/curator/public/seq/A874/A874096.seq",
+      "sha256": "855f59de529c19d06fedacbc2b3564318d8336c27cdcbbd5e4e8926bb27a421b"
+    },
+    "studies/discovery-vi/blind/curator/public/targets.json": {
+      "path": "studies/discovery-vi/blind/curator/public/targets.json",
+      "sha256": "4a81a0195a1b3e83c2a0665ca75701ac3316c29ba7971066a9c0777022492046"
+    },
+    "studies/discovery-vi/blind/operator/research/verification.txt": {
+      "path": "studies/discovery-vi/blind/operator/research/verification.txt",
+      "sha256": "ed4aea078c24154528d522279702869173223261b244e74e10c0ac7a52e799d7"
+    },
+    "studies/discovery-vi/classification/finite-drivers.md": {
+      "path": "studies/discovery-vi/classification/finite-drivers.md",
+      "sha256": "553260121792d9cd1b958d98b5ba99d6d70bfdd2c0b09fe0f4d72189adb7211f"
+    },
+    "studies/discovery-vi/classification/no-holes.md": {
+      "path": "studies/discovery-vi/classification/no-holes.md",
+      "sha256": "baf78cf61808e75e61d4407fd2f8aef882f6566d4941195a77f8aa2534a24106"
+    },
+    "studies/discovery-vi/classification/observable-classes.md": {
+      "path": "studies/discovery-vi/classification/observable-classes.md",
+      "sha256": "047fa7b6b82268c9844186ad59e0124342527587fb3f4d6388dc375efdbbe57e"
+    },
+    "studies/discovery-vi/classification/prime-repunit-rigidity.md": {
+      "path": "studies/discovery-vi/classification/prime-repunit-rigidity.md",
+      "sha256": "2e4627c2fc49a51663d7fe394328a6e4cf08d4a9f4d996046f560634b1d7b32e"
+    },
+    "studies/discovery-vi/dossiers/cartier/verification/clean-replay.txt": {
+      "path": "studies/discovery-vi/dossiers/cartier/verification/clean-replay.txt",
+      "sha256": "021ff8054b2df948dcf615f550e78143202fd8d650a10b92e26cf150baa87173"
+    },
+    "studies/discovery-vi/dossiers/cartier/verification/inputs.json": {
+      "path": "studies/discovery-vi/dossiers/cartier/verification/inputs.json",
+      "sha256": "06008d55b5f2212c9de4ccced226e189739312d3869c18d49fa6a972a5756795"
+    },
+    "studies/discovery-vi/dossiers/descent/verification/foreign-prefix-replay.txt": {
+      "path": "studies/discovery-vi/dossiers/descent/verification/foreign-prefix-replay.txt",
+      "sha256": "9e0946ef7d26d5d4a5e78a1470747696bb0a1366aabedecd250a1370602af77f"
+    },
+    "studies/discovery-vi/dossiers/descent/verification/foreign-source-replay.txt": {
+      "path": "studies/discovery-vi/dossiers/descent/verification/foreign-source-replay.txt",
+      "sha256": "aca3420a8775fa4a1aa804a8cb52320f10b29ea50c285d4f3708062edc7ea027"
+    },
+    "studies/discovery-vi/dossiers/finiteness/verification/full-kernel.txt": {
+      "path": "studies/discovery-vi/dossiers/finiteness/verification/full-kernel.txt",
+      "sha256": "e9d95a2624618be038fc86ccc9f948458a6c946350baa43fcffe3fedf558bacf"
+    },
+    "studies/discovery-vi/dossiers/limits/verification/limitations-replay.txt": {
+      "path": "studies/discovery-vi/dossiers/limits/verification/limitations-replay.txt",
+      "sha256": "51879b281d7bf4195a1e08b7a9dc34f3928adf8b3b24b0527c05c7a19843dc7a"
+    },
+    "studies/discovery-vi/dossiers/mixed/verification/replay.txt": {
+      "path": "studies/discovery-vi/dossiers/mixed/verification/replay.txt",
+      "sha256": "a43b4f51716d013d006d86121ccf17fb5410205d09799a7a3280a6ee48f1d4ad"
+    },
+    "studies/discovery-vi/dossiers/no-holes/verification/full-kernel.txt": {
+      "path": "studies/discovery-vi/dossiers/no-holes/verification/full-kernel.txt",
+      "sha256": "66f526663d22f6af7d7c62fd14b98c0b609f2e7193925e253edac33b83684a44"
+    },
+    "studies/discovery-vi/dossiers/prefix/verification/combined-replay.txt": {
+      "path": "studies/discovery-vi/dossiers/prefix/verification/combined-replay.txt",
+      "sha256": "9c47a51954276e136d093ba312bc14a963d363e3b020ed7e7e49f2e3a4b72c91"
+    },
+    "studies/discovery-vi/dossiers/valuation-witnesses/verification/full-kernel.txt": {
+      "path": "studies/discovery-vi/dossiers/valuation-witnesses/verification/full-kernel.txt",
+      "sha256": "71095c939ff92341061190b2f6445275cdcf66eb1d77792cd1774ff8856695c7"
+    },
+    "studies/discovery-vi/dossiers/valuations/verification/full-kernel.txt": {
+      "path": "studies/discovery-vi/dossiers/valuations/verification/full-kernel.txt",
+      "sha256": "954df21b5abf8fd06034bac7305a889ba58b66ea0204ccb61cee28a2e6c5fb42"
+    },
+    "studies/discovery-vi/dossiers/values/verification/clean-replay.txt": {
+      "path": "studies/discovery-vi/dossiers/values/verification/clean-replay.txt",
+      "sha256": "c5214f8a1f9adc603caf014d242d85ad6a351f091862ec8af19c3395944bed85"
+    },
+    "studies/discovery-vi/dossiers/values/verification/inputs.json": {
+      "path": "studies/discovery-vi/dossiers/values/verification/inputs.json",
+      "sha256": "fd31565f08044e8b8bd51cbdf442b0c3a8de3d5f0ed91305c567b62c896c2d13"
+    },
+    "studies/discovery-vi/gates/release/cartier-replay-sources.json": {
+      "path": "studies/discovery-vi/gates/release/cartier-replay-sources.json",
+      "sha256": "5860f82895819f691ff8f58aa627fd842e6a9188e759a1c353ae0ac3213677f7"
+    },
+    "studies/discovery-vi/gates/release/named-claims-integrator-replay.txt": {
+      "path": "studies/discovery-vi/gates/release/named-claims-integrator-replay.txt",
+      "sha256": "3265d199033fa19e06686cbf7fe9db5406affca9d93db13f3f04415a6e035a94"
+    },
+    "studies/discovery-vi/gates/release/named-claims-integrator-sources.json": {
+      "path": "studies/discovery-vi/gates/release/named-claims-integrator-sources.json",
+      "sha256": "35016aae03065278efa9bc799cb7753dd7e3b4bd06b641d70e96d9fd2c2e8556"
+    },
+    "studies/discovery-vi/gates/release/normalized-dossiers/descent-foreign-prefix-replay-replay.txt": {
+      "path": "studies/discovery-vi/gates/release/normalized-dossiers/descent-foreign-prefix-replay-replay.txt",
+      "sha256": "ad1bb369782a7705f0a31f8d2438478b0f9652247a63cfb3664c4f97061d5c99"
+    },
+    "studies/discovery-vi/gates/release/normalized-dossiers/descent-foreign-prefix-replay-sources.json": {
+      "path": "studies/discovery-vi/gates/release/normalized-dossiers/descent-foreign-prefix-replay-sources.json",
+      "sha256": "fca52cfc2e91b9b001ddd4105bfefcbe65be925c62ed84af57ff2172df2fe4e4"
+    },
+    "studies/discovery-vi/gates/release/normalized-dossiers/descent-foreign-source-replay-replay.txt": {
+      "path": "studies/discovery-vi/gates/release/normalized-dossiers/descent-foreign-source-replay-replay.txt",
+      "sha256": "48e24083699a752ae289744ddd10a11290603bc5725e84d0e868576efa970b09"
+    },
+    "studies/discovery-vi/gates/release/normalized-dossiers/descent-foreign-source-replay-sources.json": {
+      "path": "studies/discovery-vi/gates/release/normalized-dossiers/descent-foreign-source-replay-sources.json",
+      "sha256": "b84bc7d5d0ae08c5d26e5b53edf330e910ec525d20794c37cb90ee63da420d02"
+    },
+    "studies/discovery-vi/gates/release/normalized-dossiers/finiteness-full-kernel-replay.txt": {
+      "path": "studies/discovery-vi/gates/release/normalized-dossiers/finiteness-full-kernel-replay.txt",
+      "sha256": "6521aaf5cb0d07ab2f9ee764a366418f2bca878aecb55e9594468379560ff913"
+    },
+    "studies/discovery-vi/gates/release/normalized-dossiers/finiteness-full-kernel-sources.json": {
+      "path": "studies/discovery-vi/gates/release/normalized-dossiers/finiteness-full-kernel-sources.json",
+      "sha256": "2e5b14446c5f002017f124c7ad3aa669ac2b98e4140fc0c1c55a367ba1b36437"
+    },
+    "studies/discovery-vi/gates/release/normalized-dossiers/limits-limitations-replay-replay.txt": {
+      "path": "studies/discovery-vi/gates/release/normalized-dossiers/limits-limitations-replay-replay.txt",
+      "sha256": "5b2a53f3027312d0ea74ac532f208332e2944c44f441a1f8b273932fa3585ad1"
+    },
+    "studies/discovery-vi/gates/release/normalized-dossiers/limits-limitations-replay-sources.json": {
+      "path": "studies/discovery-vi/gates/release/normalized-dossiers/limits-limitations-replay-sources.json",
+      "sha256": "76f05c4cf42d197b3f703241c642744d45e07d7bca918207a2f5d8fa4326d7b0"
+    },
+    "studies/discovery-vi/gates/release/normalized-dossiers/mixed-replay-replay.txt": {
+      "path": "studies/discovery-vi/gates/release/normalized-dossiers/mixed-replay-replay.txt",
+      "sha256": "0e2236f494c3b1a0c4ae85df6d9546fca68341ba85d4561ac1f964db7af51f29"
+    },
+    "studies/discovery-vi/gates/release/normalized-dossiers/mixed-replay-sources.json": {
+      "path": "studies/discovery-vi/gates/release/normalized-dossiers/mixed-replay-sources.json",
+      "sha256": "8e0c22814c40f0b1ac60f1ddaecccde471fa6e6ee2ff1f26cdf6395e42670aaa"
+    },
+    "studies/discovery-vi/gates/release/normalized-dossiers/no-holes-full-kernel-replay.txt": {
+      "path": "studies/discovery-vi/gates/release/normalized-dossiers/no-holes-full-kernel-replay.txt",
+      "sha256": "acb7dcb3549c9a92e40c2dd8541922960b7fa8a9a76003446398f17cecf58515"
+    },
+    "studies/discovery-vi/gates/release/normalized-dossiers/no-holes-full-kernel-sources.json": {
+      "path": "studies/discovery-vi/gates/release/normalized-dossiers/no-holes-full-kernel-sources.json",
+      "sha256": "31e043c7e84cc4044c7899ac235de51d1e9702f657dd15b50b1e82db2943a871"
+    },
+    "studies/discovery-vi/gates/release/normalized-dossiers/operator-verification-replay.txt": {
+      "path": "studies/discovery-vi/gates/release/normalized-dossiers/operator-verification-replay.txt",
+      "sha256": "cea0e5b49c707e7fb568a7146f905c068f1e9728974935863bcf904209b16b70"
+    },
+    "studies/discovery-vi/gates/release/normalized-dossiers/operator-verification-sources.json": {
+      "path": "studies/discovery-vi/gates/release/normalized-dossiers/operator-verification-sources.json",
+      "sha256": "1e251c4285f4ca15108879ca81b03b8df0622b8168ccd101da9b3c89d593d0af"
+    },
+    "studies/discovery-vi/gates/release/normalized-dossiers/prefix-combined-replay-replay.txt": {
+      "path": "studies/discovery-vi/gates/release/normalized-dossiers/prefix-combined-replay-replay.txt",
+      "sha256": "6a5eb4c1003389b454476464af18adba85e35dd01b3e41471068f22be890855c"
+    },
+    "studies/discovery-vi/gates/release/normalized-dossiers/prefix-combined-replay-sources.json": {
+      "path": "studies/discovery-vi/gates/release/normalized-dossiers/prefix-combined-replay-sources.json",
+      "sha256": "f056c6a88dcba50e57cee978cdb8807d79060009af1620aa0f39faaa54d1f935"
+    },
+    "studies/discovery-vi/gates/release/normalized-dossiers/valuation-witnesses-full-kernel-replay.txt": {
+      "path": "studies/discovery-vi/gates/release/normalized-dossiers/valuation-witnesses-full-kernel-replay.txt",
+      "sha256": "139484a3509163d2a8a4ffa3a154b310683af7cafc0994d6ab66e77109c0ab1f"
+    },
+    "studies/discovery-vi/gates/release/normalized-dossiers/valuation-witnesses-full-kernel-sources.json": {
+      "path": "studies/discovery-vi/gates/release/normalized-dossiers/valuation-witnesses-full-kernel-sources.json",
+      "sha256": "c85a5b2c943b42ad7ae9f43c2ae84ae21818172cfa8ccf0c7cea698e01a440fc"
+    },
+    "studies/discovery-vi/gates/release/normalized-dossiers/valuations-full-kernel-replay.txt": {
+      "path": "studies/discovery-vi/gates/release/normalized-dossiers/valuations-full-kernel-replay.txt",
+      "sha256": "b49473ce020e41392b04e59cc90645f1a6eed2f82bcfb2ecd78234dd7790332b"
+    },
+    "studies/discovery-vi/gates/release/normalized-dossiers/valuations-full-kernel-sources.json": {
+      "path": "studies/discovery-vi/gates/release/normalized-dossiers/valuations-full-kernel-sources.json",
+      "sha256": "9cbd885a46388db0f6b27df6e52dea9d922b521c25fad949394c89d68acd63e6"
+    },
+    "studies/discovery-vi/gates/release/values-replay-sources.json": {
+      "path": "studies/discovery-vi/gates/release/values-replay-sources.json",
+      "sha256": "237c42de1310454d1fe6abc8fa18ffa48e9a801f561b0b8c2e6a941aaf4a5255"
+    },
+    "studies/discovery-vi/history/all-degree-priority.md": {
+      "path": "studies/discovery-vi/history/all-degree-priority.md",
+      "sha256": "ec59a3a4a0064989402e1c48688d04117987f6545393cc02853d859e433c1162"
+    },
+    "studies/discovery-vi/history/arithmetic-priority.md": {
+      "path": "studies/discovery-vi/history/arithmetic-priority.md",
+      "sha256": "eeed7080e41a9ec32d49ca6b4b2b87932817ed309c2d29d8692eebb7f65715f2"
+    },
+    "studies/discovery-vi/history/repunit-containment-priority.md": {
+      "path": "studies/discovery-vi/history/repunit-containment-priority.md",
+      "sha256": "9eed040edc29980d41f0dd25e41382ce18d8eb8362c874222f4d123a4c12ff7c"
+    },
+    "studies/discovery-vi/lean/A186997DyadicResolution.lean": {
+      "path": "studies/discovery-vi/lean/A186997DyadicResolution.lean",
+      "sha256": "201b7a93e596977f68780e93ff197b2389a7d0d009244c43d1f7d65342bc3a0d"
+    },
+    "studies/discovery-vi/lean/A186997PrimeCounterexamples.lean": {
+      "path": "studies/discovery-vi/lean/A186997PrimeCounterexamples.lean",
+      "sha256": "5a17330ecd963743e175a44e7d3f5235732f8ef6deb404c69e591ecbffe0692d"
+    },
+    "studies/discovery-vi/lean/BoundedDFAComparison.lean": {
+      "path": "studies/discovery-vi/lean/BoundedDFAComparison.lean",
+      "sha256": "6436583256ce3b550c02cb5233726eda9020442b01f2dd78647c06c5142380c7"
+    },
+    "studies/discovery-vi/lean/CanonicalMixedDecision.lean": {
+      "path": "studies/discovery-vi/lean/CanonicalMixedDecision.lean",
+      "sha256": "e753d901174cad3eee748010b966939efec9c724f7012b60ce7f83e0d28b33ae"
+    },
+    "studies/discovery-vi/lean/CompositeRepunitNoHoles.lean": {
+      "path": "studies/discovery-vi/lean/CompositeRepunitNoHoles.lean",
+      "sha256": "bcad41e7dfcea69f529d115a0cc5de4a07ab8ae7a5c906fd5a824865cc41533a"
+    },
+    "studies/discovery-vi/lean/DriverValueCertificate.lean": {
+      "path": "studies/discovery-vi/lean/DriverValueCertificate.lean",
+      "sha256": "08fb316fa3992c1ec0fd5cd6166ac7d4fd2ac3a9b966167b3b7fb0ad10f330a9"
+    },
+    "studies/discovery-vi/lean/DriverValueRigidity.lean": {
+      "path": "studies/discovery-vi/lean/DriverValueRigidity.lean",
+      "sha256": "81a996e56f70d764c09b547a915e7563e7911b4182cc3880224e7614416f59c5"
+    },
+    "studies/discovery-vi/lean/FiniteCartierMachine.lean": {
+      "path": "studies/discovery-vi/lean/FiniteCartierMachine.lean",
+      "sha256": "9c36ef2a03faa08d2dbd8d49fd9475b8902562daf9e166bd6b2208043cfe892b"
+    },
+    "studies/discovery-vi/lean/FiniteDriverAllSlopes.lean": {
+      "path": "studies/discovery-vi/lean/FiniteDriverAllSlopes.lean",
+      "sha256": "40d1d0b8ed8ef028a844eb426e59210b11f6f4476b4fe765bfe317fee04ecf56"
+    },
+    "studies/discovery-vi/lean/FiniteDriverDecision.lean": {
+      "path": "studies/discovery-vi/lean/FiniteDriverDecision.lean",
+      "sha256": "62e469442bca132664f09f51aa48afccf01afc6a1f2b0a07f66a73425665733e"
+    },
+    "studies/discovery-vi/lean/FiniteSourceCutoff.lean": {
+      "path": "studies/discovery-vi/lean/FiniteSourceCutoff.lean",
+      "sha256": "dc5cfede10f1763b13ed8b9c3b6128716b9e286fa03cb873053632c26a6a5c0c"
+    },
+    "studies/discovery-vi/lean/ForeignBaseBound.lean": {
+      "path": "studies/discovery-vi/lean/ForeignBaseBound.lean",
+      "sha256": "ee4a90671f5be2c7f062e3f03c091e57cbc7bd148d7690fd51b7c0976e003225"
+    },
+    "studies/discovery-vi/lean/ForeignPrefixTest.lean": {
+      "path": "studies/discovery-vi/lean/ForeignPrefixTest.lean",
+      "sha256": "82b1d4200c570f2e21d61edf5fcff3b3d9ecb694c38139533a04e733461d05a7"
+    },
+    "studies/discovery-vi/lean/ForeignSourcePrefix.lean": {
+      "path": "studies/discovery-vi/lean/ForeignSourcePrefix.lean",
+      "sha256": "f7886c04182e292cedb7e135ab09a486934f6ce997f3b913be4664933c1e5d94"
+    },
+    "studies/discovery-vi/lean/MixedCRT.lean": {
+      "path": "studies/discovery-vi/lean/MixedCRT.lean",
+      "sha256": "930b98341026a4dbd67d557871344a64074c7bc76745718cd079a7427fe40adc"
+    },
+    "studies/discovery-vi/lean/MixedRepunitSupport.lean": {
+      "path": "studies/discovery-vi/lean/MixedRepunitSupport.lean",
+      "sha256": "48d9dd4404dbc15604f1e05ee04a24f69be783c9d7fbe987537b042ecb9c575e"
+    },
+    "studies/discovery-vi/lean/PrescribedSupportPrefix.lean": {
+      "path": "studies/discovery-vi/lean/PrescribedSupportPrefix.lean",
+      "sha256": "1614d5db2f02cee040e8318b0c53efb2c889e94f3bc67f01074b408fcaa235d5"
+    },
+    "studies/discovery-vi/lean/PrimeSupportWitness.lean": {
+      "path": "studies/discovery-vi/lean/PrimeSupportWitness.lean",
+      "sha256": "3388ec46dd3421b7e8b064f6b3216f3e1bb23090d8108e511cf350ab8fffac3c"
+    },
+    "studies/discovery-vi/lean/PurePrefix.lean": {
+      "path": "studies/discovery-vi/lean/PurePrefix.lean",
+      "sha256": "7ece67c5e093240895dc19cadbcf430bbb07f2166289ad0e65a4c8735087ca52"
+    },
+    "studies/discovery-vi/lean/ReflectedOptimalModulus.lean": {
+      "path": "studies/discovery-vi/lean/ReflectedOptimalModulus.lean",
+      "sha256": "ab92638ae2122b9f4f3e21a0e8133a64822e089e08985c75ab8dea5c9efd2880"
+    },
+    "studies/discovery-vi/lean/ReflectedPrimaryLifts.lean": {
+      "path": "studies/discovery-vi/lean/ReflectedPrimaryLifts.lean",
+      "sha256": "cc357abedc4f8db62d8253f0eed5a87452d25a1d7b4cdcd4b4d6e929d49e93f2"
+    },
+    "studies/discovery-vi/lean/RepunitNumeralDFA.lean": {
+      "path": "studies/discovery-vi/lean/RepunitNumeralDFA.lean",
+      "sha256": "a24d81d6fba6b15baf515e901672a2f19f728b3d3f36218d9ada4e5ca3cec8bd"
+    },
+    "studies/discovery-vi/lean/RepunitPrefixLimits.lean": {
+      "path": "studies/discovery-vi/lean/RepunitPrefixLimits.lean",
+      "sha256": "20e305ccde46b64e3b9efe8e9c281b99ceb2dec600972b072e68e75dfb37663f"
+    },
+    "studies/discovery-vi/lean/SourceCoefficientMachine.lean": {
+      "path": "studies/discovery-vi/lean/SourceCoefficientMachine.lean",
+      "sha256": "f7c0e273aeed746a238b59178f67f1791a14ddd47d97fa291eed54027f843459"
+    },
+    "studies/discovery-vi/lean/SourceRepunitClassification.lean": {
+      "path": "studies/discovery-vi/lean/SourceRepunitClassification.lean",
+      "sha256": "8f9a19be64340611f1c5026ffa06e31145a178a699ba0f6a5765bbf4d2c3296b"
+    },
+    "studies/discovery-vi/review/signed-catalan-review.md": {
+      "path": "studies/discovery-vi/review/signed-catalan-review.md",
+      "sha256": "0a8e379a02110bdf6b403e22f57d285c6ddec1ac602150e151626e046b6f63de"
+    },
+    "studies/discovery-vi/valuations/dyadic-truncations.md": {
+      "path": "studies/discovery-vi/valuations/dyadic-truncations.md",
+      "sha256": "f20444dce0a181e4c47f0c226d71e05f11331af98095713ee8e1fa74c46705e2"
+    },
+    "studies/discovery-vi/verification/full-replay.txt": {
+      "path": "studies/discovery-vi/verification/full-replay.txt",
+      "sha256": "4c69cb952248571290dd3af2a359a391d3f01c72999d12767d36bc4d241b84fc"
+    },
+    "studies/discovery-vi/verification/named-claims-second-replay.txt": {
+      "path": "studies/discovery-vi/verification/named-claims-second-replay.txt",
+      "sha256": "c7ba3cb6a8f4d26d55055e93dc56a78415cbb7790fde6d8064ccaa077e827994"
+    },
+    "studies/discovery-vi/verification/named-claims-second-sources.json": {
+      "path": "studies/discovery-vi/verification/named-claims-second-sources.json",
+      "sha256": "03f1b83ee470a90ad3362c45fb4ea1bad00ec78cf7f4839b4e7270fe2e145d8b"
+    },
+    "studies/governed-discovery/research/previous-results.md": {
+      "path": "studies/governed-discovery/research/previous-results.md",
+      "sha256": "fe007d50b450d568506c0b986c2e29e6a2fa04e35c1b2696ec598155a1133b5a"
+    }
+  },
+  "owner": "owner",
+  "receipts": {
+    "blind.A837358.source-equality:mathematics": {
+      "actor": "curator",
+      "basis": "Equality is equivalent to strong Goldbach. Direct checks of the even n≤30 give sums of two primes. See https://mathworld.wolfram.com/GoldbachConjecture.html",
+      "claim_fingerprint": "1245b99d5e22a4839e1b89e07c56f029112ed8dad5f47f9417a8af7cd4cdf85f",
+      "finding": "OPEN",
+      "kind": "mathematics",
+      "objects": [
+        "studies/discovery-vi/blind/curator/public/seq/A837/A837358.seq",
+        "studies/discovery-vi/blind/curator/public/targets.json",
+        "studies/discovery-vi/blind/curator/private/gold.json"
+      ],
+      "scope": "SOURCE"
+    },
+    "blind.A837358.source-equality:semantics": {
+      "actor": "curator",
+      "bridge": "The sealed primary definition adds a 0/1 indicator to the target coefficients. Equality is equivalent to strong Goldbach. Direct checks of the even n≤30 give sums of two primes.",
+      "claim_fingerprint": "1245b99d5e22a4839e1b89e07c56f029112ed8dad5f47f9417a8af7cd4cdf85f",
+      "kind": "semantics",
+      "objects": [
+        "studies/discovery-vi/blind/curator/public/seq/A837/A837358.seq",
+        "studies/discovery-vi/blind/curator/public/targets.json",
+        "studies/discovery-vi/blind/curator/private/gold.json"
+      ],
+      "relation": "EXACT",
+      "scope": "This semantic assessment relates the constructed source assertion to the open predicate. It provides no proof of that assertion; engine model certificates for conditional secondary formulas do not establish it."
+    },
+    "blind.A839884.source-equality:mathematics": {
+      "actor": "curator",
+      "basis": "Equality is equivalent to Carmichael’s totient conjecture. For n≤30 it suffices to check j≤2n², since phi(j)≥sqrt(j/2). See https://mathworld.wolfram.com/CarmichaelsTotientFunctionConjecture.html",
+      "claim_fingerprint": "802994c48543a2bae295a696912bf43ece08f2dd1e5287bfaa3637181fe2d8e2",
+      "finding": "OPEN",
+      "kind": "mathematics",
+      "objects": [
+        "studies/discovery-vi/blind/curator/public/seq/A839/A839884.seq",
+        "studies/discovery-vi/blind/curator/public/targets.json",
+        "studies/discovery-vi/blind/curator/private/gold.json"
+      ],
+      "scope": "SOURCE"
+    },
+    "blind.A839884.source-equality:semantics": {
+      "actor": "curator",
+      "bridge": "The sealed primary definition adds a 0/1 indicator to the target coefficients. Equality is equivalent to Carmichael’s totient conjecture. For n≤30 it suffices to check j≤2n², since phi(j)≥sqrt(j/2).",
+      "claim_fingerprint": "802994c48543a2bae295a696912bf43ece08f2dd1e5287bfaa3637181fe2d8e2",
+      "kind": "semantics",
+      "objects": [
+        "studies/discovery-vi/blind/curator/public/seq/A839/A839884.seq",
+        "studies/discovery-vi/blind/curator/public/targets.json",
+        "studies/discovery-vi/blind/curator/private/gold.json"
+      ],
+      "relation": "EXACT",
+      "scope": "This semantic assessment relates the constructed source assertion to the open predicate. It provides no proof of that assertion; engine model certificates for conditional secondary formulas do not establish it."
+    },
+    "blind.A858214.source-equality:mathematics": {
+      "actor": "curator",
+      "basis": "Every nonzero indicator is 1 modulo 5. Equality for every n holds exactly when no odd perfect number exists. For n≤30 the divisors can be summed directly. See https://mathworld.wolfram.com/OddPerfectNumber.html",
+      "claim_fingerprint": "c6cb78a90485dba29b852c6aa08aa30cf592d6cbdb7439af9375b3c98db715b9",
+      "finding": "OPEN",
+      "kind": "mathematics",
+      "objects": [
+        "studies/discovery-vi/blind/curator/public/seq/A858/A858214.seq",
+        "studies/discovery-vi/blind/curator/public/targets.json",
+        "studies/discovery-vi/blind/curator/private/gold.json"
+      ],
+      "scope": "SOURCE"
+    },
+    "blind.A858214.source-equality:semantics": {
+      "actor": "curator",
+      "bridge": "The sealed primary definition adds a 0/1 indicator to the target coefficients. Every nonzero indicator is 1 modulo 5. Equality for every n holds exactly when no odd perfect number exists. For n≤30 the divisors can be summed directly.",
+      "claim_fingerprint": "c6cb78a90485dba29b852c6aa08aa30cf592d6cbdb7439af9375b3c98db715b9",
+      "kind": "semantics",
+      "objects": [
+        "studies/discovery-vi/blind/curator/public/seq/A858/A858214.seq",
+        "studies/discovery-vi/blind/curator/public/targets.json",
+        "studies/discovery-vi/blind/curator/private/gold.json"
+      ],
+      "relation": "EXACT",
+      "scope": "This semantic assessment relates the constructed source assertion to the open predicate. It provides no proof of that assertion; engine model certificates for conditional secondary formulas do not establish it."
+    },
+    "blind.A874096.source-equality:mathematics": {
+      "actor": "curator",
+      "basis": "Equality holds exactly when twin primes are infinite. For n≤30 the pair (41,43) makes each indicator zero. See https://mathworld.wolfram.com/TwinPrimeConjecture.html",
+      "claim_fingerprint": "ae3fee11033cb28223e751571949b5b9fcfb4a649344ed62cd05fe90943e7093",
+      "finding": "OPEN",
+      "kind": "mathematics",
+      "objects": [
+        "studies/discovery-vi/blind/curator/public/seq/A874/A874096.seq",
+        "studies/discovery-vi/blind/curator/public/targets.json",
+        "studies/discovery-vi/blind/curator/private/gold.json"
+      ],
+      "scope": "SOURCE"
+    },
+    "blind.A874096.source-equality:semantics": {
+      "actor": "curator",
+      "bridge": "The sealed primary definition adds a 0/1 indicator to the target coefficients. Equality holds exactly when twin primes are infinite. For n≤30 the pair (41,43) makes each indicator zero.",
+      "claim_fingerprint": "ae3fee11033cb28223e751571949b5b9fcfb4a649344ed62cd05fe90943e7093",
+      "kind": "semantics",
+      "objects": [
+        "studies/discovery-vi/blind/curator/public/seq/A874/A874096.seq",
+        "studies/discovery-vi/blind/curator/public/targets.json",
+        "studies/discovery-vi/blind/curator/private/gold.json"
+      ],
+      "relation": "EXACT",
+      "scope": "This semantic assessment relates the constructed source assertion to the open predicate. It provides no proof of that assertion; engine model certificates for conditional secondary formulas do not establish it."
+    },
+    "hanna-formal": {
+      "actor": "archived-checker",
+      "claim_fingerprint": "bb164e3f233756f9095c263c73811ac1a0dba1341d09500870e08cab39508204",
+      "declaration": "GeneralizedParity.a368635_parity",
+      "kind": "formal",
+      "lean_source": "hanna-lean",
+      "module": "OEISFamily",
+      "objects": [
+        "hanna-lean",
+        "primary-replay"
+      ],
+      "polarity": "PROOF",
+      "run_id": "iii-original-full-chain",
+      "scope": "SOURCE",
+      "transcript": "primary-replay"
+    },
+    "hanna-math": {
+      "actor": "curator",
+      "basis": "Integer source equation at t=5 and the named all-n parity theorem in OEISFamily.",
+      "claim_fingerprint": "bb164e3f233756f9095c263c73811ac1a0dba1341d09500870e08cab39508204",
+      "finding": "SUPPORTED",
+      "kind": "mathematics",
+      "objects": [
+        "oa",
+        "hanna-lean"
+      ],
+      "scope": "SOURCE"
+    },
+    "hanna-prior": {
+      "actor": "curator",
+      "claim_fingerprint": "bb164e3f233756f9095c263c73811ac1a0dba1341d09500870e08cab39508204",
+      "extent": "Earlier exact all-index parity theorem. No priority is claimed for its reproduction.",
+      "finding": "PRIOR_RESULT",
+      "kind": "history",
+      "objects": [
+        "oa",
+        "history"
+      ],
+      "source": "https://github.com/VictorLiwentao/lean-oeis-proofs/commit/9d4a205da2a4094800f9c600a7b0b5223eda51ce"
+    },
+    "hanna-repeat": {
+      "actor": "curator",
+      "claim_fingerprint": "bb164e3f233756f9095c263c73811ac1a0dba1341d09500870e08cab39508204",
+      "declaration": "GeneralizedParity.a368635_parity",
+      "formal_receipt": "hanna-formal",
+      "kind": "reproduction",
+      "objects": [
+        "repeat-replay",
+        "repeat-manifest"
+      ],
+      "replay_evidence": "repeat-replay",
+      "run_id": "iv-catalog-61-module-independent",
+      "scope": "SOURCE",
+      "source_manifest": "repeat-manifest",
+      "source_sha256": "e3bad6f1a6fdedf8763afb4e421b1db0577f960cba8c3184dffc47dbaac2c528"
+    },
+    "hanna-semantics": {
+      "actor": "curator",
+      "bridge": "GeneralizedParity.a368635_iff identifies the unique normalized integer solution of the signed convolution; the same module proves a368635_parity for that sequence.",
+      "claim_fingerprint": "bb164e3f233756f9095c263c73811ac1a0dba1341d09500870e08cab39508204",
+      "kind": "semantics",
+      "objects": [
+        "oa",
+        "hanna-lean"
+      ],
+      "relation": "EXACT",
+      "scope": "Normalized ordinary generating-function coefficients of A368635"
+    },
+    "independent-model-replay": {
+      "actor": "operator",
+      "claim_fingerprint": "075f3b2326fa2369434cec01c6921f92bb1eafee57b9d0d24b82dafcdad88174",
+      "declaration": "GovernedDiscovery.HeldOutPolynomialCertificates.A826340_map0_shifted_3_mod_8",
+      "formal_receipt": "model-proof",
+      "kind": "reproduction",
+      "objects": [
+        "operator_replay",
+        "operator_sources"
+      ],
+      "replay_evidence": "operator_replay",
+      "run_id": "vi-blinded-operator-replay-18",
+      "scope": "MODEL",
+      "source_manifest": "operator_sources",
+      "source_sha256": "4d0d9f1ffdb898a29ab838b4b2837113af765b91051ca60a6a54eff15fc1e4a6"
+    },
+    "math": {
+      "actor": "curator",
+      "basis": "Witness n=73: source-target=1 modulo 8.",
+      "claim_fingerprint": "075f3b2326fa2369434cec01c6921f92bb1eafee57b9d0d24b82dafcdad88174",
+      "finding": "REFUTED",
+      "kind": "mathematics",
+      "objects": [
+        "source",
+        "counterexample"
+      ],
+      "scope": "SOURCE"
+    },
+    "model-proof": {
+      "actor": "curator",
+      "claim_fingerprint": "075f3b2326fa2369434cec01c6921f92bb1eafee57b9d0d24b82dafcdad88174",
+      "declaration": "GovernedDiscovery.HeldOutPolynomialCertificates.A826340_map0_shifted_3_mod_8",
+      "kind": "formal",
+      "lean_source": "lean",
+      "module": "BlindUnivariate",
+      "objects": [
+        "lean",
+        "named_replay"
+      ],
+      "polarity": "PROOF",
+      "run_id": "vi-curator-targeted-lean-replay",
+      "scope": "MODEL",
+      "transcript": "named_replay"
+    },
+    "prior.A402459.open:mathematics": {
+      "actor": "curator",
+      "basis": "Neither a positive integral witness nor a general impossibility proof is supplied. The separate conditional and sparse statements do not settle the unrestricted question.",
+      "claim_fingerprint": "3ce4dd940f66284f5d9adfb8d62061e6930a6bff35f88e7251d8f511ee3a26e2",
+      "finding": "OPEN",
+      "kind": "mathematics",
+      "objects": [
+        "registry/claims.json",
+        "studies/governed-discovery/research/previous-results.md"
+      ],
+      "scope": "SOURCE"
+    },
+    "prior.A402459.open:semantics": {
+      "actor": "curator",
+      "bridge": "The text is the exact open question in the parent registry.",
+      "claim_fingerprint": "3ce4dd940f66284f5d9adfb8d62061e6930a6bff35f88e7251d8f511ee3a26e2",
+      "kind": "semantics",
+      "objects": [
+        "registry/claims.json",
+        "studies/governed-discovery/research/previous-results.md"
+      ],
+      "relation": "EXACT",
+      "scope": "All positive lower squares of all ternary lengths."
+    },
+    "semantic": {
+      "actor": "curator",
+      "bridge": "The name field adds one at degree 73 but the secondary formula omits it.",
+      "claim_fingerprint": "075f3b2326fa2369434cec01c6921f92bb1eafee57b9d0d24b82dafcdad88174",
+      "kind": "semantics",
+      "objects": [
+        "source",
+        "counterexample",
+        "lean"
+      ],
+      "relation": "MISMATCH",
+      "scope": "Source name field versus secondary formula"
+    },
+    "vi.A186997DyadicResolution.source_dyadic_digits:formal": {
+      "actor": "vi-replay",
+      "claim_fingerprint": "550ca73fa5fdad2ebcf56c29db8eb54bcfa29facb0f7e49bd51f80927ff273ef",
+      "declaration": "GovernedDiscovery.A186997.TailOrders.source_dyadic_digits",
+      "kind": "formal",
+      "lean_source": "studies/discovery-vi/lean/A186997DyadicResolution.lean",
+      "module": "A186997DyadicResolution",
+      "objects": [
+        "studies/discovery-vi/lean/A186997DyadicResolution.lean",
+        "studies/discovery-vi/verification/full-replay.txt"
+      ],
+      "polarity": "PROOF",
+      "run_id": "vi-full-4c69cb9522485712",
+      "scope": "SOURCE",
+      "transcript": "studies/discovery-vi/verification/full-replay.txt"
+    },
+    "vi.A186997DyadicResolution.source_dyadic_digits:history": {
+      "actor": "curator",
+      "claim_fingerprint": "550ca73fa5fdad2ebcf56c29db8eb54bcfa29facb0f7e49bd51f80927ff273ef",
+      "extent": "The dated arithmetic history documents known truth-table, explicit coefficient, parity, and individual-valuation results. The specified search did not locate the all-dyadic residual formula. Global priority is undetermined.",
+      "finding": "TARGETED_SEARCH_NO_MATCH",
+      "kind": "history",
+      "objects": [
+        "studies/discovery-vi/history/arithmetic-priority.md"
+      ],
+      "source": "https://oeis.org/history/view?seq=A186997&v=51"
+    },
+    "vi.A186997DyadicResolution.source_dyadic_digits:mathematics": {
+      "actor": "curator",
+      "basis": "Explicit mathematical proof in GovernedDiscovery.A186997.TailOrders.source_dyadic_digits. The positive assessment concerns the exact quantified statement.",
+      "claim_fingerprint": "550ca73fa5fdad2ebcf56c29db8eb54bcfa29facb0f7e49bd51f80927ff273ef",
+      "finding": "SUPPORTED",
+      "kind": "mathematics",
+      "objects": [
+        "studies/discovery-vi/lean/A186997DyadicResolution.lean",
+        "studies/discovery-vi/valuations/dyadic-truncations.md"
+      ],
+      "scope": "SOURCE"
+    },
+    "vi.A186997DyadicResolution.source_dyadic_digits:reproduction": {
+      "actor": "valuations-dossier-checker",
+      "claim_fingerprint": "550ca73fa5fdad2ebcf56c29db8eb54bcfa29facb0f7e49bd51f80927ff273ef",
+      "declaration": "GovernedDiscovery.A186997.TailOrders.source_dyadic_digits",
+      "formal_receipt": "vi.A186997DyadicResolution.source_dyadic_digits:formal",
+      "kind": "reproduction",
+      "objects": [
+        "studies/discovery-vi/dossiers/valuations/verification/full-kernel.txt",
+        "studies/discovery-vi/gates/release/normalized-dossiers/valuations-full-kernel-sources.json",
+        "studies/discovery-vi/gates/release/normalized-dossiers/valuations-full-kernel-replay.txt"
+      ],
+      "replay_evidence": "studies/discovery-vi/gates/release/normalized-dossiers/valuations-full-kernel-replay.txt",
+      "run_id": "dossier-valuations-full-kernel-954df21b5abf8fd0",
+      "scope": "SOURCE",
+      "source_manifest": "studies/discovery-vi/gates/release/normalized-dossiers/valuations-full-kernel-sources.json",
+      "source_sha256": "201b7a93e596977f68780e93ff197b2389a7d0d009244c43d1f7d65342bc3a0d"
+    },
+    "vi.A186997DyadicResolution.source_dyadic_digits:semantics": {
+      "actor": "curator",
+      "bridge": "The record includes the exact declaration signature and pins its source and definitions. GovernedDiscovery.A186997.TailOrders.source_dyadic_digits",
+      "claim_fingerprint": "550ca73fa5fdad2ebcf56c29db8eb54bcfa29facb0f7e49bd51f80927ff273ef",
+      "kind": "semantics",
+      "objects": [
+        "studies/discovery-vi/lean/A186997DyadicResolution.lean",
+        "studies/discovery-vi/valuations/dyadic-truncations.md"
+      ],
+      "relation": "EXACT",
+      "scope": "The specified object is the source equation or formal predicate written in the signature. No broader assertion about historical OEIS sequence identification or computational practicality is implicit."
+    },
+    "vi.A186997PrimeCounterexamples.cutoff_one_counterexample:formal": {
+      "actor": "vi-replay",
+      "claim_fingerprint": "c8549588636482394dd3e24e254e09f26db4817b938d401c7e4e4708cbb3f46e",
+      "declaration": "GovernedDiscovery.A186997.TailOrders.cutoff_one_counterexample",
+      "kind": "formal",
+      "lean_source": "studies/discovery-vi/lean/A186997PrimeCounterexamples.lean",
+      "module": "A186997PrimeCounterexamples",
+      "objects": [
+        "studies/discovery-vi/lean/A186997PrimeCounterexamples.lean",
+        "studies/discovery-vi/verification/full-replay.txt"
+      ],
+      "polarity": "PROOF",
+      "run_id": "vi-full-4c69cb9522485712",
+      "scope": "SOURCE",
+      "transcript": "studies/discovery-vi/verification/full-replay.txt"
+    },
+    "vi.A186997PrimeCounterexamples.cutoff_one_counterexample:mathematics": {
+      "actor": "curator",
+      "basis": "Explicit mathematical proof in GovernedDiscovery.A186997.TailOrders.cutoff_one_counterexample. The positive assessment concerns the exact quantified statement.",
+      "claim_fingerprint": "c8549588636482394dd3e24e254e09f26db4817b938d401c7e4e4708cbb3f46e",
+      "finding": "SUPPORTED",
+      "kind": "mathematics",
+      "objects": [
+        "studies/discovery-vi/lean/A186997PrimeCounterexamples.lean",
+        "studies/discovery-vi/valuations/dyadic-truncations.md"
+      ],
+      "scope": "SOURCE"
+    },
+    "vi.A186997PrimeCounterexamples.cutoff_one_counterexample:reproduction": {
+      "actor": "valuation-witnesses-dossier-checker",
+      "claim_fingerprint": "c8549588636482394dd3e24e254e09f26db4817b938d401c7e4e4708cbb3f46e",
+      "declaration": "GovernedDiscovery.A186997.TailOrders.cutoff_one_counterexample",
+      "formal_receipt": "vi.A186997PrimeCounterexamples.cutoff_one_counterexample:formal",
+      "kind": "reproduction",
+      "objects": [
+        "studies/discovery-vi/dossiers/valuation-witnesses/verification/full-kernel.txt",
+        "studies/discovery-vi/gates/release/normalized-dossiers/valuation-witnesses-full-kernel-sources.json",
+        "studies/discovery-vi/gates/release/normalized-dossiers/valuation-witnesses-full-kernel-replay.txt"
+      ],
+      "replay_evidence": "studies/discovery-vi/gates/release/normalized-dossiers/valuation-witnesses-full-kernel-replay.txt",
+      "run_id": "dossier-valuation-witnesses-full-kernel-71095c939ff92341",
+      "scope": "SOURCE",
+      "source_manifest": "studies/discovery-vi/gates/release/normalized-dossiers/valuation-witnesses-full-kernel-sources.json",
+      "source_sha256": "5a17330ecd963743e175a44e7d3f5235732f8ef6deb404c69e591ecbffe0692d"
+    },
+    "vi.A186997PrimeCounterexamples.cutoff_one_counterexample:semantics": {
+      "actor": "curator",
+      "bridge": "The record includes the exact declaration signature and pins its source and definitions. GovernedDiscovery.A186997.TailOrders.cutoff_one_counterexample",
+      "claim_fingerprint": "c8549588636482394dd3e24e254e09f26db4817b938d401c7e4e4708cbb3f46e",
+      "kind": "semantics",
+      "objects": [
+        "studies/discovery-vi/lean/A186997PrimeCounterexamples.lean",
+        "studies/discovery-vi/valuations/dyadic-truncations.md"
+      ],
+      "relation": "EXACT",
+      "scope": "The specified object is the source equation or formal predicate written in the signature. No broader assertion about historical OEIS sequence identification or computational practicality is implicit."
+    },
+    "vi.A186997PrimeCounterexamples.five_counterexample:formal": {
+      "actor": "vi-replay",
+      "claim_fingerprint": "8313f9cbe613c229b7e8283dc40b4a0db6edec8f523f88fa7d22e1f085928557",
+      "declaration": "GovernedDiscovery.A186997.TailOrders.five_counterexample",
+      "kind": "formal",
+      "lean_source": "studies/discovery-vi/lean/A186997PrimeCounterexamples.lean",
+      "module": "A186997PrimeCounterexamples",
+      "objects": [
+        "studies/discovery-vi/lean/A186997PrimeCounterexamples.lean",
+        "studies/discovery-vi/verification/full-replay.txt"
+      ],
+      "polarity": "PROOF",
+      "run_id": "vi-full-4c69cb9522485712",
+      "scope": "SOURCE",
+      "transcript": "studies/discovery-vi/verification/full-replay.txt"
+    },
+    "vi.A186997PrimeCounterexamples.five_counterexample:mathematics": {
+      "actor": "curator",
+      "basis": "Explicit mathematical proof in GovernedDiscovery.A186997.TailOrders.five_counterexample. The positive assessment concerns the exact quantified statement.",
+      "claim_fingerprint": "8313f9cbe613c229b7e8283dc40b4a0db6edec8f523f88fa7d22e1f085928557",
+      "finding": "SUPPORTED",
+      "kind": "mathematics",
+      "objects": [
+        "studies/discovery-vi/lean/A186997PrimeCounterexamples.lean",
+        "studies/discovery-vi/valuations/dyadic-truncations.md"
+      ],
+      "scope": "SOURCE"
+    },
+    "vi.A186997PrimeCounterexamples.five_counterexample:reproduction": {
+      "actor": "valuation-witnesses-dossier-checker",
+      "claim_fingerprint": "8313f9cbe613c229b7e8283dc40b4a0db6edec8f523f88fa7d22e1f085928557",
+      "declaration": "GovernedDiscovery.A186997.TailOrders.five_counterexample",
+      "formal_receipt": "vi.A186997PrimeCounterexamples.five_counterexample:formal",
+      "kind": "reproduction",
+      "objects": [
+        "studies/discovery-vi/dossiers/valuation-witnesses/verification/full-kernel.txt",
+        "studies/discovery-vi/gates/release/normalized-dossiers/valuation-witnesses-full-kernel-sources.json",
+        "studies/discovery-vi/gates/release/normalized-dossiers/valuation-witnesses-full-kernel-replay.txt"
+      ],
+      "replay_evidence": "studies/discovery-vi/gates/release/normalized-dossiers/valuation-witnesses-full-kernel-replay.txt",
+      "run_id": "dossier-valuation-witnesses-full-kernel-71095c939ff92341",
+      "scope": "SOURCE",
+      "source_manifest": "studies/discovery-vi/gates/release/normalized-dossiers/valuation-witnesses-full-kernel-sources.json",
+      "source_sha256": "5a17330ecd963743e175a44e7d3f5235732f8ef6deb404c69e591ecbffe0692d"
+    },
+    "vi.A186997PrimeCounterexamples.five_counterexample:semantics": {
+      "actor": "curator",
+      "bridge": "The record includes the exact declaration signature and pins its source and definitions. GovernedDiscovery.A186997.TailOrders.five_counterexample",
+      "claim_fingerprint": "8313f9cbe613c229b7e8283dc40b4a0db6edec8f523f88fa7d22e1f085928557",
+      "kind": "semantics",
+      "objects": [
+        "studies/discovery-vi/lean/A186997PrimeCounterexamples.lean",
+        "studies/discovery-vi/valuations/dyadic-truncations.md"
+      ],
+      "relation": "EXACT",
+      "scope": "The specified object is the source equation or formal predicate written in the signature. No broader assertion about historical OEIS sequence identification or computational practicality is implicit."
+    },
+    "vi.A186997PrimeCounterexamples.three_counterexample:formal": {
+      "actor": "vi-replay",
+      "claim_fingerprint": "0c9441a8c6a7ce01bb8064ca4f9500c7329ed348e9ec936a90853b9390eed242",
+      "declaration": "GovernedDiscovery.A186997.TailOrders.three_counterexample",
+      "kind": "formal",
+      "lean_source": "studies/discovery-vi/lean/A186997PrimeCounterexamples.lean",
+      "module": "A186997PrimeCounterexamples",
+      "objects": [
+        "studies/discovery-vi/lean/A186997PrimeCounterexamples.lean",
+        "studies/discovery-vi/verification/full-replay.txt"
+      ],
+      "polarity": "PROOF",
+      "run_id": "vi-full-4c69cb9522485712",
+      "scope": "SOURCE",
+      "transcript": "studies/discovery-vi/verification/full-replay.txt"
+    },
+    "vi.A186997PrimeCounterexamples.three_counterexample:mathematics": {
+      "actor": "curator",
+      "basis": "Explicit mathematical proof in GovernedDiscovery.A186997.TailOrders.three_counterexample. The positive assessment concerns the exact quantified statement.",
+      "claim_fingerprint": "0c9441a8c6a7ce01bb8064ca4f9500c7329ed348e9ec936a90853b9390eed242",
+      "finding": "SUPPORTED",
+      "kind": "mathematics",
+      "objects": [
+        "studies/discovery-vi/lean/A186997PrimeCounterexamples.lean",
+        "studies/discovery-vi/valuations/dyadic-truncations.md"
+      ],
+      "scope": "SOURCE"
+    },
+    "vi.A186997PrimeCounterexamples.three_counterexample:reproduction": {
+      "actor": "valuation-witnesses-dossier-checker",
+      "claim_fingerprint": "0c9441a8c6a7ce01bb8064ca4f9500c7329ed348e9ec936a90853b9390eed242",
+      "declaration": "GovernedDiscovery.A186997.TailOrders.three_counterexample",
+      "formal_receipt": "vi.A186997PrimeCounterexamples.three_counterexample:formal",
+      "kind": "reproduction",
+      "objects": [
+        "studies/discovery-vi/dossiers/valuation-witnesses/verification/full-kernel.txt",
+        "studies/discovery-vi/gates/release/normalized-dossiers/valuation-witnesses-full-kernel-sources.json",
+        "studies/discovery-vi/gates/release/normalized-dossiers/valuation-witnesses-full-kernel-replay.txt"
+      ],
+      "replay_evidence": "studies/discovery-vi/gates/release/normalized-dossiers/valuation-witnesses-full-kernel-replay.txt",
+      "run_id": "dossier-valuation-witnesses-full-kernel-71095c939ff92341",
+      "scope": "SOURCE",
+      "source_manifest": "studies/discovery-vi/gates/release/normalized-dossiers/valuation-witnesses-full-kernel-sources.json",
+      "source_sha256": "5a17330ecd963743e175a44e7d3f5235732f8ef6deb404c69e591ecbffe0692d"
+    },
+    "vi.A186997PrimeCounterexamples.three_counterexample:semantics": {
+      "actor": "curator",
+      "bridge": "The record includes the exact declaration signature and pins its source and definitions. GovernedDiscovery.A186997.TailOrders.three_counterexample",
+      "claim_fingerprint": "0c9441a8c6a7ce01bb8064ca4f9500c7329ed348e9ec936a90853b9390eed242",
+      "kind": "semantics",
+      "objects": [
+        "studies/discovery-vi/lean/A186997PrimeCounterexamples.lean",
+        "studies/discovery-vi/valuations/dyadic-truncations.md"
+      ],
+      "relation": "EXACT",
+      "scope": "The specified object is the source equation or formal predicate written in the signature. No broader assertion about historical OEIS sequence identification or computational practicality is implicit."
+    },
+    "vi.BoundedDFAComparison.counterexample_none_iff:formal": {
+      "actor": "vi-replay",
+      "claim_fingerprint": "66b80310fe8eee027cad31159178c6428c458e5b8ab0f062f6869315e440e8b7",
+      "declaration": "GovernedDiscovery.BoundedDFAComparison.counterexample_none_iff",
+      "kind": "formal",
+      "lean_source": "studies/discovery-vi/lean/BoundedDFAComparison.lean",
+      "module": "BoundedDFAComparison",
+      "objects": [
+        "studies/discovery-vi/lean/BoundedDFAComparison.lean",
+        "studies/discovery-vi/verification/full-replay.txt"
+      ],
+      "polarity": "PROOF",
+      "run_id": "vi-full-4c69cb9522485712",
+      "scope": "SOURCE",
+      "transcript": "studies/discovery-vi/verification/full-replay.txt"
+    },
+    "vi.BoundedDFAComparison.counterexample_none_iff:history": {
+      "actor": "curator",
+      "claim_fingerprint": "66b80310fe8eee027cad31159178c6428c458e5b8ab0f062f6869315e440e8b7",
+      "extent": "Bounded distinguishing words and finite automata equivalence are established methods. This entry verifies an implementation.",
+      "finding": "PRIOR_RESULT",
+      "kind": "history",
+      "objects": [
+        "studies/discovery-vi/history/all-degree-priority.md"
+      ],
+      "source": "https://arxiv.org/abs/1809.00679"
+    },
+    "vi.BoundedDFAComparison.counterexample_none_iff:mathematics": {
+      "actor": "curator",
+      "basis": "Explicit mathematical proof in GovernedDiscovery.BoundedDFAComparison.counterexample_none_iff. The positive assessment concerns the exact quantified statement.",
+      "claim_fingerprint": "66b80310fe8eee027cad31159178c6428c458e5b8ab0f062f6869315e440e8b7",
+      "finding": "SUPPORTED",
+      "kind": "mathematics",
+      "objects": [
+        "studies/discovery-vi/lean/BoundedDFAComparison.lean",
+        "studies/discovery-vi/history/all-degree-priority.md"
+      ],
+      "scope": "SOURCE"
+    },
+    "vi.BoundedDFAComparison.counterexample_none_iff:reproduction": {
+      "actor": "mixed-dossier-checker",
+      "claim_fingerprint": "66b80310fe8eee027cad31159178c6428c458e5b8ab0f062f6869315e440e8b7",
+      "declaration": "GovernedDiscovery.BoundedDFAComparison.counterexample_none_iff",
+      "formal_receipt": "vi.BoundedDFAComparison.counterexample_none_iff:formal",
+      "kind": "reproduction",
+      "objects": [
+        "studies/discovery-vi/dossiers/mixed/verification/replay.txt",
+        "studies/discovery-vi/gates/release/normalized-dossiers/mixed-replay-sources.json",
+        "studies/discovery-vi/gates/release/normalized-dossiers/mixed-replay-replay.txt"
+      ],
+      "replay_evidence": "studies/discovery-vi/gates/release/normalized-dossiers/mixed-replay-replay.txt",
+      "run_id": "dossier-mixed-replay-a43b4f51716d013d",
+      "scope": "SOURCE",
+      "source_manifest": "studies/discovery-vi/gates/release/normalized-dossiers/mixed-replay-sources.json",
+      "source_sha256": "6436583256ce3b550c02cb5233726eda9020442b01f2dd78647c06c5142380c7"
+    },
+    "vi.BoundedDFAComparison.counterexample_none_iff:semantics": {
+      "actor": "curator",
+      "bridge": "The record includes the exact declaration signature and pins its source and definitions. GovernedDiscovery.BoundedDFAComparison.counterexample_none_iff",
+      "claim_fingerprint": "66b80310fe8eee027cad31159178c6428c458e5b8ab0f062f6869315e440e8b7",
+      "kind": "semantics",
+      "objects": [
+        "studies/discovery-vi/lean/BoundedDFAComparison.lean",
+        "studies/discovery-vi/history/all-degree-priority.md"
+      ],
+      "relation": "EXACT",
+      "scope": "The specified object is the source equation or formal predicate written in the signature. No broader assertion about historical OEIS sequence identification or computational practicality is implicit."
+    },
+    "vi.CanonicalMixedDecision.distinguishingWord_none_iff:formal": {
+      "actor": "vi-replay",
+      "claim_fingerprint": "23461cd424f77b4ee40cd7d3dbe09ecec7306a372884f333fd7e252e04d04832",
+      "declaration": "GovernedDiscovery.MixedCRT.distinguishingWord_none_iff",
+      "kind": "formal",
+      "lean_source": "studies/discovery-vi/lean/CanonicalMixedDecision.lean",
+      "module": "CanonicalMixedDecision",
+      "objects": [
+        "studies/discovery-vi/lean/CanonicalMixedDecision.lean",
+        "studies/discovery-vi/verification/full-replay.txt"
+      ],
+      "polarity": "PROOF",
+      "run_id": "vi-full-4c69cb9522485712",
+      "scope": "SOURCE",
+      "transcript": "studies/discovery-vi/verification/full-replay.txt"
+    },
+    "vi.CanonicalMixedDecision.distinguishingWord_none_iff:mathematics": {
+      "actor": "curator",
+      "basis": "Explicit mathematical proof in GovernedDiscovery.MixedCRT.distinguishingWord_none_iff. The positive assessment concerns the exact quantified statement.",
+      "claim_fingerprint": "23461cd424f77b4ee40cd7d3dbe09ecec7306a372884f333fd7e252e04d04832",
+      "finding": "SUPPORTED",
+      "kind": "mathematics",
+      "objects": [
+        "studies/discovery-vi/lean/CanonicalMixedDecision.lean"
+      ],
+      "scope": "SOURCE"
+    },
+    "vi.CanonicalMixedDecision.distinguishingWord_none_iff:reproduction": {
+      "actor": "mixed-dossier-checker",
+      "claim_fingerprint": "23461cd424f77b4ee40cd7d3dbe09ecec7306a372884f333fd7e252e04d04832",
+      "declaration": "GovernedDiscovery.MixedCRT.distinguishingWord_none_iff",
+      "formal_receipt": "vi.CanonicalMixedDecision.distinguishingWord_none_iff:formal",
+      "kind": "reproduction",
+      "objects": [
+        "studies/discovery-vi/dossiers/mixed/verification/replay.txt",
+        "studies/discovery-vi/gates/release/normalized-dossiers/mixed-replay-sources.json",
+        "studies/discovery-vi/gates/release/normalized-dossiers/mixed-replay-replay.txt"
+      ],
+      "replay_evidence": "studies/discovery-vi/gates/release/normalized-dossiers/mixed-replay-replay.txt",
+      "run_id": "dossier-mixed-replay-a43b4f51716d013d",
+      "scope": "SOURCE",
+      "source_manifest": "studies/discovery-vi/gates/release/normalized-dossiers/mixed-replay-sources.json",
+      "source_sha256": "e753d901174cad3eee748010b966939efec9c724f7012b60ce7f83e0d28b33ae"
+    },
+    "vi.CanonicalMixedDecision.distinguishingWord_none_iff:semantics": {
+      "actor": "curator",
+      "bridge": "The record includes the exact declaration signature and pins its source and definitions. GovernedDiscovery.MixedCRT.distinguishingWord_none_iff",
+      "claim_fingerprint": "23461cd424f77b4ee40cd7d3dbe09ecec7306a372884f333fd7e252e04d04832",
+      "kind": "semantics",
+      "objects": [
+        "studies/discovery-vi/lean/CanonicalMixedDecision.lean"
+      ],
+      "relation": "EXACT",
+      "scope": "The specified object is the source equation or formal predicate written in the signature. No broader assertion about historical OEIS sequence identification or computational practicality is implicit."
+    },
+    "vi.CompositeRepunitNoHoles.full_support_and_residues:formal": {
+      "actor": "vi-replay",
+      "claim_fingerprint": "399fd062c628c91ec43c4515311476fd0e96414bbbf4a2be73dc3217461301d9",
+      "declaration": "GovernedDiscovery.CompositeRepunitNoHoles.full_support_and_residues",
+      "kind": "formal",
+      "lean_source": "studies/discovery-vi/lean/CompositeRepunitNoHoles.lean",
+      "module": "CompositeRepunitNoHoles",
+      "objects": [
+        "studies/discovery-vi/lean/CompositeRepunitNoHoles.lean",
+        "studies/discovery-vi/verification/full-replay.txt"
+      ],
+      "polarity": "PROOF",
+      "run_id": "vi-full-4c69cb9522485712",
+      "scope": "SOURCE",
+      "transcript": "studies/discovery-vi/verification/full-replay.txt"
+    },
+    "vi.CompositeRepunitNoHoles.full_support_and_residues:history": {
+      "actor": "curator",
+      "claim_fingerprint": "399fd062c628c91ec43c4515311476fd0e96414bbbf4a2be73dc3217461301d9",
+      "extent": "The dated search found prior unweighted forward cases, the incompatible-base obstruction and classical group/field methods. No independent publication was found for this combined arbitrary-driver, arbitrary-modulus containment and amplitude theorem. Priority remains open.",
+      "finding": "TARGETED_SEARCH_NO_MATCH",
+      "kind": "history",
+      "objects": [
+        "studies/discovery-vi/history/repunit-containment-priority.md"
+      ],
+      "source": "https://arxiv.org/abs/2304.09223"
+    },
+    "vi.CompositeRepunitNoHoles.full_support_and_residues:mathematics": {
+      "actor": "curator",
+      "basis": "Explicit mathematical proof in GovernedDiscovery.CompositeRepunitNoHoles.full_support_and_residues. The positive assessment concerns the exact quantified statement.",
+      "claim_fingerprint": "399fd062c628c91ec43c4515311476fd0e96414bbbf4a2be73dc3217461301d9",
+      "finding": "SUPPORTED",
+      "kind": "mathematics",
+      "objects": [
+        "studies/discovery-vi/lean/CompositeRepunitNoHoles.lean",
+        "studies/discovery-vi/classification/no-holes.md"
+      ],
+      "scope": "SOURCE"
+    },
+    "vi.CompositeRepunitNoHoles.full_support_and_residues:reproduction": {
+      "actor": "no-holes-dossier-checker",
+      "claim_fingerprint": "399fd062c628c91ec43c4515311476fd0e96414bbbf4a2be73dc3217461301d9",
+      "declaration": "GovernedDiscovery.CompositeRepunitNoHoles.full_support_and_residues",
+      "formal_receipt": "vi.CompositeRepunitNoHoles.full_support_and_residues:formal",
+      "kind": "reproduction",
+      "objects": [
+        "studies/discovery-vi/dossiers/no-holes/verification/full-kernel.txt",
+        "studies/discovery-vi/gates/release/normalized-dossiers/no-holes-full-kernel-sources.json",
+        "studies/discovery-vi/gates/release/normalized-dossiers/no-holes-full-kernel-replay.txt"
+      ],
+      "replay_evidence": "studies/discovery-vi/gates/release/normalized-dossiers/no-holes-full-kernel-replay.txt",
+      "run_id": "dossier-no-holes-full-kernel-66f526663d22f6af",
+      "scope": "SOURCE",
+      "source_manifest": "studies/discovery-vi/gates/release/normalized-dossiers/no-holes-full-kernel-sources.json",
+      "source_sha256": "bcad41e7dfcea69f529d115a0cc5de4a07ab8ae7a5c906fd5a824865cc41533a"
+    },
+    "vi.CompositeRepunitNoHoles.full_support_and_residues:semantics": {
+      "actor": "curator",
+      "bridge": "The record includes the exact declaration signature and pins its source and definitions. GovernedDiscovery.CompositeRepunitNoHoles.full_support_and_residues",
+      "claim_fingerprint": "399fd062c628c91ec43c4515311476fd0e96414bbbf4a2be73dc3217461301d9",
+      "kind": "semantics",
+      "objects": [
+        "studies/discovery-vi/lean/CompositeRepunitNoHoles.lean",
+        "studies/discovery-vi/classification/no-holes.md"
+      ],
+      "relation": "EXACT",
+      "scope": "The specified object is the source equation or formal predicate written in the signature. No broader assertion about historical OEIS sequence identification or computational practicality is implicit."
+    },
+    "vi.DriverValueCertificate.solution_eq_iff_canonical:formal": {
+      "actor": "vi-replay",
+      "claim_fingerprint": "9f9474f41013ac4c1815704bd8178d59527fa612ef878020bc71bda3ac0fed52",
+      "declaration": "GovernedDiscovery.DriverValueRigidity.solution_eq_iff_canonical",
+      "kind": "formal",
+      "lean_source": "studies/discovery-vi/lean/DriverValueCertificate.lean",
+      "module": "DriverValueCertificate",
+      "objects": [
+        "studies/discovery-vi/lean/DriverValueCertificate.lean",
+        "studies/discovery-vi/verification/full-replay.txt"
+      ],
+      "polarity": "PROOF",
+      "run_id": "vi-full-4c69cb9522485712",
+      "scope": "SOURCE",
+      "transcript": "studies/discovery-vi/verification/full-replay.txt"
+    },
+    "vi.DriverValueCertificate.solution_eq_iff_canonical:history": {
+      "actor": "curator",
+      "claim_fingerprint": "9f9474f41013ac4c1815704bd8178d59527fa612ef878020bc71bda3ac0fed52",
+      "extent": "Classical inversion and annihilator arguments apply. No exact combined coordinate criterion was located in the scope recorded in the history note.",
+      "finding": "TARGETED_SEARCH_NO_MATCH",
+      "kind": "history",
+      "objects": [
+        "studies/discovery-vi/history/all-degree-priority.md"
+      ],
+      "source": "https://arxiv.org/abs/0902.0069"
+    },
+    "vi.DriverValueCertificate.solution_eq_iff_canonical:mathematics": {
+      "actor": "curator",
+      "basis": "Explicit mathematical proof in GovernedDiscovery.DriverValueRigidity.solution_eq_iff_canonical. The positive assessment concerns the exact quantified statement.",
+      "claim_fingerprint": "9f9474f41013ac4c1815704bd8178d59527fa612ef878020bc71bda3ac0fed52",
+      "finding": "SUPPORTED",
+      "kind": "mathematics",
+      "objects": [
+        "studies/discovery-vi/lean/DriverValueCertificate.lean",
+        "studies/discovery-vi/history/all-degree-priority.md"
+      ],
+      "scope": "SOURCE"
+    },
+    "vi.DriverValueCertificate.solution_eq_iff_canonical:reproduction": {
+      "actor": "values-dossier-checker",
+      "claim_fingerprint": "9f9474f41013ac4c1815704bd8178d59527fa612ef878020bc71bda3ac0fed52",
+      "declaration": "GovernedDiscovery.DriverValueRigidity.solution_eq_iff_canonical",
+      "formal_receipt": "vi.DriverValueCertificate.solution_eq_iff_canonical:formal",
+      "kind": "reproduction",
+      "objects": [
+        "studies/discovery-vi/dossiers/values/verification/inputs.json",
+        "studies/discovery-vi/gates/release/values-replay-sources.json",
+        "studies/discovery-vi/dossiers/values/verification/clean-replay.txt"
+      ],
+      "replay_evidence": "studies/discovery-vi/dossiers/values/verification/clean-replay.txt",
+      "run_id": "dossier-values-c5214f8a1f9adc60",
+      "scope": "SOURCE",
+      "source_manifest": "studies/discovery-vi/gates/release/values-replay-sources.json",
+      "source_sha256": "08fb316fa3992c1ec0fd5cd6166ac7d4fd2ac3a9b966167b3b7fb0ad10f330a9"
+    },
+    "vi.DriverValueCertificate.solution_eq_iff_canonical:semantics": {
+      "actor": "curator",
+      "bridge": "The record includes the exact declaration signature and pins its source and definitions. GovernedDiscovery.DriverValueRigidity.solution_eq_iff_canonical",
+      "claim_fingerprint": "9f9474f41013ac4c1815704bd8178d59527fa612ef878020bc71bda3ac0fed52",
+      "kind": "semantics",
+      "objects": [
+        "studies/discovery-vi/lean/DriverValueCertificate.lean",
+        "studies/discovery-vi/history/all-degree-priority.md"
+      ],
+      "relation": "EXACT",
+      "scope": "The specified object is the source equation or formal predicate written in the signature. No broader assertion about historical OEIS sequence identification or computational practicality is implicit."
+    },
+    "vi.DriverValueCertificate.unique_reduced_representative:formal": {
+      "actor": "vi-replay",
+      "claim_fingerprint": "b0f3192a42385d62e7ce85393e381c9d90295bc1ddf20c7118e3a4f918a18809",
+      "declaration": "GovernedDiscovery.DriverValueRigidity.unique_reduced_representative",
+      "kind": "formal",
+      "lean_source": "studies/discovery-vi/lean/DriverValueCertificate.lean",
+      "module": "DriverValueCertificate",
+      "objects": [
+        "studies/discovery-vi/lean/DriverValueCertificate.lean",
+        "studies/discovery-vi/verification/full-replay.txt"
+      ],
+      "polarity": "PROOF",
+      "run_id": "vi-full-4c69cb9522485712",
+      "scope": "SOURCE",
+      "transcript": "studies/discovery-vi/verification/full-replay.txt"
+    },
+    "vi.DriverValueCertificate.unique_reduced_representative:mathematics": {
+      "actor": "curator",
+      "basis": "Explicit mathematical proof in GovernedDiscovery.DriverValueRigidity.unique_reduced_representative. The positive assessment concerns the exact quantified statement.",
+      "claim_fingerprint": "b0f3192a42385d62e7ce85393e381c9d90295bc1ddf20c7118e3a4f918a18809",
+      "finding": "SUPPORTED",
+      "kind": "mathematics",
+      "objects": [
+        "studies/discovery-vi/lean/DriverValueCertificate.lean",
+        "studies/discovery-vi/history/all-degree-priority.md"
+      ],
+      "scope": "SOURCE"
+    },
+    "vi.DriverValueCertificate.unique_reduced_representative:reproduction": {
+      "actor": "values-dossier-checker",
+      "claim_fingerprint": "b0f3192a42385d62e7ce85393e381c9d90295bc1ddf20c7118e3a4f918a18809",
+      "declaration": "GovernedDiscovery.DriverValueRigidity.unique_reduced_representative",
+      "formal_receipt": "vi.DriverValueCertificate.unique_reduced_representative:formal",
+      "kind": "reproduction",
+      "objects": [
+        "studies/discovery-vi/dossiers/values/verification/inputs.json",
+        "studies/discovery-vi/gates/release/values-replay-sources.json",
+        "studies/discovery-vi/dossiers/values/verification/clean-replay.txt"
+      ],
+      "replay_evidence": "studies/discovery-vi/dossiers/values/verification/clean-replay.txt",
+      "run_id": "dossier-values-c5214f8a1f9adc60",
+      "scope": "SOURCE",
+      "source_manifest": "studies/discovery-vi/gates/release/values-replay-sources.json",
+      "source_sha256": "08fb316fa3992c1ec0fd5cd6166ac7d4fd2ac3a9b966167b3b7fb0ad10f330a9"
+    },
+    "vi.DriverValueCertificate.unique_reduced_representative:semantics": {
+      "actor": "curator",
+      "bridge": "The record includes the exact declaration signature and pins its source and definitions. GovernedDiscovery.DriverValueRigidity.unique_reduced_representative",
+      "claim_fingerprint": "b0f3192a42385d62e7ce85393e381c9d90295bc1ddf20c7118e3a4f918a18809",
+      "kind": "semantics",
+      "objects": [
+        "studies/discovery-vi/lean/DriverValueCertificate.lean",
+        "studies/discovery-vi/history/all-degree-priority.md"
+      ],
+      "relation": "EXACT",
+      "scope": "The specified object is the source equation or formal predicate written in the signature. No broader assertion about historical OEIS sequence identification or computational practicality is implicit."
+    },
+    "vi.DriverValueRigidity.sameSolutionTest_correct:formal": {
+      "actor": "vi-replay",
+      "claim_fingerprint": "2c8f1fc6331d57a14cdca9b1bffbbb0ac180eb2734b9ba10821d26df0bc3154a",
+      "declaration": "GovernedDiscovery.DriverValueRigidity.sameSolutionTest_correct",
+      "kind": "formal",
+      "lean_source": "studies/discovery-vi/lean/DriverValueRigidity.lean",
+      "module": "DriverValueRigidity",
+      "objects": [
+        "studies/discovery-vi/lean/DriverValueRigidity.lean",
+        "studies/discovery-vi/verification/full-replay.txt"
+      ],
+      "polarity": "PROOF",
+      "run_id": "vi-full-4c69cb9522485712",
+      "scope": "SOURCE",
+      "transcript": "studies/discovery-vi/verification/full-replay.txt"
+    },
+    "vi.DriverValueRigidity.sameSolutionTest_correct:mathematics": {
+      "actor": "curator",
+      "basis": "Explicit mathematical proof in GovernedDiscovery.DriverValueRigidity.sameSolutionTest_correct. The positive assessment concerns the exact quantified statement.",
+      "claim_fingerprint": "2c8f1fc6331d57a14cdca9b1bffbbb0ac180eb2734b9ba10821d26df0bc3154a",
+      "finding": "SUPPORTED",
+      "kind": "mathematics",
+      "objects": [
+        "studies/discovery-vi/lean/DriverValueRigidity.lean"
+      ],
+      "scope": "SOURCE"
+    },
+    "vi.DriverValueRigidity.sameSolutionTest_correct:reproduction": {
+      "actor": "values-dossier-checker",
+      "claim_fingerprint": "2c8f1fc6331d57a14cdca9b1bffbbb0ac180eb2734b9ba10821d26df0bc3154a",
+      "declaration": "GovernedDiscovery.DriverValueRigidity.sameSolutionTest_correct",
+      "formal_receipt": "vi.DriverValueRigidity.sameSolutionTest_correct:formal",
+      "kind": "reproduction",
+      "objects": [
+        "studies/discovery-vi/dossiers/values/verification/inputs.json",
+        "studies/discovery-vi/gates/release/values-replay-sources.json",
+        "studies/discovery-vi/dossiers/values/verification/clean-replay.txt"
+      ],
+      "replay_evidence": "studies/discovery-vi/dossiers/values/verification/clean-replay.txt",
+      "run_id": "dossier-values-c5214f8a1f9adc60",
+      "scope": "SOURCE",
+      "source_manifest": "studies/discovery-vi/gates/release/values-replay-sources.json",
+      "source_sha256": "81a996e56f70d764c09b547a915e7563e7911b4182cc3880224e7614416f59c5"
+    },
+    "vi.DriverValueRigidity.sameSolutionTest_correct:semantics": {
+      "actor": "curator",
+      "bridge": "The record includes the exact declaration signature and pins its source and definitions. GovernedDiscovery.DriverValueRigidity.sameSolutionTest_correct",
+      "claim_fingerprint": "2c8f1fc6331d57a14cdca9b1bffbbb0ac180eb2734b9ba10821d26df0bc3154a",
+      "kind": "semantics",
+      "objects": [
+        "studies/discovery-vi/lean/DriverValueRigidity.lean"
+      ],
+      "relation": "EXACT",
+      "scope": "The specified object is the source equation or formal predicate written in the signature. No broader assertion about historical OEIS sequence identification or computational practicality is implicit."
+    },
+    "vi.FiniteCartierMachine.finite_rational_diagonal_nat:formal": {
+      "actor": "vi-replay",
+      "claim_fingerprint": "c3553d94ff3c07f92ebbf34b90c20c8b27aff13a6d25ccd5fa8d00325f52adf3",
+      "declaration": "GovernedDiscovery.MultivariateCartier.finite_rational_diagonal_nat",
+      "kind": "formal",
+      "lean_source": "studies/discovery-vi/lean/FiniteCartierMachine.lean",
+      "module": "FiniteCartierMachine",
+      "objects": [
+        "studies/discovery-vi/lean/FiniteCartierMachine.lean",
+        "studies/discovery-vi/verification/full-replay.txt"
+      ],
+      "polarity": "PROOF",
+      "run_id": "vi-full-4c69cb9522485712",
+      "scope": "SOURCE",
+      "transcript": "studies/discovery-vi/verification/full-replay.txt"
+    },
+    "vi.FiniteCartierMachine.finite_rational_diagonal_nat:history": {
+      "actor": "curator",
+      "claim_fingerprint": "c3553d94ff3c07f92ebbf34b90c20c8b27aff13a6d25ccd5fa8d00325f52adf3",
+      "extent": "Prime-power coefficient automaticity has published antecedents. This record makes no independent priority determination for this precise state encoding or quantitative bound.",
+      "finding": "UNDETERMINED",
+      "kind": "history",
+      "objects": [
+        "studies/discovery-vi/history/all-degree-priority.md"
+      ],
+      "source": "https://arxiv.org/abs/2408.00750"
+    },
+    "vi.FiniteCartierMachine.finite_rational_diagonal_nat:mathematics": {
+      "actor": "curator",
+      "basis": "Explicit mathematical proof in GovernedDiscovery.MultivariateCartier.finite_rational_diagonal_nat. The positive assessment concerns the exact quantified statement.",
+      "claim_fingerprint": "c3553d94ff3c07f92ebbf34b90c20c8b27aff13a6d25ccd5fa8d00325f52adf3",
+      "finding": "SUPPORTED",
+      "kind": "mathematics",
+      "objects": [
+        "studies/discovery-vi/lean/FiniteCartierMachine.lean",
+        "studies/discovery-vi/history/all-degree-priority.md"
+      ],
+      "scope": "SOURCE"
+    },
+    "vi.FiniteCartierMachine.finite_rational_diagonal_nat:reproduction": {
+      "actor": "cartier-dossier-checker",
+      "claim_fingerprint": "c3553d94ff3c07f92ebbf34b90c20c8b27aff13a6d25ccd5fa8d00325f52adf3",
+      "declaration": "GovernedDiscovery.MultivariateCartier.finite_rational_diagonal_nat",
+      "formal_receipt": "vi.FiniteCartierMachine.finite_rational_diagonal_nat:formal",
+      "kind": "reproduction",
+      "objects": [
+        "studies/discovery-vi/dossiers/cartier/verification/inputs.json",
+        "studies/discovery-vi/gates/release/cartier-replay-sources.json",
+        "studies/discovery-vi/dossiers/cartier/verification/clean-replay.txt"
+      ],
+      "replay_evidence": "studies/discovery-vi/dossiers/cartier/verification/clean-replay.txt",
+      "run_id": "dossier-cartier-021ff8054b2df948",
+      "scope": "SOURCE",
+      "source_manifest": "studies/discovery-vi/gates/release/cartier-replay-sources.json",
+      "source_sha256": "9c36ef2a03faa08d2dbd8d49fd9475b8902562daf9e166bd6b2208043cfe892b"
+    },
+    "vi.FiniteCartierMachine.finite_rational_diagonal_nat:semantics": {
+      "actor": "curator",
+      "bridge": "The record includes the exact declaration signature and pins its source and definitions. GovernedDiscovery.MultivariateCartier.finite_rational_diagonal_nat",
+      "claim_fingerprint": "c3553d94ff3c07f92ebbf34b90c20c8b27aff13a6d25ccd5fa8d00325f52adf3",
+      "kind": "semantics",
+      "objects": [
+        "studies/discovery-vi/lean/FiniteCartierMachine.lean",
+        "studies/discovery-vi/history/all-degree-priority.md"
+      ],
+      "relation": "EXACT",
+      "scope": "The specified object is the source equation or formal predicate written in the signature. No broader assertion about historical OEIS sequence identification or computational practicality is implicit."
+    },
+    "vi.FiniteDriverAllSlopes.finite_iff_all_slopes:formal": {
+      "actor": "vi-replay",
+      "claim_fingerprint": "1d5b21058a7e854fadbf2f5074e0a6574de1f5733ded7bdb6d1765dee0597431",
+      "declaration": "GovernedDiscovery.FiniteDriver.finite_iff_all_slopes",
+      "kind": "formal",
+      "lean_source": "studies/discovery-vi/lean/FiniteDriverAllSlopes.lean",
+      "module": "FiniteDriverAllSlopes",
+      "objects": [
+        "studies/discovery-vi/lean/FiniteDriverAllSlopes.lean",
+        "studies/discovery-vi/verification/full-replay.txt"
+      ],
+      "polarity": "PROOF",
+      "run_id": "vi-full-4c69cb9522485712",
+      "scope": "SOURCE",
+      "transcript": "studies/discovery-vi/verification/full-replay.txt"
+    },
+    "vi.FiniteDriverAllSlopes.finite_iff_all_slopes:mathematics": {
+      "actor": "curator",
+      "basis": "Explicit mathematical proof in GovernedDiscovery.FiniteDriver.finite_iff_all_slopes. The positive assessment concerns the exact quantified statement.",
+      "claim_fingerprint": "1d5b21058a7e854fadbf2f5074e0a6574de1f5733ded7bdb6d1765dee0597431",
+      "finding": "SUPPORTED",
+      "kind": "mathematics",
+      "objects": [
+        "studies/discovery-vi/lean/FiniteDriverAllSlopes.lean",
+        "studies/discovery-vi/classification/finite-drivers.md"
+      ],
+      "scope": "SOURCE"
+    },
+    "vi.FiniteDriverAllSlopes.finite_iff_all_slopes:reproduction": {
+      "actor": "finiteness-dossier-checker",
+      "claim_fingerprint": "1d5b21058a7e854fadbf2f5074e0a6574de1f5733ded7bdb6d1765dee0597431",
+      "declaration": "GovernedDiscovery.FiniteDriver.finite_iff_all_slopes",
+      "formal_receipt": "vi.FiniteDriverAllSlopes.finite_iff_all_slopes:formal",
+      "kind": "reproduction",
+      "objects": [
+        "studies/discovery-vi/dossiers/finiteness/verification/full-kernel.txt",
+        "studies/discovery-vi/gates/release/normalized-dossiers/finiteness-full-kernel-sources.json",
+        "studies/discovery-vi/gates/release/normalized-dossiers/finiteness-full-kernel-replay.txt"
+      ],
+      "replay_evidence": "studies/discovery-vi/gates/release/normalized-dossiers/finiteness-full-kernel-replay.txt",
+      "run_id": "dossier-finiteness-full-kernel-e9d95a2624618be0",
+      "scope": "SOURCE",
+      "source_manifest": "studies/discovery-vi/gates/release/normalized-dossiers/finiteness-full-kernel-sources.json",
+      "source_sha256": "40d1d0b8ed8ef028a844eb426e59210b11f6f4476b4fe765bfe317fee04ecf56"
+    },
+    "vi.FiniteDriverAllSlopes.finite_iff_all_slopes:semantics": {
+      "actor": "curator",
+      "bridge": "The record includes the exact declaration signature and pins its source and definitions. GovernedDiscovery.FiniteDriver.finite_iff_all_slopes",
+      "claim_fingerprint": "1d5b21058a7e854fadbf2f5074e0a6574de1f5733ded7bdb6d1765dee0597431",
+      "kind": "semantics",
+      "objects": [
+        "studies/discovery-vi/lean/FiniteDriverAllSlopes.lean",
+        "studies/discovery-vi/classification/finite-drivers.md"
+      ],
+      "relation": "EXACT",
+      "scope": "The specified object is the source equation or formal predicate written in the signature. No broader assertion about historical OEIS sequence identification or computational practicality is implicit."
+    },
+    "vi.FiniteDriverDecision.finiteSupportB_iff:formal": {
+      "actor": "vi-replay",
+      "claim_fingerprint": "74bf44d457695f4b75c1bc59a300bb0aaccf51b3992885c65fa36d7b5041e639",
+      "declaration": "GovernedDiscovery.FiniteDriver.finiteSupportB_iff",
+      "kind": "formal",
+      "lean_source": "studies/discovery-vi/lean/FiniteDriverDecision.lean",
+      "module": "FiniteDriverDecision",
+      "objects": [
+        "studies/discovery-vi/lean/FiniteDriverDecision.lean",
+        "studies/discovery-vi/verification/full-replay.txt"
+      ],
+      "polarity": "PROOF",
+      "run_id": "vi-full-4c69cb9522485712",
+      "scope": "SOURCE",
+      "transcript": "studies/discovery-vi/verification/full-replay.txt"
+    },
+    "vi.FiniteDriverDecision.finiteSupportB_iff:mathematics": {
+      "actor": "curator",
+      "basis": "Explicit mathematical proof in GovernedDiscovery.FiniteDriver.finiteSupportB_iff. The positive assessment concerns the exact quantified statement.",
+      "claim_fingerprint": "74bf44d457695f4b75c1bc59a300bb0aaccf51b3992885c65fa36d7b5041e639",
+      "finding": "SUPPORTED",
+      "kind": "mathematics",
+      "objects": [
+        "studies/discovery-vi/lean/FiniteDriverDecision.lean",
+        "studies/discovery-vi/classification/finite-drivers.md"
+      ],
+      "scope": "SOURCE"
+    },
+    "vi.FiniteDriverDecision.finiteSupportB_iff:reproduction": {
+      "actor": "finiteness-dossier-checker",
+      "claim_fingerprint": "74bf44d457695f4b75c1bc59a300bb0aaccf51b3992885c65fa36d7b5041e639",
+      "declaration": "GovernedDiscovery.FiniteDriver.finiteSupportB_iff",
+      "formal_receipt": "vi.FiniteDriverDecision.finiteSupportB_iff:formal",
+      "kind": "reproduction",
+      "objects": [
+        "studies/discovery-vi/dossiers/finiteness/verification/full-kernel.txt",
+        "studies/discovery-vi/gates/release/normalized-dossiers/finiteness-full-kernel-sources.json",
+        "studies/discovery-vi/gates/release/normalized-dossiers/finiteness-full-kernel-replay.txt"
+      ],
+      "replay_evidence": "studies/discovery-vi/gates/release/normalized-dossiers/finiteness-full-kernel-replay.txt",
+      "run_id": "dossier-finiteness-full-kernel-e9d95a2624618be0",
+      "scope": "SOURCE",
+      "source_manifest": "studies/discovery-vi/gates/release/normalized-dossiers/finiteness-full-kernel-sources.json",
+      "source_sha256": "62e469442bca132664f09f51aa48afccf01afc6a1f2b0a07f66a73425665733e"
+    },
+    "vi.FiniteDriverDecision.finiteSupportB_iff:semantics": {
+      "actor": "curator",
+      "bridge": "The record includes the exact declaration signature and pins its source and definitions. GovernedDiscovery.FiniteDriver.finiteSupportB_iff",
+      "claim_fingerprint": "74bf44d457695f4b75c1bc59a300bb0aaccf51b3992885c65fa36d7b5041e639",
+      "kind": "semantics",
+      "objects": [
+        "studies/discovery-vi/lean/FiniteDriverDecision.lean",
+        "studies/discovery-vi/classification/finite-drivers.md"
+      ],
+      "relation": "EXACT",
+      "scope": "The specified object is the source equation or formal predicate written in the signature. No broader assertion about historical OEIS sequence identification or computational practicality is implicit."
+    },
+    "vi.FiniteSourceCutoff.source_cutoff:formal": {
+      "actor": "vi-replay",
+      "claim_fingerprint": "7492531a208a878e9312d272b99990f1038ab674c65a4d0eab4cc18027472c00",
+      "declaration": "GovernedDiscovery.FiniteSourceCutoff.source_cutoff",
+      "kind": "formal",
+      "lean_source": "studies/discovery-vi/lean/FiniteSourceCutoff.lean",
+      "module": "FiniteSourceCutoff",
+      "objects": [
+        "studies/discovery-vi/lean/FiniteSourceCutoff.lean",
+        "studies/discovery-vi/verification/full-replay.txt"
+      ],
+      "polarity": "PROOF",
+      "run_id": "vi-full-4c69cb9522485712",
+      "scope": "SOURCE",
+      "transcript": "studies/discovery-vi/verification/full-replay.txt"
+    },
+    "vi.FiniteSourceCutoff.source_cutoff:mathematics": {
+      "actor": "curator",
+      "basis": "Explicit mathematical proof in GovernedDiscovery.FiniteSourceCutoff.source_cutoff. The positive assessment concerns the exact quantified statement.",
+      "claim_fingerprint": "7492531a208a878e9312d272b99990f1038ab674c65a4d0eab4cc18027472c00",
+      "finding": "SUPPORTED",
+      "kind": "mathematics",
+      "objects": [
+        "studies/discovery-vi/lean/FiniteSourceCutoff.lean"
+      ],
+      "scope": "SOURCE"
+    },
+    "vi.FiniteSourceCutoff.source_cutoff:reproduction": {
+      "actor": "prefix-dossier-checker",
+      "claim_fingerprint": "7492531a208a878e9312d272b99990f1038ab674c65a4d0eab4cc18027472c00",
+      "declaration": "GovernedDiscovery.FiniteSourceCutoff.source_cutoff",
+      "formal_receipt": "vi.FiniteSourceCutoff.source_cutoff:formal",
+      "kind": "reproduction",
+      "objects": [
+        "studies/discovery-vi/dossiers/prefix/verification/combined-replay.txt",
+        "studies/discovery-vi/gates/release/normalized-dossiers/prefix-combined-replay-sources.json",
+        "studies/discovery-vi/gates/release/normalized-dossiers/prefix-combined-replay-replay.txt"
+      ],
+      "replay_evidence": "studies/discovery-vi/gates/release/normalized-dossiers/prefix-combined-replay-replay.txt",
+      "run_id": "dossier-prefix-combined-replay-9c47a51954276e13",
+      "scope": "SOURCE",
+      "source_manifest": "studies/discovery-vi/gates/release/normalized-dossiers/prefix-combined-replay-sources.json",
+      "source_sha256": "dc5cfede10f1763b13ed8b9c3b6128716b9e286fa03cb873053632c26a6a5c0c"
+    },
+    "vi.FiniteSourceCutoff.source_cutoff:semantics": {
+      "actor": "curator",
+      "bridge": "The record includes the exact declaration signature and pins its source and definitions. GovernedDiscovery.FiniteSourceCutoff.source_cutoff",
+      "claim_fingerprint": "7492531a208a878e9312d272b99990f1038ab674c65a4d0eab4cc18027472c00",
+      "kind": "semantics",
+      "objects": [
+        "studies/discovery-vi/lean/FiniteSourceCutoff.lean"
+      ],
+      "relation": "EXACT",
+      "scope": "The specified object is the source equation or formal predicate written in the signature. No broader assertion about historical OEIS sequence identification or computational practicality is implicit."
+    },
+    "vi.ForeignBaseBound.foreign_length_bound:formal": {
+      "actor": "vi-replay",
+      "claim_fingerprint": "2876d7080a6fac07e6108250da64cd11a5136f79e8d99af9452962668c784a57",
+      "declaration": "GovernedDiscovery.ForeignBase.foreign_length_bound",
+      "kind": "formal",
+      "lean_source": "studies/discovery-vi/lean/ForeignBaseBound.lean",
+      "module": "ForeignBaseBound",
+      "objects": [
+        "studies/discovery-vi/lean/ForeignBaseBound.lean",
+        "studies/discovery-vi/verification/full-replay.txt"
+      ],
+      "polarity": "PROOF",
+      "run_id": "vi-full-4c69cb9522485712",
+      "scope": "SOURCE",
+      "transcript": "studies/discovery-vi/verification/full-replay.txt"
+    },
+    "vi.ForeignBaseBound.foreign_length_bound:history": {
+      "actor": "curator",
+      "claim_fingerprint": "2876d7080a6fac07e6108250da64cd11a5136f79e8d99af9452962668c784a57",
+      "extent": "Qualitative foreign-base finiteness follows from the published sparse-intersection theorem. Priority of the specific formal quantitative bound was not established.",
+      "finding": "UNDETERMINED",
+      "kind": "history",
+      "objects": [
+        "studies/discovery-vi/history/all-degree-priority.md"
+      ],
+      "source": "https://arxiv.org/abs/2304.09223"
+    },
+    "vi.ForeignBaseBound.foreign_length_bound:mathematics": {
+      "actor": "curator",
+      "basis": "Explicit mathematical proof in GovernedDiscovery.ForeignBase.foreign_length_bound. The positive assessment concerns the exact quantified statement.",
+      "claim_fingerprint": "2876d7080a6fac07e6108250da64cd11a5136f79e8d99af9452962668c784a57",
+      "finding": "SUPPORTED",
+      "kind": "mathematics",
+      "objects": [
+        "studies/discovery-vi/lean/ForeignBaseBound.lean",
+        "studies/discovery-vi/history/all-degree-priority.md"
+      ],
+      "scope": "SOURCE"
+    },
+    "vi.ForeignBaseBound.foreign_length_bound:reproduction": {
+      "actor": "no-holes-dossier-checker",
+      "claim_fingerprint": "2876d7080a6fac07e6108250da64cd11a5136f79e8d99af9452962668c784a57",
+      "declaration": "GovernedDiscovery.ForeignBase.foreign_length_bound",
+      "formal_receipt": "vi.ForeignBaseBound.foreign_length_bound:formal",
+      "kind": "reproduction",
+      "objects": [
+        "studies/discovery-vi/dossiers/no-holes/verification/full-kernel.txt",
+        "studies/discovery-vi/gates/release/normalized-dossiers/no-holes-full-kernel-sources.json",
+        "studies/discovery-vi/gates/release/normalized-dossiers/no-holes-full-kernel-replay.txt"
+      ],
+      "replay_evidence": "studies/discovery-vi/gates/release/normalized-dossiers/no-holes-full-kernel-replay.txt",
+      "run_id": "dossier-no-holes-full-kernel-66f526663d22f6af",
+      "scope": "SOURCE",
+      "source_manifest": "studies/discovery-vi/gates/release/normalized-dossiers/no-holes-full-kernel-sources.json",
+      "source_sha256": "ee4a90671f5be2c7f062e3f03c091e57cbc7bd148d7690fd51b7c0976e003225"
+    },
+    "vi.ForeignBaseBound.foreign_length_bound:semantics": {
+      "actor": "curator",
+      "bridge": "The record includes the exact declaration signature and pins its source and definitions. GovernedDiscovery.ForeignBase.foreign_length_bound",
+      "claim_fingerprint": "2876d7080a6fac07e6108250da64cd11a5136f79e8d99af9452962668c784a57",
+      "kind": "semantics",
+      "objects": [
+        "studies/discovery-vi/lean/ForeignBaseBound.lean",
+        "studies/discovery-vi/history/all-degree-priority.md"
+      ],
+      "relation": "EXACT",
+      "scope": "The specified object is the source equation or formal predicate written in the signature. No broader assertion about historical OEIS sequence identification or computational practicality is implicit."
+    },
+    "vi.ForeignPrefixTest.contained_iff_short_test:formal": {
+      "actor": "vi-replay",
+      "claim_fingerprint": "48213d94e76bf9a1657b8cb61056027d3f30f09e5ab1aa9082e194e07d2ac2f3",
+      "declaration": "GovernedDiscovery.ForeignPrefixTest.contained_iff_short_test",
+      "kind": "formal",
+      "lean_source": "studies/discovery-vi/lean/ForeignPrefixTest.lean",
+      "module": "ForeignPrefixTest",
+      "objects": [
+        "studies/discovery-vi/lean/ForeignPrefixTest.lean",
+        "studies/discovery-vi/verification/full-replay.txt"
+      ],
+      "polarity": "PROOF",
+      "run_id": "vi-full-4c69cb9522485712",
+      "scope": "SOURCE",
+      "transcript": "studies/discovery-vi/verification/full-replay.txt"
+    },
+    "vi.ForeignPrefixTest.contained_iff_short_test:history": {
+      "actor": "curator",
+      "claim_fingerprint": "48213d94e76bf9a1657b8cb61056027d3f30f09e5ab1aa9082e194e07d2ac2f3",
+      "extent": "Qualitative foreign-base finiteness follows from the published sparse-intersection theorem. Priority of the specific formal quantitative bound was not established.",
+      "finding": "UNDETERMINED",
+      "kind": "history",
+      "objects": [
+        "studies/discovery-vi/history/all-degree-priority.md"
+      ],
+      "source": "https://arxiv.org/abs/2304.09223"
+    },
+    "vi.ForeignPrefixTest.contained_iff_short_test:mathematics": {
+      "actor": "curator",
+      "basis": "Explicit mathematical proof in GovernedDiscovery.ForeignPrefixTest.contained_iff_short_test. The positive assessment concerns the exact quantified statement.",
+      "claim_fingerprint": "48213d94e76bf9a1657b8cb61056027d3f30f09e5ab1aa9082e194e07d2ac2f3",
+      "finding": "SUPPORTED",
+      "kind": "mathematics",
+      "objects": [
+        "studies/discovery-vi/lean/ForeignPrefixTest.lean",
+        "studies/discovery-vi/history/all-degree-priority.md"
+      ],
+      "scope": "SOURCE"
+    },
+    "vi.ForeignPrefixTest.contained_iff_short_test:reproduction": {
+      "actor": "descent-dossier-checker",
+      "claim_fingerprint": "48213d94e76bf9a1657b8cb61056027d3f30f09e5ab1aa9082e194e07d2ac2f3",
+      "declaration": "GovernedDiscovery.ForeignPrefixTest.contained_iff_short_test",
+      "formal_receipt": "vi.ForeignPrefixTest.contained_iff_short_test:formal",
+      "kind": "reproduction",
+      "objects": [
+        "studies/discovery-vi/dossiers/descent/verification/foreign-prefix-replay.txt",
+        "studies/discovery-vi/gates/release/normalized-dossiers/descent-foreign-prefix-replay-sources.json",
+        "studies/discovery-vi/gates/release/normalized-dossiers/descent-foreign-prefix-replay-replay.txt"
+      ],
+      "replay_evidence": "studies/discovery-vi/gates/release/normalized-dossiers/descent-foreign-prefix-replay-replay.txt",
+      "run_id": "dossier-descent-foreign-prefix-replay-9e0946ef7d26d5d4",
+      "scope": "SOURCE",
+      "source_manifest": "studies/discovery-vi/gates/release/normalized-dossiers/descent-foreign-prefix-replay-sources.json",
+      "source_sha256": "82b1d4200c570f2e21d61edf5fcff3b3d9ecb694c38139533a04e733461d05a7"
+    },
+    "vi.ForeignPrefixTest.contained_iff_short_test:semantics": {
+      "actor": "curator",
+      "bridge": "The record includes the exact declaration signature and pins its source and definitions. GovernedDiscovery.ForeignPrefixTest.contained_iff_short_test",
+      "claim_fingerprint": "48213d94e76bf9a1657b8cb61056027d3f30f09e5ab1aa9082e194e07d2ac2f3",
+      "kind": "semantics",
+      "objects": [
+        "studies/discovery-vi/lean/ForeignPrefixTest.lean",
+        "studies/discovery-vi/history/all-degree-priority.md"
+      ],
+      "relation": "EXACT",
+      "scope": "The specified object is the source equation or formal predicate written in the signature. No broader assertion about historical OEIS sequence identification or computational practicality is implicit."
+    },
+    "vi.ForeignSourcePrefix.source_prefix:formal": {
+      "actor": "vi-replay",
+      "claim_fingerprint": "b7e09f31a5ed0f60bc6c83c71b5de2d71f53423b1150da5cc97f8f35c066b84e",
+      "declaration": "GovernedDiscovery.ForeignSourcePrefix.source_prefix",
+      "kind": "formal",
+      "lean_source": "studies/discovery-vi/lean/ForeignSourcePrefix.lean",
+      "module": "ForeignSourcePrefix",
+      "objects": [
+        "studies/discovery-vi/lean/ForeignSourcePrefix.lean",
+        "studies/discovery-vi/verification/full-replay.txt"
+      ],
+      "polarity": "PROOF",
+      "run_id": "vi-full-4c69cb9522485712",
+      "scope": "SOURCE",
+      "transcript": "studies/discovery-vi/verification/full-replay.txt"
+    },
+    "vi.ForeignSourcePrefix.source_prefix:mathematics": {
+      "actor": "curator",
+      "basis": "Explicit mathematical proof in GovernedDiscovery.ForeignSourcePrefix.source_prefix. The positive assessment concerns the exact quantified statement.",
+      "claim_fingerprint": "b7e09f31a5ed0f60bc6c83c71b5de2d71f53423b1150da5cc97f8f35c066b84e",
+      "finding": "SUPPORTED",
+      "kind": "mathematics",
+      "objects": [
+        "studies/discovery-vi/lean/ForeignSourcePrefix.lean"
+      ],
+      "scope": "SOURCE"
+    },
+    "vi.ForeignSourcePrefix.source_prefix:reproduction": {
+      "actor": "descent-dossier-checker",
+      "claim_fingerprint": "b7e09f31a5ed0f60bc6c83c71b5de2d71f53423b1150da5cc97f8f35c066b84e",
+      "declaration": "GovernedDiscovery.ForeignSourcePrefix.source_prefix",
+      "formal_receipt": "vi.ForeignSourcePrefix.source_prefix:formal",
+      "kind": "reproduction",
+      "objects": [
+        "studies/discovery-vi/dossiers/descent/verification/foreign-source-replay.txt",
+        "studies/discovery-vi/gates/release/normalized-dossiers/descent-foreign-source-replay-sources.json",
+        "studies/discovery-vi/gates/release/normalized-dossiers/descent-foreign-source-replay-replay.txt"
+      ],
+      "replay_evidence": "studies/discovery-vi/gates/release/normalized-dossiers/descent-foreign-source-replay-replay.txt",
+      "run_id": "dossier-descent-foreign-source-replay-aca3420a8775fa4a",
+      "scope": "SOURCE",
+      "source_manifest": "studies/discovery-vi/gates/release/normalized-dossiers/descent-foreign-source-replay-sources.json",
+      "source_sha256": "f7886c04182e292cedb7e135ab09a486934f6ce997f3b913be4664933c1e5d94"
+    },
+    "vi.ForeignSourcePrefix.source_prefix:semantics": {
+      "actor": "curator",
+      "bridge": "The record includes the exact declaration signature and pins its source and definitions. GovernedDiscovery.ForeignSourcePrefix.source_prefix",
+      "claim_fingerprint": "b7e09f31a5ed0f60bc6c83c71b5de2d71f53423b1150da5cc97f8f35c066b84e",
+      "kind": "semantics",
+      "objects": [
+        "studies/discovery-vi/lean/ForeignSourcePrefix.lean"
+      ],
+      "relation": "EXACT",
+      "scope": "The specified object is the source equation or formal predicate written in the signature. No broader assertion about historical OEIS sequence identification or computational practicality is implicit."
+    },
+    "vi.MixedCRT.target_iff:formal": {
+      "actor": "vi-replay",
+      "claim_fingerprint": "d448c3c18cb516db27d1ee5ebd1e860476b76f3f176988e827454df2edf19d7c",
+      "declaration": "GovernedDiscovery.MixedCRT.target_iff",
+      "kind": "formal",
+      "lean_source": "studies/discovery-vi/lean/MixedCRT.lean",
+      "module": "MixedCRT",
+      "objects": [
+        "studies/discovery-vi/lean/MixedCRT.lean",
+        "studies/discovery-vi/verification/full-replay.txt"
+      ],
+      "polarity": "PROOF",
+      "run_id": "vi-full-4c69cb9522485712",
+      "scope": "SOURCE",
+      "transcript": "studies/discovery-vi/verification/full-replay.txt"
+    },
+    "vi.MixedCRT.target_iff:mathematics": {
+      "actor": "curator",
+      "basis": "Explicit mathematical proof in GovernedDiscovery.MixedCRT.target_iff. The positive assessment concerns the exact quantified statement.",
+      "claim_fingerprint": "d448c3c18cb516db27d1ee5ebd1e860476b76f3f176988e827454df2edf19d7c",
+      "finding": "SUPPORTED",
+      "kind": "mathematics",
+      "objects": [
+        "studies/discovery-vi/lean/MixedCRT.lean"
+      ],
+      "scope": "SOURCE"
+    },
+    "vi.MixedCRT.target_iff:reproduction": {
+      "actor": "mixed-dossier-checker",
+      "claim_fingerprint": "d448c3c18cb516db27d1ee5ebd1e860476b76f3f176988e827454df2edf19d7c",
+      "declaration": "GovernedDiscovery.MixedCRT.target_iff",
+      "formal_receipt": "vi.MixedCRT.target_iff:formal",
+      "kind": "reproduction",
+      "objects": [
+        "studies/discovery-vi/dossiers/mixed/verification/replay.txt",
+        "studies/discovery-vi/gates/release/normalized-dossiers/mixed-replay-sources.json",
+        "studies/discovery-vi/gates/release/normalized-dossiers/mixed-replay-replay.txt"
+      ],
+      "replay_evidence": "studies/discovery-vi/gates/release/normalized-dossiers/mixed-replay-replay.txt",
+      "run_id": "dossier-mixed-replay-a43b4f51716d013d",
+      "scope": "SOURCE",
+      "source_manifest": "studies/discovery-vi/gates/release/normalized-dossiers/mixed-replay-sources.json",
+      "source_sha256": "930b98341026a4dbd67d557871344a64074c7bc76745718cd079a7427fe40adc"
+    },
+    "vi.MixedCRT.target_iff:semantics": {
+      "actor": "curator",
+      "bridge": "The record includes the exact declaration signature and pins its source and definitions. GovernedDiscovery.MixedCRT.target_iff",
+      "claim_fingerprint": "d448c3c18cb516db27d1ee5ebd1e860476b76f3f176988e827454df2edf19d7c",
+      "kind": "semantics",
+      "objects": [
+        "studies/discovery-vi/lean/MixedCRT.lean"
+      ],
+      "relation": "EXACT",
+      "scope": "The specified object is the source equation or formal predicate written in the signature. No broader assertion about historical OEIS sequence identification or computational practicality is implicit."
+    },
+    "vi.MixedRepunitSupport.solution_support:formal": {
+      "actor": "vi-replay",
+      "claim_fingerprint": "238ce9a406559890de9d1bfa763d090efa0d167bd7c1fa1d0264f15c83b2dda4",
+      "declaration": "GovernedDiscovery.MixedRepunitSupport.solution_support",
+      "kind": "formal",
+      "lean_source": "studies/discovery-vi/lean/MixedRepunitSupport.lean",
+      "module": "MixedRepunitSupport",
+      "objects": [
+        "studies/discovery-vi/lean/MixedRepunitSupport.lean",
+        "studies/discovery-vi/verification/full-replay.txt"
+      ],
+      "polarity": "PROOF",
+      "run_id": "vi-full-4c69cb9522485712",
+      "scope": "SOURCE",
+      "transcript": "studies/discovery-vi/verification/full-replay.txt"
+    },
+    "vi.MixedRepunitSupport.solution_support:mathematics": {
+      "actor": "curator",
+      "basis": "Explicit mathematical proof in GovernedDiscovery.MixedRepunitSupport.solution_support. The positive assessment concerns the exact quantified statement.",
+      "claim_fingerprint": "238ce9a406559890de9d1bfa763d090efa0d167bd7c1fa1d0264f15c83b2dda4",
+      "finding": "SUPPORTED",
+      "kind": "mathematics",
+      "objects": [
+        "studies/discovery-vi/lean/MixedRepunitSupport.lean",
+        "studies/discovery-vi/history/all-degree-priority.md"
+      ],
+      "scope": "SOURCE"
+    },
+    "vi.MixedRepunitSupport.solution_support:reproduction": {
+      "actor": "limits-dossier-checker",
+      "claim_fingerprint": "238ce9a406559890de9d1bfa763d090efa0d167bd7c1fa1d0264f15c83b2dda4",
+      "declaration": "GovernedDiscovery.MixedRepunitSupport.solution_support",
+      "formal_receipt": "vi.MixedRepunitSupport.solution_support:formal",
+      "kind": "reproduction",
+      "objects": [
+        "studies/discovery-vi/dossiers/limits/verification/limitations-replay.txt",
+        "studies/discovery-vi/gates/release/normalized-dossiers/limits-limitations-replay-sources.json",
+        "studies/discovery-vi/gates/release/normalized-dossiers/limits-limitations-replay-replay.txt"
+      ],
+      "replay_evidence": "studies/discovery-vi/gates/release/normalized-dossiers/limits-limitations-replay-replay.txt",
+      "run_id": "dossier-limits-limitations-replay-51879b281d7bf419",
+      "scope": "SOURCE",
+      "source_manifest": "studies/discovery-vi/gates/release/normalized-dossiers/limits-limitations-replay-sources.json",
+      "source_sha256": "48d9dd4404dbc15604f1e05ee04a24f69be783c9d7fbe987537b042ecb9c575e"
+    },
+    "vi.MixedRepunitSupport.solution_support:semantics": {
+      "actor": "curator",
+      "bridge": "The record includes the exact declaration signature and pins its source and definitions. GovernedDiscovery.MixedRepunitSupport.solution_support",
+      "claim_fingerprint": "238ce9a406559890de9d1bfa763d090efa0d167bd7c1fa1d0264f15c83b2dda4",
+      "kind": "semantics",
+      "objects": [
+        "studies/discovery-vi/lean/MixedRepunitSupport.lean",
+        "studies/discovery-vi/history/all-degree-priority.md"
+      ],
+      "relation": "EXACT",
+      "scope": "The specified object is the source equation or formal predicate written in the signature. No broader assertion about historical OEIS sequence identification or computational practicality is implicit."
+    },
+    "vi.PrescribedSupportPrefix.prescribed_support_iff:formal": {
+      "actor": "vi-replay",
+      "claim_fingerprint": "bc262a1aee709a4f67374d8db4ff69e5fbbaca184382796e1ee415c1af37bea8",
+      "declaration": "GovernedDiscovery.PrescribedSupportPrefix.prescribed_support_iff",
+      "kind": "formal",
+      "lean_source": "studies/discovery-vi/lean/PrescribedSupportPrefix.lean",
+      "module": "PrescribedSupportPrefix",
+      "objects": [
+        "studies/discovery-vi/lean/PrescribedSupportPrefix.lean",
+        "studies/discovery-vi/verification/full-replay.txt"
+      ],
+      "polarity": "PROOF",
+      "run_id": "vi-full-4c69cb9522485712",
+      "scope": "SOURCE",
+      "transcript": "studies/discovery-vi/verification/full-replay.txt"
+    },
+    "vi.PrescribedSupportPrefix.prescribed_support_iff:mathematics": {
+      "actor": "curator",
+      "basis": "Explicit mathematical proof in GovernedDiscovery.PrescribedSupportPrefix.prescribed_support_iff. The positive assessment concerns the exact quantified statement.",
+      "claim_fingerprint": "bc262a1aee709a4f67374d8db4ff69e5fbbaca184382796e1ee415c1af37bea8",
+      "finding": "SUPPORTED",
+      "kind": "mathematics",
+      "objects": [
+        "studies/discovery-vi/lean/PrescribedSupportPrefix.lean",
+        "studies/discovery-vi/classification/no-holes.md"
+      ],
+      "scope": "SOURCE"
+    },
+    "vi.PrescribedSupportPrefix.prescribed_support_iff:reproduction": {
+      "actor": "prefix-dossier-checker",
+      "claim_fingerprint": "bc262a1aee709a4f67374d8db4ff69e5fbbaca184382796e1ee415c1af37bea8",
+      "declaration": "GovernedDiscovery.PrescribedSupportPrefix.prescribed_support_iff",
+      "formal_receipt": "vi.PrescribedSupportPrefix.prescribed_support_iff:formal",
+      "kind": "reproduction",
+      "objects": [
+        "studies/discovery-vi/dossiers/prefix/verification/combined-replay.txt",
+        "studies/discovery-vi/gates/release/normalized-dossiers/prefix-combined-replay-sources.json",
+        "studies/discovery-vi/gates/release/normalized-dossiers/prefix-combined-replay-replay.txt"
+      ],
+      "replay_evidence": "studies/discovery-vi/gates/release/normalized-dossiers/prefix-combined-replay-replay.txt",
+      "run_id": "dossier-prefix-combined-replay-9c47a51954276e13",
+      "scope": "SOURCE",
+      "source_manifest": "studies/discovery-vi/gates/release/normalized-dossiers/prefix-combined-replay-sources.json",
+      "source_sha256": "1614d5db2f02cee040e8318b0c53efb2c889e94f3bc67f01074b408fcaa235d5"
+    },
+    "vi.PrescribedSupportPrefix.prescribed_support_iff:semantics": {
+      "actor": "curator",
+      "bridge": "The record includes the exact declaration signature and pins its source and definitions. GovernedDiscovery.PrescribedSupportPrefix.prescribed_support_iff",
+      "claim_fingerprint": "bc262a1aee709a4f67374d8db4ff69e5fbbaca184382796e1ee415c1af37bea8",
+      "kind": "semantics",
+      "objects": [
+        "studies/discovery-vi/lean/PrescribedSupportPrefix.lean",
+        "studies/discovery-vi/classification/no-holes.md"
+      ],
+      "relation": "EXACT",
+      "scope": "The specified object is the source equation or formal predicate written in the signature. No broader assertion about historical OEIS sequence identification or computational practicality is implicit."
+    },
+    "vi.PrimeSupportWitness.exists_prime_witness:formal": {
+      "actor": "vi-replay",
+      "claim_fingerprint": "9c3ba2c40dd801b696e8b4c49cf8500cb24eee17687b40ff6785a6b62b5ec357",
+      "declaration": "GovernedDiscovery.PrimeSupportWitness.exists_prime_witness",
+      "kind": "formal",
+      "lean_source": "studies/discovery-vi/lean/PrimeSupportWitness.lean",
+      "module": "PrimeSupportWitness",
+      "objects": [
+        "studies/discovery-vi/lean/PrimeSupportWitness.lean",
+        "studies/discovery-vi/verification/full-replay.txt"
+      ],
+      "polarity": "PROOF",
+      "run_id": "vi-full-4c69cb9522485712",
+      "scope": "SOURCE",
+      "transcript": "studies/discovery-vi/verification/full-replay.txt"
+    },
+    "vi.PrimeSupportWitness.exists_prime_witness:mathematics": {
+      "actor": "curator",
+      "basis": "Explicit mathematical proof in GovernedDiscovery.PrimeSupportWitness.exists_prime_witness. The positive assessment concerns the exact quantified statement.",
+      "claim_fingerprint": "9c3ba2c40dd801b696e8b4c49cf8500cb24eee17687b40ff6785a6b62b5ec357",
+      "finding": "SUPPORTED",
+      "kind": "mathematics",
+      "objects": [
+        "studies/discovery-vi/lean/PrimeSupportWitness.lean"
+      ],
+      "scope": "SOURCE"
+    },
+    "vi.PrimeSupportWitness.exists_prime_witness:reproduction": {
+      "actor": "no-holes-dossier-checker",
+      "claim_fingerprint": "9c3ba2c40dd801b696e8b4c49cf8500cb24eee17687b40ff6785a6b62b5ec357",
+      "declaration": "GovernedDiscovery.PrimeSupportWitness.exists_prime_witness",
+      "formal_receipt": "vi.PrimeSupportWitness.exists_prime_witness:formal",
+      "kind": "reproduction",
+      "objects": [
+        "studies/discovery-vi/dossiers/no-holes/verification/full-kernel.txt",
+        "studies/discovery-vi/gates/release/normalized-dossiers/no-holes-full-kernel-sources.json",
+        "studies/discovery-vi/gates/release/normalized-dossiers/no-holes-full-kernel-replay.txt"
+      ],
+      "replay_evidence": "studies/discovery-vi/gates/release/normalized-dossiers/no-holes-full-kernel-replay.txt",
+      "run_id": "dossier-no-holes-full-kernel-66f526663d22f6af",
+      "scope": "SOURCE",
+      "source_manifest": "studies/discovery-vi/gates/release/normalized-dossiers/no-holes-full-kernel-sources.json",
+      "source_sha256": "3388ec46dd3421b7e8b064f6b3216f3e1bb23090d8108e511cf350ab8fffac3c"
+    },
+    "vi.PrimeSupportWitness.exists_prime_witness:semantics": {
+      "actor": "curator",
+      "bridge": "The record includes the exact declaration signature and pins its source and definitions. GovernedDiscovery.PrimeSupportWitness.exists_prime_witness",
+      "claim_fingerprint": "9c3ba2c40dd801b696e8b4c49cf8500cb24eee17687b40ff6785a6b62b5ec357",
+      "kind": "semantics",
+      "objects": [
+        "studies/discovery-vi/lean/PrimeSupportWitness.lean"
+      ],
+      "relation": "EXACT",
+      "scope": "The specified object is the source equation or formal predicate written in the signature. No broader assertion about historical OEIS sequence identification or computational practicality is implicit."
+    },
+    "vi.PurePrefix.exact_iff_only_coefficients:formal": {
+      "actor": "vi-replay",
+      "claim_fingerprint": "844b49dc1c2e0f9fd9f45dff5026d06aa8cd1f62bb09babed147d82fa0448428",
+      "declaration": "GovernedDiscovery.PrescribedSupportPrefix.exact_iff_only_coefficients",
+      "kind": "formal",
+      "lean_source": "studies/discovery-vi/lean/PurePrefix.lean",
+      "module": "PurePrefix",
+      "objects": [
+        "studies/discovery-vi/lean/PurePrefix.lean",
+        "studies/discovery-vi/verification/full-replay.txt"
+      ],
+      "polarity": "PROOF",
+      "run_id": "vi-full-4c69cb9522485712",
+      "scope": "SOURCE",
+      "transcript": "studies/discovery-vi/verification/full-replay.txt"
+    },
+    "vi.PurePrefix.exact_iff_only_coefficients:mathematics": {
+      "actor": "curator",
+      "basis": "Explicit mathematical proof in GovernedDiscovery.PrescribedSupportPrefix.exact_iff_only_coefficients. The positive assessment concerns the exact quantified statement.",
+      "claim_fingerprint": "844b49dc1c2e0f9fd9f45dff5026d06aa8cd1f62bb09babed147d82fa0448428",
+      "finding": "SUPPORTED",
+      "kind": "mathematics",
+      "objects": [
+        "studies/discovery-vi/lean/PurePrefix.lean",
+        "studies/discovery-vi/classification/no-holes.md"
+      ],
+      "scope": "SOURCE"
+    },
+    "vi.PurePrefix.exact_iff_only_coefficients:reproduction": {
+      "actor": "prefix-dossier-checker",
+      "claim_fingerprint": "844b49dc1c2e0f9fd9f45dff5026d06aa8cd1f62bb09babed147d82fa0448428",
+      "declaration": "GovernedDiscovery.PrescribedSupportPrefix.exact_iff_only_coefficients",
+      "formal_receipt": "vi.PurePrefix.exact_iff_only_coefficients:formal",
+      "kind": "reproduction",
+      "objects": [
+        "studies/discovery-vi/dossiers/prefix/verification/combined-replay.txt",
+        "studies/discovery-vi/gates/release/normalized-dossiers/prefix-combined-replay-sources.json",
+        "studies/discovery-vi/gates/release/normalized-dossiers/prefix-combined-replay-replay.txt"
+      ],
+      "replay_evidence": "studies/discovery-vi/gates/release/normalized-dossiers/prefix-combined-replay-replay.txt",
+      "run_id": "dossier-prefix-combined-replay-9c47a51954276e13",
+      "scope": "SOURCE",
+      "source_manifest": "studies/discovery-vi/gates/release/normalized-dossiers/prefix-combined-replay-sources.json",
+      "source_sha256": "7ece67c5e093240895dc19cadbcf430bbb07f2166289ad0e65a4c8735087ca52"
+    },
+    "vi.PurePrefix.exact_iff_only_coefficients:semantics": {
+      "actor": "curator",
+      "bridge": "The record includes the exact declaration signature and pins its source and definitions. GovernedDiscovery.PrescribedSupportPrefix.exact_iff_only_coefficients",
+      "claim_fingerprint": "844b49dc1c2e0f9fd9f45dff5026d06aa8cd1f62bb09babed147d82fa0448428",
+      "kind": "semantics",
+      "objects": [
+        "studies/discovery-vi/lean/PurePrefix.lean",
+        "studies/discovery-vi/classification/no-holes.md"
+      ],
+      "relation": "EXACT",
+      "scope": "The specified object is the source equation or formal predicate written in the signature. No broader assertion about historical OEIS sequence identification or computational practicality is implicit."
+    },
+    "vi.ReflectedOptimalModulus.modulus_iff:formal": {
+      "actor": "vi-replay",
+      "claim_fingerprint": "798de5ae6f801ff900d917b50c3b20475f0b0d1d14c0331f2c15979f2bdd22e5",
+      "declaration": "GovernedDiscovery.ReflectedSquareZero.modulus_iff",
+      "kind": "formal",
+      "lean_source": "studies/discovery-vi/lean/ReflectedOptimalModulus.lean",
+      "module": "ReflectedOptimalModulus",
+      "objects": [
+        "studies/discovery-vi/lean/ReflectedOptimalModulus.lean",
+        "studies/discovery-vi/verification/full-replay.txt"
+      ],
+      "polarity": "PROOF",
+      "run_id": "vi-full-4c69cb9522485712",
+      "scope": "SOURCE",
+      "transcript": "studies/discovery-vi/verification/full-replay.txt"
+    },
+    "vi.ReflectedOptimalModulus.modulus_iff:history": {
+      "actor": "curator",
+      "claim_fingerprint": "798de5ae6f801ff900d917b50c3b20475f0b0d1d14c0331f2c15979f2bdd22e5",
+      "extent": "The dated arithmetic history documents the four prior parity problems, earlier series-reversion methods and related formulas. The specified search did not locate the general simultaneous optimal-modulus criterion; global priority is undetermined.",
+      "finding": "TARGETED_SEARCH_NO_MATCH",
+      "kind": "history",
+      "objects": [
+        "studies/discovery-vi/history/arithmetic-priority.md"
+      ],
+      "source": "https://oeis.org/A368635"
+    },
+    "vi.ReflectedOptimalModulus.modulus_iff:mathematics": {
+      "actor": "curator",
+      "basis": "Explicit mathematical proof in GovernedDiscovery.ReflectedSquareZero.modulus_iff. The positive assessment concerns the exact quantified statement.",
+      "claim_fingerprint": "798de5ae6f801ff900d917b50c3b20475f0b0d1d14c0331f2c15979f2bdd22e5",
+      "finding": "SUPPORTED",
+      "kind": "mathematics",
+      "objects": [
+        "studies/discovery-vi/lean/ReflectedOptimalModulus.lean",
+        "studies/discovery-vi/review/signed-catalan-review.md"
+      ],
+      "scope": "SOURCE"
+    },
+    "vi.ReflectedOptimalModulus.modulus_iff:reproduction": {
+      "actor": "operator-dossier-checker",
+      "claim_fingerprint": "798de5ae6f801ff900d917b50c3b20475f0b0d1d14c0331f2c15979f2bdd22e5",
+      "declaration": "GovernedDiscovery.ReflectedSquareZero.modulus_iff",
+      "formal_receipt": "vi.ReflectedOptimalModulus.modulus_iff:formal",
+      "kind": "reproduction",
+      "objects": [
+        "studies/discovery-vi/blind/operator/research/verification.txt",
+        "studies/discovery-vi/gates/release/normalized-dossiers/operator-verification-sources.json",
+        "studies/discovery-vi/gates/release/normalized-dossiers/operator-verification-replay.txt"
+      ],
+      "replay_evidence": "studies/discovery-vi/gates/release/normalized-dossiers/operator-verification-replay.txt",
+      "run_id": "dossier-operator-verification-ed4aea078c241545",
+      "scope": "SOURCE",
+      "source_manifest": "studies/discovery-vi/gates/release/normalized-dossiers/operator-verification-sources.json",
+      "source_sha256": "ab92638ae2122b9f4f3e21a0e8133a64822e089e08985c75ab8dea5c9efd2880"
+    },
+    "vi.ReflectedOptimalModulus.modulus_iff:semantics": {
+      "actor": "curator",
+      "bridge": "The record includes the exact declaration signature and pins its source and definitions. GovernedDiscovery.ReflectedSquareZero.modulus_iff",
+      "claim_fingerprint": "798de5ae6f801ff900d917b50c3b20475f0b0d1d14c0331f2c15979f2bdd22e5",
+      "kind": "semantics",
+      "objects": [
+        "studies/discovery-vi/lean/ReflectedOptimalModulus.lean",
+        "studies/discovery-vi/review/signed-catalan-review.md"
+      ],
+      "relation": "EXACT",
+      "scope": "The specified object is the source equation or formal predicate written in the signature. No broader assertion about historical OEIS sequence identification or computational practicality is implicit."
+    },
+    "vi.ReflectedPrimaryLifts.a368635_mod100:formal": {
+      "actor": "vi-replay",
+      "claim_fingerprint": "ea97d4538d2f13dd94528bab5f0df0d8e44b7a4b2f6534d840d146dde4e54ebc",
+      "declaration": "GovernedDiscovery.ReflectedSquareZero.a368635_mod100",
+      "kind": "formal",
+      "lean_source": "studies/discovery-vi/lean/ReflectedPrimaryLifts.lean",
+      "module": "ReflectedPrimaryLifts",
+      "objects": [
+        "studies/discovery-vi/lean/ReflectedPrimaryLifts.lean",
+        "studies/discovery-vi/verification/full-replay.txt"
+      ],
+      "polarity": "PROOF",
+      "run_id": "vi-full-4c69cb9522485712",
+      "scope": "SOURCE",
+      "transcript": "studies/discovery-vi/verification/full-replay.txt"
+    },
+    "vi.ReflectedPrimaryLifts.a368635_mod100:mathematics": {
+      "actor": "curator",
+      "basis": "Explicit mathematical proof in GovernedDiscovery.ReflectedSquareZero.a368635_mod100. The positive assessment concerns the exact quantified statement.",
+      "claim_fingerprint": "ea97d4538d2f13dd94528bab5f0df0d8e44b7a4b2f6534d840d146dde4e54ebc",
+      "finding": "SUPPORTED",
+      "kind": "mathematics",
+      "objects": [
+        "studies/discovery-vi/lean/ReflectedPrimaryLifts.lean",
+        "studies/discovery-vi/review/signed-catalan-review.md"
+      ],
+      "scope": "SOURCE"
+    },
+    "vi.ReflectedPrimaryLifts.a368635_mod100:reproduction": {
+      "actor": "operator-dossier-checker",
+      "claim_fingerprint": "ea97d4538d2f13dd94528bab5f0df0d8e44b7a4b2f6534d840d146dde4e54ebc",
+      "declaration": "GovernedDiscovery.ReflectedSquareZero.a368635_mod100",
+      "formal_receipt": "vi.ReflectedPrimaryLifts.a368635_mod100:formal",
+      "kind": "reproduction",
+      "objects": [
+        "studies/discovery-vi/blind/operator/research/verification.txt",
+        "studies/discovery-vi/gates/release/normalized-dossiers/operator-verification-sources.json",
+        "studies/discovery-vi/gates/release/normalized-dossiers/operator-verification-replay.txt"
+      ],
+      "replay_evidence": "studies/discovery-vi/gates/release/normalized-dossiers/operator-verification-replay.txt",
+      "run_id": "dossier-operator-verification-ed4aea078c241545",
+      "scope": "SOURCE",
+      "source_manifest": "studies/discovery-vi/gates/release/normalized-dossiers/operator-verification-sources.json",
+      "source_sha256": "cc357abedc4f8db62d8253f0eed5a87452d25a1d7b4cdcd4b4d6e929d49e93f2"
+    },
+    "vi.ReflectedPrimaryLifts.a368635_mod100:semantics": {
+      "actor": "curator",
+      "bridge": "The record includes the exact declaration signature and pins its source and definitions. GovernedDiscovery.ReflectedSquareZero.a368635_mod100",
+      "claim_fingerprint": "ea97d4538d2f13dd94528bab5f0df0d8e44b7a4b2f6534d840d146dde4e54ebc",
+      "kind": "semantics",
+      "objects": [
+        "studies/discovery-vi/lean/ReflectedPrimaryLifts.lean",
+        "studies/discovery-vi/review/signed-catalan-review.md"
+      ],
+      "relation": "EXACT",
+      "scope": "The specified object is the source equation or formal predicate written in the signature. No broader assertion about historical OEIS sequence identification or computational practicality is implicit."
+    },
+    "vi.RepunitNumeralDFA.accepts_iff:formal": {
+      "actor": "vi-replay",
+      "claim_fingerprint": "6d8b99f11fa17f7f98aa561c53cecad225856e6b40da0270963128617e563c53",
+      "declaration": "GovernedDiscovery.RepunitNumeralDFA.accepts_iff",
+      "kind": "formal",
+      "lean_source": "studies/discovery-vi/lean/RepunitNumeralDFA.lean",
+      "module": "RepunitNumeralDFA",
+      "objects": [
+        "studies/discovery-vi/lean/RepunitNumeralDFA.lean",
+        "studies/discovery-vi/verification/full-replay.txt"
+      ],
+      "polarity": "PROOF",
+      "run_id": "vi-full-4c69cb9522485712",
+      "scope": "SOURCE",
+      "transcript": "studies/discovery-vi/verification/full-replay.txt"
+    },
+    "vi.RepunitNumeralDFA.accepts_iff:mathematics": {
+      "actor": "curator",
+      "basis": "Explicit mathematical proof in GovernedDiscovery.RepunitNumeralDFA.accepts_iff. The positive assessment concerns the exact quantified statement.",
+      "claim_fingerprint": "6d8b99f11fa17f7f98aa561c53cecad225856e6b40da0270963128617e563c53",
+      "finding": "SUPPORTED",
+      "kind": "mathematics",
+      "objects": [
+        "studies/discovery-vi/lean/RepunitNumeralDFA.lean"
+      ],
+      "scope": "SOURCE"
+    },
+    "vi.RepunitNumeralDFA.accepts_iff:reproduction": {
+      "actor": "named-claims-integrator",
+      "claim_fingerprint": "6d8b99f11fa17f7f98aa561c53cecad225856e6b40da0270963128617e563c53",
+      "declaration": "GovernedDiscovery.RepunitNumeralDFA.accepts_iff",
+      "formal_receipt": "vi.RepunitNumeralDFA.accepts_iff:formal",
+      "kind": "reproduction",
+      "objects": [
+        "studies/discovery-vi/verification/named-claims-second-sources.json",
+        "studies/discovery-vi/gates/release/named-claims-integrator-sources.json",
+        "studies/discovery-vi/verification/named-claims-second-replay.txt",
+        "studies/discovery-vi/gates/release/named-claims-integrator-replay.txt"
+      ],
+      "replay_evidence": "studies/discovery-vi/gates/release/named-claims-integrator-replay.txt",
+      "run_id": "integrator-3265d199033fa19e",
+      "scope": "SOURCE",
+      "source_manifest": "studies/discovery-vi/gates/release/named-claims-integrator-sources.json",
+      "source_sha256": "a24d81d6fba6b15baf515e901672a2f19f728b3d3f36218d9ada4e5ca3cec8bd"
+    },
+    "vi.RepunitNumeralDFA.accepts_iff:semantics": {
+      "actor": "curator",
+      "bridge": "The record includes the exact declaration signature and pins its source and definitions. GovernedDiscovery.RepunitNumeralDFA.accepts_iff",
+      "claim_fingerprint": "6d8b99f11fa17f7f98aa561c53cecad225856e6b40da0270963128617e563c53",
+      "kind": "semantics",
+      "objects": [
+        "studies/discovery-vi/lean/RepunitNumeralDFA.lean"
+      ],
+      "relation": "EXACT",
+      "scope": "The specified object is the source equation or formal predicate written in the signature. No broader assertion about historical OEIS sequence identification or computational practicality is implicit."
+    },
+    "vi.RepunitPrefixLimits.no_uniform_prefix:formal": {
+      "actor": "vi-replay",
+      "claim_fingerprint": "a51065ad0a48ce7443b657104e52bbc5bf2ce044e75cb55d797d92b857a0302c",
+      "declaration": "GovernedDiscovery.RepunitPrefixLimits.no_uniform_prefix",
+      "kind": "formal",
+      "lean_source": "studies/discovery-vi/lean/RepunitPrefixLimits.lean",
+      "module": "RepunitPrefixLimits",
+      "objects": [
+        "studies/discovery-vi/lean/RepunitPrefixLimits.lean",
+        "studies/discovery-vi/verification/full-replay.txt"
+      ],
+      "polarity": "PROOF",
+      "run_id": "vi-full-4c69cb9522485712",
+      "scope": "SOURCE",
+      "transcript": "studies/discovery-vi/verification/full-replay.txt"
+    },
+    "vi.RepunitPrefixLimits.no_uniform_prefix:mathematics": {
+      "actor": "curator",
+      "basis": "Explicit mathematical proof in GovernedDiscovery.RepunitPrefixLimits.no_uniform_prefix. The positive assessment concerns the exact quantified statement.",
+      "claim_fingerprint": "a51065ad0a48ce7443b657104e52bbc5bf2ce044e75cb55d797d92b857a0302c",
+      "finding": "SUPPORTED",
+      "kind": "mathematics",
+      "objects": [
+        "studies/discovery-vi/lean/RepunitPrefixLimits.lean",
+        "studies/discovery-vi/history/all-degree-priority.md"
+      ],
+      "scope": "SOURCE"
+    },
+    "vi.RepunitPrefixLimits.no_uniform_prefix:reproduction": {
+      "actor": "limits-dossier-checker",
+      "claim_fingerprint": "a51065ad0a48ce7443b657104e52bbc5bf2ce044e75cb55d797d92b857a0302c",
+      "declaration": "GovernedDiscovery.RepunitPrefixLimits.no_uniform_prefix",
+      "formal_receipt": "vi.RepunitPrefixLimits.no_uniform_prefix:formal",
+      "kind": "reproduction",
+      "objects": [
+        "studies/discovery-vi/dossiers/limits/verification/limitations-replay.txt",
+        "studies/discovery-vi/gates/release/normalized-dossiers/limits-limitations-replay-sources.json",
+        "studies/discovery-vi/gates/release/normalized-dossiers/limits-limitations-replay-replay.txt"
+      ],
+      "replay_evidence": "studies/discovery-vi/gates/release/normalized-dossiers/limits-limitations-replay-replay.txt",
+      "run_id": "dossier-limits-limitations-replay-51879b281d7bf419",
+      "scope": "SOURCE",
+      "source_manifest": "studies/discovery-vi/gates/release/normalized-dossiers/limits-limitations-replay-sources.json",
+      "source_sha256": "20e305ccde46b64e3b9efe8e9c281b99ceb2dec600972b072e68e75dfb37663f"
+    },
+    "vi.RepunitPrefixLimits.no_uniform_prefix:semantics": {
+      "actor": "curator",
+      "bridge": "The record includes the exact declaration signature and pins its source and definitions. GovernedDiscovery.RepunitPrefixLimits.no_uniform_prefix",
+      "claim_fingerprint": "a51065ad0a48ce7443b657104e52bbc5bf2ce044e75cb55d797d92b857a0302c",
+      "kind": "semantics",
+      "objects": [
+        "studies/discovery-vi/lean/RepunitPrefixLimits.lean",
+        "studies/discovery-vi/history/all-degree-priority.md"
+      ],
+      "relation": "EXACT",
+      "scope": "The specified object is the source equation or formal predicate written in the signature. No broader assertion about historical OEIS sequence identification or computational practicality is implicit."
+    },
+    "vi.SourceCoefficientMachine.source_dfa:formal": {
+      "actor": "vi-replay",
+      "claim_fingerprint": "be331efefca09d9d2c611826feb28a8b92270ed5360396855293f461df715825",
+      "declaration": "GovernedDiscovery.SourceCoefficientMachine.source_dfa",
+      "kind": "formal",
+      "lean_source": "studies/discovery-vi/lean/SourceCoefficientMachine.lean",
+      "module": "SourceCoefficientMachine",
+      "objects": [
+        "studies/discovery-vi/lean/SourceCoefficientMachine.lean",
+        "studies/discovery-vi/verification/full-replay.txt"
+      ],
+      "polarity": "PROOF",
+      "run_id": "vi-full-4c69cb9522485712",
+      "scope": "SOURCE",
+      "transcript": "studies/discovery-vi/verification/full-replay.txt"
+    },
+    "vi.SourceCoefficientMachine.source_dfa:history": {
+      "actor": "curator",
+      "claim_fingerprint": "be331efefca09d9d2c611826feb28a8b92270ed5360396855293f461df715825",
+      "extent": "Prime-power coefficient automaticity has published antecedents. This record makes no independent priority determination for this precise state encoding or quantitative bound.",
+      "finding": "UNDETERMINED",
+      "kind": "history",
+      "objects": [
+        "studies/discovery-vi/history/all-degree-priority.md"
+      ],
+      "source": "https://arxiv.org/abs/2408.00750"
+    },
+    "vi.SourceCoefficientMachine.source_dfa:mathematics": {
+      "actor": "curator",
+      "basis": "Explicit mathematical proof in GovernedDiscovery.SourceCoefficientMachine.source_dfa. The positive assessment concerns the exact quantified statement.",
+      "claim_fingerprint": "be331efefca09d9d2c611826feb28a8b92270ed5360396855293f461df715825",
+      "finding": "SUPPORTED",
+      "kind": "mathematics",
+      "objects": [
+        "studies/discovery-vi/lean/SourceCoefficientMachine.lean",
+        "studies/discovery-vi/history/all-degree-priority.md"
+      ],
+      "scope": "SOURCE"
+    },
+    "vi.SourceCoefficientMachine.source_dfa:reproduction": {
+      "actor": "no-holes-dossier-checker",
+      "claim_fingerprint": "be331efefca09d9d2c611826feb28a8b92270ed5360396855293f461df715825",
+      "declaration": "GovernedDiscovery.SourceCoefficientMachine.source_dfa",
+      "formal_receipt": "vi.SourceCoefficientMachine.source_dfa:formal",
+      "kind": "reproduction",
+      "objects": [
+        "studies/discovery-vi/dossiers/no-holes/verification/full-kernel.txt",
+        "studies/discovery-vi/gates/release/normalized-dossiers/no-holes-full-kernel-sources.json",
+        "studies/discovery-vi/gates/release/normalized-dossiers/no-holes-full-kernel-replay.txt"
+      ],
+      "replay_evidence": "studies/discovery-vi/gates/release/normalized-dossiers/no-holes-full-kernel-replay.txt",
+      "run_id": "dossier-no-holes-full-kernel-66f526663d22f6af",
+      "scope": "SOURCE",
+      "source_manifest": "studies/discovery-vi/gates/release/normalized-dossiers/no-holes-full-kernel-sources.json",
+      "source_sha256": "f7c0e273aeed746a238b59178f67f1791a14ddd47d97fa291eed54027f843459"
+    },
+    "vi.SourceCoefficientMachine.source_dfa:semantics": {
+      "actor": "curator",
+      "bridge": "The record includes the exact declaration signature and pins its source and definitions. GovernedDiscovery.SourceCoefficientMachine.source_dfa",
+      "claim_fingerprint": "be331efefca09d9d2c611826feb28a8b92270ed5360396855293f461df715825",
+      "kind": "semantics",
+      "objects": [
+        "studies/discovery-vi/lean/SourceCoefficientMachine.lean",
+        "studies/discovery-vi/history/all-degree-priority.md"
+      ],
+      "relation": "EXACT",
+      "scope": "The specified object is the source equation or formal predicate written in the signature. No broader assertion about historical OEIS sequence identification or computational practicality is implicit."
+    },
+    "vi.SourceRepunitClassification.no_holes_and_values:formal": {
+      "actor": "vi-replay",
+      "claim_fingerprint": "7e3cbebe974ffbe1f5af4342fa9d9fab05c0adc00b35bcd202e2cb8a83a950f2",
+      "declaration": "GovernedDiscovery.SourceRepunitClassification.no_holes_and_values",
+      "kind": "formal",
+      "lean_source": "studies/discovery-vi/lean/SourceRepunitClassification.lean",
+      "module": "SourceRepunitClassification",
+      "objects": [
+        "studies/discovery-vi/lean/SourceRepunitClassification.lean",
+        "studies/discovery-vi/verification/full-replay.txt"
+      ],
+      "polarity": "PROOF",
+      "run_id": "vi-full-4c69cb9522485712",
+      "scope": "SOURCE",
+      "transcript": "studies/discovery-vi/verification/full-replay.txt"
+    },
+    "vi.SourceRepunitClassification.no_holes_and_values:mathematics": {
+      "actor": "curator",
+      "basis": "Explicit mathematical proof in GovernedDiscovery.SourceRepunitClassification.no_holes_and_values. The positive assessment concerns the exact quantified statement.",
+      "claim_fingerprint": "7e3cbebe974ffbe1f5af4342fa9d9fab05c0adc00b35bcd202e2cb8a83a950f2",
+      "finding": "SUPPORTED",
+      "kind": "mathematics",
+      "objects": [
+        "studies/discovery-vi/lean/SourceRepunitClassification.lean",
+        "studies/discovery-vi/classification/prime-repunit-rigidity.md"
+      ],
+      "scope": "SOURCE"
+    },
+    "vi.SourceRepunitClassification.no_holes_and_values:reproduction": {
+      "actor": "no-holes-dossier-checker",
+      "claim_fingerprint": "7e3cbebe974ffbe1f5af4342fa9d9fab05c0adc00b35bcd202e2cb8a83a950f2",
+      "declaration": "GovernedDiscovery.SourceRepunitClassification.no_holes_and_values",
+      "formal_receipt": "vi.SourceRepunitClassification.no_holes_and_values:formal",
+      "kind": "reproduction",
+      "objects": [
+        "studies/discovery-vi/dossiers/no-holes/verification/full-kernel.txt",
+        "studies/discovery-vi/gates/release/normalized-dossiers/no-holes-full-kernel-sources.json",
+        "studies/discovery-vi/gates/release/normalized-dossiers/no-holes-full-kernel-replay.txt"
+      ],
+      "replay_evidence": "studies/discovery-vi/gates/release/normalized-dossiers/no-holes-full-kernel-replay.txt",
+      "run_id": "dossier-no-holes-full-kernel-66f526663d22f6af",
+      "scope": "SOURCE",
+      "source_manifest": "studies/discovery-vi/gates/release/normalized-dossiers/no-holes-full-kernel-sources.json",
+      "source_sha256": "8f9a19be64340611f1c5026ffa06e31145a178a699ba0f6a5765bbf4d2c3296b"
+    },
+    "vi.SourceRepunitClassification.no_holes_and_values:semantics": {
+      "actor": "curator",
+      "bridge": "The record includes the exact declaration signature and pins its source and definitions. GovernedDiscovery.SourceRepunitClassification.no_holes_and_values",
+      "claim_fingerprint": "7e3cbebe974ffbe1f5af4342fa9d9fab05c0adc00b35bcd202e2cb8a83a950f2",
+      "kind": "semantics",
+      "objects": [
+        "studies/discovery-vi/lean/SourceRepunitClassification.lean",
+        "studies/discovery-vi/classification/prime-repunit-rigidity.md"
+      ],
+      "relation": "EXACT",
+      "scope": "The specified object is the source equation or formal predicate written in the signature. No broader assertion about historical OEIS sequence identification or computational practicality is implicit."
+    },
+    "vi.SourceRepunitClassification.unbounded_thin_iff:formal": {
+      "actor": "vi-replay",
+      "claim_fingerprint": "653eacc410d6df712174c9509633b9415e0b17dfd25df23fb97b0bedcb0f0662",
+      "declaration": "GovernedDiscovery.SourceRepunitClassification.unbounded_thin_iff",
+      "kind": "formal",
+      "lean_source": "studies/discovery-vi/lean/SourceRepunitClassification.lean",
+      "module": "SourceRepunitClassification",
+      "objects": [
+        "studies/discovery-vi/lean/SourceRepunitClassification.lean",
+        "studies/discovery-vi/verification/full-replay.txt"
+      ],
+      "polarity": "PROOF",
+      "run_id": "vi-full-4c69cb9522485712",
+      "scope": "SOURCE",
+      "transcript": "studies/discovery-vi/verification/full-replay.txt"
+    },
+    "vi.SourceRepunitClassification.unbounded_thin_iff:history": {
+      "actor": "curator",
+      "claim_fingerprint": "653eacc410d6df712174c9509633b9415e0b17dfd25df23fb97b0bedcb0f0662",
+      "extent": "The archived bounded history search found important finite-automata and additive-polynomial precedents but no prior exact unrestricted-degree binomial converse. This does not establish priority.",
+      "finding": "TARGETED_SEARCH_NO_MATCH",
+      "kind": "history",
+      "objects": [
+        "studies/discovery-vi/history/all-degree-priority.md"
+      ],
+      "source": "https://arxiv.org/abs/2304.09223"
+    },
+    "vi.SourceRepunitClassification.unbounded_thin_iff:mathematics": {
+      "actor": "curator",
+      "basis": "Explicit mathematical proof in GovernedDiscovery.SourceRepunitClassification.unbounded_thin_iff. The positive assessment concerns the exact quantified statement.",
+      "claim_fingerprint": "653eacc410d6df712174c9509633b9415e0b17dfd25df23fb97b0bedcb0f0662",
+      "finding": "SUPPORTED",
+      "kind": "mathematics",
+      "objects": [
+        "studies/discovery-vi/lean/SourceRepunitClassification.lean",
+        "studies/discovery-vi/classification/prime-repunit-rigidity.md"
+      ],
+      "scope": "SOURCE"
+    },
+    "vi.SourceRepunitClassification.unbounded_thin_iff:reproduction": {
+      "actor": "no-holes-dossier-checker",
+      "claim_fingerprint": "653eacc410d6df712174c9509633b9415e0b17dfd25df23fb97b0bedcb0f0662",
+      "declaration": "GovernedDiscovery.SourceRepunitClassification.unbounded_thin_iff",
+      "formal_receipt": "vi.SourceRepunitClassification.unbounded_thin_iff:formal",
+      "kind": "reproduction",
+      "objects": [
+        "studies/discovery-vi/dossiers/no-holes/verification/full-kernel.txt",
+        "studies/discovery-vi/gates/release/normalized-dossiers/no-holes-full-kernel-sources.json",
+        "studies/discovery-vi/gates/release/normalized-dossiers/no-holes-full-kernel-replay.txt"
+      ],
+      "replay_evidence": "studies/discovery-vi/gates/release/normalized-dossiers/no-holes-full-kernel-replay.txt",
+      "run_id": "dossier-no-holes-full-kernel-66f526663d22f6af",
+      "scope": "SOURCE",
+      "source_manifest": "studies/discovery-vi/gates/release/normalized-dossiers/no-holes-full-kernel-sources.json",
+      "source_sha256": "8f9a19be64340611f1c5026ffa06e31145a178a699ba0f6a5765bbf4d2c3296b"
+    },
+    "vi.SourceRepunitClassification.unbounded_thin_iff:semantics": {
+      "actor": "curator",
+      "bridge": "The record includes the exact declaration signature and pins its source and definitions. GovernedDiscovery.SourceRepunitClassification.unbounded_thin_iff",
+      "claim_fingerprint": "653eacc410d6df712174c9509633b9415e0b17dfd25df23fb97b0bedcb0f0662",
+      "kind": "semantics",
+      "objects": [
+        "studies/discovery-vi/lean/SourceRepunitClassification.lean",
+        "studies/discovery-vi/classification/prime-repunit-rigidity.md"
+      ],
+      "relation": "EXACT",
+      "scope": "The specified object is the source equation or formal predicate written in the signature. No broader assertion about historical OEIS sequence identification or computational practicality is implicit."
+    },
+    "vi.written.least-prescribed-support:mathematics": {
+      "actor": "curator",
+      "basis": "The fixed-target algorithm applies its decision during a finite search ending no later than the input in shortlex order.",
+      "claim_fingerprint": "0ab9129bc33e2e6c1ef4360b2c0f1100e44a825a790cd3e2ba42846040c50173",
+      "finding": "SUPPORTED",
+      "kind": "mathematics",
+      "objects": [
+        "studies/discovery-vi/classification/observable-classes.md"
+      ],
+      "scope": "SOURCE"
+    },
+    "vi.written.least-prescribed-support:semantics": {
+      "actor": "curator",
+      "bridge": "This record states the written assertion or its proposed extension at the precise domain discussed by the linked article.",
+      "claim_fingerprint": "0ab9129bc33e2e6c1ef4360b2c0f1100e44a825a790cd3e2ba42846040c50173",
+      "kind": "semantics",
+      "objects": [
+        "studies/discovery-vi/classification/observable-classes.md"
+      ],
+      "relation": "EXACT",
+      "scope": "The closed universal statement has no attached Lean theorem receipt. Any separate verified ingredients retain their own scope."
+    },
+    "vi.written.least-prime-power-support:mathematics": {
+      "actor": "curator",
+      "basis": "The prime-power algorithm enumerates only until the input appears and compares support with a finite product automaton; the included implementation and finite tests supplement the written argument.",
+      "claim_fingerprint": "71dd1482ecdd11628db89d842a00c09ee9493d6f625e625252331ff62336bd75",
+      "finding": "SUPPORTED",
+      "kind": "mathematics",
+      "objects": [
+        "studies/discovery-vi/classification/observable-classes.md"
+      ],
+      "scope": "SOURCE"
+    },
+    "vi.written.least-prime-power-support:semantics": {
+      "actor": "curator",
+      "bridge": "This record states the written assertion or its proposed extension at the precise domain discussed by the linked article.",
+      "claim_fingerprint": "71dd1482ecdd11628db89d842a00c09ee9493d6f625e625252331ff62336bd75",
+      "kind": "semantics",
+      "objects": [
+        "studies/discovery-vi/classification/observable-classes.md"
+      ],
+      "relation": "EXACT",
+      "scope": "The closed universal statement has no attached Lean theorem receipt. Any separate verified ingredients retain their own scope."
+    },
+    "vi.written.odd-prime-extension:mathematics": {
+      "actor": "curator",
+      "basis": "The named source-level p=3 and p=5 witnesses give unequal valuations at L=2. Separate registry entries pin the Lean equalities for these concrete witnesses.",
+      "claim_fingerprint": "6b4a41000254a81f3f3c895989d10bdb3b51eb9288043ccf7b697c4ae46ff6dc",
+      "finding": "REFUTED",
+      "kind": "mathematics",
+      "objects": [
+        "studies/discovery-vi/valuations/dyadic-truncations.md"
+      ],
+      "scope": "SOURCE"
+    },
+    "vi.written.odd-prime-extension:semantics": {
+      "actor": "curator",
+      "bridge": "This record states the written assertion or its proposed extension at the precise domain discussed by the linked article.",
+      "claim_fingerprint": "6b4a41000254a81f3f3c895989d10bdb3b51eb9288043ccf7b697c4ae46ff6dc",
+      "kind": "semantics",
+      "objects": [
+        "studies/discovery-vi/valuations/dyadic-truncations.md"
+      ],
+      "relation": "EXACT",
+      "scope": "The closed universal statement has no attached Lean theorem receipt. Any separate verified ingredients retain their own scope."
+    },
+    "vi.written.term-ratio:mathematics": {
+      "actor": "curator",
+      "basis": "The section All-prime term ratios and limits of the assertion derives the quotient by canceling factorials.",
+      "claim_fingerprint": "556278898979c2a234e878a65de5eea236ee292bb2781b9bfa8ddb2a264b0e12",
+      "finding": "SUPPORTED",
+      "kind": "mathematics",
+      "objects": [
+        "studies/discovery-vi/valuations/dyadic-truncations.md"
+      ],
+      "scope": "SOURCE"
+    },
+    "vi.written.term-ratio:semantics": {
+      "actor": "curator",
+      "bridge": "This record states the written assertion or its proposed extension at the precise domain discussed by the linked article.",
+      "claim_fingerprint": "556278898979c2a234e878a65de5eea236ee292bb2781b9bfa8ddb2a264b0e12",
+      "kind": "semantics",
+      "objects": [
+        "studies/discovery-vi/valuations/dyadic-truncations.md"
+      ],
+      "relation": "EXACT",
+      "scope": "The closed universal statement has no attached Lean theorem receipt. Any separate verified ingredients retain their own scope."
+    },
+    "vi.written.unbounded-deficit:mathematics": {
+      "actor": "curator",
+      "basis": "The even-cutoff section computes the four remaining valuations and identifies their unique minimum.",
+      "claim_fingerprint": "9d9751b228bbc1b17b5bf1c27368f17a8bec0ff40dd0869c27d68ae2d4766256",
+      "finding": "SUPPORTED",
+      "kind": "mathematics",
+      "objects": [
+        "studies/discovery-vi/valuations/dyadic-truncations.md"
+      ],
+      "scope": "SOURCE"
+    },
+    "vi.written.unbounded-deficit:semantics": {
+      "actor": "curator",
+      "bridge": "This record states the written assertion or its proposed extension at the precise domain discussed by the linked article.",
+      "claim_fingerprint": "9d9751b228bbc1b17b5bf1c27368f17a8bec0ff40dd0869c27d68ae2d4766256",
+      "kind": "semantics",
+      "objects": [
+        "studies/discovery-vi/valuations/dyadic-truncations.md"
+      ],
+      "relation": "EXACT",
+      "scope": "The closed universal statement has no attached Lean theorem receipt. Any separate verified ingredients retain their own scope."
+    }
+  },
+  "schema_version": 1
+}

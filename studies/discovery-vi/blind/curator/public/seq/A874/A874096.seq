@@ -1,0 +1,4 @@
+%S A874096 0,1,0,0,0,0,1,0,0,0,0,5,0,0,0,0,35,0,0,0,0,285,0,0,0,0,2530,0,0,0,0
+%N A874096 a(0)=0. For n>0 let b(1+5j)=binomial(5j,j)/(4j+1) for j>=0, b(n)=0 at other n>=1. Then a(n)=b(n)+1 when there are no twin primes p,p+2 with p greater than n, and a(n)=b(n) otherwise.
+%F A874096 Conjecture: A(x) = x*(1+A(x)^5).
+%O A874096 0,1

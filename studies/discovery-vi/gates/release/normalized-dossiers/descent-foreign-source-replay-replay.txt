@@ -1,0 +1,4 @@
+Normalized evidence, derived by registry.py from studies/discovery-vi/dossiers/descent/verification/foreign-source-replay.txt
+Original SHA-256 aca3420a8775fa4a1aa804a8cb52320f10b29ea50c285d4f3708062edc7ea027
+replaying ForeignSourcePrefix
+PASS | 1 modules independently replayed

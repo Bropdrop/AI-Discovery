@@ -1,0 +1,68 @@
+2026-11-28T03:08:30+00:00
+$ lean --version
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+$ git rev-parse HEAD
+formal-conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+$ git rev-parse HEAD
+mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+$ lake env printenv LEAN_PATH
+5087007a2b3815740e3e8d8afefd30447a36c6494bfecef1bd4e2da0993e79c2 HannaCoefficientValuation.lean
+$ lean -j1 -DwarningAsError=true -o /tmp/a186997-dyadic-drppjaob/HannaCoefficientValuation.olean HannaCoefficientValuation.lean
+'GovernedDiscovery.Hanna.central_valuation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.Hanna.shifted_choose_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.Hanna.marked_numerator_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.Hanna.marked_coefficient_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+0c0f0296a8d563d05b032b0b4745664da49f00761741a90a6ba1aaa444a1c13d A186997Arithmetic.lean
+$ lean -j1 -DwarningAsError=true -o /tmp/a186997-dyadic-drppjaob/A186997Arithmetic.olean A186997Arithmetic.lean
+'GovernedDiscovery.A186997.even_degree_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.A186997.odd_degree_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+a0231b829f3f93af9817ece324e0fbf880332382e2c5a12379787f46325f9fb2 A186997Dominance.lean
+$ lean -j1 -DwarningAsError=true -o /tmp/a186997-dyadic-drppjaob/A186997Dominance.olean A186997Dominance.lean
+'GovernedDiscovery.A186997.exact_two_adic_dominance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.A186997.exact_dvd_valuation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.A186997.finite_difference_valuation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.A186997.range_difference_valuation' depends on axioms: [propext, Classical.choice, Quot.sound]
+cca9381b2250f28b969aeeefe528388db5f560a07a3c9c030d0eb909234c558e A186997Series.lean
+$ lean -j1 -DwarningAsError=true -o /tmp/a186997-dyadic-drppjaob/A186997Series.olean A186997Series.lean
+'GovernedDiscovery.A186997.series_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.A186997.series_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.A186997.coeff_u' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.A186997.coeff_u_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.A186997.coeff_decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+7803569425394e049b059110b415a03e6d12878d5e4ec74f9f3e744df54955c4 A186997Ballot.lean
+$ lean -j1 -DwarningAsError=true -o /tmp/a186997-dyadic-drppjaob/A186997Ballot.olean A186997Ballot.lean
+'GovernedDiscovery.A186997.Signed.catalan_power_marked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.A186997.Signed.catalan_power_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.A186997.Signed.catalan_power_ballot' depends on axioms: [propext, Classical.choice, Quot.sound]
+8f0d7092db7f2f4494ea4ef575970581496ef3a279069f82b8a9c8778e9272c1 A186997TailOrders.lean
+$ lean -j1 -DwarningAsError=true -o /tmp/a186997-dyadic-drppjaob/A186997TailOrders.olean A186997TailOrders.lean
+'GovernedDiscovery.A186997.TailOrders.term_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.A186997.TailOrders.adjacent' depends on axioms: [propext, Classical.choice, Quot.sound]
+311cdd9e37edbf92a8392e15e272ccfb868abe0402c1b08ea8604bfb35190b33 A186997DyadicPivot.lean
+$ lean -j1 -DwarningAsError=true -o /tmp/a186997-dyadic-drppjaob/A186997DyadicPivot.olean A186997DyadicPivot.lean
+'GovernedDiscovery.A186997.TailOrders.dyadic_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+201b7a93e596977f68780e93ff197b2389a7d0d009244c43d1f7d65342bc3a0d A186997DyadicResolution.lean
+$ lean -j1 -DwarningAsError=true -o /tmp/a186997-dyadic-drppjaob/A186997DyadicResolution.olean A186997DyadicResolution.lean
+'GovernedDiscovery.A186997.TailOrders.raw_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.A186997.TailOrders.source_dyadic_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.A186997.TailOrders.source_dyadic_digits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.A186997.TailOrders.source_exists_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+$ lean -j1 -DwarningAsError=true DyadicAudit.lean
+All 200 theorem declarations passed the transitive axiom audit in 8 modules.
+$ leanchecker -v HannaCoefficientValuation
+replaying HannaCoefficientValuation
+$ leanchecker -v A186997Arithmetic
+replaying A186997Arithmetic
+$ leanchecker -v A186997Dominance
+replaying A186997Dominance
+$ leanchecker -v A186997Series
+replaying A186997Series
+$ leanchecker -v A186997Ballot
+replaying A186997Ballot
+$ leanchecker -v A186997TailOrders
+replaying A186997TailOrders
+$ leanchecker -v A186997DyadicPivot
+replaying A186997DyadicPivot
+$ leanchecker -v A186997DyadicResolution
+replaying A186997DyadicResolution
+2026-11-28T03:09:48+00:00 | PASS | all 8 modules independently kernel-replayed

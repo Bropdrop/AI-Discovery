@@ -1,0 +1,39 @@
+Normalized evidence, derived by registry.py from studies/discovery-vi/dossiers/no-holes/verification/full-kernel.txt
+Original SHA-256 66f526663d22f6af7d7c62fd14b98c0b609f2e7193925e253edac33b83684a44
+replaying FiniteDriverCore
+replaying FiniteDriverModular
+replaying PointedCoefficients
+replaying PrimeFrobenius
+replaying TwistedCoefficients
+replaying FrobeniusOverRing
+replaying SharpArity
+replaying CompositeSupport
+replaying PrescribedCorrection
+replaying WeightedRepunit
+replaying PolynomialRigidity
+replaying BoundedMultiplierGap
+replaying WeightedSubstitution
+replaying PointedPolynomialExistence
+replaying NonunitBinomialSupport
+replaying NonunitPolynomialSupport
+replaying FiniteDriverAllSlopes
+replaying SparseRepunitTail
+replaying PrimeSupportWitness
+replaying ImplicitDiagonal
+replaying BivariateSourceDiagonal
+replaying MultivariateCartier
+replaying CartierPrimePower
+replaying CartierDigitMachine
+replaying FinitePolynomialBox
+replaying FiniteCartierMachine
+replaying CartierStateBound
+replaying SourceCoefficientMachine
+replaying RepunitGapObstruction
+replaying ForeignBaseBound
+replaying LacunaryComposition
+replaying RepunitDegreeDescent
+replaying PrimeRepunitRigidity
+replaying AutomaticRepunitRadix
+replaying SourceRepunitClassification
+replaying CompositeRepunitNoHoles
+PASS | 36 modules independently replayed

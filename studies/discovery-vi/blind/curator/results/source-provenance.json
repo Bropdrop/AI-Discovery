@@ -1,0 +1,44 @@
+[
+  {
+    "oeis_id": "A000396",
+    "url": "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A000/A000396.seq",
+    "sha256": "c25b4f51e1e7ad1c4d5ebc3734b9ec2baa2c19f55f05467b9ee70da54aef9225",
+    "purpose": "background_for_open_predicate"
+  },
+  {
+    "oeis_id": "A001003",
+    "url": "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A001/A001003.seq",
+    "sha256": "39d26d40a22a558f5f58adf40c6ddddb4b69de9033b54f5fbd2438b24343d5a6",
+    "purpose": "native_heldout_source"
+  },
+  {
+    "oeis_id": "A001006",
+    "url": "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A001/A001006.seq",
+    "sha256": "25d4f8565b084c697bb30a08e80ce04f2f862f4ccb19b1a01f354a75beb30df2",
+    "purpose": "native_heldout_source"
+  },
+  {
+    "oeis_id": "A001359",
+    "url": "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A001/A001359.seq",
+    "sha256": "bfb3f519a4315cbd76c49553f89e34a01dfc9a510028518f1dfe9f561212ea45",
+    "purpose": "background_for_open_predicate"
+  },
+  {
+    "oeis_id": "A002295",
+    "url": "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A002/A002295.seq",
+    "sha256": "c60088ae458d3722b4c0166a86b55a5545293d358e715f6e6184a58d6f1414b2",
+    "purpose": "native_heldout_source"
+  },
+  {
+    "oeis_id": "A002296",
+    "url": "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A002/A002296.seq",
+    "sha256": "138c03aba9057df7d05952d6c349de5282f1d0b0282a9b59a7d93ed3a712a9a2",
+    "purpose": "native_heldout_source"
+  },
+  {
+    "oeis_id": "A014573",
+    "url": "https://github.com/oeis/oeisdata/blob/091a90f51479669655f4e46343867ea2abd5d4ff/seq/A014/A014573.seq",
+    "sha256": "9d54a23e37522a66d84d87ad4e85a5ba01ad4a236c7ae1a0d7d34f1504bace43",
+    "purpose": "background_for_open_predicate"
+  }
+]

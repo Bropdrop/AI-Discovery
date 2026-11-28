@@ -1,0 +1,9 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+b7b1e07a4f31415cf6f1836dcb0b706f5f86344747b59d4115a3818c4e079d50  AutomaticRepunitRadix.lean
+'GovernedDiscovery.AutomaticRepunitRadix.foreign_support_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GovernedDiscovery.AutomaticRepunitRadix.radix_forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.AutomaticRepunitRadix.driver_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying AutomaticRepunitRadix
+Kernel replay passed.

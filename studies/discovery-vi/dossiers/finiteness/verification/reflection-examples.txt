@@ -1,0 +1,14 @@
+import FiniteDriverDecision
+open GovernedDiscovery.FiniteDriver
+#eval finiteSupportB 8 2 [2,1]
+#eval finiteSupportB 8 2 [1,0]
+#eval finiteSupportB 12 6 [14,3,0]
+#eval finiteSupportB 6 1 [2]
+#eval finiteSupportB 12 0 [1]
+
+Lean 4.33.1 evaluation output
+true
+false
+true
+false
+true

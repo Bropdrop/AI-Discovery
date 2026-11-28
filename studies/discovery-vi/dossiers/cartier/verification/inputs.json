@@ -1,0 +1,10 @@
+{
+  "dependencies/pins.json": "0957a7aa033e3c98aa28ccf4004a5c79930a131a0d47b9ac8562f9173590fc45",
+  "lean/CartierDigitMachine.lean": "ef6290e33fb16a888d6cd7af62bc09d0cbfe746cbe4be0578a4cab6b46fb7479",
+  "lean/CartierPrimePower.lean": "847987e4d518fd1f03ccc2a52d66c6f0fd4d74bfa96afe87ac88bc98aa17db9e",
+  "lean/CartierStateBound.lean": "9ba6a0a0c304f2902abf35fcbcf02d7edbd821796ccd39b3444bf223aacd2d07",
+  "lean/FiniteCartierMachine.lean": "9c36ef2a03faa08d2dbd8d49fd9475b8902562daf9e166bd6b2208043cfe892b",
+  "lean/FinitePolynomialBox.lean": "ed937b23944703b95171176d4436efaee564b43c0c51b25b1ddcf911f936346e",
+  "lean/MultivariateCartier.lean": "1d5c15ca6ea97c3aa5c929701622888a16873bcf69c95604aad35818fd425469",
+  "verify.py": "e6b3f12b333a8dd7fca4ab96667e254d2ed00ca329f880ebb9c6da94bedc87d6"
+}

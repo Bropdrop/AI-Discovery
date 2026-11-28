@@ -1,0 +1,23 @@
+{
+  "records": [
+    {
+      "fields": {
+        "id": "oeis-a368635",
+        "proofFile": "proofs/oeis-a368635.lean",
+        "solution": null,
+        "title": "A368635: Expansion of g.f. A(x) satisfying A(x) = 1 + 3*x*A(x)^2 - 2*x*A(-x)^2."
+      },
+      "response_sha256": "90641ca6cc3310323b73f4250b90781c05c341db1ad13ee18ca6eb1b90f9b1bd",
+      "url": "https://lefttosolve.com/api/problems/oeis-a368635"
+    },
+    {
+      "fields": {
+        "id": "oeis-a368635",
+        "solved": false
+      },
+      "response_sha256": "b6268b6591d1aa915bf460bb2d66047378d12531d278b5c28deee28374de7509",
+      "url": "https://lefttosolve.com/api/problems?q=oeis-a368635&limit=1"
+    }
+  ],
+  "retrieved_utc": "2026-11-28T03:49:07+00:00"
+}

@@ -1,0 +1,15 @@
+{
+  "assigned_sha256": "d6aab879c7d4372728fb45a17f98103f333aaf32a8d83986246ddca4667b9bf4",
+  "decisive_assigned": 18,
+  "gold_sha256": "430fa11165d8d7ac0d1600d56cadc55405789164abcf8518636feb2deca53ccb",
+  "grid_comparisons": 1656,
+  "input_manifest_sha256": "e66891001de643ef5ae2181cce086141c04c29ce3eea8e4180eaafe8e9743e0b",
+  "model_proof_log_sha256": "4f032e9e45d05755b02be082690dd411cde57e523153f675cf5bcbe2dd427b61",
+  "normalized_model_declarations_replayed": 18,
+  "prediction_manifest_sha256": "7f732a615a26edb99f0d39988707f2f8f3424d1d97f71d3d820187717ed2849b",
+  "predictions_sha256": "65b34e12867bb174bd5b5ee97bc1d075a881910bc5d59e1707dc43a08202b2fc",
+  "preunblinding_operator_protocol_sha256": "45f5c82782d78d41e74e433d3e17b4cce4c4bb63db9f9428cf09485812b7c5d6",
+  "prior_author_prediction_attempted": false,
+  "records": 23,
+  "source_level_bridges_generated": 0
+}

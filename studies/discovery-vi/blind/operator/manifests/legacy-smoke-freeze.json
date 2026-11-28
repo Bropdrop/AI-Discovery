@@ -1,0 +1,14 @@
+{
+  "input_manifest_sha256": "2556c1d67acad1730709fdbd0bf295d62742387420d8c2c80236b98bd2d1c23b",
+  "possible_decisions": 1008,
+  "prediction_counts": {
+    "abstain": 72,
+    "different": 901,
+    "equal": 35
+  },
+  "predictions_sha256": "3e8e6b8dd794334396ebac8222ef924321d763a9cdfce6f6711f153821722751",
+  "raw_ledger_sha256": "403b4f2c774c30160fa9297195513aecbd52eb1b612731c41d1eb0f433855e3c",
+  "raw_summary_sha256": "84c97dca9d324be7b0a072d04840093b2082540accc048859182544a1d894cb4",
+  "records": 14,
+  "resources_sha256": "b611e6ce0f3c2d5d3956bae37357d58f69939704337963da89ad7e20f733b0e9"
+}

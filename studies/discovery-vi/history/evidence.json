@@ -1,0 +1,808 @@
+{
+  "checked_utc_date": "2026-11-28",
+  "scope": "Dated bounded research and reviewer/venue search. Batches cluster four search strings. Marker counts describe the pooled response, not a per-query result total. Only relevant public sources are retained.",
+  "search_batches": [
+    {
+      "batch": 1,
+      "queries": [
+        "Journal of Integer Sequences scope instructions AI use artificial intelligence submission authors OEIS",
+        "INTEGERS electronic journal combinatorial number theory submission instructions AI generated manuscripts number sequences official",
+        "Electronic Journal of Combinatorics scope submission policy use of AI or large language models manuscripts authors AI generated",
+        "Journal de Théorie des Nombres de Bordeaux scope submission instructions artificial intelligence research articles elementary number theory"
+      ],
+      "returned_markers": 44,
+      "selected_public_sources": [
+        "https://www.combinatorics.org/ojs/index.php/eljc/about/submissions",
+        "https://jtnb.math.u-bordeaux.fr/jtnbsubmit_english.html",
+        "https://math.colgate.edu/~integers/submit.html",
+        "https://cs.uwaterloo.ca/journals/JIS/",
+        "https://math.colgate.edu/~integers/"
+      ]
+    },
+    {
+      "batch": 2,
+      "queries": [
+        "mathematics 2-adic congruences Catalan numbers Krattenthaler Mueller short approach Catalan modulo 2^r university public expertise",
+        "Armin Straub official mathematics generalized Lucas congruences linear p-schemes congruences algebraic power series modulo powers universities",
+        "Mireille Bousquet Melou algebraic generating functions lattice walks enumerative combinatorics official CNRS",
+        "research mathematician automata rational functions congruences modulo prime powers Catalan numbers reviewer Manuel Kauers arithmetic congruences sequences mathematical papers"
+      ],
+      "returned_markers": 43,
+      "selected_public_sources": [
+        "https://mat.univie.ac.at/~kratt/artikel/modlifts.html",
+        "https://www.mat.univie.ac.at/~kratt/artikel/modlifts.html"
+      ]
+    },
+    {
+      "batch": 3,
+      "queries": [
+        "Manon Stipulanti automata algebraic power series official University Liege automatic complexity Rowland Yassawi",
+        "Jason Bell Waterloo algebraic power series automatic sets number theory formal power series Cobham official",
+        "Boris Adamczewski CNRS vanishing coefficients algebraic series positive characteristic Cobham official academic researcher",
+        "Christian Krattenthaler University Wien homepage Catalan numbers modulo powers of 2 papers combinatorics"
+      ],
+      "returned_markers": 49,
+      "selected_public_sources": [
+        "https://adamczewski.perso.math.cnrs.fr/ZeroSets_Final.pdf",
+        "https://www.mat.univie.ac.at/~kratt/",
+        "https://www.manon-stipulanti.be/research/publications/"
+      ]
+    },
+    {
+      "batch": 4,
+      "queries": [
+        "formal power series arbitrary polynomial S=xP(S) support repunits over finite fields inverse characterization all degrees additive polynomial formal group rational function lacunary p-Catalan",
+        "algebraic power series $x+x^{p}+x^{p^2}$ inverse rational function linearized rational polynomials formal substitution classification additive rational functions positive characteristic Ore",
+        "p-automatic support repunit in base d iff multiplicatively dependent Cobham theorem gaps nonperiodic base b recognition finite fields Christol",
+        "inverse sparse power series generating function with only repunit exponents finite fields polynomial driver Fuss Catalan arbitrary polynomial congruences Lucas Kummer Stănică"
+      ],
+      "returned_markers": 30,
+      "selected_public_sources": []
+    },
+    {
+      "batch": 5,
+      "queries": [
+        "Cobham automatic sequences modulo composite m Chinese remainder automatic series prime powers counterexample multiplicatively independent moduli rational diagonals Catalan Bell Rowland Yassawi",
+        "sequence modulo 6 not automatic in any base Catalan coefficients modulo several primes Cobham automatic sequence Chinese remainder algebraic power series",
+        "canonical coefficients under annihilators finite rings normalization polynomial drivers c^j coefficients equality kernel substitution finite rings quotient by annihilator power series",
+        "weighted implicit function formal series modulo ideal annihilator rescaling slope canonical coefficients Z/m polynomial support residual xP(y) coefficient precision"
+      ],
+      "returned_markers": 35,
+      "selected_public_sources": [
+        "https://arxiv.org/abs/1310.8635",
+        "https://arxiv.org/abs/2408.00750"
+      ]
+    },
+    {
+      "batch": 6,
+      "queries": [
+        "intersection of sparse automatic sets multiplicatively independent bases finite effective Albayrak Bell automatic sets S-unit theorem quantitative estimates sparse automatic sets",
+        "multiplicatively independent bases intersection sparse automatic sets finite Cobham recognisable subsets powers b sparse automatic sets intersection finiteness Bell Byszewski",
+        "automatic subset of powers of multiplicatively independent integer must be finite pumping sparse automatic languages automata intersection powers integer Cobham Semenov regular",
+        "arithmetic-geometric progression in automatic sets regular language pumping sparse exponential set powers of noncommensurable bases repunit Cobham elementary lemma"
+      ],
+      "returned_markers": 36,
+      "selected_public_sources": [
+        "https://www.sciencedirect.com/science/article/pii/S0304397523004577",
+        "https://arxiv.org/abs/2304.09223",
+        "https://research.ibm.com/publications/on-the-base-dependence-of-sets-of-numbers-recognizable-by-finite-automata"
+      ]
+    },
+    {
+      "batch": 7,
+      "queries": [
+        "deciding equality sets recognized by finite automata in different bases decidable equality automatic sets Cobham effective comparison intersection undecidable multiplicatively independent bases",
+        "effective Cobham theorem deciding equality two automatic sequences different bases deciding intersection empty different bases powers sparse automata cross-base Büchi systems",
+        "decidability equality automatic sequences expressed in different bases using Cobham theorem ultimate periodicity Hankala automatic sequences given automata differing bases comparison",
+        "Diophantine equations sparse automatic sets intersections effective automata Adamczewski Bell base p k exponents S-unit theorem sparse regular sets"
+      ],
+      "returned_markers": 36,
+      "selected_public_sources": [
+        "https://www.sciencedirect.com/science/article/pii/S0304397523004577",
+        "https://adamczewski.perso.math.cnrs.fr/ZeroSets_Final.pdf",
+        "https://research.ibm.com/publications/on-the-base-dependence-of-sets-of-numbers-recognizable-by-finite-automata",
+        "https://arxiv.org/abs/2304.09223"
+      ]
+    },
+    {
+      "batch": 8,
+      "queries": [
+        "decidability modulo composite integer coefficients algebraic power series equality support fixed sparse repunit set Chinese remainder Furstenberg Cartier polynomial modulo m",
+        "algebraic series over Z/mZ support different prime power automatic sets CRT mixed base decidability zero set sparse regular language prime power diagonals",
+        "Furstenberg diagonal algebraic implicit series modulo p^a constructive automatic rational power series Denef Lipshitz finite ring modulus arbitrary composite Cobham",
+        "unbounded polynomial degree characterization of algebraic power series with lacunary support repunits finite fields functional inverse rational power series coefficients additive polynomials finite field"
+      ],
+      "returned_markers": 38,
+      "selected_public_sources": [
+        "https://jtnb.centre-mersenne.org/item/10.5802/jtnb.901.pdf",
+        "https://arxiv.org/abs/1310.8635",
+        "https://arxiv.org/abs/1909.02942"
+      ]
+    },
+    {
+      "batch": 9,
+      "queries": [
+        "implicit power series polynomial inverse finite field p-lacunary polynomial driver x P(y) \"additive polynomials\" inverse rational functions characteristic p y^d base p exponents purely inseparable",
+        "classification lacunary formal power series whose compositional inverse rational function finite characteristic additive polynomials p-polynomials rational additive function Ore inverse",
+        "rational inverse of additive formal power series rational additive functions rational group endomorphisms of additive group quotients Drinfeld finite fields additive power series inverse classification",
+        "Fuss Catalan inverse sparse coefficients algebraic series automata vanishing coefficients first integral rational inverse lacunary power series all-but-one base p digits"
+      ],
+      "returned_markers": 36,
+      "selected_public_sources": [
+        "https://arxiv.org/abs/1909.02942"
+      ]
+    },
+    {
+      "batch": 10,
+      "queries": [
+        "Böttcher conjugacy finite field lacunary implicit function rational compositional inverse q-linearized linearized polynomials additive rational functions characteristic p p-polynomial",
+        "\"inverse\" \"lacunary\" formal power series finite fields composition rational function additive series series reversion lacunary coefficients rational inverse",
+        "Hadamard gap theorem in positive characteristic algebraic lacunary power series characterization lacunary series only p powers additive Ore Fabry",
+        "rational functions satisfying addition law over finite fields \"additive rational functions\" polynomials classification over field of characteristic p additive polynomial algebraic group"
+      ],
+      "returned_markers": 38,
+      "selected_public_sources": []
+    },
+    {
+      "batch": 11,
+      "queries": [
+        "Journal of Integer Sequences author instructions AI submissions human AI assisted mathematics policy Waterloo Jeffrey Shallit 2026 general information",
+        "INTEGERS submission policy papers written using artificial intelligence ChatGPT PDF INTEGERS combinatorial number theory Colgate guidelines articles scope",
+        "Journal of Integer Sequences general information aims scope author submission instructions Waterloo original research papers",
+        "Integers journal official scope combinatorial number theory integer sequences open access Colgate submission PDF English"
+      ],
+      "returned_markers": 48,
+      "selected_public_sources": [
+        "https://math.colgate.edu/~integers/submit.html",
+        "https://math.colgate.edu/~integers/",
+        "https://cs.uwaterloo.ca/journals/JIS/"
+      ]
+    },
+    {
+      "batch": 12,
+      "queries": [
+        "Armin Straub personal website South Alabama generalized Lucas congruences and linear p-schemes actual article author",
+        "Manon Stipulanti official university scientific publications finite fields automatic complexity University of Liege",
+        "Jason P Bell University Waterloo department algebraic series automatic sets publications profile",
+        "Seda Albayrak Simon Fraser academic page sparse automatic sets researcher automata number theory verified current affiliation"
+      ],
+      "returned_markers": 52,
+      "selected_public_sources": [
+        "https://www.manon-stipulanti.be/research/publications/",
+        "https://sites.google.com/view/gsedaa",
+        "https://arminstraub.com/downloads/pub/generalized-lucascongruences.pdf",
+        "https://arminstraub.com/"
+      ]
+    },
+    {
+      "batch": 13,
+      "queries": [
+        "Honkala decidability ultimate periodicity given k-automatic set 1986 decision method recognizability of set of integers by automata official journal paper Leroux Michel Rigo",
+        "Cobham 1969 on base dependence of sets of numbers recognizable by finite automata DOI IBM multiplicative independence automatic procedures",
+        "automatic sets intersection multidimensional different bases emptiness undecidable open 2 automatic 3 automatic intersection emptiness 2024 automata automatic sets Bell independent bases",
+        "Büchi arithmetic two multiplicatively independent bases intersection regular numeration decision problem membership emptiness pair automatic sets 2 3 different automata open"
+      ],
+      "returned_markers": 40,
+      "selected_public_sources": [
+        "https://research.ibm.com/publications/on-the-base-dependence-of-sets-of-numbers-recognizable-by-finite-automata",
+        "https://www.numdam.org/article/ITA_1986__20_4_395_0.pdf",
+        "https://www.numdam.org/item/ITA_1986__20_4_395_0/",
+        "https://www.sciencedirect.com/science/article/pii/S0304397523004577"
+      ]
+    },
+    {
+      "batch": 14,
+      "queries": [
+        "Seda Albayrak A characterization of algebraic multivariate power series with sparse support primitive sparse constructive Artin Schreier reciprocal Lacunary",
+        "classifying sparse algebraic power series in one variable finite fields additive polynomials Seda Albayrak sparse support integral Artin-Schreier inverse known criteria",
+        "subgroup of additive group Ga^n defined by additive polynomials closed hypersurface Rosenlicht additive polynomial subgroup finite fields algebraic formal series additive relation",
+        "Ore additive polynomials over finite fields additive algebraic subgroups of vector group defined by additive p-polynomials geometric characterization algebraic additive formal series"
+      ],
+      "returned_markers": 34,
+      "selected_public_sources": [
+        "https://arxiv.org/abs/1909.02942",
+        "https://sites.google.com/view/gsedaa"
+      ]
+    },
+    {
+      "batch": 15,
+      "queries": [
+        "Sandro Mattarei formal power series congruences Catalan numbers central binomial coefficients University Lincoln official researcher finite fields group theory",
+        "binomial congruences researchers generalized Catalan or Fuss-Catalan modular identities Romeo Meštrović Zhi-Wei Sun public math academic binomial congruences",
+        "Sandro Mattarei Roberto Tauraso congruences for sums of binomial coefficients Catalan numbers publications official mathematics",
+        "Roberto Tauraso official professor University Rome Tor Vergata central binomial numbers Catalan congruences Riordan arrays author"
+      ],
+      "returned_markers": 41,
+      "selected_public_sources": [
+        "https://www.sciencedirect.com/science/article/pii/S0022314X17302342"
+      ]
+    },
+    {
+      "batch": 16,
+      "queries": [
+        "Ore On a special class of polynomials additive polynomials DOI 1933 linearized polynomials finite fields additivity polynomial proof P(x+y) over infinite field positive characteristic",
+        "additive polynomials hypersurface algebraic subgroups of powers of the additive group \"additive polynomials\" Rosenlicht vector groups hypersurface additive bivariate",
+        "linearized polynomial algebraic subgroup additive group Ga^n defined by additive polynomial affine subgroup reduced positive characteristic notes",
+        "sparse series whose compositional inverse is rational characteristic p rational inverse algebraic additive series binomial inverse support series reversion positive characteristic polynomial Y/x"
+      ],
+      "returned_markers": 37,
+      "selected_public_sources": []
+    }
+  ],
+  "direct_checks": [
+    {
+      "type": "primary PDF",
+      "label_or_query": "Albayrak–Bell sparse intersection",
+      "url": "https://arxiv.org/pdf/2304.09223",
+      "utc": "2026-11-28T03:11:21+00:00",
+      "status": "ok",
+      "bytes": 208634,
+      "sha256": "3fca28045b14334c47f33882ee4ec25f7a77d252d813a0ec18bb08c1d414c491",
+      "pages": 14,
+      "locators": {
+        "Theorem 1.1.": [
+          3,
+          5
+        ],
+        "Theorem 4.": [
+          3,
+          5,
+          10,
+          11
+        ],
+        "automatic": [
+          1,
+          2,
+          3,
+          4,
+          12,
+          13
+        ],
+        "S-unit": [
+          3,
+          4,
+          5,
+          11,
+          14
+        ],
+        "Cobham": [
+          1,
+          2,
+          3,
+          13,
+          14
+        ],
+        "polynomial": [
+          13,
+          14
+        ]
+      }
+    },
+    {
+      "type": "primary PDF",
+      "label_or_query": "Albayrak–Bell sparse algebraic series",
+      "url": "https://arxiv.org/pdf/1909.02942",
+      "utc": "2026-11-28T03:11:21+00:00",
+      "status": "ok",
+      "bytes": 308645,
+      "sha256": "8140cb52d39859aeb424e87692096462337dded8506804cb9b9edbad8e43e8a7",
+      "pages": 22,
+      "locators": {
+        "Theorem 1.1.": [
+          2,
+          3,
+          14,
+          15
+        ],
+        "Theorem 4.": [
+          3,
+          5,
+          15,
+          17,
+          20
+        ],
+        "Lemma 5.": [
+          19,
+          20
+        ],
+        "automatic": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          8
+        ],
+        "polynomial": [
+          1,
+          2,
+          7,
+          14,
+          15,
+          18,
+          21
+        ]
+      }
+    },
+    {
+      "type": "primary PDF",
+      "label_or_query": "Rowland–Yassawi automatic diagonals",
+      "url": "https://arxiv.org/pdf/1310.8635",
+      "utc": "2026-11-28T03:11:21+00:00",
+      "status": "ok",
+      "bytes": 693606,
+      "sha256": "17ff14e22d4dce2c8f0723dc9273ee888239b853d3cf0c556134da089a868c4d",
+      "pages": 42,
+      "locators": {
+        "Theorem 1.1.": [
+          33
+        ],
+        "Theorem 4.": [
+          30,
+          37
+        ],
+        "automatic": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "polynomial": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      }
+    },
+    {
+      "type": "primary PDF",
+      "label_or_query": "Rowland–Yassawi prime-power complexity",
+      "url": "https://arxiv.org/pdf/2408.00750",
+      "utc": "2026-11-28T03:11:21+00:00",
+      "status": "ok",
+      "bytes": 919349,
+      "sha256": "ececeb6dea540cd19db347131ecd4e01a6c7e1fea910e917b51e65eb24c67f8a",
+      "pages": 50,
+      "locators": {
+        "Theorem 4.": [
+          7,
+          43
+        ],
+        "automatic": [
+          1,
+          3,
+          5,
+          6,
+          7,
+          9,
+          11
+        ],
+        "polynomial": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      }
+    },
+    {
+      "type": "primary PDF",
+      "label_or_query": "Stănică prime-power arities",
+      "url": "https://arxiv.org/pdf/math/0010148",
+      "utc": "2026-11-28T03:11:21+00:00",
+      "status": "ok",
+      "bytes": 164541,
+      "sha256": "c32fddfad5fd366099fefb9116a6975ee2e57b835ccbc3e702625354e8c093c0",
+      "pages": 19,
+      "locators": {
+        "Theorem 4.": [
+          5
+        ],
+        "Lemma 5.": [
+          6
+        ]
+      }
+    },
+    {
+      "type": "primary PDF",
+      "label_or_query": "Mol et al., cross-base automaticity",
+      "url": "https://arxiv.org/pdf/1809.00679",
+      "utc": "2026-11-28T03:11:21+00:00",
+      "status": "ok",
+      "bytes": 233058,
+      "sha256": "3c41bd04753f855a67cc7bea75b548b77c2b2c88f004e5b35c4f9afe6afcc12c",
+      "pages": 17,
+      "locators": {
+        "automatic": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          13
+        ],
+        "ultimate": [
+          2,
+          10,
+          12,
+          13
+        ],
+        "Cobham": [
+          1,
+          2,
+          9,
+          17
+        ],
+        "polynomial": [
+          16
+        ]
+      }
+    },
+    {
+      "type": "publication record",
+      "label_or_query": "Cobham original",
+      "url": "https://research.ibm.com/publications/on-the-base-dependence-of-sets-of-numbers-recognizable-by-finite-automata",
+      "utc": "2026-11-28T03:11:21+00:00",
+      "status": "ok",
+      "bytes": 27537,
+      "sha256": "26bb4c0fe8f4e9ca5535fee2bf68523bf32059e6772a4d2cf05d8c622c1c6fad",
+      "selected_terms": [
+        "Cobham",
+        "powers of two"
+      ]
+    },
+    {
+      "type": "publication record",
+      "label_or_query": "Honkala journal article",
+      "url": "https://www.numdam.org/item/ITA_1986__20_4_395_0/",
+      "utc": "2026-11-28T03:11:21+00:00",
+      "status": "ok",
+      "bytes": 31654,
+      "sha256": "5cedd83809ba001eb1360dbd45990da2ad67aa6cbb5742d01d25b9d59c4e9882",
+      "selected_terms": [
+        "Honkala"
+      ]
+    },
+    {
+      "type": "primary PDF",
+      "label_or_query": "Adamczewski–Bell zero sets",
+      "url": "https://adamczewski.perso.math.cnrs.fr/ZeroSets_Final.pdf",
+      "utc": "2026-11-28T03:11:21+00:00",
+      "status": "ok",
+      "bytes": 1369621,
+      "sha256": "21cffc2976880b9cd4dc2ed861bf8a1a29b0fb1e047ebed2ac3cb33ffe1727f8",
+      "pages": 51,
+      "locators": {
+        "Theorem 1.4": [
+          5,
+          6,
+          7,
+          8,
+          26,
+          30,
+          31
+        ],
+        "Theorem 4.": [
+          13,
+          14,
+          49
+        ],
+        "automatic": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "S-unit": [
+          1,
+          7,
+          8,
+          9,
+          49,
+          50
+        ],
+        "Cobham": [
+          4,
+          49
+        ],
+        "polynomial": [
+          13,
+          14,
+          26,
+          27,
+          28,
+          29,
+          30
+        ]
+      }
+    },
+    {
+      "type": "primary PDF",
+      "label_or_query": "Christol et al.",
+      "url": "https://www.numdam.org/item/10.24033/bsmf.1926.pdf",
+      "utc": "2026-11-28T03:11:21+00:00",
+      "status": "ok",
+      "bytes": 1489147,
+      "sha256": "ca6bc2485bca42d07fd0a47084f2f282fb58427872f279296d2665bcd824cf40",
+      "pages": 20,
+      "locators": {
+        "Cobham": [
+          3,
+          7,
+          10
+        ],
+        "polynomial": [
+          20
+        ]
+      }
+    },
+    {
+      "type": "public subject/venue record",
+      "label_or_query": "JTNB",
+      "url": "https://jtnb.math.u-bordeaux.fr/jtnbsubmit_english.html",
+      "utc": "2026-11-28T03:11:21+00:00",
+      "status": "ok",
+      "bytes": 4423,
+      "sha256": "070d359ee8d4c480114d2a18af295e2b6031beb3c69d8e8d61bf1dad09dda8f5",
+      "selected_terms": [
+        "AI tools",
+        "LLM",
+        "responsibility"
+      ]
+    },
+    {
+      "type": "public subject/venue record",
+      "label_or_query": "JIS",
+      "url": "https://cs.uwaterloo.ca/journals/JIS/",
+      "utc": "2026-11-28T03:11:21+00:00",
+      "status": "ok",
+      "bytes": 16431,
+      "sha256": "91803b9450914fa9c8a8747460b0e51caa193aa331a816e2b1e2003f9850f2df",
+      "selected_terms": [
+        "mod",
+        "integer sequences",
+        "Instructions",
+        "ChatGPT",
+        "artificial intelligence",
+        "AI tools",
+        "LLM"
+      ]
+    },
+    {
+      "type": "public subject/venue record",
+      "label_or_query": "INTEGERS policy",
+      "url": "https://math.colgate.edu/~integers/submit.html",
+      "utc": "2026-11-28T03:11:22+00:00",
+      "status": "ok",
+      "bytes": 4803,
+      "sha256": "a7f93419fd1dde17d2950e9d0cec217707d039cf8076475eb777426bbcbbb020",
+      "selected_terms": [
+        "combinatorial number theory",
+        "Instructions",
+        "artificial intelligence",
+        "AI tools"
+      ]
+    },
+    {
+      "type": "public subject/venue record",
+      "label_or_query": "INTEGERS scope",
+      "url": "https://math.colgate.edu/~integers/",
+      "utc": "2026-11-28T03:11:22+00:00",
+      "status": "ok",
+      "bytes": 8221,
+      "sha256": "68732d7aa896e82391430fc2bf9cd87b69ddbbfe942c1555aac1be920e6334a1",
+      "selected_terms": [
+        "combinatorial number theory",
+        "Instructions"
+      ]
+    },
+    {
+      "type": "public subject/venue record",
+      "label_or_query": "E-JC policy",
+      "url": "https://www.combinatorics.org/ojs/index.php/eljc/about/submissions",
+      "utc": "2026-11-28T03:11:22+00:00",
+      "status": "ok",
+      "bytes": 15854,
+      "sha256": "ee66cef8025c2093d4524e78a551a69a83326cdb0b312ffeb36bd1df19dc8ebc",
+      "selected_terms": [
+        "artificial intelligence"
+      ]
+    },
+    {
+      "type": "public subject/venue record",
+      "label_or_query": "Krattenthaler recursive sequences",
+      "url": "https://mat.univie.ac.at/~kratt/artikel/modlifts.html",
+      "utc": "2026-11-28T03:11:22+00:00",
+      "status": "ok",
+      "bytes": 2250,
+      "sha256": "7af0b524589a05dbcbf3e8b17a2b1967e9c346bd79cccab9dcdad48885375e51",
+      "selected_terms": [
+        "mod",
+        "Krattenthaler"
+      ]
+    },
+    {
+      "type": "public subject/venue record",
+      "label_or_query": "Straub",
+      "url": "https://arminstraub.com/",
+      "utc": "2026-11-28T03:11:22+00:00",
+      "status": "ok",
+      "bytes": 8465,
+      "sha256": "c9087aa55a8f795398e01af52b48292cf8472478cc99c51605e46beae7200375",
+      "selected_terms": [
+        "mod",
+        "Lucas",
+        "Straub"
+      ]
+    },
+    {
+      "type": "public subject/venue record",
+      "label_or_query": "Stipulanti publications",
+      "url": "https://www.manon-stipulanti.be/research/publications/",
+      "utc": "2026-11-28T03:11:23+00:00",
+      "status": "ok",
+      "bytes": 53921,
+      "sha256": "1bea5469fae84fb80550381b4bf1cf0f40908dc4b27ffc8115959acc57fa5bcb",
+      "selected_terms": [
+        "Cobham",
+        "mod",
+        "automatic",
+        "Stipulanti"
+      ]
+    },
+    {
+      "type": "public subject/venue record",
+      "label_or_query": "Albayrak academic profile",
+      "url": "https://sites.google.com/view/gsedaa",
+      "utc": "2026-11-28T03:11:24+00:00",
+      "status": "ok",
+      "bytes": 158923,
+      "sha256": "a8e465d4e8c58aff16c5524f168255787fd2ebb097a172e7dd63bd6cedbb43e7",
+      "selected_terms": [
+        "automatic",
+        "Seda Albayrak",
+        "Jason Bell"
+      ]
+    },
+    {
+      "type": "Crossref DOI",
+      "label_or_query": "Henningsen–Straub",
+      "url": "https://api.crossref.org/works/10.1016/j.aam.2022.102409",
+      "utc": "2026-11-28T03:11:24+00:00",
+      "status": "ok",
+      "bytes": 11563,
+      "sha256": "d5de99d439bae7d2a88fe643459657833b7caf803d1ca9f7efc8b82c1408b2ee",
+      "title": "Generalized Lucas congruences and linear p-schemes",
+      "doi": "10.1016/j.aam.2022.102409",
+      "authors": [
+        "Henningsen",
+        "Straub"
+      ]
+    },
+    {
+      "type": "Crossref DOI",
+      "label_or_query": "Mattarei–Tauraso",
+      "url": "https://api.crossref.org/works/10.1016/j.jnt.2017.06.007",
+      "utc": "2026-11-28T03:11:24+00:00",
+      "status": "ok",
+      "bytes": 7054,
+      "sha256": "81fd38644c52cc29b209e9f76737f3b2c0b1876897899a733933202284427e4b",
+      "title": "From generating series to polynomial congruences",
+      "doi": "10.1016/j.jnt.2017.06.007",
+      "authors": [
+        "Mattarei",
+        "Tauraso"
+      ]
+    },
+    {
+      "type": "Crossref DOI",
+      "label_or_query": "Ore, additive polynomials",
+      "url": "https://api.crossref.org/works/10.1090/S0002-9947-1933-1501703-0",
+      "utc": "2026-11-28T03:11:24+00:00",
+      "status": "ok",
+      "bytes": 2152,
+      "sha256": "77c6603e1ae51883e0ab9540ab75c4d69169a7a6ee4c9437b8b1828afd22bcec",
+      "title": "On a special class of polynomials",
+      "doi": "10.1090/s0002-9947-1933-1501703-0",
+      "authors": [
+        "Ore"
+      ]
+    },
+    {
+      "type": "Crossref DOI",
+      "label_or_query": "Albayrak sparse multivariate series",
+      "url": "https://api.crossref.org/works/10.1007/978-3-031-97548-6_2",
+      "utc": "2026-11-28T03:11:24+00:00",
+      "status": "ok",
+      "bytes": 10622,
+      "sha256": "e396accb6a5ad8256c029e447fe86c936f20cc2bb791a4c4a5f8530969e3802a",
+      "title": "A Characterization of Algebraic Multivariate Power Series with Sparse Support",
+      "doi": "10.1007/978-3-031-97548-6_2",
+      "authors": [
+        "Albayrak"
+      ]
+    },
+    {
+      "type": "Crossref DOI",
+      "label_or_query": "Rowland–Yassawi JTNB",
+      "url": "https://api.crossref.org/works/10.5802/jtnb.901",
+      "utc": "2026-11-28T03:11:25+00:00",
+      "status": "ok",
+      "bytes": 13259,
+      "sha256": "3acc3acf53702fc4349be27ce057f02bc4dda78d2d28fd3cc366f31b648541e8",
+      "title": "Automatic congruences for diagonals of rational functions",
+      "doi": "10.5802/jtnb.901",
+      "authors": [
+        "Rowland",
+        "Yassawi"
+      ]
+    },
+    {
+      "type": "arXiv search",
+      "label_or_query": "all:\"repunit support\" AND all:\"polynomial\"",
+      "url": "https://export.arxiv.org/api/query?search_query=all%3A%22repunit+support%22+AND+all%3A%22polynomial%22&max_results=5",
+      "utc": "2026-11-28T03:11:25+00:00",
+      "status": "ok",
+      "bytes": 763,
+      "sha256": "3139a0d314978b97e58af5cc5402df2edf9eb3e96305b279b720b5b48beb9b53",
+      "total": 0
+    },
+    {
+      "type": "arXiv search",
+      "label_or_query": "all:\"repunit\" AND all:\"compositional inverse\"",
+      "url": "https://export.arxiv.org/api/query?search_query=all%3A%22repunit%22+AND+all%3A%22compositional+inverse%22&max_results=5",
+      "utc": "2026-11-28T03:11:25+00:00",
+      "status": "ok",
+      "bytes": 769,
+      "sha256": "07dc910b5a3e4e4b23c450e88c738bbfea6a8eebe29bdc54fbc25adae1ced1a8",
+      "total": 0
+    },
+    {
+      "type": "arXiv search",
+      "label_or_query": "all:\"repunit\" AND all:\"nonunit slope\"",
+      "url": "https://export.arxiv.org/api/query?search_query=all%3A%22repunit%22+AND+all%3A%22nonunit+slope%22&max_results=5",
+      "utc": "2026-11-28T03:11:25+00:00",
+      "status": "ok",
+      "bytes": 753,
+      "sha256": "9927ccebb3a80145ef5e733dbd2cc862b3a0071926e34717d1750ab418a97157",
+      "total": 0
+    },
+    {
+      "type": "arXiv search",
+      "label_or_query": "all:\"ternary repunits\" AND all:\"Cartier\"",
+      "url": "https://export.arxiv.org/api/query?search_query=all%3A%22ternary+repunits%22+AND+all%3A%22Cartier%22&max_results=5",
+      "utc": "2026-11-28T03:11:25+00:00",
+      "status": "ok",
+      "bytes": 759,
+      "sha256": "1635385585ef57ce5d135f48e7c3fd50accb652314a1a07785f1c58474c4cf72",
+      "total": 0
+    },
+    {
+      "type": "arXiv search",
+      "label_or_query": "all:\"Fuss-Catalan\" AND all:\"Cobham\"",
+      "url": "https://export.arxiv.org/api/query?search_query=all%3A%22Fuss-Catalan%22+AND+all%3A%22Cobham%22&max_results=5",
+      "utc": "2026-11-28T03:11:25+00:00",
+      "status": "ok",
+      "bytes": 749,
+      "sha256": "69c9c20510ab210382fb42e5431f0253ed6395b7f4dc59d87565d82a68239889",
+      "total": 0
+    }
+  ],
+  "completed_utc": "2026-11-28T03:11:34+00:00",
+  "limits": "Search engines group responses; subject fit and public papers establish expertise but do not verify private conflicts or reviewer availability. Scholarly phrase searches are metadata searches and are not certificates of priority."
+}

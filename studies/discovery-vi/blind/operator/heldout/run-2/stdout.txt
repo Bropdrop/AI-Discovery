@@ -1,0 +1,18 @@
+{
+  "catalog_records": 23,
+  "records_with_normalized_map": 18,
+  "records_without_normalized_map": 5,
+  "preselected_lines": 19,
+  "accepted_lines": 18,
+  "rejected_lines": {
+    "polynomial degree budget": 1
+  },
+  "normalized_maps": {
+    "bivariate": 10,
+    "univariate": 8
+  },
+  "comparison_counts": {
+    "refuted": 1226,
+    "identical": 70
+  }
+}

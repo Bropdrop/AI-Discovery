@@ -1,0 +1,21 @@
+Normalized evidence, derived by registry.py from studies/discovery-vi/dossiers/finiteness/verification/full-kernel.txt
+Original SHA-256 e9d95a2624618be038fc86ccc9f948458a6c946350baa43fcffe3fedf558bacf
+replaying FiniteDriverCore
+replaying FiniteDriverModular
+replaying PointedCoefficients
+replaying PrimeFrobenius
+replaying TwistedCoefficients
+replaying FrobeniusOverRing
+replaying SharpArity
+replaying CompositeSupport
+replaying PrescribedCorrection
+replaying WeightedRepunit
+replaying PolynomialRigidity
+replaying BoundedMultiplierGap
+replaying WeightedSubstitution
+replaying PointedPolynomialExistence
+replaying NonunitBinomialSupport
+replaying NonunitPolynomialSupport
+replaying FiniteDriverAllSlopes
+replaying FiniteDriverDecision
+PASS | 18 modules independently replayed

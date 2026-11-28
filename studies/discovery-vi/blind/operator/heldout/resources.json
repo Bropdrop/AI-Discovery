@@ -1,0 +1,54 @@
+{
+  "available_cpus": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "cgroup_cpu_max": "400000 100000",
+  "cgroup_memory_max": "17179869184",
+  "cpu_architecture": "x86_64",
+  "end_utc": "2026-11-28T03:07:28.672246+00:00",
+  "limits": {
+    "address_space_bytes": 536870912,
+    "cpu_hard_seconds": 121,
+    "cpu_soft_seconds": 120,
+    "file_descriptors": 64,
+    "output_file_bytes": 134217728,
+    "wall_seconds": 180
+  },
+  "peak_rss_max_kib": 12160,
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "repetitions": [
+    {
+      "exit_code": 0,
+      "peak_rss_kib": 12160,
+      "system_seconds": 0.004174,
+      "user_seconds": 0.548794,
+      "wall_ns": 574953144,
+      "wall_timeout": false
+    },
+    {
+      "exit_code": 0,
+      "peak_rss_kib": 12160,
+      "system_seconds": 0.016415,
+      "user_seconds": 0.510219,
+      "wall_ns": 541256979,
+      "wall_timeout": false
+    },
+    {
+      "exit_code": 0,
+      "peak_rss_kib": 12160,
+      "system_seconds": 0.012601,
+      "user_seconds": 0.562813,
+      "wall_ns": 577033748,
+      "wall_timeout": false
+    }
+  ],
+  "single_cpu_for_each_child": 0,
+  "start_utc": "2026-11-28T03:07:26.973765+00:00",
+  "system": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "wall_median_ns": 574953144,
+  "wall_per_record_median_ns": 24997962.782608695
+}

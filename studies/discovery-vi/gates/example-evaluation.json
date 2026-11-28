@@ -1,0 +1,24 @@
+{
+  "blind.A826340.source-equality": {
+    "formal_verification": "MODEL_PROOF_VERIFIED",
+    "historical_originality": "UNASSESSED",
+    "human_mathematical_review": "PENDING",
+    "independent_reproduction": "MODEL_PROOF_REPRODUCED",
+    "mathematical_validity": "REFUTED",
+    "publication_authorization": "NOT_GRANTED",
+    "qualified_public_release_eligible": false,
+    "semantic_correspondence": "MISMATCH",
+    "source_result_formally_verified": false
+  },
+  "known.A368635.parity": {
+    "formal_verification": "SOURCE_PROOF_VERIFIED",
+    "historical_originality": "PRIOR_RESULT",
+    "human_mathematical_review": "PENDING",
+    "independent_reproduction": "SOURCE_PROOF_REPRODUCED",
+    "mathematical_validity": "SUPPORTED",
+    "publication_authorization": "NOT_GRANTED",
+    "qualified_public_release_eligible": false,
+    "semantic_correspondence": "EXACT",
+    "source_result_formally_verified": true
+  }
+}

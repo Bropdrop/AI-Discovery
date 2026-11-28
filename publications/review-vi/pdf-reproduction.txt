@@ -1,0 +1,7 @@
+Reproduced UTC 2026-11-28T03:38:45+00:00
+pdfTeX 3.141592653-2.6-1.40.26 (TeX Live 2025/dev/Debian)
+Two separate builds in fresh temporary output directories produced identical PDF digests.
+c2775c468b0a565d81789c8c1f96a6bb2e20ed144e7a048d41045ad3cf87ba75  identifiability.pdf
+9d58e805cfe08ae0e78338eedb08284ee97db48eab8a2c0518d2f7d98e9f3de1  dyadic-truncations.pdf
+dyadic-truncations.pdf: 3 pages
+identifiability.pdf: 4 pages

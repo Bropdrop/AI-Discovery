@@ -1,0 +1,78 @@
+2026-11-28T03:39:01+00:00
+Python 3.12.14, Linux x86_64; standard library. Numerical and gate subprocesses run serially with a 60-second timeout per suite. Blind replay has a 180-second wall limit; original host resource receipts are hash-checked.
+Captured 334 input files, SHA-256 fdf8ea5d4bebb68008e129b23680cba876a89c128fef8fd732a59d9b52228113
+   42  53ff5c747335e8aaa9c3c5a6beba5811a633ae3053f18f204fc92bf3e771c349  blind/curator/SHA256SUMS
+   25  e66891001de643ef5ae2181cce086141c04c29ce3eea8e4180eaafe8e9743e0b  blind/curator/public/INPUTS.sha256
+   92  7417f3299ae6013557f402d2fac1c08d9683603c058a242f66868a99faefcc5f  blind/operator/SHA256SUMS
+   25  e66891001de643ef5ae2181cce086141c04c29ce3eea8e4180eaafe8e9743e0b  blind/operator/inputs/INPUTS.sha256
+    2  fc01673007ac75de55bf1aa4a6164e833b60ff7e76784ce1fb1b30725e2eb6e0  blind/operator/manifests/engine.sha256
+    4  e4656ec421945ac1cdf7b6f8c5e15c9fbcad97f7546fe0d7e20881724939b019  blind/operator/manifests/prediction-freeze.sha256
+    1  c7642cf8f2a4f9e32dca0234b9bff008f8c5543a76f83d34907889bcb1fc5917  blind/operator/manifests/projection.sha256
+    3  45f5c82782d78d41e74e433d3e17b4cce4c4bb63db9f9428cf09485812b7c5d6  blind/operator/manifests/protocol.sha256
+    1  b68ed6b8a7bd01bc921c7b88a9f1c4cd10e35dd80658add5bcc1d0122bd0dded  blind/operator/manifests/validator.sha256
+   12  bbd691248987c28019c7bf5851927ba004e38ec8ecc5595a49c807a3b78781ae  dossiers/cartier/verification/Cartier-SHA256SUMS
+   26  933dd8562ff75230a9df67cc703daf11253064d5024cbad87a99174551382679  dossiers/finiteness/SHA256SUMS
+   14  b2a64f71cdb30c448c492b4243f0d4d6f2223261ad77f75178c5972e918fe72b  dossiers/finiteness/verification/dependencies.sha256
+   10  ae5cbca942f69fff89747e94f7f28830fbbad9698876ea74ac0e9bd843578098  dossiers/mixed/SHA256SUMS
+   43  d81d3a076e249388f975621305f397dc83fd10850ed549c3635f920281dc2d35  dossiers/no-holes/SHA256SUMS
+   34  c642f981c624a520ae0aeda0e3aa3e34f5ae635c6456e2c95a5ee478f2a413a3  dossiers/no-holes/verification/dependencies.sha256
+   10  42f750eca5c1b2ee0c3e0bfe053603d546d2fb0f63efc0627aff3a05a0703d1e  dossiers/prefix/SHA256SUMS
+   13  32f214b0b63bded3e835d97f0eada9d0a8285588bf48510761b57782f1421be6  dossiers/valuation-witnesses/SHA256SUMS
+    8  e6269e8b4f780e494a58557f7c8e09aff613844a53f930be2698879ac1979285  dossiers/valuation-witnesses/verification/dependencies.sha256
+   15  4160f8631046dd7ff5233a51b8d0f30bb539cf46800fa31d38af5338c7c943d2  dossiers/valuations/SHA256SUMS
+    5  8e3ae75fac367f1af7fab4aba3187b1c6ef2d4c20663594015742f944f0f5cee  dossiers/valuations/verification/dependencies.sha256
+   10  3e9e52a88e7be1bfcef052adfb27ede48981003dbe62af3dce2bb9e877afa8b3  dossiers/values/verification/values-SHA256SUMS
+   20  c44d4abeac52549c33ca90f5d263eee3c4c4d8f75b085801ad981bf6570e33c2  gates/SHA256SUMS
+Verified 22 manifests and 415 rows; collection SHA-256 10206dd4b39ca815e0fd4b990ff3ab8ea5812ff3033cc72807fb0506c9294eca
+qualification gates: 28 unit tests passed (0.15s)
+blind input adapter: 6 unit tests passed (0.07s)
+Pinned gate ledger fd1e265065165370f6ba32b413153fa2a6b07d1448a268d6f4e3513f86f5aa79: 2 recorded claim outcomes reproduced
+Cartier (0.19s), SHA-256 cc8f47961467001a27ae9d4a960741915c2c1a56d698b18bac5e24bbc07b27da: PASS: 30 rational series and 1950 indices; all matched formal division, including two extra high zero digits. Central binomial diagonals also matched the closed formula.
+finite drivers (0.05s), SHA-256 64f2bdc7488d2ef36e899703c5ec65ec0bec277b04f34ee3bbbc6e88dbfef42d: PASS | 11025 quadratic-or-lower drivers across m=1..14, 1685 exact polynomial fixed points, 1495 finite nonunit slopes.
+no holes (0.07s), SHA-256 4545cbd7284f1320d8193b9582291bd3784933f60e23c36e4a9eac0bd41e5ae8: PASS | finite source checks through index 360; the universal result is proved in Lean.
+prefix (0.02s), SHA-256 144fd32549507d62bde0e0a4e6348fafbfb1b3ec25c041d0bc8e4b22b5dd79e7: binary [1, 3, 7, 15]
+dyadic (0.21s), SHA-256 87c12822daccec1144179f5077d9b5908fa8d0a5f8749f88f2a0676251ab3fd0: PASS | 256 independent source coefficients, 16512 term orders, 16256 all-prime term ratios and binary adjacent identities, 1284 sharp cutoffs.
+values (0.46s), SHA-256 c408962c47b3c036f5e472f4b3ba2c1d93a4bd9ec9c84cd9e2e956bee07cea3e: PASS 8772 drivers, 43860 first-discrepancy comparisons, 3454 noncanonical drivers
+reflected (0.05s), SHA-256 5b50e986b45c73772a568d47abc77ce78326eaa2822458084e782af5c32637f2: 2050 independent finite-sum evaluations across parameters −12 through 12 and degrees 0 through 81.
+Canonical classes (1.17s): boundary_cases: 11; bounded_repunit_cases: 2944; bounded_repunit_members: 52; exact_linear_support_cases: 248; invalid_parameter_cases: 5; nonlinear_support_prefix_comparisons: 155; value_cases: 7733; PASS
+Decision audit: 7 stages (32.87s), program d66fef3c97b51ec179b0ff3cdff40a2092909f6fa1de55fffefd9137d6a58c0f
+  Counts {"Lagrange_Cauchy_cross_checks": 18080, "automata_grid": 1808, "bounded_grid_decisions": 19306, "bounded_grid_false": 19260, "bounded_grid_true": 46, "complete_pump_triples_verified": 11747, "equivalence_checks": 706, "equivalence_negative_witnesses": 546, "exact_integer_coefficients": 88592, "finite_component_indices_verified": 1599, "finite_component_low_indices_checked": 321146, "finite_padded_graph_fixtures": 6, "finite_union_product_fixtures": 6, "higher_primary_coefficient_checks": 500, "infinite_graph_pump_fixtures": 10, "invalid_argument_checks": 29, "large_random_access_oracle_values": 216, "many_prime_CRT_decisions": 10, "negative_witnesses_verified": 19334, "padding_state_checks": 24347, "signed_cli_cases": 1, "true_Cauchy_values": 3358, "true_verdicts": 56}
+Blinded benchmark (1.82s):
+{
+  "assigned_comparisons": 23,
+  "assigned_sha256": "d6aab879c7d4372728fb45a17f98103f333aaf32a8d83986246ddca4667b9bf4",
+  "certificate_source_copies": 11,
+  "curator_score_sha256": "867ab1081286ffac38be856e682992c69f87ece61e5b3bc3832a62c4b4a1f020",
+  "curator_totals": {
+    "raw": {
+      "all_abstentions": 5,
+      "correct_known": 14,
+      "determinate_abstentions": 3,
+      "determinate_cases": 19,
+      "determinate_decided": 16,
+      "known_false_negatives": 0,
+      "known_false_positives": 2,
+      "unresolved_abstentions": 2,
+      "unresolved_decisions": 2
+    },
+    "source_qualified": {
+      "all_abstentions": 8,
+      "correct_known": 14,
+      "determinate_abstentions": 4,
+      "determinate_cases": 19,
+      "determinate_decided": 15,
+      "known_false_negatives": 0,
+      "known_false_positives": 1,
+      "unresolved_abstentions": 4,
+      "unresolved_decisions": 0
+    }
+  },
+  "grid_comparisons": 1656,
+  "input_records": 23,
+  "operator_score_sha256": "a73afa69ba5d1f4fadc517df88bf61e10e4a2dff5855200fa53b27d14d864d28",
+  "predictions_sha256": "65b34e12867bb174bd5b5ee97bc1d075a881910bc5d59e1707dc43a08202b2fc",
+  "reflected_source_copies": 4,
+  "scanner_runs": 3
+}
+Original inputs after replay: 334 files, SHA-256 fdf8ea5d4bebb68008e129b23680cba876a89c128fef8fd732a59d9b52228113
+PASS | frozen companions replayed from a temporary copy in 37.34s. This run covers Python computations and stored manifests. Lean qualification and the release claim registry have their own verifiers.

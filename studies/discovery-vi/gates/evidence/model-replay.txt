@@ -1,0 +1,5 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+4d0d9f1ffdb898a29ab838b4b2837113af765b91051ca60a6a54eff15fc1e4a6 BlindUnivariate.lean
+BlindUnivariate | GovernedDiscovery.HeldOutPolynomialCertificates.A826340_map0_shifted_3_mod_8 | #[propext, Classical.choice, Quot.sound]
+replaying BlindUnivariate
+PASS | 1 named module independently replayed

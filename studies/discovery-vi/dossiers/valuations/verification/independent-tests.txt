@@ -1,0 +1,8 @@
+PASS | 256 independent source coefficients, 16512 term orders, 16256 all-prime term ratios and binary adjacent identities, 1284 sharp cutoffs.
+Counterexample | p=2 h=3 r=1 L=1 first omitted order=7 residual order=8
+Counterexample | p=2 h=5 r=1 L=3 first omitted order=12 residual order=11
+Counterexample | p=2 h=18 r=1 L=14 first omitted order=36 residual order=38
+Counterexample | p=3 h=4 r=1 L=2 first omitted order=0 residual order=2
+Counterexample | p=5 h=4 r=0 L=2 first omitted order=1 residual order=0
+Unbounded-deficit family checked at q=5,6,7,8 via independent source convolution.
+Boundary check | h=3, r=0, L=2: a5+2+56=672 has order 5.

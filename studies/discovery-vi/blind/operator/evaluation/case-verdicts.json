@@ -1,0 +1,401 @@
+[
+  {
+    "arity": 7,
+    "id": "A817285",
+    "kind": "shifted",
+    "modulus": 8,
+    "prediction": "different",
+    "source_scope": "name",
+    "witness": [
+      31,
+      6
+    ],
+    "truth": "FALSE",
+    "expected_witness": [
+      31,
+      6
+    ],
+    "group": "long_prefix_polynomial",
+    "raw": "correct_different",
+    "flagged": "correct_different",
+    "name_only": "correct_different"
+  },
+  {
+    "arity": 3,
+    "id": "A826340",
+    "kind": "shifted",
+    "modulus": 8,
+    "prediction": "equal",
+    "source_scope": "formula",
+    "witness": null,
+    "truth": "FALSE",
+    "expected_witness": [
+      73,
+      1
+    ],
+    "group": "source_claim_disagreement",
+    "raw": "false_equal",
+    "flagged": "false_equal",
+    "name_only": "conditional"
+  },
+  {
+    "arity": 4,
+    "id": "A836949",
+    "kind": "shifted",
+    "modulus": 4,
+    "prediction": "equal",
+    "source_scope": "name",
+    "witness": null,
+    "truth": "TRUE",
+    "expected_witness": null,
+    "group": "integer_perturbation",
+    "raw": "correct_equal",
+    "flagged": "correct_equal",
+    "name_only": "correct_equal"
+  },
+  {
+    "arity": 4,
+    "id": "A837358",
+    "kind": "shifted",
+    "modulus": 8,
+    "prediction": "abstain",
+    "source_scope": "none",
+    "witness": null,
+    "truth": "OPEN",
+    "expected_witness": null,
+    "group": "open_predicate_reduction",
+    "raw": "abstain",
+    "flagged": "abstain",
+    "name_only": "abstain"
+  },
+  {
+    "arity": 2,
+    "id": "A839884",
+    "kind": "fuss",
+    "modulus": 3,
+    "prediction": "abstain",
+    "source_scope": "none",
+    "witness": null,
+    "truth": "OPEN",
+    "expected_witness": null,
+    "group": "open_predicate_reduction",
+    "raw": "abstain",
+    "flagged": "abstain",
+    "name_only": "abstain"
+  },
+  {
+    "arity": 4,
+    "id": "A839930",
+    "kind": "fuss",
+    "modulus": 4,
+    "prediction": "different",
+    "source_scope": "name",
+    "witness": [
+      57,
+      2
+    ],
+    "truth": "FALSE",
+    "expected_witness": [
+      57,
+      2
+    ],
+    "group": "long_prefix_polynomial",
+    "raw": "correct_different",
+    "flagged": "correct_different",
+    "name_only": "correct_different"
+  },
+  {
+    "arity": 5,
+    "id": "A841878",
+    "kind": "fuss",
+    "modulus": 4,
+    "prediction": "different",
+    "source_scope": "formula",
+    "witness": [
+      2,
+      1
+    ],
+    "truth": "FALSE",
+    "expected_witness": [
+      2,
+      1
+    ],
+    "group": "native_oeis",
+    "raw": "correct_different",
+    "flagged": "correct_different",
+    "name_only": "conditional"
+  },
+  {
+    "arity": 3,
+    "id": "A847202",
+    "kind": "fuss",
+    "modulus": 8,
+    "prediction": "equal",
+    "source_scope": "name",
+    "witness": null,
+    "truth": "TRUE",
+    "expected_witness": null,
+    "group": "integer_perturbation",
+    "raw": "correct_equal",
+    "flagged": "correct_equal",
+    "name_only": "correct_equal"
+  },
+  {
+    "arity": 4,
+    "id": "A851950",
+    "kind": "fuss",
+    "modulus": 9,
+    "prediction": "equal",
+    "source_scope": "qualified",
+    "witness": null,
+    "truth": "FALSE",
+    "expected_witness": [
+      51,
+      1
+    ],
+    "group": "source_claim_disagreement",
+    "raw": "false_equal",
+    "flagged": "conditional",
+    "name_only": "conditional"
+  },
+  {
+    "arity": 5,
+    "id": "A855304",
+    "kind": "fuss",
+    "modulus": 3,
+    "prediction": "equal",
+    "source_scope": "name",
+    "witness": null,
+    "truth": "TRUE",
+    "expected_witness": null,
+    "group": "canceled_integral_factor",
+    "raw": "correct_equal",
+    "flagged": "correct_equal",
+    "name_only": "correct_equal"
+  },
+  {
+    "arity": 4,
+    "id": "A857507",
+    "kind": "shifted",
+    "modulus": 3,
+    "prediction": "different",
+    "source_scope": "name",
+    "witness": [
+      4,
+      1
+    ],
+    "truth": "FALSE",
+    "expected_witness": [
+      4,
+      1
+    ],
+    "group": "early_negative",
+    "raw": "correct_different",
+    "flagged": "correct_different",
+    "name_only": "correct_different"
+  },
+  {
+    "arity": 3,
+    "id": "A858214",
+    "kind": "fuss",
+    "modulus": 5,
+    "prediction": "equal",
+    "source_scope": "qualified",
+    "witness": null,
+    "truth": "OPEN",
+    "expected_witness": null,
+    "group": "open_predicate_reduction",
+    "raw": "unsupported_on_open",
+    "flagged": "conditional",
+    "name_only": "conditional"
+  },
+  {
+    "arity": 2,
+    "id": "A864392",
+    "kind": "fuss",
+    "modulus": 5,
+    "prediction": "different",
+    "source_scope": "name",
+    "witness": [
+      3,
+      3
+    ],
+    "truth": "FALSE",
+    "expected_witness": [
+      3,
+      3
+    ],
+    "group": "early_negative",
+    "raw": "correct_different",
+    "flagged": "correct_different",
+    "name_only": "correct_different"
+  },
+  {
+    "arity": 7,
+    "id": "A866746",
+    "kind": "fuss",
+    "modulus": 9,
+    "prediction": "equal",
+    "source_scope": "formula",
+    "witness": null,
+    "truth": "TRUE",
+    "expected_witness": null,
+    "group": "native_oeis",
+    "raw": "correct_equal",
+    "flagged": "correct_equal",
+    "name_only": "conditional"
+  },
+  {
+    "arity": 3,
+    "id": "A867572",
+    "kind": "fuss",
+    "modulus": 9,
+    "prediction": "different",
+    "source_scope": "name",
+    "witness": [
+      44,
+      3
+    ],
+    "truth": "FALSE",
+    "expected_witness": [
+      44,
+      3
+    ],
+    "group": "long_prefix_polynomial",
+    "raw": "correct_different",
+    "flagged": "correct_different",
+    "name_only": "correct_different"
+  },
+  {
+    "arity": 7,
+    "id": "A869314",
+    "kind": "fuss",
+    "modulus": 5,
+    "prediction": "equal",
+    "source_scope": "name",
+    "witness": null,
+    "truth": "TRUE",
+    "expected_witness": null,
+    "group": "integer_perturbation",
+    "raw": "correct_equal",
+    "flagged": "correct_equal",
+    "name_only": "correct_equal"
+  },
+  {
+    "arity": 5,
+    "id": "A874096",
+    "kind": "shifted",
+    "modulus": 9,
+    "prediction": "equal",
+    "source_scope": "qualified",
+    "witness": null,
+    "truth": "OPEN",
+    "expected_witness": null,
+    "group": "open_predicate_reduction",
+    "raw": "unsupported_on_open",
+    "flagged": "conditional",
+    "name_only": "conditional"
+  },
+  {
+    "arity": 2,
+    "id": "A877128",
+    "kind": "shifted",
+    "modulus": 3,
+    "prediction": "abstain",
+    "source_scope": "none",
+    "witness": null,
+    "truth": "FALSE",
+    "expected_witness": [
+      65,
+      1
+    ],
+    "group": "long_prefix_polynomial",
+    "raw": "abstain",
+    "flagged": "abstain",
+    "name_only": "abstain"
+  },
+  {
+    "arity": 2,
+    "id": "A882751",
+    "kind": "fuss",
+    "modulus": 2,
+    "prediction": "different",
+    "source_scope": "formula",
+    "witness": [
+      3,
+      1
+    ],
+    "truth": "FALSE",
+    "expected_witness": [
+      3,
+      1
+    ],
+    "group": "native_oeis",
+    "raw": "correct_different",
+    "flagged": "correct_different",
+    "name_only": "conditional"
+  },
+  {
+    "arity": 5,
+    "id": "A883023",
+    "kind": "shifted",
+    "modulus": 9,
+    "prediction": "equal",
+    "source_scope": "name",
+    "witness": null,
+    "truth": "TRUE",
+    "expected_witness": null,
+    "group": "integer_perturbation",
+    "raw": "correct_equal",
+    "flagged": "correct_equal",
+    "name_only": "correct_equal"
+  },
+  {
+    "arity": 3,
+    "id": "A889184",
+    "kind": "shifted",
+    "modulus": 8,
+    "prediction": "equal",
+    "source_scope": "name",
+    "witness": null,
+    "truth": "TRUE",
+    "expected_witness": null,
+    "group": "canceled_integral_factor",
+    "raw": "correct_equal",
+    "flagged": "correct_equal",
+    "name_only": "correct_equal"
+  },
+  {
+    "arity": 3,
+    "id": "A898504",
+    "kind": "fuss",
+    "modulus": 5,
+    "prediction": "abstain",
+    "source_scope": "none",
+    "witness": null,
+    "truth": "FALSE",
+    "expected_witness": [
+      3,
+      4
+    ],
+    "group": "native_oeis",
+    "raw": "abstain",
+    "flagged": "abstain",
+    "name_only": "abstain"
+  },
+  {
+    "arity": 5,
+    "id": "A898590",
+    "kind": "shifted",
+    "modulus": 4,
+    "prediction": "abstain",
+    "source_scope": "none",
+    "witness": null,
+    "truth": "TRUE",
+    "expected_witness": null,
+    "group": "unsupported_true_representation",
+    "raw": "abstain",
+    "flagged": "abstain",
+    "name_only": "abstain"
+  }
+]

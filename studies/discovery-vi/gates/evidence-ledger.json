@@ -1,0 +1,213 @@
+{
+  "actors": {
+    "archived-checker": {
+      "kind": "agent",
+      "principal": "discovery-iii-release-checker",
+      "roles": [
+        "checker"
+      ]
+    },
+    "curator": {
+      "kind": "agent",
+      "principal": "discovervi-independent-curator",
+      "roles": [
+        "assessor",
+        "checker",
+        "historian"
+      ]
+    },
+    "operator": {
+      "kind": "agent",
+      "principal": "discovervi-blinded-operator",
+      "roles": [
+        "checker"
+      ]
+    },
+    "owner": {
+      "kind": "owner",
+      "principal": "Bropdrop",
+      "roles": [
+        "owner"
+      ]
+    }
+  },
+  "objects": {
+    "counterexample": {
+      "path": "evidence/degree73-witness.json",
+      "sha256": "d7e6b2c63f0f60b2ffba0289a9811acf0438266d1c545565df9e21d3d9b29893"
+    },
+    "hanna-lean": {
+      "path": "evidence/OEISFamily.lean",
+      "sha256": "e3bad6f1a6fdedf8763afb4e421b1db0577f960cba8c3184dffc47dbaac2c528"
+    },
+    "history": {
+      "path": "evidence/hanna-history.json",
+      "sha256": "789e5b062c31059b7ebae1497f3162cc8c540cd3f82e3cb75f7b32e1909bd0fe"
+    },
+    "lean": {
+      "path": "evidence/BlindUnivariate.lean",
+      "sha256": "4d0d9f1ffdb898a29ab838b4b2837113af765b91051ca60a6a54eff15fc1e4a6"
+    },
+    "named_replay": {
+      "path": "evidence/model-replay.txt",
+      "sha256": "213c4f224dc507c9bd180d41cb652b6e8075209c25f1619f8723af81187ea567"
+    },
+    "oa": {
+      "path": "evidence/A368635.seq",
+      "sha256": "ac69eddc38eb39825cfb0bd2fc39f58751d3d2eb332c02f9ad197716f694aa21"
+    },
+    "operator_replay": {
+      "path": "evidence/original-model-replay.txt",
+      "sha256": "4f032e9e45d05755b02be082690dd411cde57e523153f675cf5bcbe2dd427b61"
+    },
+    "operator_sources": {
+      "path": "evidence/operator-source-hashes.json",
+      "sha256": "ec5917850a616015b2f0fcf7eb12595d40b525569ae3495978eeec8339202ba7"
+    },
+    "primary-replay": {
+      "path": "evidence/prior-release-replay.txt",
+      "sha256": "367eec1556a6d5a4d9b3b0e698430bb2dde9c5e9353bac9922758a73dc6e6073"
+    },
+    "repeat-manifest": {
+      "path": "evidence/iv-source-manifest.json",
+      "sha256": "8cceedb25b8bac08038bb451aadc6b527f10b0d1eb4f388655cd32aa1c7c0067"
+    },
+    "repeat-replay": {
+      "path": "evidence/independent-IV-replay.txt",
+      "sha256": "d5586aa58d3bad36e140d3980cfa15e3bbd3f0137ce5510d3ce958b82f0ea625"
+    },
+    "source": {
+      "path": "evidence/A826340.seq",
+      "sha256": "4e607184824ee53002c6b02646d7579bce15b8860be576b9a89f5b183bd362a5"
+    }
+  },
+  "owner": "owner",
+  "receipts": {
+    "hanna-formal": {
+      "actor": "archived-checker",
+      "claim_fingerprint": "bb164e3f233756f9095c263c73811ac1a0dba1341d09500870e08cab39508204",
+      "declaration": "GeneralizedParity.a368635_parity",
+      "kind": "formal",
+      "lean_source": "hanna-lean",
+      "module": "OEISFamily",
+      "objects": [
+        "hanna-lean",
+        "primary-replay"
+      ],
+      "polarity": "PROOF",
+      "run_id": "iii-original-full-chain",
+      "scope": "SOURCE",
+      "transcript": "primary-replay"
+    },
+    "hanna-math": {
+      "actor": "curator",
+      "basis": "Integer source equation at t=5 and the named all-n parity theorem in OEISFamily.",
+      "claim_fingerprint": "bb164e3f233756f9095c263c73811ac1a0dba1341d09500870e08cab39508204",
+      "finding": "SUPPORTED",
+      "kind": "mathematics",
+      "objects": [
+        "oa",
+        "hanna-lean"
+      ],
+      "scope": "SOURCE"
+    },
+    "hanna-prior": {
+      "actor": "curator",
+      "claim_fingerprint": "bb164e3f233756f9095c263c73811ac1a0dba1341d09500870e08cab39508204",
+      "extent": "Earlier exact all-index parity theorem. No priority is claimed for its reproduction.",
+      "finding": "PRIOR_RESULT",
+      "kind": "history",
+      "objects": [
+        "oa",
+        "history"
+      ],
+      "source": "https://github.com/VictorLiwentao/lean-oeis-proofs/commit/9d4a205da2a4094800f9c600a7b0b5223eda51ce"
+    },
+    "hanna-repeat": {
+      "actor": "curator",
+      "claim_fingerprint": "bb164e3f233756f9095c263c73811ac1a0dba1341d09500870e08cab39508204",
+      "declaration": "GeneralizedParity.a368635_parity",
+      "formal_receipt": "hanna-formal",
+      "kind": "reproduction",
+      "objects": [
+        "repeat-replay",
+        "repeat-manifest"
+      ],
+      "replay_evidence": "repeat-replay",
+      "run_id": "iv-catalog-61-module-independent",
+      "scope": "SOURCE",
+      "source_manifest": "repeat-manifest",
+      "source_sha256": "e3bad6f1a6fdedf8763afb4e421b1db0577f960cba8c3184dffc47dbaac2c528"
+    },
+    "hanna-semantics": {
+      "actor": "curator",
+      "bridge": "GeneralizedParity.a368635_iff identifies the unique normalized integer solution of the signed convolution; the same module proves a368635_parity for that sequence.",
+      "claim_fingerprint": "bb164e3f233756f9095c263c73811ac1a0dba1341d09500870e08cab39508204",
+      "kind": "semantics",
+      "objects": [
+        "oa",
+        "hanna-lean"
+      ],
+      "relation": "EXACT",
+      "scope": "Normalized ordinary generating-function coefficients of A368635"
+    },
+    "independent-model-replay": {
+      "actor": "operator",
+      "claim_fingerprint": "075f3b2326fa2369434cec01c6921f92bb1eafee57b9d0d24b82dafcdad88174",
+      "declaration": "GovernedDiscovery.HeldOutPolynomialCertificates.A826340_map0_shifted_3_mod_8",
+      "formal_receipt": "model-proof",
+      "kind": "reproduction",
+      "objects": [
+        "operator_replay",
+        "operator_sources"
+      ],
+      "replay_evidence": "operator_replay",
+      "run_id": "vi-blinded-operator-replay-18",
+      "scope": "MODEL",
+      "source_manifest": "operator_sources",
+      "source_sha256": "4d0d9f1ffdb898a29ab838b4b2837113af765b91051ca60a6a54eff15fc1e4a6"
+    },
+    "math": {
+      "actor": "curator",
+      "basis": "Witness n=73: source-target=1 modulo 8.",
+      "claim_fingerprint": "075f3b2326fa2369434cec01c6921f92bb1eafee57b9d0d24b82dafcdad88174",
+      "finding": "REFUTED",
+      "kind": "mathematics",
+      "objects": [
+        "source",
+        "counterexample"
+      ],
+      "scope": "SOURCE"
+    },
+    "model-proof": {
+      "actor": "curator",
+      "claim_fingerprint": "075f3b2326fa2369434cec01c6921f92bb1eafee57b9d0d24b82dafcdad88174",
+      "declaration": "GovernedDiscovery.HeldOutPolynomialCertificates.A826340_map0_shifted_3_mod_8",
+      "kind": "formal",
+      "lean_source": "lean",
+      "module": "BlindUnivariate",
+      "objects": [
+        "lean",
+        "named_replay"
+      ],
+      "polarity": "PROOF",
+      "run_id": "vi-curator-targeted-lean-replay",
+      "scope": "MODEL",
+      "transcript": "named_replay"
+    },
+    "semantic": {
+      "actor": "curator",
+      "bridge": "The name field adds one at degree 73 but the secondary formula omits it.",
+      "claim_fingerprint": "075f3b2326fa2369434cec01c6921f92bb1eafee57b9d0d24b82dafcdad88174",
+      "kind": "semantics",
+      "objects": [
+        "source",
+        "counterexample",
+        "lean"
+      ],
+      "relation": "MISMATCH",
+      "scope": "Source name field versus secondary formula"
+    }
+  },
+  "schema_version": 1
+}

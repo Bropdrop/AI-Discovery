@@ -1,0 +1,192 @@
+{
+  "counts": {
+    "Lagrange_Cauchy_cross_checks": 18080,
+    "automata_grid": 1808,
+    "bounded_grid_decisions": 19306,
+    "bounded_grid_false": 19260,
+    "bounded_grid_true": 46,
+    "complete_pump_triples_verified": 11747,
+    "equivalence_checks": 706,
+    "equivalence_negative_witnesses": 546,
+    "exact_integer_coefficients": 88592,
+    "finite_component_indices_verified": 1599,
+    "finite_component_low_indices_checked": 321146,
+    "finite_padded_graph_fixtures": 6,
+    "finite_union_product_fixtures": 6,
+    "higher_primary_coefficient_checks": 500,
+    "infinite_graph_pump_fixtures": 10,
+    "invalid_argument_checks": 29,
+    "large_random_access_oracle_values": 216,
+    "many_prime_CRT_decisions": 10,
+    "negative_witnesses_verified": 19334,
+    "padding_state_checks": 24347,
+    "signed_cli_cases": 1,
+    "true_Cauchy_values": 3358,
+    "true_verdicts": 56
+  },
+  "max_pumped_index": 28697814,
+  "max_resident_kib": 92260,
+  "max_states": 10134,
+  "max_visited_product": 28,
+  "max_witness_index": 4559,
+  "negative_reasons": {
+    "balanced product mismatch": 4509,
+    "extra coefficient in a foreign base": 12414,
+    "missing repunit after finite component union": 2411
+  },
+  "python": "3.12.14",
+  "seconds": 33.16,
+  "source_sha256": "d66fef3c97b51ec179b0ff3cdff40a2092909f6fa1de55fffefd9137d6a58c0f",
+  "stages": {
+    "adversarial": {
+      "detail": [
+        {
+          "d": 3,
+          "degree": 12,
+          "expected": true,
+          "m": 12,
+          "witness": null
+        },
+        {
+          "d": 3,
+          "degree": 39,
+          "expected": true,
+          "m": 12,
+          "witness": null
+        },
+        {
+          "d": 3,
+          "degree": 120,
+          "expected": true,
+          "m": 12,
+          "witness": null
+        },
+        {
+          "d": 3,
+          "degree": 11,
+          "expected": false,
+          "m": 12,
+          "witness": 12
+        },
+        {
+          "d": 3,
+          "degree": 38,
+          "expected": false,
+          "m": 12,
+          "witness": 39
+        },
+        {
+          "d": 3,
+          "degree": 119,
+          "expected": false,
+          "m": 12,
+          "witness": 120
+        },
+        {
+          "d": 3,
+          "degree": 14,
+          "expected": true,
+          "m": 12,
+          "witness": null
+        },
+        {
+          "d": 3,
+          "degree": 5,
+          "expected": true,
+          "m": 24,
+          "witness": null
+        },
+        {
+          "d": 2,
+          "degree": 3,
+          "expected": false,
+          "m": 6,
+          "witness": 4
+        },
+        {
+          "d": 3,
+          "degree": 3,
+          "expected": false,
+          "m": 6,
+          "witness": 3
+        },
+        {
+          "d": 6,
+          "degree": 3,
+          "expected": false,
+          "m": 6,
+          "witness": 3
+        },
+        {
+          "d": 3,
+          "degree": -1,
+          "expected": false,
+          "m": 12,
+          "witness": 1
+        },
+        {
+          "d": 3,
+          "degree": 3,
+          "expected": false,
+          "m": 12,
+          "witness": 1
+        },
+        {
+          "d": 6,
+          "degree": 0,
+          "expected": false,
+          "m": 12,
+          "witness": 7
+        },
+        {
+          "d": 2,
+          "degree": 1,
+          "expected": false,
+          "m": 2,
+          "witness": 1
+        }
+      ],
+      "seconds": 0.013
+    },
+    "automata_grid": {
+      "seconds": 1.773
+    },
+    "decision_grid": {
+      "seconds": 7.441
+    },
+    "equivalent": {
+      "seconds": 0.038
+    },
+    "fixtures": {
+      "seconds": 0.036
+    },
+    "higher_moduli": {
+      "seconds": 0.539
+    },
+    "samples": {
+      "detail": [
+        {
+          "cases": 18,
+          "dfa_states": 12969,
+          "seconds": 9.82,
+          "seed": 19
+        },
+        {
+          "cases": 18,
+          "dfa_states": 9490,
+          "seconds": 6.775,
+          "seed": 271828
+        },
+        {
+          "cases": 18,
+          "dfa_states": 10518,
+          "seconds": 6.725,
+          "seed": 20261128
+        }
+      ],
+      "seconds": 23.319
+    }
+  },
+  "started_utc": "2026-11-28T03:26:14.980597+00:00",
+  "status": "PASS"
+}

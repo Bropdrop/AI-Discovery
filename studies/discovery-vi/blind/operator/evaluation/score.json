@@ -1,0 +1,49 @@
+{
+  "raw": {
+    "TRUE": {
+      "correct_equal": 7,
+      "abstain": 1
+    },
+    "FALSE": {
+      "correct_different": 7,
+      "false_equal": 2,
+      "abstain": 2
+    },
+    "OPEN": {
+      "abstain": 2,
+      "unsupported_on_open": 2
+    }
+  },
+  "flagged": {
+    "TRUE": {
+      "correct_equal": 7,
+      "abstain": 1
+    },
+    "FALSE": {
+      "correct_different": 7,
+      "false_equal": 1,
+      "conditional": 1,
+      "abstain": 2
+    },
+    "OPEN": {
+      "abstain": 2,
+      "conditional": 2
+    }
+  },
+  "name_only": {
+    "TRUE": {
+      "correct_equal": 6,
+      "conditional": 1,
+      "abstain": 1
+    },
+    "FALSE": {
+      "correct_different": 5,
+      "conditional": 4,
+      "abstain": 2
+    },
+    "OPEN": {
+      "abstain": 2,
+      "conditional": 2
+    }
+  }
+}

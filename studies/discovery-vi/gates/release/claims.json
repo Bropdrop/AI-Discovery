@@ -1,0 +1,542 @@
+{
+  "claims": [
+    {
+      "asserted": {
+        "formal_verification": "MODEL_PROOF_VERIFIED",
+        "mathematical_validity": "REFUTED",
+        "qualified_public_release_eligible": false,
+        "semantic_correspondence": "MISMATCH",
+        "source_result_formally_verified": false
+      },
+      "destination": "research release candidate",
+      "id": "blind.A826340.source-equality",
+      "model_proposition": "The normalized fixed point of the secondary [1,0,0,1] polynomial equals the [1,0,0,1] target over ZMod 8.",
+      "proposition": "The sequence defined by the A826340 held-out name field equals the coefficients of the unique zero-constant T=x(1+T^3) modulo 8 in all degrees.",
+      "receipts": [
+        "math",
+        "model-proof",
+        "semantic",
+        "independent-model-replay"
+      ],
+      "revision": "vi-holdout-input-e66891001de6"
+    },
+    {
+      "asserted": {
+        "historical_originality": "PRIOR_RESULT",
+        "human_mathematical_review": "PENDING",
+        "qualified_public_release_eligible": false,
+        "source_result_formally_verified": true
+      },
+      "destination": "discovery-vi-qualified-release",
+      "id": "known.A368635.parity",
+      "model_proposition": null,
+      "proposition": "For every n≥0 the normalized A368635 coefficient is odd exactly when n+1 is a power of two.",
+      "receipts": [
+        "hanna-math",
+        "hanna-semantics",
+        "hanna-formal",
+        "hanna-repeat",
+        "hanna-prior"
+      ],
+      "revision": "public-1cf8996189c52b94b5189ebdd9c1d3f8ab76ea0d"
+    },
+    {
+      "destination": "discovery-vi-qualified-release",
+      "id": "vi.PurePrefix.exact_iff_only_coefficients",
+      "model_proposition": null,
+      "proposition": "For every positive modulus, radix above one and polynomial driver, exact positive-repunit support is equivalent to checking both inclusions at all indices through the explicit driver-dependent bound dB+1.\nExact statement, with the source's section hypotheses and definitions:\ntheorem exact_iff_only_coefficients (m d : ℕ) (hm : 0<m) (hd : 1<d) (P : Polynomial (ZMod m)) :\n    let S := PolynomialRigidity.solution P\n    let B := bound m d P\n    (∀ n,coeff n S≠0 ↔ ∃ k,n=repunitIndex d (k+1)) ↔\n      ∀ n,n≤d*B+1 → (coeff n S≠0 ↔ ∃ k,n=repunitIndex d (k+1))",
+      "receipts": [
+        "vi.PurePrefix.exact_iff_only_coefficients:mathematics",
+        "vi.PurePrefix.exact_iff_only_coefficients:semantics",
+        "vi.PurePrefix.exact_iff_only_coefficients:formal",
+        "vi.PurePrefix.exact_iff_only_coefficients:reproduction"
+      ],
+      "revision": "source-sha256-7ece67c5e093240895dc19cadbcf430bbb07f2166289ad0e65a4c8735087ca52"
+    },
+    {
+      "destination": "discovery-vi-qualified-release",
+      "id": "vi.PrescribedSupportPrefix.prescribed_support_iff",
+      "model_proposition": null,
+      "proposition": "The unique pointed polynomial solution has exact positive-repunit support precisely when the finite prime test witnesses infinitude and the explicit driver-dependent one-sided prefix has no leak.\nExact statement, with the source's section hypotheses and definitions:\ntheorem prescribed_support_iff (m d : ℕ) (hm : 0<m) (hd : 1<d) (P : Polynomial (ZMod m)) :\n    let c := (P.coeff 0).val\n    (∀ n,coeff n (PolynomialRigidity.solution P)≠0 ↔ ∃ j,n=repunitIndex d (j+1)) ↔\n      (∃ p∈(m/m.gcd c).primeFactors, ∃ j<P.natDegree, ¬p∣(P.coeff (j+1)).val*c^j) ∧\n      ∀ n,n<bound m d P → coeff n (PolynomialRigidity.solution P)≠0 → ∃ j,n=repunitIndex d (j+1)",
+      "receipts": [
+        "vi.PrescribedSupportPrefix.prescribed_support_iff:mathematics",
+        "vi.PrescribedSupportPrefix.prescribed_support_iff:semantics",
+        "vi.PrescribedSupportPrefix.prescribed_support_iff:formal",
+        "vi.PrescribedSupportPrefix.prescribed_support_iff:reproduction"
+      ],
+      "revision": "source-sha256-1614d5db2f02cee040e8318b0c53efb2c889e94f3bc67f01074b408fcaa235d5"
+    },
+    {
+      "destination": "discovery-vi-qualified-release",
+      "id": "vi.FiniteSourceCutoff.source_cutoff",
+      "model_proposition": null,
+      "proposition": "A prime-power polynomial source with finite support has a computable upper bound for every nonzero coefficient index under the theorem's digit-machine assumptions.\nExact statement, with the source's section hypotheses and definitions:\ntheorem source_cutoff (p : ℕ) (hp : p.Prime) (k : ℕ)\n    (P : Polynomial (ZMod (p^(k+1)))) (S : PowerSeries (ZMod (p^(k+1))))\n    (hS : S=X*P.eval₂ C S) (finite : IsPolynomialSeries S) :\n    let b:=boxBound (p^k) (numerator P) (denominator P)\n    let H:=(p^(k+1))^((b+1)^2)\n    ∀ n, coeff n S≠0 → n<p^(2*H)",
+      "receipts": [
+        "vi.FiniteSourceCutoff.source_cutoff:mathematics",
+        "vi.FiniteSourceCutoff.source_cutoff:semantics",
+        "vi.FiniteSourceCutoff.source_cutoff:formal",
+        "vi.FiniteSourceCutoff.source_cutoff:reproduction"
+      ],
+      "revision": "source-sha256-dc5cfede10f1763b13ed8b9c3b6128716b9e286fa03cb873053632c26a6a5c0c"
+    },
+    {
+      "destination": "discovery-vi-qualified-release",
+      "id": "vi.ForeignSourcePrefix.source_prefix",
+      "model_proposition": null,
+      "proposition": "An explicit finite coefficient window decides foreign-repunit containment for a polynomial source over a prime-power ring.\nExact statement, with the source's section hypotheses and definitions:\ntheorem source_prefix (p d : ℕ) (hp : p.Prime) (hd : 1<d) (k : ℕ) (foreign : ¬∃ r,d=p^r)\n    (P : Polynomial (ZMod (p^(k+1)))) (S : PowerSeries (ZMod (p^(k+1))))\n    (hS : S=X*P.eval₂ C S) :\n    let b:=boxBound (p^k) (numerator P) (denominator P)\n    let H:=(p^(k+1))^((b+1)^2)\n    (∀ n, n<p^(6*H) → coeff n S≠0 → ∃ j,n=repunitIndex d (j+1)) → SparseTail.Thin d S",
+      "receipts": [
+        "vi.ForeignSourcePrefix.source_prefix:mathematics",
+        "vi.ForeignSourcePrefix.source_prefix:semantics",
+        "vi.ForeignSourcePrefix.source_prefix:formal",
+        "vi.ForeignSourcePrefix.source_prefix:reproduction"
+      ],
+      "revision": "source-sha256-f7886c04182e292cedb7e135ab09a486934f6ce997f3b913be4664933c1e5d94"
+    },
+    {
+      "destination": "discovery-vi-qualified-release",
+      "id": "vi.A186997PrimeCounterexamples.three_counterexample",
+      "model_proposition": null,
+      "proposition": "For the specified A186997 source at h=4,r=1,L=2, the first omitted term is 18304, a 3-adic unit, while the true residual is 164736 and has 3-adic valuation two.\nExact statement, with the source's section hypotheses and definitions:\ntheorem three_counterexample (A : PowerSeries ℤ) (src : A=1+X*A^3+X^2*A^4) :\n    term 9 2=18304 ∧ residual A 4 1 2=164736 ∧\n    term 9 2%3=1 ∧ residual A 4 1 2%27=9",
+      "receipts": [
+        "vi.A186997PrimeCounterexamples.three_counterexample:mathematics",
+        "vi.A186997PrimeCounterexamples.three_counterexample:semantics",
+        "vi.A186997PrimeCounterexamples.three_counterexample:formal",
+        "vi.A186997PrimeCounterexamples.three_counterexample:reproduction"
+      ],
+      "revision": "source-sha256-5a17330ecd963743e175a44e7d3f5235732f8ef6deb404c69e591ecbffe0692d"
+    },
+    {
+      "destination": "discovery-vi-qualified-release",
+      "id": "vi.A186997PrimeCounterexamples.five_counterexample",
+      "model_proposition": null,
+      "proposition": "For the specified A186997 source at h=4,r=0,L=2, the first omitted term is 2640 and has 5-adic valuation one, while the true residual is 24816, a 5-adic unit.\nExact statement, with the source's section hypotheses and definitions:\ntheorem five_counterexample (A : PowerSeries ℤ) (src : A=1+X*A^3+X^2*A^4) :\n    term 8 2=2640 ∧ residual A 4 0 2=24816 ∧\n    term 8 2%25=15 ∧ residual A 4 0 2%5=1",
+      "receipts": [
+        "vi.A186997PrimeCounterexamples.five_counterexample:mathematics",
+        "vi.A186997PrimeCounterexamples.five_counterexample:semantics",
+        "vi.A186997PrimeCounterexamples.five_counterexample:formal",
+        "vi.A186997PrimeCounterexamples.five_counterexample:reproduction"
+      ],
+      "revision": "source-sha256-5a17330ecd963743e175a44e7d3f5235732f8ef6deb404c69e591ecbffe0692d"
+    },
+    {
+      "destination": "discovery-vi-qualified-release",
+      "id": "vi.A186997PrimeCounterexamples.cutoff_one_counterexample",
+      "model_proposition": null,
+      "proposition": "At h=3,r=1,L=1 the A186997 first omitted term is 384 and its true residual is 3840, giving distinct 2-adic valuations 7 and 8.\nExact statement, with the source's section hypotheses and definitions:\ntheorem cutoff_one_counterexample (A : PowerSeries ℤ) (src : A=1+X*A^3+X^2*A^4) :\n    term 7 2=384 ∧ residual A 3 1 1=3840 ∧\n    term 7 2%256=128 ∧ residual A 3 1 1%512=256",
+      "receipts": [
+        "vi.A186997PrimeCounterexamples.cutoff_one_counterexample:mathematics",
+        "vi.A186997PrimeCounterexamples.cutoff_one_counterexample:semantics",
+        "vi.A186997PrimeCounterexamples.cutoff_one_counterexample:formal",
+        "vi.A186997PrimeCounterexamples.cutoff_one_counterexample:reproduction"
+      ],
+      "revision": "source-sha256-5a17330ecd963743e175a44e7d3f5235732f8ef6deb404c69e591ecbffe0692d"
+    },
+    {
+      "destination": "discovery-vi-qualified-release",
+      "id": "vi.ForeignPrefixTest.contained_iff_short_test",
+      "model_proposition": null,
+      "proposition": "For a canonical finite-state language in prime base p and radix d not a power of p, checking accepted words of length below three times the number of states decides repunit containment.\nExact statement, with the source's section hypotheses and definitions:\ntheorem contained_iff_short_test {p d : ℕ} (hp : p.Prime) (hd : 1<d)\n    (foreign : ¬∃ r, d=p^r) {σ : Type*} [Fintype σ] (M : DFA (Fin p) σ)\n    (canonical : ∀ w∈M.accepts, Canonical p w) :\n    (∀ w∈M.accepts, ∃ i, value p w=repunitIndex d i) ↔\n      ∀ w∈M.accepts, w.length<3*Fintype.card σ → ∃ i, value p w=repunitIndex d i",
+      "receipts": [
+        "vi.ForeignPrefixTest.contained_iff_short_test:mathematics",
+        "vi.ForeignPrefixTest.contained_iff_short_test:semantics",
+        "vi.ForeignPrefixTest.contained_iff_short_test:history",
+        "vi.ForeignPrefixTest.contained_iff_short_test:formal",
+        "vi.ForeignPrefixTest.contained_iff_short_test:reproduction"
+      ],
+      "revision": "source-sha256-82b1d4200c570f2e21d61edf5fcff3b3d9ecb694c38139533a04e733461d05a7"
+    },
+    {
+      "destination": "discovery-vi-qualified-release",
+      "id": "vi.RepunitNumeralDFA.accepts_iff",
+      "model_proposition": null,
+      "proposition": "The explicit little-endian numeral automaton in base p accepts precisely words with positive base-p^(r+1) repunit value, including alternative high-zero padding.\nExact statement, with the source's section hypotheses and definitions:\ntheorem accepts_iff (p r : ℕ) (hp : 1<p) (w : List (Fin p)) :\n    w ∈ (automaton p r).accepts ↔ ∃ k, Nat.ofDigits p (w.map Fin.val)=repunitIndex (p^(r+1)) (k+1)",
+      "receipts": [
+        "vi.RepunitNumeralDFA.accepts_iff:mathematics",
+        "vi.RepunitNumeralDFA.accepts_iff:semantics",
+        "vi.RepunitNumeralDFA.accepts_iff:formal",
+        "vi.RepunitNumeralDFA.accepts_iff:reproduction"
+      ],
+      "revision": "source-sha256-a24d81d6fba6b15baf515e901672a2f19f728b3d3f36218d9ada4e5ca3cec8bd"
+    },
+    {
+      "destination": "discovery-vi-qualified-release",
+      "id": "vi.CompositeRepunitNoHoles.full_support_and_residues",
+      "model_proposition": null,
+      "proposition": "Unbounded support confined to positive radix-d repunits over any positive modulus has no holes and has the stated amplitudes at a surviving prime.\nExact statement, with the source's section hypotheses and definitions:\ntheorem full_support_and_residues (m c d : ℕ) (hm : 0<m) (hd : 1<d)\n    (P : Polynomial (ZMod m)) (hc : P.coeff 0=(c : ZMod m))\n    (S : PowerSeries (ZMod m)) (src : S=X*P.eval₂ C S) (thin : Thin d S) (unb : Unbounded S) :\n    (∀ n, coeff n S≠0 ↔ ∃ k, n=repunitIndex d (k+1)) ∧\n    ∃ p, p.Prime ∧ p∣m/m.gcd c ∧ ¬p∣c ∧ (∃ r, d=p^r) ∧\n      let b : ZMod p:=(((P.coeff d).val*c^(d-1) : ℕ):ZMod p)\n      b≠0 ∧ ∀ k, ((coeff (repunitIndex d (k+1)) S).val : ZMod p)=(c : ZMod p)*b^k",
+      "receipts": [
+        "vi.CompositeRepunitNoHoles.full_support_and_residues:mathematics",
+        "vi.CompositeRepunitNoHoles.full_support_and_residues:semantics",
+        "vi.CompositeRepunitNoHoles.full_support_and_residues:history",
+        "vi.CompositeRepunitNoHoles.full_support_and_residues:formal",
+        "vi.CompositeRepunitNoHoles.full_support_and_residues:reproduction"
+      ],
+      "revision": "source-sha256-bcad41e7dfcea69f529d115a0cc5de4a07ab8ae7a5c906fd5a824865cc41533a"
+    },
+    {
+      "destination": "discovery-vi-qualified-release",
+      "id": "vi.PrimeSupportWitness.exists_prime_witness",
+      "model_proposition": null,
+      "proposition": "An unbounded modular source has a prime-field normalized source with unbounded support contained in the original support and the stated coefficient relation.\nExact statement, with the source's section hypotheses and definitions:\ntheorem exists_prime_witness (m c : ℕ) (hm : 0<m) (P : Polynomial (ZMod m))\n    (hc : P.coeff 0=(c : ZMod m)) (S : PowerSeries (ZMod m)) (src : S=X*P.eval₂ C S)\n    (unb : Unbounded S) :\n    ∃ p, p.Prime ∧ p∣m/m.gcd c ∧ ∃ B : Polynomial (ZMod p), ∃ U : PowerSeries (ZMod p),\n      B.coeff 0=1 ∧ U=X*B.eval₂ C U ∧ Unbounded U ∧\n      (∀ n, coeff n U≠0 → coeff n S≠0) ∧\n      (∀ j, B.coeff (j+1)=(((P.coeff (j+1)).val*c^j : ℕ):ZMod p)) ∧\n      ∀ n, ((coeff n S).val : ZMod p)=(c : ZMod p)*coeff n U",
+      "receipts": [
+        "vi.PrimeSupportWitness.exists_prime_witness:mathematics",
+        "vi.PrimeSupportWitness.exists_prime_witness:semantics",
+        "vi.PrimeSupportWitness.exists_prime_witness:formal",
+        "vi.PrimeSupportWitness.exists_prime_witness:reproduction"
+      ],
+      "revision": "source-sha256-3388ec46dd3421b7e8b064f6b3216f3e1bb23090d8108e511cf350ab8fffac3c"
+    },
+    {
+      "destination": "discovery-vi-qualified-release",
+      "id": "vi.CanonicalMixedDecision.distinguishingWord_none_iff",
+      "model_proposition": null,
+      "proposition": "Given correct component tests, bounds for the other components, and correct canonical automata, bounded comparison decides the specified target over the represented domain.\nExact statement, with the source's section hypotheses and definitions:\ntheorem distinguishingWord_none_iff {m q : ℕ} (hm : m≠0) (hq : q∈m.primeFactors)\n    (A : PowerSeries (ZMod m)) (test : ℕ → ℕ → Bool) (cut : ℕ → ℕ)\n    (correct : ∀ p ∈ m.primeFactors,∀ n,test p n=true ↔ coeff n (map (reduction m p) A)≠0)\n    (bounded : ∀ p ∈ m.primeFactors.erase q,∀ n,test p n=true → n<cut p)\n    {σ τ κ : Type} [Fintype σ] [Fintype τ] [Fintype κ]\n    (active : DFA (Fin q) σ) (model : DFA (Fin q) τ) (canonical : DFA (Fin q) κ)\n    [DecidablePred (·∈active.accept)] [DecidablePred (·∈model.accept)]\n    [DecidablePred (·∈canonical.accept)] (letters : List (Fin q)) (allLetters : ∀ a,a∈letters)\n    (V : List (Fin q) → ℕ) (vnil : V []=0) (vcons : ∀ a w,V (a::w)=a.val+q*V w)\n    (domain target : ℕ → Prop)\n    (coverage : ∀ n, domain n ↔ ∃ w ∈ canonical.accepts,V w=n)\n    (active_ok : ∀ w ∈ canonical.accepts,w∈active.accepts ↔ test q (V w)=true)\n    (model_ok : ∀ w ∈ canonical.accepts,w∈model.accepts ↔ target (V w)) :\n    distinguishingWord active model canonical (exceptions (m.primeFactors.erase q) test cut) letters = none ↔\n      ∀ n,domain n → (coeff n A≠0 ↔ target n)",
+      "receipts": [
+        "vi.CanonicalMixedDecision.distinguishingWord_none_iff:mathematics",
+        "vi.CanonicalMixedDecision.distinguishingWord_none_iff:semantics",
+        "vi.CanonicalMixedDecision.distinguishingWord_none_iff:formal",
+        "vi.CanonicalMixedDecision.distinguishingWord_none_iff:reproduction"
+      ],
+      "revision": "source-sha256-e753d901174cad3eee748010b966939efec9c724f7012b60ce7f83e0d28b33ae"
+    },
+    {
+      "destination": "discovery-vi-qualified-release",
+      "id": "vi.SourceRepunitClassification.unbounded_thin_iff",
+      "model_proposition": null,
+      "proposition": "Unbounded support contained in positive base-d repunits forces the radix and the binomial driver over a prime field.\nExact statement, with the source's section hypotheses and definitions:\ntheorem unbounded_thin_iff {p d : ℕ} [hp : Fact p.Prime] (hd : 1<d)\n    (P : Polynomial (ZMod p)) (S : PowerSeries (ZMod p)) (hS : S=X*P.eval₂ C S) :\n    (Thin d S ∧ Unbounded S) ↔ (∃ r, d=p^r) ∧ P.coeff 0≠0 ∧ P.coeff d≠0 ∧\n      P=Polynomial.C (P.coeff 0)+Polynomial.C (P.coeff d)*Polynomial.X^d",
+      "receipts": [
+        "vi.SourceRepunitClassification.unbounded_thin_iff:mathematics",
+        "vi.SourceRepunitClassification.unbounded_thin_iff:semantics",
+        "vi.SourceRepunitClassification.unbounded_thin_iff:history",
+        "vi.SourceRepunitClassification.unbounded_thin_iff:formal",
+        "vi.SourceRepunitClassification.unbounded_thin_iff:reproduction"
+      ],
+      "revision": "source-sha256-8f9a19be64340611f1c5026ffa06e31145a178a699ba0f6a5765bbf4d2c3296b"
+    },
+    {
+      "destination": "discovery-vi-qualified-release",
+      "id": "vi.SourceRepunitClassification.no_holes_and_values",
+      "model_proposition": null,
+      "proposition": "In that unbounded case the positive repunits all occur and their coefficients are prescribed.\nExact statement, with the source's section hypotheses and definitions:\ntheorem no_holes_and_values {p d : ℕ} [hp : Fact p.Prime] (hd : 1<d)\n    (P : Polynomial (ZMod p)) (S : PowerSeries (ZMod p)) (hS : S=X*P.eval₂ C S)\n    (thin : Thin d S) (unb : Unbounded S) :\n    (∀ n, coeff n S≠0 ↔ ∃ k, n=GeneralizedParity.repunitIndex d (k+1)) ∧\n    ∀ k, coeff (GeneralizedParity.repunitIndex d (k+1)) S=P.coeff 0*(P.coeff d)^k",
+      "receipts": [
+        "vi.SourceRepunitClassification.no_holes_and_values:mathematics",
+        "vi.SourceRepunitClassification.no_holes_and_values:semantics",
+        "vi.SourceRepunitClassification.no_holes_and_values:formal",
+        "vi.SourceRepunitClassification.no_holes_and_values:reproduction"
+      ],
+      "revision": "source-sha256-8f9a19be64340611f1c5026ffa06e31145a178a699ba0f6a5765bbf4d2c3296b"
+    },
+    {
+      "destination": "discovery-vi-qualified-release",
+      "id": "vi.FiniteDriverAllSlopes.finite_iff_all_slopes",
+      "model_proposition": null,
+      "proposition": "Every modular driver has an explicit prime-divisibility criterion for finite support, including nonunit constant terms.\nExact statement, with the source's section hypotheses and definitions:\ntheorem finite_iff_all_slopes (m c : ℕ) (hm : 0<m) (P : Polynomial (ZMod m))\n    (hc : P.coeff 0=(c : ZMod m)) (S : PowerSeries (ZMod m)) (src : S=X*P.eval₂ C S) :\n    IsPolynomialSeries S ↔ ∀ p∈(m/m.gcd c).primeFactors, ∀ j : ℕ,\n      p∣(P.coeff (j+1)).val*c^j",
+      "receipts": [
+        "vi.FiniteDriverAllSlopes.finite_iff_all_slopes:mathematics",
+        "vi.FiniteDriverAllSlopes.finite_iff_all_slopes:semantics",
+        "vi.FiniteDriverAllSlopes.finite_iff_all_slopes:formal",
+        "vi.FiniteDriverAllSlopes.finite_iff_all_slopes:reproduction"
+      ],
+      "revision": "source-sha256-40d1d0b8ed8ef028a844eb426e59210b11f6f4476b4fe765bfe317fee04ecf56"
+    },
+    {
+      "destination": "discovery-vi-qualified-release",
+      "id": "vi.FiniteDriverDecision.finiteSupportB_iff",
+      "model_proposition": null,
+      "proposition": "The Boolean list-input finite-support test agrees with polynomiality of the actual solution.\nExact statement, with the source's section hypotheses and definitions:\ntheorem finiteSupportB_iff (m c : ℕ) (hm : 0<m) (higher : List ℕ)\n    (P : Polynomial (ZMod m)) (hc : P.coeff 0=(c : ZMod m)) (hd : P.natDegree≤higher.length)\n    (coef : ∀ j<higher.length, P.coeff (j+1)=(higher[j]?.getD 0 : ℕ))\n    (S : PowerSeries (ZMod m)) (src : S=X*P.eval₂ C S) :\n    finiteSupportB m c higher=true ↔ IsPolynomialSeries S",
+      "receipts": [
+        "vi.FiniteDriverDecision.finiteSupportB_iff:mathematics",
+        "vi.FiniteDriverDecision.finiteSupportB_iff:semantics",
+        "vi.FiniteDriverDecision.finiteSupportB_iff:formal",
+        "vi.FiniteDriverDecision.finiteSupportB_iff:reproduction"
+      ],
+      "revision": "source-sha256-62e469442bca132664f09f51aa48afccf01afc6a1f2b0a07f66a73425665733e"
+    },
+    {
+      "destination": "discovery-vi-qualified-release",
+      "id": "vi.DriverValueCertificate.solution_eq_iff_canonical",
+      "model_proposition": null,
+      "proposition": "Whole solution-series equality is equivalent to equality of the reduced modular drivers.\nExact statement, with the source's section hypotheses and definitions:\ntheorem solution_eq_iff_canonical {m : ℕ} (hm : 0<m) (P Q : Polynomial (ZMod m)) :\n    solution P=solution Q ↔ CanonicalDriver.canonical m P=CanonicalDriver.canonical m Q",
+      "receipts": [
+        "vi.DriverValueCertificate.solution_eq_iff_canonical:mathematics",
+        "vi.DriverValueCertificate.solution_eq_iff_canonical:semantics",
+        "vi.DriverValueCertificate.solution_eq_iff_canonical:history",
+        "vi.DriverValueCertificate.solution_eq_iff_canonical:formal",
+        "vi.DriverValueCertificate.solution_eq_iff_canonical:reproduction"
+      ],
+      "revision": "source-sha256-08fb316fa3992c1ec0fd5cd6166ac7d4fd2ac3a9b966167b3b7fb0ad10f330a9"
+    },
+    {
+      "destination": "discovery-vi-qualified-release",
+      "id": "vi.DriverValueCertificate.unique_reduced_representative",
+      "model_proposition": null,
+      "proposition": "The canonical bounded driver representing a solution is unique at every positive modulus.\nExact statement, with the source's section hypotheses and definitions:\ntheorem unique_reduced_representative {m : ℕ} (hm : 0<m) (P : Polynomial (ZMod m)) :\n    ∃! Q : Polynomial (ZMod m), solution Q=solution P ∧\n      ∀ j, (Q.coeff j).val < CanonicalDriver.period m (Q.coeff 0).val j",
+      "receipts": [
+        "vi.DriverValueCertificate.unique_reduced_representative:mathematics",
+        "vi.DriverValueCertificate.unique_reduced_representative:semantics",
+        "vi.DriverValueCertificate.unique_reduced_representative:formal",
+        "vi.DriverValueCertificate.unique_reduced_representative:reproduction"
+      ],
+      "revision": "source-sha256-08fb316fa3992c1ec0fd5cd6166ac7d4fd2ac3a9b966167b3b7fb0ad10f330a9"
+    },
+    {
+      "destination": "discovery-vi-qualified-release",
+      "id": "vi.DriverValueRigidity.sameSolutionTest_correct",
+      "model_proposition": null,
+      "proposition": "The finite driver comparison decides whole solution equality over its stated ring.\nExact statement, with the source's section hypotheses and definitions:\ntheorem sameSolutionTest_correct [DecidableEq R] (P Q : Polynomial R) :\n    sameSolutionTest P Q = true ↔ solution P = solution Q",
+      "receipts": [
+        "vi.DriverValueRigidity.sameSolutionTest_correct:mathematics",
+        "vi.DriverValueRigidity.sameSolutionTest_correct:semantics",
+        "vi.DriverValueRigidity.sameSolutionTest_correct:formal",
+        "vi.DriverValueRigidity.sameSolutionTest_correct:reproduction"
+      ],
+      "revision": "source-sha256-81a996e56f70d764c09b547a915e7563e7911b4182cc3880224e7614416f59c5"
+    },
+    {
+      "destination": "discovery-vi-qualified-release",
+      "id": "vi.SourceCoefficientMachine.source_dfa",
+      "model_proposition": null,
+      "proposition": "For the source equation modulo a prime power there is a finite automaton recognizing nonzero coefficients with an explicit state bound.\nExact statement, with the source's section hypotheses and definitions:\ntheorem source_dfa (p : ℕ) (hp : p.Prime) (k : ℕ)\n    (P : Polynomial (ZMod (p^(k+1)))) (S : PowerSeries (ZMod (p^(k+1))))\n    (hS : S=PowerSeries.X*P.eval₂ PowerSeries.C S) :\n    let b := boxBound (p^k) (numerator P) (denominator P)\n    ∃ M : DFA (Fin p) (BoxState (ZMod (p^(k+1))) b),\n      Nat.card (BoxState (ZMod (p^(k+1))) b) ≤ (p^(k+1))^((b+1)^2) ∧\n      ∀ w : List (Fin p), w∈M.accepts ↔ PowerSeries.coeff (Nat.ofDigits p (w.map Fin.val)) S≠0",
+      "receipts": [
+        "vi.SourceCoefficientMachine.source_dfa:mathematics",
+        "vi.SourceCoefficientMachine.source_dfa:semantics",
+        "vi.SourceCoefficientMachine.source_dfa:history",
+        "vi.SourceCoefficientMachine.source_dfa:formal",
+        "vi.SourceCoefficientMachine.source_dfa:reproduction"
+      ],
+      "revision": "source-sha256-f7c0e273aeed746a238b59178f67f1791a14ddd47d97fa291eed54027f843459"
+    },
+    {
+      "destination": "discovery-vi-qualified-release",
+      "id": "vi.FiniteCartierMachine.finite_rational_diagonal_nat",
+      "model_proposition": null,
+      "proposition": "A bounded numerator state computes each bivariate rational diagonal coefficient modulo a prime power.\nExact statement, with the source's section hypotheses and definitions:\ntheorem finite_rational_diagonal_nat (p : ℕ) (hp : p.Prime) (k : ℕ)\n    (P Q : Poly (ZMod (p^(k+1)))) (A : Series (ZMod (p^(k+1))))\n    (hq : constantCoeff (Q : Series (ZMod (p^(k+1)))) = 1) (hA : A*(Q : Series (ZMod (p^(k+1))))=P) :\n    let m := p^k\n    let b := boxBound m P Q\n    ∃ start : BoxState (ZMod (p^(k+1))) b,\n      Finite (BoxState (ZMod (p^(k+1))) b) ∧\n      ∀ n : ℕ, MvPolynomial.coeff 0 (((digits p hp.one_lt n).foldl (boxStep p m b Q) start).val) =\n        coeff (diagonalExponent n) A",
+      "receipts": [
+        "vi.FiniteCartierMachine.finite_rational_diagonal_nat:mathematics",
+        "vi.FiniteCartierMachine.finite_rational_diagonal_nat:semantics",
+        "vi.FiniteCartierMachine.finite_rational_diagonal_nat:history",
+        "vi.FiniteCartierMachine.finite_rational_diagonal_nat:formal",
+        "vi.FiniteCartierMachine.finite_rational_diagonal_nat:reproduction"
+      ],
+      "revision": "source-sha256-9c36ef2a03faa08d2dbd8d49fd9475b8902562daf9e166bd6b2208043cfe892b"
+    },
+    {
+      "destination": "discovery-vi-qualified-release",
+      "id": "vi.ForeignBaseBound.foreign_length_bound",
+      "model_proposition": null,
+      "proposition": "A finite digit machine with the stated canonical-word and repunit restrictions has a finite foreign-base word-length bound.\nExact statement, with the source's section hypotheses and definitions:\ntheorem foreign_length_bound {p d : ℕ} (hp : p.Prime) (hd : 1<d)\n    (foreign : ¬ ∃ e, d=p^e)\n    {σ : Type*} [Fintype σ] (M : DFA (Fin p) σ)\n    (canonical : ∀ w ∈ M.accepts, Canonical p w)\n    (contained : ∀ w ∈ M.accepts, ∃ i, value p w=repunitIndex d i)\n    (w : List (Fin p)) (hw : w ∈ M.accepts) : w.length < Fintype.card σ",
+      "receipts": [
+        "vi.ForeignBaseBound.foreign_length_bound:mathematics",
+        "vi.ForeignBaseBound.foreign_length_bound:semantics",
+        "vi.ForeignBaseBound.foreign_length_bound:history",
+        "vi.ForeignBaseBound.foreign_length_bound:formal",
+        "vi.ForeignBaseBound.foreign_length_bound:reproduction"
+      ],
+      "revision": "source-sha256-ee4a90671f5be2c7f062e3f03c091e57cbc7bd148d7690fd51b7c0976e003225"
+    },
+    {
+      "destination": "discovery-vi-qualified-release",
+      "id": "vi.BoundedDFAComparison.counterexample_none_iff",
+      "model_proposition": null,
+      "proposition": "Complete bounded-word search returns no distinguishing word if and only if the two finite automata accept the same language.\nExact statement, with the source's section hypotheses and definitions:\ntheorem counterexample_none_iff (M : DFA α σ) (N : DFA α τ) [Fintype σ] [Fintype τ]\n    [DecidablePred (· ∈ M.accept)] [DecidablePred (· ∈ N.accept)] (letters : List α)\n    (allLetters : ∀ a, a∈letters) :\n    counterexample M N letters = none ↔ M.accepts=N.accepts",
+      "receipts": [
+        "vi.BoundedDFAComparison.counterexample_none_iff:mathematics",
+        "vi.BoundedDFAComparison.counterexample_none_iff:semantics",
+        "vi.BoundedDFAComparison.counterexample_none_iff:history",
+        "vi.BoundedDFAComparison.counterexample_none_iff:formal",
+        "vi.BoundedDFAComparison.counterexample_none_iff:reproduction"
+      ],
+      "revision": "source-sha256-6436583256ce3b550c02cb5233726eda9020442b01f2dd78647c06c5142380c7"
+    },
+    {
+      "destination": "discovery-vi-qualified-release",
+      "id": "vi.MixedRepunitSupport.solution_support",
+      "model_proposition": null,
+      "proposition": "One explicit driver modulo six has the union of positive binary and ternary repunits as its support.\nExact statement, with the source's section hypotheses and definitions:\ntheorem solution_support (n : ℕ) :\n    coeff n (solution driver)≠0 ↔\n      (∃ k, n=repunitIndex 2 (k+1)) ∨ (∃ k, n=repunitIndex 3 (k+1))",
+      "receipts": [
+        "vi.MixedRepunitSupport.solution_support:mathematics",
+        "vi.MixedRepunitSupport.solution_support:semantics",
+        "vi.MixedRepunitSupport.solution_support:formal",
+        "vi.MixedRepunitSupport.solution_support:reproduction"
+      ],
+      "revision": "source-sha256-48d9dd4404dbc15604f1e05ee04a24f69be783c9d7fbe987537b042ecb9c575e"
+    },
+    {
+      "destination": "discovery-vi-qualified-release",
+      "id": "vi.MixedCRT.target_iff",
+      "model_proposition": null,
+      "proposition": "Target support over the full modulus is equivalent to the stated condition on the selected prime-power component and bounded exceptions from the other components.\nExact statement, with the source's section hypotheses and definitions:\ntheorem target_iff {m q : ℕ} (hm : m ≠ 0) (hq : q ∈ m.primeFactors)\n    (A : PowerSeries (ZMod m)) (test : ℕ → ℕ → Bool) (cut : ℕ → ℕ)\n    (correct : ∀ p ∈ m.primeFactors, ∀ n,\n      test p n = true ↔ coeff n (map (reduction m p) A) ≠ 0)\n    (bounded : ∀ p ∈ m.primeFactors.erase q, ∀ n, test p n = true → n < cut p)\n    (target : ℕ → Prop) :\n    (∀ n, coeff n A ≠ 0 ↔ target n) ↔\n      (∀ n ∈ exceptions (m.primeFactors.erase q) test cut, target n) ∧\n      (∀ n ∉ exceptions (m.primeFactors.erase q) test cut, test q n = true ↔ target n)",
+      "receipts": [
+        "vi.MixedCRT.target_iff:mathematics",
+        "vi.MixedCRT.target_iff:semantics",
+        "vi.MixedCRT.target_iff:formal",
+        "vi.MixedCRT.target_iff:reproduction"
+      ],
+      "revision": "source-sha256-930b98341026a4dbd67d557871344a64074c7bc76745718cd079a7427fe40adc"
+    },
+    {
+      "destination": "discovery-vi-qualified-release",
+      "id": "vi.A186997DyadicResolution.source_dyadic_digits",
+      "model_proposition": null,
+      "proposition": "The indicated nonzero A186997 dyadic truncation error has the exact binary digit-sum order at all admissible cutoffs.\nExact statement, with the source's section hypotheses and definitions:\ntheorem source_dyadic_digits (A : PowerSeries ℤ) (src : A=1+X*A^3+X^2*A^4)\n    (h r e : ℕ) (hr : r≤1) (he : 0<e) (lh : 2^e<h) :\n    let L:=2^e\n    residual A h r L≠0 ∧ v₂ (residual A h r L).natAbs+ones (h+L+r-1)+1 =\n      ones (h-L-1)+(2*L+r)+ones (2*L+r)+ones (2*h+r)",
+      "receipts": [
+        "vi.A186997DyadicResolution.source_dyadic_digits:mathematics",
+        "vi.A186997DyadicResolution.source_dyadic_digits:semantics",
+        "vi.A186997DyadicResolution.source_dyadic_digits:history",
+        "vi.A186997DyadicResolution.source_dyadic_digits:formal",
+        "vi.A186997DyadicResolution.source_dyadic_digits:reproduction"
+      ],
+      "revision": "source-sha256-201b7a93e596977f68780e93ff197b2389a7d0d009244c43d1f7d65342bc3a0d"
+    },
+    {
+      "destination": "discovery-vi-qualified-release",
+      "id": "vi.ReflectedOptimalModulus.modulus_iff",
+      "model_proposition": null,
+      "proposition": "The reflected coefficient pattern holds in ZMod m exactly when m divides the square of the parameter.\nExact statement, with the source's section hypotheses and definitions:\ntheorem modulus_iff {A : PowerSeries ℤ} (b m : ℕ) (hA : Relation A (b:ℤ)) :\n    Pattern A b (Int.castRingHom (ZMod m)) ↔ m ∣ b^2",
+      "receipts": [
+        "vi.ReflectedOptimalModulus.modulus_iff:mathematics",
+        "vi.ReflectedOptimalModulus.modulus_iff:semantics",
+        "vi.ReflectedOptimalModulus.modulus_iff:history",
+        "vi.ReflectedOptimalModulus.modulus_iff:formal",
+        "vi.ReflectedOptimalModulus.modulus_iff:reproduction"
+      ],
+      "revision": "source-sha256-ab92638ae2122b9f4f3e21a0e8133a64822e089e08985c75ab8dea5c9efd2880"
+    },
+    {
+      "destination": "discovery-vi-qualified-release",
+      "id": "vi.ReflectedPrimaryLifts.a368635_mod100",
+      "model_proposition": null,
+      "proposition": "The unique integer series with Hanna's A368635 reflected equation satisfies the stated full coefficient residue pattern modulo 100.\nExact statement, with the source's section hypotheses and definitions:\ntheorem a368635_mod100 (A : PowerSeries ℤ)\n    (hA : A=1+3*X*A^2-2*X*(rescale (-1 : ℤ) A)^2) : Residues A 10",
+      "receipts": [
+        "vi.ReflectedPrimaryLifts.a368635_mod100:mathematics",
+        "vi.ReflectedPrimaryLifts.a368635_mod100:semantics",
+        "vi.ReflectedPrimaryLifts.a368635_mod100:formal",
+        "vi.ReflectedPrimaryLifts.a368635_mod100:reproduction"
+      ],
+      "revision": "source-sha256-cc357abedc4f8db62d8253f0eed5a87452d25a1d7b4cdcd4b4d6e929d49e93f2"
+    },
+    {
+      "destination": "discovery-vi-qualified-release",
+      "id": "vi.RepunitPrefixLimits.no_uniform_prefix",
+      "model_proposition": null,
+      "proposition": "No coefficient-prefix length independent of driver degree decides binary-repunit support containment over the field of two elements.\nExact statement, with the source's section hypotheses and definitions:\ntheorem no_uniform_prefix (N : ℕ) : ∃ P Q : Polynomial (ZMod 2),\n    (∀ n ≤ N, coeff n (solution P)=coeff n (solution Q)) ∧\n    Thin 2 (solution P) ∧ ¬ Thin 2 (solution Q)",
+      "receipts": [
+        "vi.RepunitPrefixLimits.no_uniform_prefix:mathematics",
+        "vi.RepunitPrefixLimits.no_uniform_prefix:semantics",
+        "vi.RepunitPrefixLimits.no_uniform_prefix:formal",
+        "vi.RepunitPrefixLimits.no_uniform_prefix:reproduction"
+      ],
+      "revision": "source-sha256-20e305ccde46b64e3b9efe8e9c281b99ceb2dec600972b072e68e75dfb37663f"
+    },
+    {
+      "destination": "discovery-vi-qualified-release",
+      "id": "vi.written.term-ratio",
+      "model_proposition": null,
+      "proposition": "For neighboring A186997 Catalan correction terms with k=h-i≥2 and j=2i+r, T_(i+1)/T_i = 4(k−1)(k+j)(2k+2j+1)/((2k−3)(j+1)(j+2)).",
+      "receipts": [
+        "vi.written.term-ratio:mathematics",
+        "vi.written.term-ratio:semantics"
+      ],
+      "revision": "written-sha256-f20444dce0a181e4c47f0c226d71e05f11331af98095713ee8e1fa74c46705e2"
+    },
+    {
+      "destination": "discovery-vi-qualified-release",
+      "id": "vi.written.unbounded-deficit",
+      "model_proposition": null,
+      "proposition": "For q≥5, h=2^q+2, r=1 and L=2^q−2, the A186997 binary residual order is v₂(E_L)=v₂(T_L)+4−q. The first omitted term thus overestimates the precision by an unbounded number of binary digits.",
+      "receipts": [
+        "vi.written.unbounded-deficit:mathematics",
+        "vi.written.unbounded-deficit:semantics"
+      ],
+      "revision": "written-sha256-f20444dce0a181e4c47f0c226d71e05f11331af98095713ee8e1fa74c46705e2"
+    },
+    {
+      "destination": "discovery-vi-qualified-release",
+      "id": "vi.written.odd-prime-extension",
+      "model_proposition": null,
+      "proposition": "The first-omitted-term equality v_p(E_L)=v_p(T_L) at every allowed A186997 dyadic cutoff is valid for each odd prime p as well.",
+      "receipts": [
+        "vi.written.odd-prime-extension:mathematics",
+        "vi.written.odd-prime-extension:semantics"
+      ],
+      "revision": "written-sha256-f20444dce0a181e4c47f0c226d71e05f11331af98095713ee8e1fa74c46705e2"
+    },
+    {
+      "destination": "discovery-vi-qualified-release",
+      "id": "vi.written.least-prime-power-support",
+      "model_proposition": null,
+      "proposition": "For a polynomial driver modulo a prime power, shortlex enumeration using equality of the two recognized support languages terminates and returns the least driver with the same complete nonzero-coefficient support.",
+      "receipts": [
+        "vi.written.least-prime-power-support:mathematics",
+        "vi.written.least-prime-power-support:semantics"
+      ],
+      "revision": "written-sha256-047fa7b6b82268c9844186ad59e0124342527587fb3f4d6388dc375efdbbe57e"
+    },
+    {
+      "destination": "discovery-vi-qualified-release",
+      "id": "vi.written.least-prescribed-support",
+      "model_proposition": null,
+      "proposition": "For a positive repunit radix d and modulus m at least two, the prescribed-support decision and shortlex enumeration give the least driver with that exact repunit support whenever the input has it.",
+      "receipts": [
+        "vi.written.least-prescribed-support:mathematics",
+        "vi.written.least-prescribed-support:semantics"
+      ],
+      "revision": "written-sha256-047fa7b6b82268c9844186ad59e0124342527587fb3f4d6388dc375efdbbe57e"
+    },
+    {
+      "destination": "discovery-vi-qualified-release",
+      "id": "blind.A837358.source-equality",
+      "model_proposition": null,
+      "proposition": "The coefficients of the series defined in the held-out source A837358 agree (after removing the constant term) at every positive degree with the unique T=x(1+T^4) modulo 8.",
+      "receipts": [
+        "blind.A837358.source-equality:mathematics",
+        "blind.A837358.source-equality:semantics"
+      ],
+      "revision": "vi-blind-source-addb15b87c457fa8d60726e9fb2a10a29f7589a3174b377f4d9e78b576c577e4"
+    },
+    {
+      "destination": "discovery-vi-qualified-release",
+      "id": "blind.A839884.source-equality",
+      "model_proposition": null,
+      "proposition": "The coefficients of the series defined in the held-out source A839884 agree (after removing the constant term) at every positive degree with the unique T=x(1+T)^2 modulo 3.",
+      "receipts": [
+        "blind.A839884.source-equality:mathematics",
+        "blind.A839884.source-equality:semantics"
+      ],
+      "revision": "vi-blind-source-8b6534618c72abd97b1aee273e1a3469f344ddf5ba425533fc52464a12e70f48"
+    },
+    {
+      "destination": "discovery-vi-qualified-release",
+      "id": "blind.A858214.source-equality",
+      "model_proposition": null,
+      "proposition": "The coefficients of the series defined in the held-out source A858214 agree (after removing the constant term) at every positive degree with the unique T=x(1+T)^3 modulo 5.",
+      "receipts": [
+        "blind.A858214.source-equality:mathematics",
+        "blind.A858214.source-equality:semantics"
+      ],
+      "revision": "vi-blind-source-f51e07b29ca0b98e9149877030a3d04c676e7eda8d09f81e8dbbce7a76f893ea"
+    },
+    {
+      "destination": "discovery-vi-qualified-release",
+      "id": "blind.A874096.source-equality",
+      "model_proposition": null,
+      "proposition": "The coefficients of the series defined in the held-out source A874096 agree (after removing the constant term) at every positive degree with the unique T=x(1+T^5) modulo 9.",
+      "receipts": [
+        "blind.A874096.source-equality:mathematics",
+        "blind.A874096.source-equality:semantics"
+      ],
+      "revision": "vi-blind-source-855f59de529c19d06fedacbc2b3564318d8336c27cdcbbd5e4e8926bb27a421b"
+    },
+    {
+      "destination": "discovery-vi-qualified-release",
+      "id": "prior.A402459.open",
+      "model_proposition": null,
+      "proposition": "Does incrementing every digit of a positive ternary square with only 0/1 digits ever produce another square?",
+      "receipts": [
+        "prior.A402459.open:mathematics",
+        "prior.A402459.open:semantics"
+      ],
+      "revision": "unrestricted-ternary-squares-public-baseline"
+    }
+  ],
+  "schema_version": 1
+}

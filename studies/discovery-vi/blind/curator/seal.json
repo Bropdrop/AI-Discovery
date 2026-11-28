@@ -1,0 +1,27 @@
+{
+  "protocol": "blinded-holdout-v1",
+  "sealed_at_utc": "2026-11-28T03:07:04.276678+00:00",
+  "input_manifest_sha256": "e66891001de643ef5ae2181cce086141c04c29ce3eea8e4180eaafe8e9743e0b",
+  "gold_sha256": "430fa11165d8d7ac0d1600d56cadc55405789164abcf8518636feb2deca53ccb",
+  "construction_script_sha256": "c2c4ffb9c605c9997043d8212033b395cbf7edd49b2a7002a7fc488a537a3f8c",
+  "n_rows": 23,
+  "target_format": "targets.json: id, kind, d, m; case ID is an opaque surrogate; prefix starts at degree zero.",
+  "excluded_prior_catalog_ids": 22556,
+  "excluded_previous_fixture_ids": [
+    "A001764",
+    "A002293",
+    "A002294",
+    "A006318",
+    "A080243",
+    "A106228",
+    "A119370",
+    "A168505",
+    "A186997",
+    "A243760",
+    "A363560",
+    "A368633",
+    "A368634",
+    "A369083"
+  ],
+  "no_outputs_observed": true
+}

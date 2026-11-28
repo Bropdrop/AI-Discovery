@@ -1,0 +1,89 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+930b98341026a4dbd67d557871344a64074c7bc76745718cd079a7427fe40adc MixedCRT.lean
++ lean -DwarningAsError=true -o /tmp/mixed-crt-6c08g9x3/MixedCRT.olean MixedCRT.lean
+'GovernedDiscovery.MixedCRT.coeff_nonzero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.MixedCRT.target_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.MixedCRT.support_all_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+6436583256ce3b550c02cb5233726eda9020442b01f2dd78647c06c5142380c7 BoundedDFAComparison.lean
++ lean -DwarningAsError=true -o /tmp/mixed-crt-6c08g9x3/BoundedDFAComparison.olean BoundedDFAComparison.lean
+'GovernedDiscovery.BoundedDFAComparison.accepts_eq_iff_bounded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GovernedDiscovery.BoundedDFAComparison.counterexample_none_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GovernedDiscovery.BoundedDFAComparison.counterexample_some_sound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+165697bf0d819e6e3ec1d806f0453a857a9f742064335625a8f5f3aedefa0d7e FiniteExceptionDFA.lean
++ lean -DwarningAsError=true -o /tmp/mixed-crt-6c08g9x3/FiniteExceptionDFA.olean FiniteExceptionDFA.lean
+'GovernedDiscovery.MixedCRT.accepts_exceptions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.MixedCRT.mixed_language_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+9a37372ef422b2ecd86e75bc3de9bf4aab3412dee02852bf82c6d60d620901d0 ReachableStateBound.lean
++ lean -DwarningAsError=true -o /tmp/mixed-crt-6c08g9x3/ReachableStateBound.olean ReachableStateBound.lean
+'GovernedDiscovery.BoundedDFAComparison.short_reachable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.BoundedDFAComparison.accepts_eq_iff_reachable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+e753d901174cad3eee748010b966939efec9c724f7012b60ce7f83e0d28b33ae CanonicalMixedDecision.lean
++ lean -DwarningAsError=true -o /tmp/mixed-crt-6c08g9x3/CanonicalMixedDecision.olean CanonicalMixedDecision.lean
+'GovernedDiscovery.MixedCRT.distinguishingWord_none_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
++ lean -DwarningAsError=true Audit.lean
+BoundedDFAComparison | GovernedDiscovery.BoundedDFAComparison.accepts_eq_iff_bounded | #[propext, Classical.choice, Quot.sound]
+BoundedDFAComparison | GovernedDiscovery.BoundedDFAComparison.accepts_eq_iff_bounded._simp_1_1 | #[propext]
+BoundedDFAComparison | GovernedDiscovery.BoundedDFAComparison.counterexample.eq_1 | #[propext, Classical.choice, Quot.sound]
+BoundedDFAComparison | GovernedDiscovery.BoundedDFAComparison.counterexample_none_iff | #[propext, Classical.choice, Quot.sound]
+BoundedDFAComparison | GovernedDiscovery.BoundedDFAComparison.counterexample_none_iff._simp_1_2 | #[propext, Classical.choice, Quot.sound]
+BoundedDFAComparison | GovernedDiscovery.BoundedDFAComparison.counterexample_none_iff._simp_1_3 | #[propext]
+BoundedDFAComparison | GovernedDiscovery.BoundedDFAComparison.counterexample_some_sound | #[propext, Classical.choice, Quot.sound]
+BoundedDFAComparison | GovernedDiscovery.BoundedDFAComparison.mem_wordsBelow | #[propext, Classical.choice, Quot.sound]
+BoundedDFAComparison | GovernedDiscovery.BoundedDFAComparison.short_representative | #[propext, Classical.choice, Quot.sound]
+BoundedDFAComparison | GovernedDiscovery.BoundedDFAComparison.short_representative._proof_1_1 | #[propext, Classical.choice, Quot.sound]
+BoundedDFAComparison | GovernedDiscovery.BoundedDFAComparison.short_representative._proof_1_2 | #[propext, Classical.choice, Quot.sound]
+BoundedDFAComparison | GovernedDiscovery.BoundedDFAComparison.wordsBelow.eq_1 | #[]
+BoundedDFAComparison | GovernedDiscovery.BoundedDFAComparison.wordsBelow.eq_2 | #[]
+BoundedDFAComparison | GovernedDiscovery.BoundedDFAComparison.wordsBelow.eq_def | #[]
+BoundedDFAComparison | _private.BoundedDFAComparison.0.GovernedDiscovery.BoundedDFAComparison.eval_pair | #[]
+BoundedDFAComparison | _private.BoundedDFAComparison.0.GovernedDiscovery.BoundedDFAComparison.wordsBelow.match_1.eq_1 | #[]
+BoundedDFAComparison | _private.BoundedDFAComparison.0.GovernedDiscovery.BoundedDFAComparison.wordsBelow.match_1.eq_2 | #[]
+CanonicalMixedDecision | GovernedDiscovery.MixedCRT.distinguishingWord.eq_1 | #[propext, Classical.choice, Quot.sound]
+CanonicalMixedDecision | GovernedDiscovery.MixedCRT.distinguishingWord_none_iff | #[propext, Classical.choice, Quot.sound]
+FiniteExceptionDFA | GovernedDiscovery.MixedCRT.accepts_activeWithExceptions | #[propext, Classical.choice, Quot.sound]
+FiniteExceptionDFA | GovernedDiscovery.MixedCRT.accepts_exceptions | #[propext, Classical.choice, Quot.sound]
+FiniteExceptionDFA | GovernedDiscovery.MixedCRT.activeWithExceptions.eq_1 | #[propext, Classical.choice, Quot.sound]
+FiniteExceptionDFA | GovernedDiscovery.MixedCRT.lt_exceptionBound | #[propext, Classical.choice, Quot.sound]
+FiniteExceptionDFA | GovernedDiscovery.MixedCRT.mixed_language_iff | #[propext, Classical.choice, Quot.sound]
+FiniteExceptionDFA | GovernedDiscovery.MixedCRT.start_value | #[propext, Classical.choice, Quot.sound]
+FiniteExceptionDFA | GovernedDiscovery.MixedCRT.step_value | #[propext, Classical.choice, Quot.sound]
+FiniteExceptionDFA | GovernedDiscovery.MixedCRT.step_value._proof_1_1 | #[propext, Quot.sound]
+FiniteExceptionDFA | _private.FiniteExceptionDFA.0.GovernedDiscovery.MixedCRT.below | #[propext, Classical.choice, Quot.sound]
+MixedCRT | GovernedDiscovery.MixedCRT.coeff_nonzero_iff | #[propext, Classical.choice, Quot.sound]
+MixedCRT | GovernedDiscovery.MixedCRT.exceptions.eq_1 | #[propext, Classical.choice, Quot.sound]
+MixedCRT | GovernedDiscovery.MixedCRT.mem_exceptions | #[propext, Classical.choice, Quot.sound]
+MixedCRT | GovernedDiscovery.MixedCRT.mem_exceptions._simp_1_2 | #[propext, Classical.choice, Quot.sound]
+MixedCRT | GovernedDiscovery.MixedCRT.nonzero_iff_component | #[propext, Classical.choice, Quot.sound]
+MixedCRT | GovernedDiscovery.MixedCRT.reduction._proof_1 | #[propext, Classical.choice, Quot.sound]
+MixedCRT | GovernedDiscovery.MixedCRT.support_all_bounded | #[propext, Classical.choice, Quot.sound]
+MixedCRT | GovernedDiscovery.MixedCRT.support_eq_union_exceptions | #[propext, Classical.choice, Quot.sound]
+MixedCRT | GovernedDiscovery.MixedCRT.target_iff | #[propext, Classical.choice, Quot.sound]
+ReachableStateBound | GovernedDiscovery.BoundedDFAComparison.accepts_eq_iff_reachable | #[propext, Classical.choice, Quot.sound]
+ReachableStateBound | GovernedDiscovery.BoundedDFAComparison.accepts_eq_iff_reachable._simp_1_1 | #[propext]
+ReachableStateBound | GovernedDiscovery.BoundedDFAComparison.instFiniteReachable | #[propext, Classical.choice, Quot.sound]
+ReachableStateBound | GovernedDiscovery.BoundedDFAComparison.restrictReachable._proof_1 | #[propext, Quot.sound]
+ReachableStateBound | GovernedDiscovery.BoundedDFAComparison.restrictReachable._proof_2 | #[]
+ReachableStateBound | GovernedDiscovery.BoundedDFAComparison.short_reachable | #[propext, Classical.choice, Quot.sound]
+ReachableStateBound | _private.ReachableStateBound.0.GovernedDiscovery.BoundedDFAComparison.eval_pair_reachable | #[]
+ReachableStateBound | _private.ReachableStateBound.0.GovernedDiscovery.BoundedDFAComparison.eval_restricted | #[propext, Quot.sound]
+Transitive axiom allowlist passed for 45 project theorems.
++ lean -DwarningAsError=true Smoke.lean
++ leanchecker -v MixedCRT
+replaying MixedCRT
++ leanchecker -v BoundedDFAComparison
+replaying BoundedDFAComparison
++ leanchecker -v FiniteExceptionDFA
+replaying FiniteExceptionDFA
++ leanchecker -v ReachableStateBound
+replaying ReachableStateBound
++ leanchecker -v CanonicalMixedDecision
+replaying CanonicalMixedDecision
+PASS. Rebuilt, axiom-audited and kernel-replayed all five modules.

@@ -1,0 +1,108 @@
+2026-11-28T03:18:02+00:00
+$ lean --version
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Source scan passed for 6 investigation modules.
+$ git rev-parse HEAD
+formal-conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+$ git rev-parse HEAD
+mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+$ git rev-parse HEAD
+plausible b7eb3304aeae834b12dda98993a37f6a41f6f0bb
+$ git rev-parse HEAD
+LeanSearchClient 5f4d51b81cbd3f6b32b156bfad9056621a040404
+$ git rev-parse HEAD
+importGraph 16f02aa7642864af59f1ff0e384a015994db9118
+$ git rev-parse HEAD
+proofwidgets 4be2e3d5087eeb272cf5a8853b8f9dd025ef5957
+$ git rev-parse HEAD
+aesop 3448c0bcc5ce01b2d1546e483ec3620e32df3d0e
+$ git rev-parse HEAD
+Qq 92c15be17b7caf78c2ad767ec40f89052d908d81
+$ git rev-parse HEAD
+batteries 4488d40d070b9700d4d5a6aa342f0d40c31b2a2d
+$ git rev-parse HEAD
+Cli 6130a47896ce867c6a4a55373441e59e565bad0f
+$ lake env printenv LEAN_PATH
+1d5c15ca6ea97c3aa5c929701622888a16873bcf69c95604aad35818fd425469 MultivariateCartier.lean
+$ lean -DwarningAsError=true -o /tmp/generalized-parity-gbeqzinp/MultivariateCartier.olean MultivariateCartier.lean
+'GovernedDiscovery.MultivariateCartier.section_mul_expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.MultivariateCartier.rational_transition' depends on axioms: [propext, Classical.choice, Quot.sound]
+847987e4d518fd1f03ccc2a52d66c6f0fd4d74bfa96afe87ac88bc98aa17db9e CartierPrimePower.lean
+$ lean -DwarningAsError=true -o /tmp/generalized-parity-gbeqzinp/CartierPrimePower.olean CartierPrimePower.lean
+'GovernedDiscovery.MultivariateCartier.power_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.MultivariateCartier.frobenius_denominator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.MultivariateCartier.prime_power_transition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ef6290e33fb16a888d6cd7af62bc09d0cbfe746cbe4be0578a4cab6b46fb7479 CartierDigitMachine.lean
+$ lean -DwarningAsError=true -o /tmp/generalized-parity-gbeqzinp/CartierDigitMachine.olean CartierDigitMachine.lean
+'GovernedDiscovery.MultivariateCartier.word_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+ed937b23944703b95171176d4436efaee564b43c0c51b25b1ddcf911f936346e FinitePolynomialBox.lean
+$ lean -DwarningAsError=true -o /tmp/generalized-parity-gbeqzinp/FinitePolynomialBox.olean FinitePolynomialBox.lean
+'GovernedDiscovery.FinitePolynomialBox.coefficientTable_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+9c36ef2a03faa08d2dbd8d49fd9475b8902562daf9e166bd6b2208043cfe892b FiniteCartierMachine.lean
+$ lean -DwarningAsError=true -o /tmp/generalized-parity-gbeqzinp/FiniteCartierMachine.olean FiniteCartierMachine.lean
+'GovernedDiscovery.MultivariateCartier.boxStep_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.MultivariateCartier.finite_rational_diagonal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GovernedDiscovery.MultivariateCartier.finite_rational_diagonal_nat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+9ba6a0a0c304f2902abf35fcbcf02d7edbd821796ccd39b3444bf223aacd2d07 CartierStateBound.lean
+$ lean -DwarningAsError=true -o /tmp/generalized-parity-gbeqzinp/CartierStateBound.olean CartierStateBound.lean
+'GovernedDiscovery.MultivariateCartier.box_state_card_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+$ lean -DwarningAsError=true AuditAll.lean
+CartierDigitMachine | GovernedDiscovery.MultivariateCartier.diagonalExponent._proof_1 | #[propext, Classical.choice, Quot.sound]
+CartierDigitMachine | GovernedDiscovery.MultivariateCartier.diagonalExponent_apply | #[propext, Classical.choice, Quot.sound]
+CartierDigitMachine | GovernedDiscovery.MultivariateCartier.diagonalExponent_step | #[propext, Classical.choice, Quot.sound]
+CartierDigitMachine | GovernedDiscovery.MultivariateCartier.diagonalExponent_step._proof_1_1 | #[propext, Quot.sound]
+CartierDigitMachine | GovernedDiscovery.MultivariateCartier.diagonalExponent_zero | #[propext, Classical.choice, Quot.sound]
+CartierDigitMachine | GovernedDiscovery.MultivariateCartier.digits._proof_1 | #[propext, Classical.choice, Quot.sound]
+CartierDigitMachine | GovernedDiscovery.MultivariateCartier.digits.eq_1 | #[propext, Classical.choice, Quot.sound]
+CartierDigitMachine | GovernedDiscovery.MultivariateCartier.digits_value | #[propext, Classical.choice, Quot.sound]
+CartierDigitMachine | GovernedDiscovery.MultivariateCartier.word_correct | #[propext, Classical.choice, Quot.sound]
+CartierPrimePower | GovernedDiscovery.MultivariateCartier.frobenius_denominator | #[propext, Classical.choice, Quot.sound]
+CartierPrimePower | GovernedDiscovery.MultivariateCartier.power_lift | #[propext, Classical.choice, Quot.sound]
+CartierPrimePower | GovernedDiscovery.MultivariateCartier.power_lift._proof_1_1 | #[propext, Quot.sound]
+CartierPrimePower | GovernedDiscovery.MultivariateCartier.prime_power_transition | #[propext, Classical.choice, Quot.sound]
+CartierPrimePower | _private.CartierPrimePower.0.GovernedDiscovery.MultivariateCartier.integral_seed | #[propext, Classical.choice, Quot.sound]
+CartierPrimePower | _private.CartierPrimePower.0.GovernedDiscovery.MultivariateCartier.raise_congruence | #[propext, Classical.choice, Quot.sound]
+CartierPrimePower | _private.CartierPrimePower.0.GovernedDiscovery.MultivariateCartier.raise_congruence._proof_1_1 | #[propext, Quot.sound]
+CartierStateBound | GovernedDiscovery.MultivariateCartier.box_state_card_le | #[propext, Classical.choice, Quot.sound]
+FiniteCartierMachine | GovernedDiscovery.MultivariateCartier.boxStep_value | #[propext, Classical.choice, Quot.sound]
+FiniteCartierMachine | GovernedDiscovery.MultivariateCartier.boxStep_value._proof_1_1 | #[propext, Classical.choice, Quot.sound]
+FiniteCartierMachine | GovernedDiscovery.MultivariateCartier.digits.congr_simp | #[propext, Classical.choice, Quot.sound]
+FiniteCartierMachine | GovernedDiscovery.MultivariateCartier.finite_rational_diagonal | #[propext, Classical.choice, Quot.sound]
+FiniteCartierMachine | GovernedDiscovery.MultivariateCartier.finite_rational_diagonal._proof_1_1 | #[propext, Classical.choice, Quot.sound]
+FiniteCartierMachine | GovernedDiscovery.MultivariateCartier.finite_rational_diagonal_nat | #[propext, Classical.choice, Quot.sound]
+FiniteCartierMachine | _private.FiniteCartierMachine.0.GovernedDiscovery.MultivariateCartier.bounded_of_degree | #[propext, Classical.choice, Quot.sound]
+FiniteCartierMachine | _private.FiniteCartierMachine.0.GovernedDiscovery.MultivariateCartier.trunc_bounded | #[propext, Classical.choice, Quot.sound]
+FinitePolynomialBox | GovernedDiscovery.FinitePolynomialBox.coefficientTable.eq_1 | #[propext, Classical.choice, Quot.sound]
+FinitePolynomialBox | GovernedDiscovery.FinitePolynomialBox.coefficientTable_injective | #[propext, Classical.choice, Quot.sound]
+FinitePolynomialBox | GovernedDiscovery.FinitePolynomialBox.instFiniteSubtypeMvPolynomialFinOfNatNatBounded | #[propext, Classical.choice, Quot.sound]
+FinitePolynomialBox | _private.FinitePolynomialBox.0.GovernedDiscovery.FinitePolynomialBox.index._proof_1 | #[propext, Classical.choice, Quot.sound]
+FinitePolynomialBox | _private.FinitePolynomialBox.0.GovernedDiscovery.FinitePolynomialBox.index.eq_1 | #[propext, Classical.choice, Quot.sound]
+MultivariateCartier | GovernedDiscovery.MultivariateCartier.coeff_section | #[propext, Classical.choice, Quot.sound]
+MultivariateCartier | GovernedDiscovery.MultivariateCartier.rational_transition | #[propext, Classical.choice, Quot.sound]
+MultivariateCartier | GovernedDiscovery.MultivariateCartier.rational_transition._proof_1_1 | #[propext, Quot.sound]
+MultivariateCartier | GovernedDiscovery.MultivariateCartier.section_mul_expand | #[propext, Classical.choice, Quot.sound]
+MultivariateCartier | _private.MultivariateCartier.0.GovernedDiscovery.MultivariateCartier.extract_pair | #[propext, Classical.choice, Quot.sound]
+MultivariateCartier | _private.MultivariateCartier.0.GovernedDiscovery.MultivariateCartier.extract_pair._proof_1_1 | #[propext, Classical.choice, Quot.sound]
+MultivariateCartier | _private.MultivariateCartier.0.GovernedDiscovery.MultivariateCartier.scale_injective | #[propext, Classical.choice, Quot.sound]
+Transitive axiom allowlist passed for 37 project theorems.
+$ leanchecker -v MultivariateCartier
+replaying MultivariateCartier
+$ leanchecker -v CartierPrimePower
+replaying CartierPrimePower
+$ leanchecker -v CartierDigitMachine
+replaying CartierDigitMachine
+$ leanchecker -v FinitePolynomialBox
+replaying FinitePolynomialBox
+$ leanchecker -v FiniteCartierMachine
+replaying FiniteCartierMachine
+$ leanchecker -v CartierStateBound
+replaying CartierStateBound
+2026-11-28T03:19:09+00:00 | PASS | 6 modules independently replayed

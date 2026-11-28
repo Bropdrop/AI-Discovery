@@ -1,0 +1,12 @@
+Normalized evidence, derived by registry.py from studies/discovery-vi/dossiers/valuation-witnesses/verification/full-kernel.txt
+Original SHA-256 71095c939ff92341061190b2f6445275cdcf66eb1d77792cd1774ff8856695c7
+replaying HannaCoefficientValuation
+replaying A186997Arithmetic
+replaying A186997Dominance
+replaying A186997Series
+replaying A186997Ballot
+replaying A186997TailOrders
+replaying A186997DyadicPivot
+replaying A186997DyadicResolution
+replaying A186997PrimeCounterexamples
+PASS | 9 modules independently replayed

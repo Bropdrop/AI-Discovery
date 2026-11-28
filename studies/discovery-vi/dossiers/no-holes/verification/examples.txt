@@ -1,0 +1,7 @@
+m=6, degree=3, c=2, d=3, p=3, b=1, indices=[1, 4, 13, 40, 121], coefficients=[2, 2, 2, 2, 2]
+m=6, degree=9, c=2, d=3, p=3, b=1, indices=[1, 4, 13, 40, 121], coefficients=[2, 2, 2, 2, 2]
+m=15, degree=5, c=3, d=5, p=5, b=2, indices=[1, 6, 31, 156], coefficients=[3, 6, 12, 9]
+Boundary | the algebraic F2 series E=x+x^3 E^4 skips every even repunit length.
+Boundary | a constant driver is thin with finite support {1}.
+Boundary | P=2+Y modulo 8 has unbounded support at every positive index.
+PASS | finite source checks through index 360; the universal result is proved in Lean.

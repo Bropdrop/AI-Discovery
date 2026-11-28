@@ -1,0 +1,12 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+48d9dd4404dbc15604f1e05ee04a24f69be783c9d7fbe987537b042ecb9c575e  lean/MixedRepunitSupport.lean
+20e305ccde46b64e3b9efe8e9c281b99ceb2dec600972b072e68e75dfb37663f  lean/RepunitPrefixLimits.lean
+'GovernedDiscovery.RepunitPrefixLimits.base_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.RepunitPrefixLimits.first_off_repunit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.RepunitPrefixLimits.no_uniform_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying RepunitPrefixLimits
+'GovernedDiscovery.MixedRepunitSupport.exists_unique_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.MixedRepunitSupport.union_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.MixedRepunitSupport.solution_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying MixedRepunitSupport
+Both kernel replays passed.

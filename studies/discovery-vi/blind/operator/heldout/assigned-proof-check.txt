@@ -1,0 +1,63 @@
+18 decisive primary targets, 18 normalized-map theorem declarations.
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+'GovernedDiscovery.PolynomialRigidity.detects_multipliers_iff_regular' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GovernedDiscovery.PolynomialRigidity.first_difference_general' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GovernedDiscovery.PolynomialRigidity.first_discrepancy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.PolynomialRigidity.prefix_iff_of_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.PolynomialRigidity.rigidity_iff_of_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.PolynomialRigidity.first_discrepancy_at_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GovernedDiscovery.PolynomialRigidity.rigidity_at_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.PolynomialRigidity.gains_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.PolynomialRigidity.solution_equation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.PolynomialRigidity.existsUnique_pointed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.PolynomialRigidity.existsUnique_at_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.A363560.cubic_exists_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.A363560.septic_exists_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.A363560.original_to_canonical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.A363560.full_residues' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.BivariateRigidity.row_eliminant_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.BivariateRigidity.row_difference_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.BivariateRigidity.eliminant_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.BivariateRigidity.bivariate_difference_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GovernedDiscovery.BivariateRigidity.difference_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.BivariateRigidity.cleared_first_discrepancy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GovernedDiscovery.BivariateRigidity.cleared_equal_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.BivariateRigidity.row_first_discrepancy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.BivariateRigidity.bivariate_equal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.BivariateRigidity.polynomial_first_discrepancy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GovernedDiscovery.BivariateRigidity.polynomial_equal_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Source scan passed 19 modules.
+Transitive axiom allowlist passed for 127 project theorems.
+replaying PolynomialRigidity
+replaying PointedPolynomialExistence
+replaying PolynomialMapCertificate
+replaying A363560Source
+replaying BivariateEliminant
+replaying ClearedDiscrepancy
+replaying BivariateRigidity
+replaying BivariateMapCertificate
+replaying A817285Blind
+replaying A836949Blind
+replaying A839930Blind
+replaying A847202Blind
+replaying A857507Blind
+replaying A864392Blind
+replaying A867572Blind
+replaying A869314Blind
+replaying A882751Blind
+replaying A883023Blind
+replaying BlindUnivariate
+All 19 modules passed independent leanchecker replay.
+End-to-end proof verification wall seconds 175.514.

@@ -1,0 +1,6 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+f7886c04182e292cedb7e135ab09a486934f6ce997f3b913be4664933c1e5d94  ForeignSourcePrefix.lean
+'GovernedDiscovery.ForeignSourcePrefix.guard_covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.ForeignSourcePrefix.source_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ForeignSourcePrefix
+Kernel replay passed.

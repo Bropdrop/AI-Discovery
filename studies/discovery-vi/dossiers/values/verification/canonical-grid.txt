@@ -1,0 +1,9 @@
+m=1: 1 drivers, 1 distinct canonical solutions
+m=2: 16 drivers, 9 distinct canonical solutions
+m=3: 81 drivers, 55 distinct canonical solutions
+m=4: 256 drivers, 131 distinct canonical solutions
+m=5: 625 drivers, 501 distinct canonical solutions
+m=6: 1296 drivers, 495 distinct canonical solutions
+m=7: 2401 drivers, 2059 distinct canonical solutions
+m=8: 4096 drivers, 2067 distinct canonical solutions
+PASS 8772 drivers, 43860 first-discrepancy comparisons, 3454 noncanonical drivers
