@@ -1,0 +1,8 @@
+https://oeis.org/A222014
+%N G.f. satisfies: A(x) = Sum_{n>=0} n! * x^n * A(x)^(n^2) / Product_{k=1..n} (1 + k*x*A(x)^n).
+%C Compare the g.f. to the identities:
+%C (1) 1/(1-x) = Sum_{n>=0} n!*x^n / Product_{k=1..n} (1 + k*x).
+%C (2) C(x) = Sum_{n>=0} n!*x^n*C(x)^n / Product_{k=1..n} (1 + k*x*C(x)), where C(x) = 1 + x*C(x)^2 is the g.f. of the Catalan numbers (A000108).
+%C Conjecture: a(n) is odd iff n = 2^k - 1 for some k >= 0. - _Paul D. Hanna_, Dec 06 2024
+%O 0,3
+%A _Paul D. Hanna_, Feb 04 2013

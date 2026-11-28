@@ -1,0 +1,17 @@
+$ python3 -m unittest -v test_discover
+test_ambiguous_root (test_discover.DiscoveryTests.test_ambiguous_root) ... ok
+test_dilations_and_denominators (test_discover.DiscoveryTests.test_dilations_and_denominators) ... ok
+test_first_obstruction_by_independent_series_arithmetic (test_discover.DiscoveryTests.test_first_obstruction_by_independent_series_arithmetic) ... ok
+test_guarded_source (test_discover.DiscoveryTests.test_guarded_source) ... ok
+test_source_matches (test_discover.DiscoveryTests.test_source_matches) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.014s
+
+OK
+$ python3 replay_sample.py
+Sample replay matched both expected files byte for byte.
+A186997: simple root modulo two
+A368635: singular branch requiring review
+A393856: scaled-inverse equation recognized
+Interpreter: 3.12.14
