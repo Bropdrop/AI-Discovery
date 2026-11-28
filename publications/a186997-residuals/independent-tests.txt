@@ -1,0 +1,4 @@
+PASS | 1,024 exact dyadic residues from the source recurrence, n=1 through 1024.
+For each case the residue mod 2^(V+1) is 2^V, so an extra factor two fails.
+Wrong-sign witness: a3+C1=20 has order 2, while a3-C1=18 has order 1.
+Small cases: a1+C0=2; a4+8=112; a6+24=3840; a10+280=7581184.

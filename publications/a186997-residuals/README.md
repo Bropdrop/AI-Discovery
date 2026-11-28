@@ -20,3 +20,5 @@ The PDF build uses pdfLaTeX, the AMS article class, Latin Modern, microtype, geo
 ```
 
 The Python computation needs only the standard library. It compares Hanna’s original recurrence with Mathar’s D-finite recurrence for all coefficients through degree 256, checks 4,096 signed valuations through $h=2048$, and evaluates the tied-pair identity as an exact rational number at 99 indices. The theorem itself has a proof for every index in the manuscript. [Verification output](verification.txt) · [OEIS source of Mathar’s recurrence](https://github.com/oeis/oeisdata/blob/ba8580c292f2c51dd0dc3ae2f3ba052c7f17c7d3/seq/A186/A186997.seq)
+
+The source-level Lean theorem identifies the unique integer solution of Hanna’s quartic and proves both residual laws and nonvanishing for every positive index. Its 14-module closure passed an independent kernel replay and a transitive audit of 345 declarations. [Formal correspondence](formal-correspondence.md) · [Lean theorem](../../studies/discovery-v/lean/A186997SignedResolution.lean) · [Component transcript](full-kernel.txt)

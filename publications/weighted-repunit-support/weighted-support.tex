@@ -39,6 +39,16 @@ If every prime factor of $m$ divided $t$, then $m$ would divide a power of $t$. 
 
 Conversely, under the displayed conditions a repunit coefficient survives modulo $p$, hence modulo $m$. At every other index $n$ one has $n\ge2$, $p\mid F_n$ by Lemma \ref{gap}, and $u\mid t^n$. Their product is divisible by $pu=m$. This proves both directions.
 \end{proof}
+For comparison, Lagrange inversion gives $F_n=\binom{dn}{n}/((d-1)n+1)$. Thus for a nonzero integer weight and any prime $\ell$,
+\[
+ v_\ell([x^n]B)=n v_\ell(t)+v_\ell\binom{dn}{n}-v_\ell((d-1)n+1).
+\]
+This classical identity also gives an exact coefficient test at every prime power, including when the denominator is divisible by $\ell$. It has been checked directly from the original integer series by a division-free ballot recurrence. Combining it with Legendre's factorial formula yields the digit-sum identity
+\[
+ (\ell-1)\big(v_\ell([x^n]B)-n v_\ell(t)\big)
+ = s_\ell(n)+s_\ell((d-1)n+1)-s_\ell(dn)-1 .
+\]
+
 \section{The inverse problem for polynomial drivers}
 Let $K$ be a commutative ring with identity. For each $P\in K[y]$ there is a unique $S=xP(S)$, obtained successively by degree. If $T=xQ(T)$ and $P$ agrees with $Q$ below degree $j$, then
 \begin{equation}\label{discrepancy}
@@ -60,11 +70,13 @@ If instead $P(0)=c$ is a unit, put $S=cT$ and $Q(y)=c^{-1}P(cy)$. The support is
 \section{Boundaries and historical scope}
 With $(m,d,t)=(12,3,2)$ the support is precisely $0,1,4,13,\ldots$ for $B$. Replacing $12$ by $24$ produces an extra coefficient at degree two, since $t^2 F_2=12$. The condition on $u$ can equivalently be checked prime by prime by testing $2v_\ell(t)\ge v_\ell(u)$ for $\ell\mid u$. When $t$ is a unit it forces $u=1$. For the inverse problem the finite gap alone can only control the prefix of a driver with unrestricted degree. For instance $P=1+y^{d+1}$ gives the same gap as $P=1$ and disagrees in solution degree $d+2$ over any nonzero ring.
 
+The degree restriction also affects the all-index converse. Over $\Z/12\Z$, let $d=3$ and $P=1+8y^3+6y^{12}$. Modulo three, $P=1+2y^3$ and the positive ternary repunits are the exact support by Theorem \ref{poly}. Modulo four, the solution is $x+2x^{13}$, as direct substitution shows. Its support is contained in the positive ternary repunits since $13=1+3+3^2$. By the Chinese remainder theorem the solution modulo twelve still has precisely that support. Yet its degree-twelve driver cannot equal a cubic binomial. This establishes a genuine obstruction to removing the degree hypothesis.
+
 Lagrange inversion, coefficient triangularity and prime-power Frobenius are classical \cite{gessel}. St\u anic\u a's valuation theorem for generalized Catalan numbers already implies the prime-power forward support of Lemma \ref{gap} \cite{stanica}. The candidate contribution is the weighted classification over all residue rings and its bounded-degree inverse formulation. Our historical search found no earlier exact statement of that pair of equivalences. The result is an elementary synthesis of established arithmetic, and the available search record does not establish priority.
 \begin{thebibliography}{9}
 \bibitem{gessel} I. Gessel, Lagrange inversion, J. Combin. Theory Ser. A 144 (2016), 212--249, \href{https://arxiv.org/abs/1609.05988}{arXiv:1609.05988}.
-\bibitem{jos} H. Joris, C. Oestreicher and J. Steinig, The greatest common divisor of certain sets of binomial coefficients, J. Number Theory 21 (1985), \href{https://doi.org/10.1016/0022-314X(85)90013-7}{doi:10.1016/0022-314X(85)90013-7}.
+\bibitem{jos} H. Joris, C. Oestreicher and J. Steinig, The greatest common divisor of certain sets of binomial coefficients, J. Number Theory 21 (1985), 101--119, \href{https://doi.org/10.1016/0022-314X(85)90013-7}{doi:10.1016/0022-314X(85)90013-7}.
 \bibitem{ram} B. Ram, Common factors of $n!/m!(n-m)!$, J. Indian Math. Club 1 (1909), 39--43.
-\bibitem{stanica} P. St\u anic\u a, $p$-adic valuations of Catalan numbers, J. Number Theory 102 (2003), 22--43, \href{https://arxiv.org/abs/math/0010148}{arXiv:math/0010148}.
+\bibitem{stanica} P. St\u anic\u a, $pq$-Catalan numbers and squarefree binomial coefficients, J. Number Theory 100 (2003), 203--216, \href{https://arxiv.org/abs/math/0010148}{arXiv:math/0010148}.
 \end{thebibliography}
 \end{document}

@@ -1,0 +1,77 @@
+2026-11-28T02:26:54+00:00
+$ lean --version
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Source scan passed for 3 investigation modules.
+$ git rev-parse HEAD
+formal-conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+$ git rev-parse HEAD
+mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+$ git rev-parse HEAD
+plausible b7eb3304aeae834b12dda98993a37f6a41f6f0bb
+$ git rev-parse HEAD
+LeanSearchClient 5f4d51b81cbd3f6b32b156bfad9056621a040404
+$ git rev-parse HEAD
+importGraph 16f02aa7642864af59f1ff0e384a015994db9118
+$ git rev-parse HEAD
+proofwidgets 4be2e3d5087eeb272cf5a8853b8f9dd025ef5957
+$ git rev-parse HEAD
+aesop 3448c0bcc5ce01b2d1546e483ec3620e32df3d0e
+$ git rev-parse HEAD
+Qq 92c15be17b7caf78c2ad767ec40f89052d908d81
+$ git rev-parse HEAD
+batteries 4488d40d070b9700d4d5a6aa342f0d40c31b2a2d
+$ git rev-parse HEAD
+Cli 6130a47896ce867c6a4a55373441e59e565bad0f
+$ lake env printenv LEAN_PATH
+c0590938838c84e7bd66d001f0b2dc015a8f02d1ee08df32bf2baa7d70ed3d3d BivariateEliminant.lean
+$ lean -DwarningAsError=true -o /tmp/generalized-parity-vxis0ivr/BivariateEliminant.olean BivariateEliminant.lean
+'GovernedDiscovery.BivariateRigidity.row_eliminant_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.BivariateRigidity.row_difference_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.BivariateRigidity.eliminant_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.BivariateRigidity.bivariate_difference_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+cc06586e5b2eeffbaa94768b5acd71fa6a578ca9d9721f3c4a9357bc73fee4df ClearedDiscrepancy.lean
+$ lean -DwarningAsError=true -o /tmp/generalized-parity-vxis0ivr/ClearedDiscrepancy.olean ClearedDiscrepancy.lean
+'GovernedDiscovery.BivariateRigidity.difference_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.BivariateRigidity.cleared_first_discrepancy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GovernedDiscovery.BivariateRigidity.cleared_equal_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+709c5de226bfe7e4af44eda833fe07331199c61ea0dd8c098c669b46eccd347a BivariateRigidity.lean
+$ lean -DwarningAsError=true -o /tmp/generalized-parity-vxis0ivr/BivariateRigidity.olean BivariateRigidity.lean
+'GovernedDiscovery.BivariateRigidity.row_first_discrepancy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.BivariateRigidity.bivariate_equal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.BivariateRigidity.polynomial_first_discrepancy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GovernedDiscovery.BivariateRigidity.polynomial_equal_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+$ lean -DwarningAsError=true AuditAll.lean
+BivariateEliminant | GovernedDiscovery.BivariateRigidity.bivariate_difference_dvd | #[propext, Classical.choice, Quot.sound]
+BivariateEliminant | GovernedDiscovery.BivariateRigidity.eliminant_eval | #[propext, Classical.choice, Quot.sound]
+BivariateEliminant | GovernedDiscovery.BivariateRigidity.eval_eq_rowValue | #[propext, Classical.choice, Quot.sound]
+BivariateEliminant | GovernedDiscovery.BivariateRigidity.eval_eq_rowValue._proof_1_1 | #[propext, Classical.choice, Quot.sound]
+BivariateEliminant | GovernedDiscovery.BivariateRigidity.rowEliminant.eq_1 | #[propext, Classical.choice, Quot.sound]
+BivariateEliminant | GovernedDiscovery.BivariateRigidity.rowValue.eq_1 | #[propext, Classical.choice, Quot.sound]
+BivariateEliminant | GovernedDiscovery.BivariateRigidity.row_difference_dvd | #[propext, Classical.choice, Quot.sound]
+BivariateEliminant | GovernedDiscovery.BivariateRigidity.row_difference_dvd._simp_1_2 | #[propext, Quot.sound]
+BivariateEliminant | GovernedDiscovery.BivariateRigidity.row_eliminant_eval | #[propext, Classical.choice, Quot.sound]
+BivariateEliminant | GovernedDiscovery.BivariateRigidity.row_eliminant_eval._proof_1_3 | #[propext, Quot.sound]
+BivariateRigidity | GovernedDiscovery.BivariateRigidity.bivariate_equal | #[propext, Classical.choice, Quot.sound]
+BivariateRigidity | GovernedDiscovery.BivariateRigidity.polynomial_equal_iff | #[propext, Classical.choice, Quot.sound]
+BivariateRigidity | GovernedDiscovery.BivariateRigidity.polynomial_first_discrepancy | #[propext, Classical.choice, Quot.sound]
+BivariateRigidity | GovernedDiscovery.BivariateRigidity.row_equal_iff | #[propext, Classical.choice, Quot.sound]
+BivariateRigidity | GovernedDiscovery.BivariateRigidity.row_first_discrepancy | #[propext, Classical.choice, Quot.sound]
+ClearedDiscrepancy | GovernedDiscovery.BivariateRigidity.cleared_equal_iff | #[propext, Classical.choice, Quot.sound]
+ClearedDiscrepancy | GovernedDiscovery.BivariateRigidity.cleared_first_discrepancy | #[propext, Classical.choice, Quot.sound]
+ClearedDiscrepancy | GovernedDiscovery.BivariateRigidity.cleared_first_discrepancy._proof_1_1 | #[propext, Quot.sound]
+ClearedDiscrepancy | GovernedDiscovery.BivariateRigidity.difference_factor | #[propext, Classical.choice, Quot.sound]
+ClearedDiscrepancy | _private.ClearedDiscrepancy.0.GovernedDiscovery.BivariateRigidity.constant_eval | #[propext, Classical.choice, Quot.sound]
+Transitive axiom allowlist passed for 20 project theorems.
+$ leanchecker -v BivariateEliminant
+replaying BivariateEliminant
+$ leanchecker -v ClearedDiscrepancy
+replaying ClearedDiscrepancy
+$ leanchecker -v BivariateRigidity
+replaying BivariateRigidity
+2026-11-28T02:27:45+00:00 | PASS | 3 modules independently replayed

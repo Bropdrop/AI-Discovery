@@ -1,0 +1,16 @@
+PASS    3  releases/v0.1.0-rc.1/ASSETS.sha256
+PASS  136  releases/v0.1.0-rc.1/SHA256SUMS
+PASS    4  releases/v0.2.0-rc.1/ASSETS.sha256
+PASS  275  releases/v0.2.0-rc.1/SHA256SUMS
+PASS    2  reviews/v0.1.0-rc.1/SHA256SUMS
+PASS    3  reviews/v0.2.0-rc.1/SHA256SUMS
+PASS   17  publications/a186997/formal-package/SHA256SUMS
+PASS    6  publications/a186997/formal-package/upstream-sources.sha256
+PASS   24  studies/governed-discovery/governance/baseline-lean.sha256
+PASS    7  studies/discovery-iv/qualification/arithmetic-review/SHA256SUMS
+PASS   36  studies/discovery-iv/qualification/correspondence/SHA256SUMS
+PASS    6  studies/discovery-iv/qualification/lean-baseline/SHA256SUMS
+PASS    4  studies/discovery-iv/qualification/arithmetic-review/reviewed-inputs.sha256
+PASS   61  studies/discovery-iv/qualification/lean-baseline/public-61-sources.sha256
+PASS    9  studies/discovery-v/evidence/a368635/SHA256SUMS
+PASS 593 listed payload digests, including repeated historical attestations.

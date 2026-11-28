@@ -18,7 +18,7 @@ def main():
         root = Path(dest)
         proofs = root/"lean"
         proofs.mkdir()
-        for source in (BASE/"lean", HERE.parents[1]/"discovery-iv"/"lean", HERE.parent/"lean"):
+        for source in (BASE/"lean", HERE.parents[1]/"discovery-iv"/"lean", HERE.parent/"lean", HERE.parent/"catalog"/"lean"):
             for file in sorted(source.glob("*.lean")):
                 target = proofs/file.name
                 if target.exists():
