@@ -1,0 +1,16 @@
+README.md: OK
+Rule30Submission.lean: OK
+evidence/experiment.json: OK
+evidence/prior-art.json: OK
+evidence/provenance.json: OK
+evidence/replay-independent.log: OK
+evidence/replay-primary.log: OK
+evidence/source-receipts.json: OK
+evidence/submissions-index.json: OK
+evidence/verifier-environment.json: OK
+evidence/wolfram-check.json: OK
+experiment.py: OK
+replay.sh: OK
+primary 22 {'constants': 127, 'ok': True} full audit present
+independent 22 {'constants': 127, 'ok': True} full audit present
+manifest sha256 a5ef309ed4011ea5be023354de5c911273794fa308ef1cf45073b064c38a7cd7

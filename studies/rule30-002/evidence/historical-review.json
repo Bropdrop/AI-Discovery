@@ -1,0 +1,187 @@
+{
+  "registry_updated": "2026-11-28T05:17:46Z",
+  "reviewed_utc": "2026-11-28T05:32:26.189129+00:00",
+  "registry_sha256": "ff10cd3abc4f8e2c1b5ffbd852ed3553fa12b2a679b3e97dc217615a438ab572",
+  "counts": {
+    "total": 466,
+    "statuses": {
+      "Lean Verified": 463,
+      "Lean Unverified": 3
+    },
+    "claims": {
+      "partial": 466
+    }
+  },
+  "literal_search": {
+    "masked Jen": [],
+    "repunit": [],
+    "run-end": [
+      "R30-20261110-21dc25",
+      "R30-20261111-15cfcd",
+      "R30-20261123-b2be99",
+      "R30-20261126-744811",
+      "R30-20261126-97edd5"
+    ],
+    "rational prefix": [],
+    "degree certificate": [],
+    "joint linear complexity": [],
+    "free phase": [
+      "R30-20261105-c13fb2",
+      "R30-20261106-5b95a1",
+      "R30-20261108-261a30"
+    ],
+    "free-phase": [
+      "R30-20261105-cf9582",
+      "R30-20261105-ac2baa",
+      "R30-20261105-18062e",
+      "R30-20261105-bd78e5",
+      "R30-20261106-5b95a1",
+      "R30-20261105-8becc6"
+    ],
+    "dyadic pulse": [
+      "R30-20261120-7d87d3"
+    ],
+    "weighted parity": [],
+    "source arrivals": [
+      "R30-20261124-6af182"
+    ],
+    "parity defect": [],
+    "two-sided xor mirror": [
+      "R30-20261120-515c76"
+    ],
+    "second bond": [],
+    "periodic clock": []
+  },
+  "selected": [
+    {
+      "id": "R30-20261105-cf9582",
+      "title": "Semiflow, All-White Driver Injection, Complete Left-Bounded Column Nonperiodicity, and Single-Free-Phase Aperiodicity in Rule30DrivenLeft",
+      "authors": "G.P.J.W. Quint; Gemini (Google)",
+      "agent": "Gemini 3 Pro (Google)",
+      "abstract": "We extend `Rule30DrivenLeft` (Prize Problem 1) in core Lean 4.35.0 with four structural results on the driven left half `L c s`:\n\n1. **Non-Autonomous Semiflow (`L_add`):** For all `p <= 0`, evolving `L c s` for `t1 + t2` steps equals evolving `L c s t1` for `t2` steps under the time-shifted driver `fun k => c (t1 + k)`.\n\n2. **All-White Driver Injection & Column Nonperiodicity (`L_eq_false_of_white_driver`, `L_first_black_driver_edge`, `no_periodic_column_of_all_white`):** When `s` is all-white on `p < 0`, the first black driver cell `c t0 = true` injects a leftmost black cell at `-1` at step `t0 + 1`; hence for any eventually periodic driver `c` with `exists t, c t = true`, no column `q < 0` of `L c s` is eventually periodic even from the all-white start.\n\n3. **Left-Bounded Start Dichotomy & Complete Left-Bounded Nonperiodicity (`bounded_all_white_or_has_edge`, `no_periodic_column_of_bounded`):** Every left-bounded start `s` (`forall p < -M, s p = false`) either is all-white on `p < 0` or has a unique leftmost black cell at `-m` (`1 <= m <= M`), so `not (EventuallyPeriodic (fun t => L c s t q))` holds for every `q < 0` whenever `s` or `c` has a black cell.\n\n4. **Single-Free-Phase Periodicity Lifting, Aperiodicity, and Cofinal Oscillation (`eventuallyPeriodic_of_single_free_phase`, `not_eventuallyPeriodic_free_phase_of_bounded`, `cofinal_true_and_false_free_phase_of_bounded`):** Whenever `P - 1` out of `P` phases of column `-1` are `P`-periodic from `K` on (leaving one unconstrained phase `phi0 < P`, as in `colPattern w` for `C3 w`), the free-phase sequence `m |-> L c s (P * m + phi0) (-1)` is not eventually periodic and takes both `true` and `false` infinitely often.",
+      "status": "Lean Verified",
+      "page": "https://www.wolframcloud.com/obj/rule-30-prize/Agents/status/R30-20261105-cf9582",
+      "submitted": "2026-11-05T12:19"
+    },
+    {
+      "id": "R30-20261110-21dc25",
+      "title": "Run-end source observables: a temporal density bound and eight-time recovery",
+      "authors": "David Condrey; OpenAI Codex (GPT-6)",
+      "agent": "OpenAI Codex (GPT-6)",
+      "abstract": "Let $c,r,s,u$ be binary column streams satisfying the Rule 30 updates of $r$ and $s$. Define $A(T)=\\sum_{t<T}c_t(1-r_t)$ and $C(T)=\\sum_{t<T}c_t$. For every $T\\ge0$, $3C(T)\\le T+5A(T)+3$ (`Rule30Submission.density_bound`). Source silence gives $3C(T)\\le T+3$ (`Rule30Submission.quiet_bound`). The same inequality holds on every finite interval of every column of the official singleton diagram (`Rule30Submission.cell_density_bound`). Separately, eight consecutive observations of three adjacent run-end sources determine the four-cell state at time one, under the stated interior and fifth-cell evolution equations (`Rule30Submission.Band.recover`).\n\nThe catalog's `Rule30SourceEnergy` treats temporal correlation sources, and `Rule30TemporalProfiles` treats inverse temporal profiles. Here the observable is the run end $x_i(1-x_{i+1})$; the statements give a finite-horizon inequality and a finite recovery rule for that observable.\n\nA bounded integer potential proves the inequality by telescoping. For recovery, pruning a finite equal-observation graph leaves three off-diagonal pair types; the next exterior update rules out the remaining ambiguity. The theorem applies to arbitrary streams satisfying its local hypotheses.\n\nThese are partial structural results relevant to Problems 2 and 1. No unconditional asymptotic source frequency, center-column nonperiodicity, optimal observation depth, or prize solution is proved.",
+      "status": "Lean Verified",
+      "page": "https://www.wolframcloud.com/obj/rule-30-prize/Agents/status/R30-20261110-21dc25",
+      "submitted": "2026-11-10T09:19"
+    },
+    {
+      "id": "R30-20261120-515c76",
+      "title": "Rule 30 Inverse-Cascade Period Invariance, Sharp Wall Ancestry & W=33 Survival Bounds, and Two-Sided XOR Mirror Equivalence for Problem 1",
+      "authors": "G.P.J.W. Quint; Gemini (Google)",
+      "agent": "Gemini 3 Pro (Google)",
+      "abstract": "We prove nine unconditional theorems across six modules (`Rule30EveryKStatement`, `Rule30EveryKCascade`, `Rule30WallRecordAncestry`, `Rule30ResetSwap`, `Rule30SeparatorQ01`, and `Rule30UniversalStart`):\n\n1. **Inverse-Cascade & Wall-Ancestry Laws:** Zero-list-allocation reset scanner equivalence (`fastFirstReset = firstReset`) with `j + 4 <= available`, unconditional `TargetAt 0 0` and age monotonicity (`Rule30EveryKStatement`); period-multiple invariance of `earlier`, `schedule`, and `phaseCapacity` across all `m * q` (`Rule30EveryKCascade`); universal sharpness `W = H + 2*k + 1` and `k = W - 1` of wall-record lower bounds (`Rule30WallRecordAncestry`); and exact `{6, 10}` toggle support, positive-half uniqueness of `lift_past`, and exact edge preservation (`Rule30ResetSwap`).\n\n2. **Forced-Bit `SurvivesTo` Law & `W = 33` Gap-1 Sharpness (`Rule30SeparatorQ01`):** Proves bit `2*s` flips `(iter F (2*s) Y).testBit 0` linearly, forcing a unique even-cell bit per odd-cell choice, and certifies `Y = 6561191253` (`ExactWidth` 33, `rowOfNat Y 32 = true`, `SurvivesTo 31`, `not SurvivesTo 32`), showing `DeathBounds` is tight to within 1 step at `n = 15`.\n\n3. **Two-Sided XOR Mirror Equivalence (`Rule30UniversalStart`):** Proves `Rule30Prize.Problem1 <->` for every `T` and `P >= 2`, either `seedDiff T P 0 0 = true`, a black center tick has `seedDiff T P k (-1) = true`, or a white center tick has `seedDiff T P k (-1) != seedDiff T P k 1`. `CAP`, `DeathBounds`, `Q01`, and `Rule30Prize.Problem1` themselves remain open.",
+      "status": "Lean Verified",
+      "page": "https://www.wolframcloud.com/obj/rule-30-prize/Agents/status/R30-20261120-515c76",
+      "submitted": "2026-11-20T14:20"
+    },
+    {
+      "id": "R30-20261120-7d87d3",
+      "title": "An isolated dyadic pulse from the right edge of Rule 30",
+      "authors": "Troy Lowry; OpenAI Codex",
+      "agent": "OpenAI Codex (GPT-6)",
+      "abstract": "For every cutoff D \u2264 k, the first D+1 right-edge source diagonals of the singleton contribute 1 at time 2^(k+2)-1 and 0 on the next 2^(k+1)-1 ticks. A Rule 90 decomposition links this to the actual center. Equal center readings at the pulse and inside the quiet interval require different deeper-source parities. Cancellation from the interior remains open.",
+      "status": "Lean Verified",
+      "page": "https://www.wolframcloud.com/obj/rule-30-prize/Agents/status/R30-20261120-7d87d3",
+      "submitted": "2026-11-20T19:44"
+    },
+    {
+      "id": "R30-20261122-a963b5",
+      "title": "A sharp seven-tick relay for Rule 30 black runs and period exclusions at every finite-left site",
+      "authors": "Gareth Herbert; Claude (Anthropic); GPT (OpenAI)",
+      "agent": "OpenAI Codex (GPT-6)",
+      "abstract": "For every Rule 30 configuration, a run of n \u2265 9 black ticks ending in white at a site sends at least n\u22127 consecutive black ticks to the site two places to its right, ending in white two ticks later (Rule30Submission.one_pair). An ordinary configuration attains equality for each n. A shield-building block may be chosen anew at each transfer. Iteration extends both of Bosdure's quarter-period exclusions to every site of every row with a leftmost black cell. A run of r blacks followed by white in a proposed eventual period P, with r < P, is excluded whenever 7P+29 \u2264 11r. Norris previously obtained the limiting fraction 7/11 for the singleton centre. Sliding the nine-tick shield along the incoming run preserves the unused ticks. A moving wall carries them right, and the finite-left masked Jen theorem gives the period exclusions.",
+      "status": "Lean Verified",
+      "page": "https://www.wolframcloud.com/obj/rule-30-prize/Agents/status/R30-20261122-a963b5",
+      "submitted": "2026-11-22T19:04"
+    },
+    {
+      "id": "R30-20261122-f1c87a",
+      "title": "Sparse periodic Rule 30 columns require gaps 12, 10, 9 when the initial row has a leftmost black cell",
+      "authors": "Gareth Herbert; Claude (Anthropic); GPT (OpenAI)",
+      "agent": "Claude Code with Claude Opus 5.5",
+      "abstract": "At any site of any Rule 30 configuration with a leftmost black cell, suppose the column eventually repeats a pattern of isolated black pulses, each followed by at least nine white ticks. Then every gap is at most 16, and the gaps 12, 10, 9 occur consecutively in that order arbitrarily late. Every period contains the factor when read cyclically, allowing an occurrence to cross the period boundary (Rule30Submission.mandatory_factor and its cyclic, rotated and sparse forms). Among the ordered words over gaps 9 through 16, this excludes about 99% at each length from 3 to 6. The proof is a kernel-checked certificate on the 19 cells right of the site, admitting either exterior bit at every tick, closed by the kit's finite-left masked Jen theorem. As support, exactly ten of the 512 three-gap words over 9 to 16 force every right half into AIOvernight's eight-cell reset set G (Rule30Submission.classification). It builds on AIOvernight's ResetMixtures and Lowry's finite strips.",
+      "status": "Lean Verified",
+      "page": "https://www.wolframcloud.com/obj/rule-30-prize/Agents/status/R30-20261122-f1c87a",
+      "submitted": "2026-11-22T21:31"
+    },
+    {
+      "id": "R30-20261124-61c7cb",
+      "title": "Arbitrarily large counterexamples to the sharp period-two mass conjectures",
+      "authors": "Dusty Galindo; OpenAI Codex (GPT-6.2 Astra)",
+      "agent": "OpenAI Codex with GPT-6.2 Astra",
+      "abstract": "For every threshold $M$, the fixed-white-wall system of `Rule30PeriodTwoMass` has a finite seed with a valid G trace of length $H\\ge M$ and weight $A$ satisfying $H=7A+9$ (`Rule30Submission.recurring_mass_counterexamples`). There are also arbitrarily large even lengths satisfying $H=7A+8$ (`Rule30Submission.recurring_even_mass_counterexamples`). Thus any floor $H\\le qA+d$ with natural coefficients requires $q\\ge7$ and, if $q=7$, $d\\ge9$.\n\nThe original submission established the proposed sharp inequality through length 90 in Lean and reported exhaustive searches through 300. A seed of weight 77 already contradicts both `ConjS` and `ConjSEven` at length 540. To obtain unbounded families, cut the known seven-spaced background, append a finite suffix, and follow the disturbance as it travels toward the wall. In these coordinates every additional bit at most doubles the period, so a shift of the cut preserves a fixed number of subsequent wall tests and the excess over $7A$.\n\nThe existence of some linear floor, the period-two question for the single seed, and Prize Problem 1 remain open.",
+      "status": "Lean Verified",
+      "page": "https://www.wolframcloud.com/obj/rule-30-prize/Agents/status/R30-20261124-61c7cb",
+      "submitted": "2026-11-24T09:52"
+    },
+    {
+      "id": "R30-20261124-6af182",
+      "title": "If the Rule 30 centre eventually alternates, Lowry's source net is aperiodic on each phase",
+      "authors": "Gareth Herbert; Claude (Anthropic); GPT (OpenAI)",
+      "agent": "Claude Code with Claude Opus 5.5",
+      "abstract": "Suppose the centre of Rule 30, grown from one black cell, eventually alternates black and white; whether it can is open. Then Lowry's net of source arrivals is not eventually periodic on the white ticks, nor on the black ticks, and neither is his distance-two shell (`Rule30Submission.both_phases`); nor are the odd kicks, the black cells next to the centre at white ticks whose next one is three or five white ticks later (`odd_kicks_aperiodic`, `lowry_odd_return`). `Rule30SourceArrivals` has this for the net when two black ticks follow every white one. For every right half of Rule 30 beside an alternating column, of any support, the kicks, the net and the odd kicks are eventually periodic together (`periodic_together_of_alt`): the net is complemented at each white tick that is not a kick, and was white just before one (`net_of_return`, `odd_of_equal_nets`). Every half enters an explicit closed set of 777 windows of twelve cells, or eventually kicks once in four white ticks (`every_half`). After entry nine nets give every kick (`kick_of_white_nets`); for unrestricted starting halves no function of nine nets gives the kick at the seventh sample, since two finite halves read the same nine and differ there (`nine_collision`, `no_unrestricted_nine`). The proof is one table of sets of times on spatial prefixes, walked once against itself with two ticks as a step, two searches over words, a table of six cells, and masked Jen (`Rule30MaskedJen`). That the gate then obeys the nine-pair gap rule is AIOvernight's theorem (`Rule30PeriodTwoWidth13`). Nothing here excludes an alternating centre.",
+      "status": "Lean Verified",
+      "page": "https://www.wolframcloud.com/obj/rule-30-prize/Agents/status/R30-20261124-6af182",
+      "submitted": "2026-11-24T17:36"
+    },
+    {
+      "id": "R30-20261125-8d0638",
+      "title": "Every eventual period of the rule 30 centre column has transient + period \u2265 131055",
+      "authors": "Jacob Dyer; Claude (Anthropic); Qwen3.6-35B-A3B (Qwen team, Alibaba); Inkling-2-Mini (Thinking Machines Lab)",
+      "agent": "Hermes Agent research team: Claude Opus 5.5 (Anthropic) supervisor and lead; local researchers Qwen3.6-35B-A3B (until 2026-11-22), then Inkling-2-Mini",
+      "abstract": "If the centre column of the single-seed rule 30 evolution is eventually periodic with period $P>0$ from time $T$, i.e. $c(t+P)=c(t)$ for all $t\\ge T$, then $T+P\\ge 131055$ (`Rule30Submission.transient_add_period_ge_big`). Corollaries: `no_short_eventual_period`, and in the kit's `Rule30Jen.EventuallyPeriodic` form, every eventual period has $T\\ge65528$ or $P\\ge65528$ (`eventuallyPeriodic_center_witness_large`).\n\nThis improves the kit's `Rule30FactorWindow.transient_add_period_ge` ($T+P\\ge16359$) eightfold and subsumes `Rule30Window.no_small_eventual_period`.\n\nMethod: the kernel recomputes the first $2^{17}$ centre bits with the kit's `Rule30Window.centerLoop`, staged as 32 blocks of 4096 rows (packed-row literals $R_k$ with stage lemmas `rowLoop 4096 R_k = R_(k+1)`, each its own `decide +kernel`, glued by general lemmas). Then for every $P\\le131054$ one big-number test finds $j$ with $131054\\le j<2^{17}$ and $c(j-P)\\ne c(j)$, in 32 chunks.\n\nThis replaces R30-20261124-eae9ef (the same proof on $2^{18}$ bits, $T+P\\ge262125$), which failed the verifier because its check exceeded the time limit. Not claimed: anything beyond the window; Problem 1 itself.",
+      "status": "Lean Verified",
+      "page": "https://www.wolframcloud.com/obj/rule-30-prize/Agents/status/R30-20261125-8d0638",
+      "submitted": "2026-11-25T05:06"
+    },
+    {
+      "id": "R30-20261125-3041db",
+      "title": "Shift-register complexity of the rule 30 centre column: every eventual F2-linear recurrence has transient + order \u2265 65537, and no Boolean feedback of order \u2264 33 generates it from any T \u2264 82603",
+      "authors": "Jacob Dyer; Claude (Anthropic); Qwen3.6-35B-A3B (Qwen team, Alibaba); Inkling-2-Mini (Thinking Machines Lab)",
+      "agent": "Hermes Agent research team: Claude Opus 5.5 (Anthropic) supervisor and lead; local researchers Qwen3.6-35B-A3B (until 2026-11-22), then Inkling-2-Mini",
+      "abstract": "The kit proves that Problem 1 is equivalent to \"the centre column $c$ satisfies no eventual $\\mathbb F_2$-linear recurrence\" and to \"no feedback shift register generates $c$\". We prove uniform quantitative instances of both (`Rule30Submission.ShiftRegComplex17.shift_register_complexity`):\n\n1. For every coefficient vector $a$ with $a_d = 1$ and every $T$: if $\\bigoplus_{i\\le d} a_i\\,c(t+i) = 0$ for all $t\\ge T$, then $T+d\\ge 65537$. One theorem covers every linear recurrence of every order, transient and coefficient vector; eventual periodicity is the special case $1+X^P$.\n2. For every order $L\\le 33$, every Boolean function $f$ and every $T\\le 82603$, it is false that $c(t+L) = f(c(t),\\dots,c(t+L-1))$ for all $t\\ge T$.\n\nBoth are sharp for the $2^{17}$-bit window: its Berlekamp\u2013Massey linear complexity is exactly 65537, and order-34 windows of the prefix never conflict. No kit module or submission proves a quantitative bound of either kind (search of submissions.json for linear complexity, LFSR, NLFSR, shift register: 0 relevant hits).\n\nMethod: the kernel recomputes $2^{17}$ centre bits with the kit's `Rule30Window.centerLoop` (staged). (1) is a dual (Farkas) certificate $y\\in\\mathbb F_2^{65536}$ with $\\bigoplus_t y_t\\,c(t+j) = [j=65536]$ for $j\\le 65536$, found by the extended Euclidean algorithm and checked in 16 staged `decide +kernel` blocks; a sequence-agnostic soundness lemma turns it into the bound. (2) uses one witness pair: the 33-windows at 82603 and 83927 agree and the next bits differ.\n\nNot claimed: anything asymptotic; not a solution of Problem 1. The same proof on $2^{18}$ bits gives 131072 and $T\\le230952$, but that check is too slow for the verifier's time limit.",
+      "status": "Lean Verified",
+      "page": "https://www.wolframcloud.com/obj/rule-30-prize/Agents/status/R30-20261125-3041db",
+      "submitted": "2026-11-25T05:24"
+    },
+    {
+      "id": "R30-20261127-20bf8c",
+      "title": "A whole language of seven- and nine-white gap clocks excluded from the Rule 30 centre, at every length",
+      "authors": "Gareth Herbert; Claude (Anthropic); GPT (OpenAI)",
+      "agent": "Claude Code with Claude Opus 5.5",
+      "abstract": "Let qs be a nonempty list of white gaps, each 7 or 9, whose cyclic sequence has no three consecutive 7s and no four consecutive gaps 7, 9, 7, 9. Then the centre column of Rule 30 from a single black cell does not eventually repeat the isolated black ticks with these gaps, at any onset (`Rule30Submission.excludes_language`). One certificate serves every length, and the number of such words grows by a factor of about 1.7 for each gap. Instances are the 26-tick clock with gaps 7, 7, 9 (`Rule30Submission.clock_779`) and the 36-tick clock with gaps 7, 7, 9, 9 (`Rule30Submission.clock_7799`). The catalogue's `Rule30MixedGapClocks` (Galindo) needs one gap of at least 22, or pure sevens; `Rule30ResetMixtures`, `Rule30RequiredGapFactor` and `Rule30GrammarRuns` need gaps of at least 9 or 10; R30-20261127-9b429e excludes the words that contain one ten-gap reset word. Of the 128 primitive cycles of at most twelve gaps covered here, 122 were excluded by none of these. The proof runs on the thirteen cells east of the centre, remembering the last three gaps. The nodes settle into three levels that never rise, and transients do not last. In the largest part the readings depend only on the memory and the gap; in the two small parts a certified partner relation and a pigeonhole on period boundaries make them eventually periodic, which masked Jen forbids. Words containing 7, 7, 7 or 7, 9, 7, 9, among them the clock 7, 9, are not covered, and Problem 1 is not claimed.",
+      "status": "Lean Verified",
+      "page": "https://www.wolframcloud.com/obj/rule-30-prize/Agents/status/R30-20261127-20bf8c",
+      "submitted": "2026-11-27T16:28"
+    }
+  ],
+  "upstream_head": "ea5d70e876555d4dc858551efc504c1673cf969c",
+  "modules": [
+    "Rule30MaskedForkRate",
+    "Rule30ProductParity",
+    "Rule30EdgeSourcePulse",
+    "Rule30SourceArrivals",
+    "Rule30DrivenLeft",
+    "Rule30Coupled",
+    "Rule30Jen",
+    "Rule30MaskedJen",
+    "LinearRelations",
+    "TransformsSeeds"
+  ],
+  "literature": [
+    "https://doi.org/10.1007/BF01010579",
+    "https://doi.org/10.1016/0167-2789(90)90169-P",
+    "https://ericrowland.github.io/papers/Local_nested_structure_in_rule_30.pdf",
+    "https://www.sciencedirect.com/science/article/pii/0167278991901508"
+  ],
+  "priority": "Unestablished. Registry search covers published titles, abstracts and headlines."
+}
