@@ -1,0 +1,23 @@
+# RULE30-018 · Protected asymmetry in long source blocks
+
+Fix any starting age $A$ and any minimum depth. There are a larger depth $h>2A$ and a stride $q=2^k>h$ such that, for every positive multiple $n=mq$, the actual source block reads one at $h-(A+n)$ and zero at its reflection. The block consists of the emissions from age $A$ through $A+n-1$, transported to age $A+n$ by the additive operator $L$. At those two moving coordinates every subsequent full stride contributes zero net correction. When the block is read at the fixed center under further additive evolution, even its lag-$P$ difference is nonperiodic for **every** $P>0$. [Lean source](Blocks.lean)
+
+Choose an eventually black left diagonal at depth $h$ beyond twice the starting age and the requested minimum. Choose $q$ beyond the settling time and divisible by $2^h$. At every positive stride endpoint, the older row is black on the left diagonal; on the right the dyadic clock repeats $R_h(A)=0$. The characteristic-two identity $L^q z(x)=z(x-q)+z(x)+z(x+q)$ copies the first $q$ sites at each expanding edge under additive transport. At depth $h$ both copied inputs from the original row are zero, since $h>2A$. Subtraction leaves the two claimed source-block bits. Applying the same copying identity between later endpoints shows that each subsequent full block adds zero at the two carried coordinates. This gives a composition law without computing the stride. [Official black-diagonal theorem](https://github.com/WolframInstitute/Rule30PrizeKit/blob/6289b3b984d26df4885564eced98164cad388bd2/lean/Ruliology/CellularAutomata/Rule30LeftUnbounded.lean) · [Official right-diagonal periods](https://github.com/WolframInstitute/Rule30PrizeKit/blob/6289b3b984d26df4885564eced98164cad388bd2/lean/Ruliology/CellularAutomata/Rule30RightPeriods.lean)
+
+RULE30-017 shows that a finite asymmetric field has nonperiodic additive center trace. If its lag-$P$ difference were periodic with period $b$ after some onset, summing $b$ consecutive lag-$P$ differences at spacing $P$ would make the lag-$bP$ difference $b$-periodic there. Repeating after $bP$ would make the trace itself periodic with period $2bP$. This proves the stationary-center assertion. It also applies to the XOR of two continuing source sums with different starts and the same end age, since exactly their common emissions cancel. [Parent theorem](../rule30-017/SourceMemory.lean)
+
+## Source births and an actual silent block
+
+Writing $a,b,c,d$ for four consecutive bits, the next source on the middle bond is $[a+(b\lor c)][b+(c\lor d)]$, with addition modulo two. It is one precisely on the words 0010, 0011, 0100 and 1001. In particular, a new source requires both the previous source at that site and the one immediately west to be zero. For any nonempty finite source row whose last black bond is at $r$, its linear image has a one at $r+1$, where the next actual emission is prohibited. This rules out the artificial two-tick field reset.
+
+The genuine emissions at ages 6 and 7 nevertheless have a combined fixed-center contribution of zero for every future tick. At age 8 their packet is black exactly on $[-6,-2]$ and $[2,6]$. The five reflected pairs cancel at the center forever by symmetry of $L$. Lean checks the exact packet on all integer sites, proves reflection preservation, and proves infinite silence. In pure Rule 150 the quadratic forcing term is absent, and a symmetric singleton retains its black center. [Earlier artificial reset and additive controls](../rule30-017/README.md)
+
+## Applying the period assumption
+
+Write $N_B(t)$ for all emissions from age $B$ up to age $B+t$, excluding the end age. Under center agreement at $B+t$ and $B+t+P$ the two lag-$P$ signals are equal:
+$$
+\Delta_P N_B(t,0)=\Delta_P [L^t N_0(B)](0).
+$$
+The homogeneous singleton term has constant center and disappears. Also $Q_{-1}(t)=c(t)(1-c(t+1))$, so the directly western bond has zero lag difference throughout a periodic tail. Taking $B$ to be a sufficiently late stride endpoint forces the right side to be nonperiodic. No proof excludes the remaining live emissions from reproducing this entire prescribed signal. The protected moving coordinates and the known center readout of a completed block do not resolve that final cancellation.
+
+David Boyd (GitHub Bropdrop) directed the research. OpenAI Codex derived and formalized the results. Run `bash replay.sh /path/to/Rule30PrizeKit` using a revision listed in the script. Both same-host checkouts passed the official partial checker, standalone kernel replay, and full local transitive axiom audit under Lean 4.35.0. The prize theorem was not obtained. [Records](evidence/) · [SHA-256 manifest](SHA256SUMS)
