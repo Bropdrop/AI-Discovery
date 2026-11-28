@@ -1,0 +1,25 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+0df444a360eaa60ab8c11dca51a86af692955474
+e1a023e3609e60298cf585612f85fe97fc492e18847e1d059e543cd39c7bc362  UnitConstantNormalization.lean
+'GovernedDiscovery.UnitConstantNormalization.normalized_coeff_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GovernedDiscovery.UnitConstantNormalization.normalized_natDegree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GovernedDiscovery.UnitConstantNormalization.fixed_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GovernedDiscovery.UnitConstantNormalization.scaled_support_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GovernedDiscovery.UnitConstantNormalization.normalized_inverse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+replaying UnitConstantNormalization
+678d1a94abb9395c88156f2303125f89dde2241d41a8a36963eea5d65b05f79b  ZeroDivisorDrivers.lean
+'GovernedDiscovery.ZeroDivisorDrivers.equal_infinite_series_mod_six' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GovernedDiscovery.ZeroDivisorDrivers.constant_collapse_mod_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+replaying ZeroDivisorDrivers

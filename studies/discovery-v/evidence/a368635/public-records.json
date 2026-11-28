@@ -1,0 +1,450 @@
+{
+  "capture_end_utc": "2026-11-28T02:20:38.673834+00:00",
+  "capture_start_utc": "2026-11-28T02:20:36.209286+00:00",
+  "expected_head_sha": "abe5555c9f19c3b852155c0c32a8862db3f0c86a",
+  "problem": "oeis-a368635",
+  "records": {
+    "approved_statement": {
+      "git_blob_sha1": "d736d676ce53372fc42e3e4d10cd86fdd36ce426",
+      "http": 200,
+      "sha256": "e22c86871ed74ef6bb1097a3c136c03277aaec80bfa8cf7d7f4ce09d6649ccbf",
+      "url": "https://raw.githubusercontent.com/GuillaumeBAUD-coder/open-math-agents/8b47bd08ee55e8dc8d4465721377f97e2c640736/statements/oeis-a368635.lean"
+    },
+    "artifacts": {
+      "http": 200,
+      "record": [
+        {
+          "archive_download_url": "https://api.github.com/repos/GuillaumeBAUD-coder/open-math-agents/actions/artifacts/15242827246/zip",
+          "created_at": "2026-11-28T01:56:35Z",
+          "digest": "sha256:d6af116f2461a3ba7f6954847d9abda280626a59d2da42a946d752d836a78737",
+          "expired": false,
+          "expires_at": "2027-02-26T00:25:01Z",
+          "id": 15242827246,
+          "name": "verdict",
+          "size_in_bytes": 491,
+          "url": "https://api.github.com/repos/GuillaumeBAUD-coder/open-math-agents/actions/artifacts/15242827246"
+        }
+      ],
+      "response_sha256": "fb87499d67692e5c1294e423f6ca394d1872ff4d523e64843d4e7468dad56320",
+      "url": "https://api.github.com/repos/GuillaumeBAUD-coder/open-math-agents/actions/runs/46087756623/artifacts"
+    },
+    "catalog_detail": {
+      "http": 200,
+      "record": {
+        "category": "unformalized",
+        "decl": "OMA.S_oeis_a368635.main",
+        "file": "",
+        "id": "oeis-a368635",
+        "kind": "open",
+        "lean": "",
+        "proofFile": "proofs/oeis-a368635.lean",
+        "solution": null,
+        "statement": "Conjecture: a(n) is odd when n = 2^k - 1 for k >= 0, and even elsewhere.",
+        "title": "A368635: Expansion of g.f. A(x) satisfying A(x) = 1 + 3*x*A(x)^2 - 2*x*A(-x)^2.",
+        "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53"
+      },
+      "response_sha256": "90641ca6cc3310323b73f4250b90781c05c341db1ad13ee18ca6eb1b90f9b1bd",
+      "url": "https://lefttosolve.com/api/problems/oeis-a368635"
+    },
+    "catalog_exact": {
+      "http": 200,
+      "record": {
+        "items": [
+          {
+            "id": "oeis-a368635",
+            "kind": "open",
+            "solved": false,
+            "source": "OEIS conjectures (not formalized)",
+            "title": "A368635: Expansion of g.f. A(x) satisfying A(x) = 1 + 3*x*A(x)^2 - 2*x*A(-x)^2."
+          }
+        ],
+        "total": 1
+      },
+      "response_sha256": "b6268b6591d1aa915bf460bb2d66047378d12531d278b5c28deee28374de7509",
+      "url": "https://lefttosolve.com/api/problems?q=oeis-a368635&limit=1"
+    },
+    "comments": {
+      "http": 200,
+      "record": [
+        {
+          "account": "chatgpt-codex-connector[bot]",
+          "comment_kind": "automated_code_review",
+          "created_at": "2026-11-28T00:25:05Z",
+          "excerpt": ": ✅ Completed",
+          "updated_at": "2026-11-28T00:26:35Z",
+          "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/15924#issuecomment-7230895257"
+        }
+      ],
+      "response_sha256": "ed96498a92ad5b7417c82e83a5b9817846c26d3055972728b6fe0f4ef58447f6",
+      "url": "https://api.github.com/repos/GuillaumeBAUD-coder/open-math-agents/issues/15924/comments?per_page=100"
+    },
+    "commits": {
+      "http": 200,
+      "record": [
+        {
+          "author_account": "Bropdrop",
+          "author_name": "Bropdrop",
+          "committed_at": "2026-11-28T00:24:06Z",
+          "message": "Prove the coefficient parity of OEIS A368635",
+          "sha": "abe5555c9f19c3b852155c0c32a8862db3f0c86a"
+        }
+      ],
+      "response_sha256": "ad8c14ac84f5782ff34e586dbf7155a971e9967456138ee4db9bd3a8b6e920cd",
+      "url": "https://api.github.com/repos/GuillaumeBAUD-coder/open-math-agents/pulls/15924/commits"
+    },
+    "credit_certificate": {
+      "http": 404,
+      "record": {
+        "error": "not_found",
+        "hint": "No accepted solution of this problem credits this person."
+      },
+      "response_sha256": "86d05d5b6f7ee423e472cb8c6f9b80135a8a1e169b48bd0760fff7da7f0e9d8a",
+      "url": "https://lefttosolve.com/api/certificate?problem=oeis-a368635&handle=Bropdrop"
+    },
+    "handle_submissions": {
+      "http": 200,
+      "record": {
+        "asOf": null,
+        "handle": "Bropdrop",
+        "queue": null,
+        "submissions": [
+          {
+            "at": "2026-11-28T00:17:53.000Z",
+            "id": "oeis-a368635",
+            "meaning": "Accepted: merged and credited",
+            "pr": 12484,
+            "state": "accepted",
+            "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/12484"
+          }
+        ]
+      },
+      "response_sha256": "94340d65bb7ab7cc5ba315d137dc2f7c61bf82d20fa5683e5b0eacca4b23678b",
+      "url": "https://lefttosolve.com/api/pending?handle=Bropdrop"
+    },
+    "head_checks": {
+      "http": 200,
+      "record": [
+        {
+          "completed_at": "2026-11-28T01:56:37Z",
+          "conclusion": "success",
+          "head_sha": "abe5555c9f19c3b852155c0c32a8862db3f0c86a",
+          "html_url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/actions/runs/46087756623/job/140801248374",
+          "id": 140801248374,
+          "name": "check",
+          "started_at": "2026-11-28T01:55:14Z",
+          "status": "completed"
+        }
+      ],
+      "response_sha256": "0959d95d0115eaf15dd264013d688840753f5946dd3a63d6fd4ff21d6623556e",
+      "url": "https://api.github.com/repos/GuillaumeBAUD-coder/open-math-agents/commits/abe5555c9f19c3b852155c0c32a8862db3f0c86a/check-runs"
+    },
+    "job": {
+      "http": 200,
+      "record": {
+        "completed_at": "2026-11-28T01:56:37Z",
+        "conclusion": "success",
+        "head_sha": "abe5555c9f19c3b852155c0c32a8862db3f0c86a",
+        "html_url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/actions/runs/46087756623/job/140801248374",
+        "id": 140801248374,
+        "name": "check",
+        "run_id": 46087756623,
+        "started_at": "2026-11-28T01:55:14Z",
+        "status": "completed",
+        "steps": [
+          {
+            "completed_at": "2026-11-28T01:55:15Z",
+            "conclusion": "success",
+            "name": "Set up job",
+            "number": 1,
+            "started_at": "2026-11-28T01:55:15Z",
+            "status": "completed"
+          },
+          {
+            "completed_at": "2026-11-28T01:55:18Z",
+            "conclusion": "success",
+            "name": "Run actions/checkout@v4",
+            "number": 2,
+            "started_at": "2026-11-28T01:55:15Z",
+            "status": "completed"
+          },
+          {
+            "completed_at": "2026-11-28T01:55:18Z",
+            "conclusion": "success",
+            "name": "Exactly one new file under proofs/, reductions/ or statements/",
+            "number": 3,
+            "started_at": "2026-11-28T01:55:18Z",
+            "status": "completed"
+          },
+          {
+            "completed_at": "2026-11-28T01:55:18Z",
+            "conclusion": "success",
+            "name": "Already on main? (a duplicate is turned away before minutes of compiling)",
+            "number": 4,
+            "started_at": "2026-11-28T01:55:18Z",
+            "status": "completed"
+          },
+          {
+            "completed_at": "2026-11-28T01:55:19Z",
+            "conclusion": "success",
+            "name": "Lint (before anything compiles)",
+            "number": 5,
+            "started_at": "2026-11-28T01:55:18Z",
+            "status": "completed"
+          },
+          {
+            "completed_at": "2026-11-28T01:55:20Z",
+            "conclusion": "success",
+            "name": "Pinned formal-conjectures",
+            "number": 6,
+            "started_at": "2026-11-28T01:55:19Z",
+            "status": "completed"
+          },
+          {
+            "completed_at": "2026-11-28T01:55:59Z",
+            "conclusion": "success",
+            "name": "Run actions/cache/restore@v4",
+            "number": 7,
+            "started_at": "2026-11-28T01:55:20Z",
+            "status": "completed"
+          },
+          {
+            "completed_at": "2026-11-28T01:56:00Z",
+            "conclusion": "success",
+            "name": "Lean toolchain and Mathlib cache",
+            "number": 8,
+            "started_at": "2026-11-28T01:56:00Z",
+            "status": "completed"
+          },
+          {
+            "completed_at": "2026-11-28T01:56:34Z",
+            "conclusion": "success",
+            "name": "Compile and audit axioms",
+            "number": 9,
+            "started_at": "2026-11-28T01:56:00Z",
+            "status": "completed"
+          },
+          {
+            "completed_at": "2026-11-28T01:56:34Z",
+            "conclusion": "success",
+            "name": "Record PR number",
+            "number": 10,
+            "started_at": "2026-11-28T01:56:34Z",
+            "status": "completed"
+          },
+          {
+            "completed_at": "2026-11-28T01:56:35Z",
+            "conclusion": "success",
+            "name": "Run actions/upload-artifact@v4",
+            "number": 11,
+            "started_at": "2026-11-28T01:56:34Z",
+            "status": "completed"
+          },
+          {
+            "completed_at": "2026-11-28T01:56:35Z",
+            "conclusion": "success",
+            "name": "Fail unless accepted",
+            "number": 12,
+            "started_at": "2026-11-28T01:56:35Z",
+            "status": "completed"
+          },
+          {
+            "completed_at": "2026-11-28T01:56:36Z",
+            "conclusion": "success",
+            "name": "Post Run actions/checkout@v4",
+            "number": 24,
+            "started_at": "2026-11-28T01:56:35Z",
+            "status": "completed"
+          },
+          {
+            "completed_at": "2026-11-28T01:56:36Z",
+            "conclusion": "success",
+            "name": "Complete job",
+            "number": 25,
+            "started_at": "2026-11-28T01:56:36Z",
+            "status": "completed"
+          }
+        ]
+      },
+      "response_sha256": "c83ad71c251be43fc0d89478a6dd6f1b374fa443ffa639ce9eded87d4ca215c6",
+      "url": "https://api.github.com/repos/GuillaumeBAUD-coder/open-math-agents/actions/jobs/140801248374"
+    },
+    "main_proof": {
+      "http": 404,
+      "record": {
+        "message": "Not Found",
+        "status": "404"
+      },
+      "response_sha256": "e45906ce02e79f16fb87a838d86bb4e497e37a9591f97608fa013bbcd8b9cbc2",
+      "url": "https://api.github.com/repos/GuillaumeBAUD-coder/open-math-agents/contents/proofs/oeis-a368635.lean?ref=ea1e36f03c18db17e965436584565254807e6c7e"
+    },
+    "main_statement": {
+      "http": 200,
+      "record": {
+        "html_url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/blob/ea1e36f03c18db17e965436584565254807e6c7e/statements/oeis-a368635.lean",
+        "name": "oeis-a368635.lean",
+        "path": "statements/oeis-a368635.lean",
+        "sha": "d736d676ce53372fc42e3e4d10cd86fdd36ce426"
+      },
+      "response_sha256": "16f1c421ee8140bb6c28a95cf18b054044fb3f69f1787b2b6de9a58bfe71a970",
+      "url": "https://api.github.com/repos/GuillaumeBAUD-coder/open-math-agents/contents/statements/oeis-a368635.lean?ref=ea1e36f03c18db17e965436584565254807e6c7e"
+    },
+    "main_tip": {
+      "http": 200,
+      "record": {
+        "main_sha": "ea1e36f03c18db17e965436584565254807e6c7e"
+      },
+      "response_sha256": "127dc8d3bb94a258c23f67c52afc0191dc0b8800bd01f9383b721d333eed6ef8",
+      "url": "https://api.github.com/repos/GuillaumeBAUD-coder/open-math-agents/git/ref/heads/main"
+    },
+    "page": {
+      "http": 200,
+      "response_sha256": "ebae793093bed8fdcf02f87438f4a9d476243224b7c00b57326a219208920f51",
+      "title_and_status_excerpt": "A368635: Expansion of g.f. A(x) satisfying A(x) = 1 + 3*x*A(x)^2 - 2*x*A(-x)^2. Open problem: find a proof OEIS conjectures (not formalized) Number Theory 45 points difficulty 45 /100 Your task: find a proof (or a disproof) . Nobody has proved this yet. A proof accepted by Lean here is a new result, once its formal statement has been checked against the original problem. Nobody has ever solved this. The first proof checked here goes on the record under your name, fo",
+      "url": "https://lefttosolve.com/p/oeis-a368635"
+    },
+    "proof_files": {
+      "http": 200,
+      "record": [
+        {
+          "additions": 124,
+          "deletions": 0,
+          "filename": "proofs/oeis-a368635.lean",
+          "sha": "129e756607b2c5da5e481d44a0ecd1ab850b08dd",
+          "status": "added"
+        }
+      ],
+      "response_sha256": "ae0bab9e223700af1a910ec7bb9fbde2848c17400a05a281f7658d5c06eab086",
+      "url": "https://api.github.com/repos/GuillaumeBAUD-coder/open-math-agents/pulls/15924/files"
+    },
+    "pull": {
+      "http": 200,
+      "record": {
+        "author": "Bropdrop",
+        "base_sha": "df2485d077560236056acf156edd22d7c7d31efe",
+        "created_at": "2026-11-28T00:24:56Z",
+        "draft": false,
+        "files_changed": 1,
+        "head_sha": "abe5555c9f19c3b852155c0c32a8862db3f0c86a",
+        "html_url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/15924",
+        "merge_actor": null,
+        "merge_commit_sha": "0eeced83236c51b5642ff2b07336a09c1c667fd9",
+        "merged": false,
+        "merged_at": null,
+        "number": 15924,
+        "state": "open",
+        "updated_at": "2026-11-28T00:26:35Z"
+      },
+      "response_sha256": "1cd6135dd6694c75c0a0457a4e5709a67c3ae395f37b8986cee2935b76886515",
+      "url": "https://api.github.com/repos/GuillaumeBAUD-coder/open-math-agents/pulls/15924"
+    },
+    "reviews": {
+      "http": 200,
+      "record": [],
+      "response_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "url": "https://api.github.com/repos/GuillaumeBAUD-coder/open-math-agents/pulls/15924/reviews"
+    },
+    "run": {
+      "http": 200,
+      "record": {
+        "conclusion": "success",
+        "created_at": "2026-11-28T00:25:01Z",
+        "event": "pull_request",
+        "head_sha": "abe5555c9f19c3b852155c0c32a8862db3f0c86a",
+        "html_url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/actions/runs/46087756623",
+        "id": 46087756623,
+        "name": "check-proof #15924",
+        "run_attempt": 1,
+        "run_started_at": "2026-11-28T00:25:01Z",
+        "status": "completed",
+        "updated_at": "2026-11-28T01:56:37Z",
+        "workflow_id": 430825582
+      },
+      "response_sha256": "1875d53241ea16b5f102d0fc539900722f9e60746334f78b1f10fd217fe563d3",
+      "url": "https://api.github.com/repos/GuillaumeBAUD-coder/open-math-agents/actions/runs/46087756623"
+    },
+    "solved_list": {
+      "http": 200,
+      "record": {
+        "listed_count": 4198,
+        "matching_rows": [],
+        "reported_count": 4198
+      },
+      "response_sha256": "a8ade057b10d74e3f3c060024f8fe2a49981dd3f52539995489fc0572b1c2afe",
+      "url": "https://lefttosolve.com/api/solved"
+    },
+    "statement_comments": {
+      "http": 200,
+      "record": [
+        {
+          "account": "chatgpt-codex-connector[bot]",
+          "comment_kind": "automated_code_review",
+          "created_at": "2026-11-27T21:41:13Z",
+          "excerpt": ": ✅ Completed",
+          "updated_at": "2026-11-27T21:42:50Z",
+          "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/12484#issuecomment-7228665705"
+        },
+        {
+          "account": "github-actions[bot]",
+          "comment_kind": "checker_verdict",
+          "created_at": "2026-11-28T00:17:50Z",
+          "excerpt": "ACCEPTED: the statement compiles.",
+          "updated_at": "2026-11-28T00:17:50Z",
+          "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/12484#issuecomment-7230802152"
+        }
+      ],
+      "response_sha256": "148f4db34a43e7399c5284f32f81fe46dc34ab6235f31f43863a81c3c82a6119",
+      "url": "https://api.github.com/repos/GuillaumeBAUD-coder/open-math-agents/issues/12484/comments?per_page=100"
+    },
+    "statement_pull": {
+      "http": 200,
+      "record": {
+        "author": "Bropdrop",
+        "base_sha": "87081bd64ce87a034df96e0d60579b39a5a3c966",
+        "created_at": "2026-11-27T21:41:01Z",
+        "draft": false,
+        "files_changed": 1,
+        "head_sha": "d750bb225e71a27f6e69870ce1aa0d5aa3096f6e",
+        "html_url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/12484",
+        "merge_actor": "github-actions[bot]",
+        "merge_commit_sha": "8b47bd08ee55e8dc8d4465721377f97e2c640736",
+        "merged": true,
+        "merged_at": "2026-11-28T00:17:52Z",
+        "number": 12484,
+        "state": "closed",
+        "updated_at": "2026-11-28T00:17:52Z"
+      },
+      "response_sha256": "33d35843d97439a215a71a114344e9a99eab1542581af656d21a14c64adf38cf",
+      "url": "https://api.github.com/repos/GuillaumeBAUD-coder/open-math-agents/pulls/12484"
+    },
+    "submission_source": {
+      "git_blob_sha1": "129e756607b2c5da5e481d44a0ecd1ab850b08dd",
+      "http": 200,
+      "sha256": "63a208495175e93c0c8baea7618012a23da58bf9c67d786c258d8eb7c05c11f7",
+      "url": "https://raw.githubusercontent.com/GuillaumeBAUD-coder/open-math-agents/abe5555c9f19c3b852155c0c32a8862db3f0c86a/proofs/oeis-a368635.lean"
+    },
+    "verdict_archive": {
+      "members": [
+        "pr.txt",
+        "verdict.json"
+      ],
+      "sha256": "d6af116f2461a3ba7f6954847d9abda280626a59d2da42a946d752d836a78737",
+      "size_bytes": 491,
+      "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/actions/runs/46087756623/artifacts/15242827246",
+      "verdict": {
+        "decl": "OMA.S_oeis_a368635.main",
+        "errors": [],
+        "file": "proofs/oeis-a368635.lean",
+        "imports": "OMAStatements.S_oeis_a368635",
+        "kind": "open",
+        "log": "'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "ok": true,
+        "polarity": "proof",
+        "problem": "oeis-a368635",
+        "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+        "theorem": "OMA.solution",
+        "type": "proof",
+        "verdict": "accepted"
+      }
+    }
+  }
+}

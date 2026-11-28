@@ -1,0 +1,11 @@
+{
+  "source": "https://github.com/GuillaumeBAUD-coder/open-math-agents/actions/runs/46087756623/job/140801248374",
+  "rest_url": "https://api.github.com/repos/GuillaumeBAUD-coder/open-math-agents/actions/jobs/140801248374/logs",
+  "retrieval": "Official GitHub job-log connector; selected result lines only.",
+  "lines": [
+    "2026-11-28T01:56:34.9283901Z accepted - kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+    "2026-11-28T01:56:35.4214246Z SHA256 digest of uploaded artifact zip is d6af116f2461a3ba7f6954847d9abda280626a59d2da42a946d752d836a78737",
+    "2026-11-28T01:56:35.7534775Z Artifact verdict.zip successfully finalized. Artifact ID 15242827246",
+    "2026-11-28T01:56:35.7536565Z Artifact verdict has been successfully uploaded! Final size is 491 bytes. Artifact ID is 15242827246"
+  ]
+}
