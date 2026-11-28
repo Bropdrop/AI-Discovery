@@ -1,0 +1,6 @@
+https://oeis.org/A397588
+%N G.f. A(x) satisfies A(x) = x + (x*A(x)^2)'.
+%C Conjecture: a(n) is odd iff n is a power of 2 for n >= 1.
+%C a(n) divisible by 3 for n > 1.
+%O 1,2
+%A _Paul D. Hanna_, Jul 03 2026

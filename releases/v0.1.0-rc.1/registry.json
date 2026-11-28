@@ -1,0 +1,1108 @@
+{
+  "schema_version": 1,
+  "release": "0.1.0-rc.1",
+  "verification_transcript": "studies/governed-discovery/verification/iii/full-replay.txt",
+  "claims": [
+    {
+      "id": "core.frobenius-support",
+      "subjects": [],
+      "claim": "The integral fixed-point equation with an arbitrary correction divisible by p is equivalent to residues 1 on the repunit orbit and 0 elsewhere, for arity a power of p. Binary parity is the specialization p=2, arity 2.",
+      "scope": "All coefficient indices; prime p, with the characteristic-p ring hypotheses stated in the ring version.",
+      "validity": "FORMALLY_PROVED",
+      "originality": "KNOWN",
+      "attribution": "Classical Frobenius and coefficient extraction. Stănică gave the unperturbed p-Catalan pattern in 2003.",
+      "limits": "Coefficient residues do not specify an integral lift until a correction is prescribed.",
+      "lean": [
+        {
+          "name": "GeneralizedParity.parity_iff_reduced_square",
+          "module": "studies/governed-discovery/lean/BinaryParity.lean"
+        },
+        {
+          "name": "GeneralizedParity.prime_equation_iff_residues",
+          "module": "studies/governed-discovery/lean/PrimeFrobenius.lean"
+        },
+        {
+          "name": "GeneralizedParity.ring_equation_iff_residues",
+          "module": "studies/governed-discovery/lean/FrobeniusOverRing.lean"
+        },
+        {
+          "name": "GeneralizedParity.integral_primePower_iff_residues",
+          "module": "studies/governed-discovery/lean/FrobeniusOverRing.lean"
+        },
+        {
+          "name": "GeneralizedParity.coeff_values",
+          "module": "studies/governed-discovery/lean/PointedCoefficients.lean"
+        },
+        {
+          "name": "GeneralizedParity.twisted_step_iff",
+          "module": "studies/governed-discovery/lean/TwistedCoefficients.lean"
+        }
+      ],
+      "related_reading": [],
+      "public_sources": [
+        "https://arxiv.org/abs/math/0010148"
+      ]
+    },
+    {
+      "id": "core.prescribed-correction",
+      "subjects": [],
+      "claim": "For a prescribed additive correction E there is a unique solution of A=1+X A^d+mE.",
+      "scope": "All coefficients; arbitrary natural arity and modulus in the formal commutative-semiring setting.",
+      "validity": "FORMALLY_PROVED",
+      "originality": "NEW_FORMALIZATION",
+      "attribution": "Degree-triangular fixed-point construction; no historical priority claimed.",
+      "limits": "The constant term is 1+mE(0); it equals 1 only under the relevant normalization.",
+      "lean": [
+        {
+          "name": "GeneralizedParity.existsUnique_prescribed_correction",
+          "module": "studies/governed-discovery/lean/PrescribedCorrection.lean"
+        }
+      ],
+      "related_reading": [],
+      "public_sources": []
+    },
+    {
+      "id": "core.arity-classification",
+      "subjects": [],
+      "claim": "Over a nontrivial commutative ring of prime characteristic p, exact repunit support for the canonical fixed point holds iff the positive arity is a power of p. A mixed arity has a first obstruction.",
+      "scope": "All coefficients for the fixed point. Arity d=1 corresponds to exponent zero.",
+      "validity": "FORMALLY_PROVED",
+      "originality": "NEW_FORMALIZATION",
+      "attribution": "Uses the classical characteristic-p Frobenius and the first nonzero mixed binomial coefficient.",
+      "limits": "The first mixed coefficient is a residue; no equality over the integers is asserted.",
+      "lean": [
+        {
+          "name": "GeneralizedParity.mixed_arity_obstruction",
+          "module": "studies/governed-discovery/lean/SharpArity.lean"
+        },
+        {
+          "name": "GeneralizedParity.repunit_support_iff_primePower_arity",
+          "module": "studies/governed-discovery/lean/SharpArity.lean"
+        },
+        {
+          "name": "GeneralizedParity.integral_repunit_support_iff_primePower_arity",
+          "module": "studies/governed-discovery/lean/SharpArity.lean"
+        }
+      ],
+      "related_reading": [
+        "studies/governed-discovery/research/composite.md"
+      ],
+      "public_sources": [
+        "https://arxiv.org/abs/math/0010148"
+      ]
+    },
+    {
+      "id": "core.composite-support",
+      "subjects": [],
+      "claim": "For B=1+XB^d over Z/mZ, its nonzero coefficients have exactly the radix-d repunit indices iff m is prime and d is a power of m; the theorem also gives the integer-series statement modulo m.",
+      "scope": "Every modulus m>1 and arity d>1; all n≥0.",
+      "validity": "FORMALLY_PROVED",
+      "originality": "NEW_FORMALIZATION",
+      "attribution": "The proof combines the initial binomial prefix with classical binomial divisibility. No global originality claim.",
+      "limits": "The criterion concerns nonzero support; a composite modulus can still mimic a long initial stretch.",
+      "lean": [
+        {
+          "name": "GovernedDiscovery.prefix_iff_binomial",
+          "module": "studies/governed-discovery/lean/CompositeSupport.lean"
+        },
+        {
+          "name": "GovernedDiscovery.gap_iff_prime_power",
+          "module": "studies/governed-discovery/lean/CompositeSupport.lean"
+        },
+        {
+          "name": "GovernedDiscovery.composite_support_iff",
+          "module": "studies/governed-discovery/lean/CompositeSupport.lean"
+        },
+        {
+          "name": "GovernedDiscovery.integral_composite_support_iff",
+          "module": "studies/governed-discovery/lean/CompositeSupport.lean"
+        }
+      ],
+      "related_reading": [
+        "studies/governed-discovery/research/composite.md"
+      ],
+      "public_sources": [
+        "https://arxiv.org/abs/math/0010148",
+        "https://doi.org/10.1007/s00010-025-01195-0"
+      ]
+    },
+    {
+      "id": "core.first-nonzero-gap",
+      "subjects": [],
+      "claim": "At precision p^a and arity p^r s with p not dividing s, the first nonzero degree after 1 is 1+p^max(0,r+1−a). Its value is the corresponding binomial coefficient modulo p^a.",
+      "scope": "Prime p; positive precision a. Natural-number subtraction is truncated at zero.",
+      "validity": "FORMALLY_PROVED",
+      "originality": "NEW_FORMALIZATION",
+      "attribution": "Derived using the first binomial prefix and classical p-adic binomial valuations.",
+      "limits": "This locates the first gap only.",
+      "lean": [
+        {
+          "name": "GovernedDiscovery.mixed_first_after_one",
+          "module": "studies/governed-discovery/lean/MixedArityGap.lean"
+        },
+        {
+          "name": "GovernedDiscovery.primePower_first_after_one",
+          "module": "studies/governed-discovery/lean/PrimePowerGap.lean"
+        }
+      ],
+      "related_reading": [
+        "studies/governed-discovery/research/composite.md"
+      ],
+      "public_sources": [
+        "https://arxiv.org/abs/math/0010148",
+        "https://doi.org/10.1007/s00010-025-01195-0"
+      ]
+    },
+    {
+      "id": "core.implicit-polynomial",
+      "subjects": [],
+      "claim": "An implicit polynomial vanishes on the canonical fixed point iff the explicit cleared numerator vanishes, equivalently iff the defining polynomial divides it. A leading nonzero numerator coefficient locates a failing coefficient.",
+      "scope": "Finite polynomial input over any commutative ring; canonical power series S=1+X S^(q+1).",
+      "validity": "FORMALLY_PROVED",
+      "originality": "NEW_FORMALIZATION",
+      "attribution": "Algebraic elimination and a degree-order certificate; no historical priority claim.",
+      "limits": "A test for one branch does not establish that an external equation selects that branch.",
+      "lean": [
+        {
+          "name": "GeneralizedParity.ImplicitCriterion.powerSeries_zero_iff",
+          "module": "studies/governed-discovery/lean/ImplicitCriterionPowerSeries.lean"
+        },
+        {
+          "name": "GeneralizedParity.ImplicitCriterion.powerSeries_zero_iff_dvd",
+          "module": "studies/governed-discovery/lean/ImplicitCriterionPowerSeries.lean"
+        },
+        {
+          "name": "GeneralizedParity.ImplicitCriterion.powerSeries_witness",
+          "module": "studies/governed-discovery/lean/ImplicitCriterionPowerSeries.lean"
+        }
+      ],
+      "related_reading": [],
+      "public_sources": []
+    },
+    {
+      "id": "core.hanna-parameter",
+      "subjects": [
+        "A368633",
+        "A368634",
+        "A368635"
+      ],
+      "claim": "The Hanna family with integer parameter t recovers the three OEIS equations at t=3,2,5, respectively. The sequences have Catalan parity and agree at all indices modulo d exactly when d divides 2(s−t).",
+      "scope": "All nonnegative indices, all integer parameters.",
+      "validity": "FORMALLY_PROVED",
+      "originality": "NEW_FORMALIZATION",
+      "attribution": "Hanna posed the individual parity conjectures; Wentao Li had public Lean proofs. The general uniform modulus uses coefficient 2 and convolution parity.",
+      "limits": "Concrete parities have prior proofs. Pairwise moduli concern uniform agreement.",
+      "lean": [
+        {
+          "name": "GeneralizedParity.a368633_iff",
+          "module": "studies/governed-discovery/lean/OEISFamily.lean"
+        },
+        {
+          "name": "GeneralizedParity.a368634_iff",
+          "module": "studies/governed-discovery/lean/OEISFamily.lean"
+        },
+        {
+          "name": "GeneralizedParity.a368635_iff",
+          "module": "studies/governed-discovery/lean/OEISFamily.lean"
+        },
+        {
+          "name": "OMA.S_oeis_a368635.original_parity_from_general",
+          "module": "studies/governed-discovery/lean/OriginalA368635.lean"
+        },
+        {
+          "name": "GeneralizedParity.param_moduli_iff",
+          "module": "studies/governed-discovery/lean/ParameterModuli.lean"
+        }
+      ],
+      "related_reading": [
+        "studies/governed-discovery/research/hanna.md",
+        "studies/governed-discovery/history/public-evidence.md"
+      ],
+      "public_sources": [
+        "https://oeis.org/A368633",
+        "https://oeis.org/A368634",
+        "https://oeis.org/A368635",
+        "https://github.com/VictorLiwentao/lean-oeis-proofs/commit/9d4a205da2a4094800f9c600a7b0b5223eda51ce",
+        "https://github.com/umaia1234/agentic-conjectures/commit/69a725b5c16a9d95cc5fadc0d122a56d5e2a8a2d",
+        "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/12484",
+        "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/15924"
+      ]
+    },
+    {
+      "id": "core.hanna-odd-tail",
+      "subjects": [
+        "A368633",
+        "A368634",
+        "A368635"
+      ],
+      "claim": "For odd indices ≥5, uniform agreement modulo d holds exactly for divisors of 4(s−t) when s−t is even and 8(s−t) when it is odd. For m≥2, a_t(2m+1)≡C_m and a_t(2m)≡6t C_(m−1) modulo 8.",
+      "scope": "All integer parameters s,t; all m≥2 for split coefficient formulas.",
+      "validity": "FORMALLY_PROVED",
+      "originality": "NEW_FORMALIZATION",
+      "attribution": "A formal refinement of the family defined by Hanna. Earlier authors had already established the three individual OEIS parity laws.",
+      "limits": "Tail bound excludes indices 1 and 3. For s=t every positive modulus works.",
+      "lean": [
+        {
+          "name": "GovernedDiscovery.Hanna.hanna_odd_tail_sharp",
+          "module": "studies/governed-discovery/lean/HannaOddTailSharp.lean"
+        },
+        {
+          "name": "GeneralizedParity.ModEightCoeff.odd_family_mod_eight",
+          "module": "studies/governed-discovery/lean/ModEightCoefficients.lean"
+        },
+        {
+          "name": "GeneralizedParity.ModEightCoeff.even_family_mod_eight",
+          "module": "studies/governed-discovery/lean/ModEightCoefficients.lean"
+        }
+      ],
+      "related_reading": [
+        "studies/governed-discovery/research/hanna.md"
+      ],
+      "public_sources": [
+        "https://oeis.org/A368633",
+        "https://oeis.org/A368634",
+        "https://oeis.org/A368635",
+        "https://github.com/VictorLiwentao/lean-oeis-proofs/commit/9d4a205da2a4094800f9c600a7b0b5223eda51ce"
+      ]
+    },
+    {
+      "id": "core.hanna-marked-valuation",
+      "subjects": [
+        "A368633",
+        "A368634",
+        "A368635"
+      ],
+      "claim": "If jU=2^(j+1) binom(2m−j,m−j) binom(2m+j+1,j−1), v₂(U)≥s₂(m)+1+v₂((j−1)!).",
+      "scope": "Natural m,j,U with 1≤j≤m and the explicit representation hypothesis.",
+      "validity": "FORMALLY_PROVED",
+      "originality": "NEW_FORMALIZATION",
+      "attribution": "A binomial valuation estimate obtained via the classical Legendre digit formula.",
+      "limits": "The proof assumes the displayed identity for U. It certifies this inequality only.",
+      "lean": [
+        {
+          "name": "GovernedDiscovery.Hanna.central_valuation",
+          "module": "studies/governed-discovery/lean/HannaCoefficientValuation.lean"
+        },
+        {
+          "name": "GovernedDiscovery.Hanna.marked_numerator_bound",
+          "module": "studies/governed-discovery/lean/HannaCoefficientValuation.lean"
+        },
+        {
+          "name": "GovernedDiscovery.Hanna.marked_coefficient_bound",
+          "module": "studies/governed-discovery/lean/HannaCoefficientValuation.lean"
+        }
+      ],
+      "related_reading": [
+        "studies/governed-discovery/research/hanna.md"
+      ],
+      "public_sources": [
+        "https://oeis.org/A368633",
+        "https://oeis.org/A368634",
+        "https://oeis.org/A368635"
+      ]
+    },
+    {
+      "id": "core.fuss-valuations",
+      "subjects": [],
+      "claim": "The prime-power-arity Fuss–Catalan closed form satisfies (p−1)v_p(F_q(n))+1=s_p((q−1)n+1). This determines divisibility by every p^k.",
+      "scope": "All n,k≥0; q a positive power of the prime p.",
+      "validity": "FORMALLY_PROVED",
+      "originality": "KNOWN",
+      "attribution": "Classical Legendre identity and published Fuss–Catalan valuation literature, including Stănică.",
+      "limits": "Lean treats the binomial closed form; the bridge to the implicit series follows by classical Lagrange inversion on paper.",
+      "lean": [
+        {
+          "name": "GovernedDiscovery.Fuss.digit_sum_valuation",
+          "module": "studies/governed-discovery/lean/FussValuations.lean"
+        },
+        {
+          "name": "GovernedDiscovery.Fuss.pow_dvd_iff_digits",
+          "module": "studies/governed-discovery/lean/FussValuations.lean"
+        }
+      ],
+      "related_reading": [
+        "studies/governed-discovery/research/lifts.md"
+      ],
+      "public_sources": [
+        "https://arxiv.org/abs/math/0010148",
+        "https://youngp.people.charleston.edu/pq-catalan.pdf"
+      ]
+    },
+    {
+      "id": "core.picard-precision",
+      "subjects": [],
+      "claim": "For the fixed-point iterator of arity p^r s, a p^k X^h error gains a factor p^r X per iteration. Finite coefficient computation preserves this precision; the normalized repunit seed has sharp witnesses simultaneously for every iterate.",
+      "scope": "All t≥0, with k≥1 and the primality, seed and fixed-point hypotheses in the declarations.",
+      "validity": "FORMALLY_PROVED",
+      "originality": "NEW_FORMALIZATION",
+      "attribution": "Standard contraction/linearization with an explicit simultaneous sharpness construction. Related prior work treats recursive sequences modulo prime powers.",
+      "limits": "The examples prove uniform optimality; special seeds or inputs can gain more.",
+      "lean": [
+        {
+          "name": "GovernedDiscovery.Picard.mixed_precision",
+          "module": "studies/governed-discovery/lean/PicardPrecision.lean"
+        },
+        {
+          "name": "GovernedDiscovery.Picard.repunit_picard_precision",
+          "module": "studies/governed-discovery/lean/PicardPrecision.lean"
+        },
+        {
+          "name": "GovernedDiscovery.Picard.finite_correct",
+          "module": "studies/governed-discovery/lean/FinitePicard.lean"
+        },
+        {
+          "name": "GovernedDiscovery.Picard.finite_residues",
+          "module": "studies/governed-discovery/lean/FinitePicard.lean"
+        },
+        {
+          "name": "GovernedDiscovery.Picard.repunit_seed_optimal",
+          "module": "studies/governed-discovery/lean/PicardSharpness.lean"
+        }
+      ],
+      "related_reading": [
+        "studies/governed-discovery/research/lifts.md"
+      ],
+      "public_sources": [
+        "https://doi.org/10.1007/s00010-025-01195-0"
+      ]
+    },
+    {
+      "id": "core.digit-inverse",
+      "subjects": [],
+      "claim": "Compatible digit-state recursions determine a unique normalized power-series system. A sequence admits a finite digit realization iff its radix kernel is finite. Canonical sections give a minimal realization; coefficientwise integral lifting is equivalent to a compatible correction.",
+      "scope": "Radix d≥2; commutative semirings for the series model, arbitrary output types for canonical state counts, Z/mZ for reported lifts.",
+      "validity": "FORMALLY_PROVED",
+      "originality": "KNOWN",
+      "attribution": "The finite-kernel characterization is classical. The references document the finite-kernel theory; the listed Lean modules also give an explicit inverse and an integral reduction criterion.",
+      "limits": "Compatibility at leading zero and the prescribed constants are necessary. This is not a formalization of Christol’s theorem.",
+      "lean": [
+        {
+          "name": "GovernedDiscovery.DigitAutomaton.digit_series_iff",
+          "module": "studies/governed-discovery/lean/DigitAutomatonSeries.lean"
+        },
+        {
+          "name": "GovernedDiscovery.DigitAutomaton.unique_series_iff",
+          "module": "studies/governed-discovery/lean/DigitDesign.lean"
+        },
+        {
+          "name": "GovernedDiscovery.DigitAutomaton.finite_realization_iff",
+          "module": "studies/governed-discovery/lean/DigitKernel.lean"
+        },
+        {
+          "name": "GovernedDiscovery.DigitAutomaton.state_lower_bound",
+          "module": "studies/governed-discovery/lean/DigitKernel.lean"
+        },
+        {
+          "name": "GovernedDiscovery.DigitAutomaton.integral_inverse_iff",
+          "module": "studies/governed-discovery/lean/DigitIntegralLift.lean"
+        }
+      ],
+      "related_reading": [
+        "studies/governed-discovery/research/inverse.md"
+      ],
+      "public_sources": [
+        "https://www.cambridge.org/core/books/automatic-sequences/B092437A099192BA22DE4CF638142558",
+        "https://www.numdam.org/item/BSMF_1980__108__401_0/"
+      ]
+    },
+    {
+      "id": "core.digit-inverse-fibbinary",
+      "subjects": [
+        "A003714",
+        "A085357"
+      ],
+      "claim": "Binary strings avoiding adjacent ones give a minimal three-state system; its indicator series satisfies C(X)=C(X²)+X C(X⁴).",
+      "scope": "All binary words and all coefficient indices.",
+      "validity": "FORMALLY_PROVED",
+      "originality": "KNOWN",
+      "attribution": "The Fibbinary set, the characteristic sequence and the scalar equation are previously documented.",
+      "limits": "Example of inverse construction, not an open OEIS resolution.",
+      "lean": [
+        {
+          "name": "GovernedDiscovery.DigitAutomaton.NoAdjacent.target_language",
+          "module": "studies/governed-discovery/lean/DigitDesignExample.lean"
+        },
+        {
+          "name": "GovernedDiscovery.DigitAutomaton.NoAdjacent.minimal_three",
+          "module": "studies/governed-discovery/lean/DigitDesignExample.lean"
+        },
+        {
+          "name": "GovernedDiscovery.DigitAutomaton.NoAdjacent.scalar_series",
+          "module": "studies/governed-discovery/lean/DigitDesignExample.lean"
+        }
+      ],
+      "related_reading": [
+        "studies/governed-discovery/research/inverse.md"
+      ],
+      "public_sources": [
+        "https://oeis.org/A003714",
+        "https://oeis.org/A085357"
+      ]
+    },
+    {
+      "id": "core.theta-normalization",
+      "subjects": [
+        "A268300",
+        "A268301"
+      ],
+      "claim": "The normalized integer reciprocal pair F=A268300, G=A268301 exists uniquely; G is Catalan modulo 8 and F is its reciprocal modulo 8. The unscaled symmetric auxiliary equation has a unique rational solution and all integer-parameter product coefficients are integers.",
+      "scope": "All coefficient indices; all integer k in the unscaled auxiliary integrality statement.",
+      "validity": "FORMALLY_PROVED",
+      "originality": "NEW_FORMALIZATION",
+      "attribution": "Hanna’s 2016 theta equations and 2022 bivariate A355870 supply antecedents. The latter implies both parities and yields the reduction modulo eight. The cited paired-product argument establishes the stated integral construction.",
+      "limits": "The antecedent is recorded separately from the proof of all-k integrality; novelty is unverified.",
+      "lean": [
+        {
+          "name": "GeneralizedParity.Products.theta_equation",
+          "module": "studies/governed-discovery/lean/ThetaExistence.lean"
+        },
+        {
+          "name": "GeneralizedParity.Products.theta_reciprocal",
+          "module": "studies/governed-discovery/lean/ThetaExistence.lean"
+        },
+        {
+          "name": "GeneralizedParity.Products.theta_unique",
+          "module": "studies/governed-discovery/lean/ThetaExistence.lean"
+        },
+        {
+          "name": "GeneralizedParity.Products.thetaG_catalan_mod_eight",
+          "module": "studies/governed-discovery/lean/ThetaCatalan.lean"
+        },
+        {
+          "name": "GeneralizedParity.Products.thetaF_catalan_mod_eight",
+          "module": "studies/governed-discovery/lean/ThetaCatalan.lean"
+        },
+        {
+          "name": "GeneralizedParity.Unscaled.unscaled_integrality",
+          "module": "studies/governed-discovery/lean/UnscaledProducts.lean"
+        }
+      ],
+      "related_reading": [
+        "studies/governed-discovery/research/theta.md"
+      ],
+      "public_sources": [
+        "https://oeis.org/A268300",
+        "https://oeis.org/A268301",
+        "https://oeis.org/A355870",
+        "https://oeis.org/A268302",
+        "https://dlmf.nist.gov/20.5.E9"
+      ]
+    },
+    {
+      "id": "core.theta-cross-congruence",
+      "subjects": [
+        "A268300",
+        "A268301"
+      ],
+      "claim": "4^n divides F_n+G_(n−1), with F=A268300 and G=A268301. At n=2 the sum is 112=7·4².",
+      "scope": "All n≥1.",
+      "validity": "FORMALLY_PROVED",
+      "originality": "POTENTIALLY_ORIGINAL",
+      "attribution": "Bilinear theta and Jacobi structures are classical. No explicit public statement of this index-dependent divisibility was found in the targeted sources.",
+      "limits": "The single witness prevents doubling the modulus uniformly; individual indices may have extra factors.",
+      "lean": [
+        {
+          "name": "GovernedDiscovery.Theta.theta_symmetric_coefficient",
+          "module": "studies/governed-discovery/lean/ThetaSeriesBridge.lean"
+        },
+        {
+          "name": "GovernedDiscovery.Theta.symmetric_even",
+          "module": "studies/governed-discovery/lean/ThetaIndexDivisibility.lean"
+        },
+        {
+          "name": "GovernedDiscovery.Theta.theta_index_divisibility",
+          "module": "studies/governed-discovery/lean/ThetaIndexDivisibility.lean"
+        },
+        {
+          "name": "GovernedDiscovery.Theta.theta_sharp_index_two",
+          "module": "studies/governed-discovery/lean/ThetaIndexDivisibility.lean"
+        }
+      ],
+      "related_reading": [
+        "studies/governed-discovery/research/theta.md",
+        "studies/governed-discovery/history/public-evidence.md"
+      ],
+      "public_sources": [
+        "https://oeis.org/A268300",
+        "https://oeis.org/A268301",
+        "https://oeis.org/A355870"
+      ]
+    },
+    {
+      "id": "prior.A131935",
+      "subjects": [
+        "A131935"
+      ],
+      "claim": "Barker’s order-four recurrence and rational generating function both follow from Samieinia’s four endpoint recurrences.",
+      "scope": "All indices specified in the two source statements.",
+      "validity": "FORMALLY_PROVED",
+      "originality": "INDEPENDENTLY_REDISCOVERED",
+      "attribution": "Samieinia proved the endpoint counting transitions; ecirak42 formalized the statement and published an earlier complete Lean proof.",
+      "limits": "The Lean model starts from the published endpoint recurrence, not the topological definition.",
+      "lean": [
+        {
+          "name": "GovernedDiscovery.Prior.A131935.solution",
+          "module": "studies/governed-discovery/lean/PriorA131935.lean"
+        }
+      ],
+      "related_reading": [
+        "studies/governed-discovery/research/previous-results.md"
+      ],
+      "public_sources": [
+        "https://oeis.org/A131935",
+        "https://www2.math.su.se/reports/2007/6/2007-6.pdf",
+        "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/8243",
+        "https://github.com/ecirak42/open-math-agents/blob/f7bd743a15c7caa6b8fcd756a91892bbc07e7648/proofs/oeis-a131935.lean"
+      ]
+    },
+    {
+      "id": "prior.A267515",
+      "subjects": [
+        "A267515"
+      ],
+      "claim": "The Rule 137 center-column sequence satisfies both of Barker’s proposed identities: the linear recurrence and the stated rational generating function.",
+      "scope": "One finite witness suffices to refute the universal conjunction.",
+      "validity": "DISPROVED",
+      "originality": "KNOWN",
+      "attribution": "R. J. Mathar recorded this counterexample on April 12, 2019. Statement formalization by eliayousf.",
+      "limits": "The Lean proof uses the recurrence conjunct; it does not independently refute the generating-function conjunct.",
+      "lean": [
+        {
+          "name": "GovernedDiscovery.Prior.A267515.disproof",
+          "module": "studies/governed-discovery/lean/PriorA267515.lean"
+        }
+      ],
+      "related_reading": [
+        "studies/governed-discovery/research/previous-results.md"
+      ],
+      "public_sources": [
+        "https://oeis.org/A267515",
+        "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/8448"
+      ],
+      "refutation": "The recurrence at n=62 forces equality of the center bits at times 55 and 62. Lean computes 0 and 1, respectively."
+    },
+    {
+      "id": "prior.A389536",
+      "subjects": [
+        "A389536"
+      ],
+      "claim": "The residue modulo four is two at n=2^k+1 and zero at every other n>1.",
+      "scope": "All n>1.",
+      "validity": "FORMALLY_PROVED",
+      "originality": "INDEPENDENTLY_REDISCOVERED",
+      "attribution": "Paul D. Hanna conjectured the result; Trureturing had already published a formal proof.",
+      "limits": "The independent Lean proof uses the coefficient recursion from the source series.",
+      "lean": [
+        {
+          "name": "GovernedDiscovery.Prior.A389536.solution",
+          "module": "studies/governed-discovery/lean/PriorA389536.lean"
+        }
+      ],
+      "related_reading": [
+        "studies/governed-discovery/research/previous-results.md"
+      ],
+      "public_sources": [
+        "https://oeis.org/A389536",
+        "https://www.trureturing.org/research/oeis-a389536-substitution-square-cube-mod-four/",
+        "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/12928"
+      ]
+    },
+    {
+      "id": "prior.A402459.open",
+      "subjects": [
+        "A402459"
+      ],
+      "claim": "Does incrementing every digit of a positive ternary square with only 0/1 digits ever produce another square?",
+      "scope": "All positive lower squares of all ternary lengths.",
+      "validity": "OPEN",
+      "originality": "OPEN",
+      "attribution": "Himesh Neupane posed the question in 2026.",
+      "limits": "Neither a positive integral witness nor a general impossibility proof is supplied. The separate conditional and sparse statements do not settle the unrestricted question.",
+      "lean": [],
+      "related_reading": [
+        "studies/governed-discovery/research/previous-results.md"
+      ],
+      "public_sources": [
+        "https://oeis.org/A402459"
+      ]
+    },
+    {
+      "id": "prior.A402459.sparse",
+      "subjects": [
+        "A402459"
+      ],
+      "claim": "A square shift would require at least four ones in at least two runs. Incrementing all lower digits adds (3^L−1)/2, so a general lower-half obstruction, if proved, would imply impossibility.",
+      "scope": "All lengths, for the stated restricted patterns or conditional hypothesis.",
+      "validity": "FORMALLY_PROVED",
+      "originality": "NEW_FORMALIZATION",
+      "attribution": "Partial results from the earlier A402459 investigation, included with source correspondence and checksums.",
+      "limits": "A lower-half obstruction is a hypothesis in the reduction. The sparse exclusions do not treat four or more ones in multiple runs.",
+      "lean": [
+        {
+          "name": "A402459.noDigitwiseSquareShift_of_lowerHalf",
+          "module": "studies/governed-discovery/lean/PriorA402459Reduction.lean"
+        },
+        {
+          "name": "A402459.Digits.shifted_two_ones",
+          "module": "studies/governed-discovery/lean/PriorA402459TwoOnes.lean"
+        },
+        {
+          "name": "A402459.Sparse.three_ones_excluded",
+          "module": "studies/governed-discovery/lean/PriorA402459SingleRun.lean"
+        },
+        {
+          "name": "A402459.Sparse.single_run_excluded",
+          "module": "studies/governed-discovery/lean/PriorA402459SingleRun.lean"
+        },
+        {
+          "name": "A402459.Sparse.two_positions_excluded",
+          "module": "studies/governed-discovery/lean/PriorA402459SingleRun.lean"
+        },
+        {
+          "name": "A402459.Sparse.one_position_excluded",
+          "module": "studies/governed-discovery/lean/PriorA402459SingleRun.lean"
+        }
+      ],
+      "related_reading": [
+        "studies/governed-discovery/research/previous-results.md"
+      ],
+      "public_sources": [
+        "https://oeis.org/A402459"
+      ]
+    },
+    {
+      "id": "prior.A402459.local",
+      "subjects": [
+        "A402459"
+      ],
+      "claim": "A compatible local upper square root exists at all finite 3-adic precisions for a suitable lower square of every length L≥3. The unit and singular root cases have exact classifications. At lengths 132t+66 a separate explicit factor family has a 2 in the fourth ternary position from the right.",
+      "scope": "Local assertions include every L≥3, and the explicit integral family covers only the specified arithmetic progression.",
+      "validity": "FORMALLY_PROVED",
+      "originality": "NEW_FORMALIZATION",
+      "attribution": "Earlier project partial results.",
+      "limits": "A coherent system of congruences supplies no integral upper square. The factor family does not have the desired full digit restriction.",
+      "lean": [
+        {
+          "name": "A402459.Local.all_lengths_locally_viable",
+          "module": "studies/governed-discovery/lean/PriorA402459AllLengths.lean"
+        },
+        {
+          "name": "A402459.Local.pair_for_even_valuation",
+          "module": "studies/governed-discovery/lean/PriorA402459LocalObstruction.lean"
+        },
+        {
+          "name": "A402459.Local.exactly_two_unit_roots",
+          "module": "studies/governed-discovery/lean/PriorA402459UnitBranches.lean"
+        },
+        {
+          "name": "A402459.Local.scaled_two_families",
+          "module": "studies/governed-discovery/lean/PriorA402459ScaledBranches.lean"
+        },
+        {
+          "name": "A402459.Local.odd_order_obstruction",
+          "module": "studies/governed-discovery/lean/PriorA402459SingularCases.lean"
+        },
+        {
+          "name": "A402459Divisors.every_family_length",
+          "module": "studies/governed-discovery/lean/PriorA402459Family.lean"
+        }
+      ],
+      "related_reading": [
+        "studies/governed-discovery/research/previous-results.md"
+      ],
+      "public_sources": [
+        "https://oeis.org/A402459"
+      ]
+    },
+    {
+      "id": "core.A186997.bala-resolution",
+      "subjects": [
+        "A186997"
+      ],
+      "claim": "The unique integer series A=1+XA³+X²A⁴ has nonzero coefficients. For a(n)=[X^n]A, v₂(a(2n+1))=v₂(C_(2n+1))=v₂(C_n). For n≥2, v₂(a(2n))=3+v₂(C_(n−2)).",
+      "scope": "Odd formula: all n≥0; even formula: n≥2. C_j is the j-th Catalan number.",
+      "validity": "FORMALLY_PROVED",
+      "originality": "POTENTIALLY_ORIGINAL",
+      "attribution": "Paul D. Hanna supplied the sequence. Cameron and Yildiz derived the generating function, and Yildiz proved the complete parity pattern in 2011. Peter Bala posted these two exact valuation conjectures in OEIS revision 51 on August 2, 2016. The targeted literature and code search found no earlier proof of both valuations.",
+      "limits": "The catalog and search results are not a global originality certificate. The even identity begins at a(4).",
+      "lean": [
+        {
+          "name": "GovernedDiscovery.A186997.odd_index_bala",
+          "module": "studies/governed-discovery/lean/A186997Resolution.lean"
+        },
+        {
+          "name": "GovernedDiscovery.A186997.even_index_bala",
+          "module": "studies/governed-discovery/lean/A186997Resolution.lean"
+        },
+        {
+          "name": "GovernedDiscovery.A186997.source_coeff_ne_zero",
+          "module": "studies/governed-discovery/lean/A186997Resolution.lean"
+        },
+        {
+          "name": "GovernedDiscovery.A186997.bala_resolution",
+          "module": "studies/governed-discovery/lean/A186997Resolution.lean"
+        }
+      ],
+      "related_reading": [
+        "studies/governed-discovery/research/a186997.md",
+        "studies/governed-discovery/history/public-evidence.md"
+      ],
+      "public_sources": [
+        "https://oeis.org/A186997",
+        "https://arxiv.org/abs/1106.5187",
+        "https://arxiv.org/abs/1106.4443",
+        "https://arxiv.org/abs/1602.03550",
+        "https://oeis.org/history?seq=A186997&start=30",
+        "https://lefttosolve.com/p/oeis-a186997"
+      ]
+    },
+    {
+      "id": "A368633.parity",
+      "subjects": [
+        "A368633"
+      ],
+      "claim": "a(n) is odd iff n+1 is a power of two.",
+      "scope": "All n≥0.",
+      "validity": "FORMALLY_PROVED",
+      "originality": "KNOWN",
+      "attribution": "Earlier individual Lean proof by Wentao Li. An August 2026 proof also predates Li.",
+      "limits": "The source uses a signed square at −x. The proof establishes the residues for its unique normalized integer series.",
+      "lean": [
+        {
+          "name": "GeneralizedParity.a368633_parity",
+          "module": "studies/governed-discovery/lean/OEISFamily.lean"
+        }
+      ],
+      "related_reading": [
+        "studies/governed-discovery/history/public-evidence.md",
+        "studies/governed-discovery/research/hanna.md"
+      ],
+      "public_sources": [
+        "https://oeis.org/A368633",
+        "https://github.com/VictorLiwentao/lean-oeis-proofs/commit/9d4a205da2a4094800f9c600a7b0b5223eda51ce",
+        "https://github.com/umaia1234/agentic-conjectures/commit/69a725b5c16a9d95cc5fadc0d122a56d5e2a8a2d"
+      ]
+    },
+    {
+      "id": "A368634.parity",
+      "subjects": [
+        "A368634"
+      ],
+      "claim": "a(n) is odd iff n+1 is a power of two.",
+      "scope": "All n≥0.",
+      "validity": "FORMALLY_PROVED",
+      "originality": "KNOWN",
+      "attribution": "Earlier individual Lean proof by Wentao Li.",
+      "limits": "The source uses a signed square at −x. The proof establishes the residues for its unique normalized integer series.",
+      "lean": [
+        {
+          "name": "GeneralizedParity.a368634_parity",
+          "module": "studies/governed-discovery/lean/OEISFamily.lean"
+        }
+      ],
+      "related_reading": [
+        "studies/governed-discovery/history/public-evidence.md",
+        "studies/governed-discovery/research/hanna.md"
+      ],
+      "public_sources": [
+        "https://oeis.org/A368634",
+        "https://github.com/VictorLiwentao/lean-oeis-proofs/commit/9d4a205da2a4094800f9c600a7b0b5223eda51ce"
+      ]
+    },
+    {
+      "id": "A368635.parity",
+      "subjects": [
+        "A368635"
+      ],
+      "claim": "a(n) is odd iff n+1 is a power of two.",
+      "scope": "All n≥0.",
+      "validity": "FORMALLY_PROVED",
+      "originality": "KNOWN",
+      "attribution": "Earlier individual Lean proof by Wentao Li.",
+      "limits": "The source uses a signed square at −x. The proof establishes the residues for its unique normalized integer series.",
+      "lean": [
+        {
+          "name": "GeneralizedParity.a368635_parity",
+          "module": "studies/governed-discovery/lean/OEISFamily.lean"
+        }
+      ],
+      "related_reading": [
+        "studies/governed-discovery/history/public-evidence.md",
+        "studies/governed-discovery/research/hanna.md"
+      ],
+      "public_sources": [
+        "https://oeis.org/A368635",
+        "https://github.com/VictorLiwentao/lean-oeis-proofs/commit/9d4a205da2a4094800f9c600a7b0b5223eda51ce"
+      ]
+    },
+    {
+      "id": "A268300.parity",
+      "subjects": [
+        "A268300"
+      ],
+      "claim": "a(n) is odd iff n=0 or n=2^j.",
+      "scope": "n,j≥0.",
+      "validity": "FORMALLY_PROVED",
+      "originality": "KNOWN",
+      "attribution": "Hanna’s 2022 triangle A355870 implies both parity results. The history review found no earlier explicit proof for this pair and does not establish priority.",
+      "limits": "Both indices zero and one are odd. Offsets and normalization are material.",
+      "lean": [
+        {
+          "name": "GeneralizedParity.Products.thetaF_parity",
+          "module": "studies/governed-discovery/lean/ThetaExistence.lean"
+        }
+      ],
+      "related_reading": [
+        "studies/governed-discovery/history/public-evidence.md",
+        "studies/governed-discovery/research/theta.md"
+      ],
+      "public_sources": [
+        "https://oeis.org/A268300",
+        "https://oeis.org/A355870"
+      ]
+    },
+    {
+      "id": "A268300.mod-eight",
+      "subjects": [
+        "A268300"
+      ],
+      "claim": "a(n+1)≡−Catalan(n) modulo 8.",
+      "scope": "All n≥0.",
+      "validity": "FORMALLY_PROVED",
+      "originality": "INDEPENDENTLY_REDISCOVERED",
+      "attribution": "The normalized product proof independently obtains the congruence; the 2022 A355870 bilateral formula also gives it by specialization.",
+      "limits": "The plain coefficient congruence fails modulo 16 in degree one.",
+      "lean": [
+        {
+          "name": "GeneralizedParity.Products.thetaF_catalan_mod_eight",
+          "module": "studies/governed-discovery/lean/ThetaCatalan.lean"
+        }
+      ],
+      "related_reading": [
+        "studies/governed-discovery/history/public-evidence.md",
+        "studies/governed-discovery/research/theta.md"
+      ],
+      "public_sources": [
+        "https://oeis.org/A268300",
+        "https://oeis.org/A355870"
+      ]
+    },
+    {
+      "id": "A268301.parity",
+      "subjects": [
+        "A268301"
+      ],
+      "claim": "a(n) is odd iff n+1=2^j.",
+      "scope": "n,j≥0.",
+      "validity": "FORMALLY_PROVED",
+      "originality": "KNOWN",
+      "attribution": "Hanna’s 2022 triangle A355870 implies both parity results. The history review found no earlier explicit proof for this pair and does not establish priority.",
+      "limits": "Both indices zero and one are odd. Offsets and normalization are material.",
+      "lean": [
+        {
+          "name": "GeneralizedParity.Products.thetaG_parity",
+          "module": "studies/governed-discovery/lean/ThetaExistence.lean"
+        }
+      ],
+      "related_reading": [
+        "studies/governed-discovery/history/public-evidence.md",
+        "studies/governed-discovery/research/theta.md"
+      ],
+      "public_sources": [
+        "https://oeis.org/A268301",
+        "https://oeis.org/A355870"
+      ]
+    },
+    {
+      "id": "A268301.mod-eight",
+      "subjects": [
+        "A268301"
+      ],
+      "claim": "a(n)≡Catalan(n) modulo 8.",
+      "scope": "All n≥0.",
+      "validity": "FORMALLY_PROVED",
+      "originality": "INDEPENDENTLY_REDISCOVERED",
+      "attribution": "The normalized product proof independently obtains the congruence; the 2022 A355870 bilateral formula also gives it by specialization.",
+      "limits": "The plain coefficient congruence fails modulo 16 in degree one.",
+      "lean": [
+        {
+          "name": "GeneralizedParity.Products.thetaG_catalan_mod_eight",
+          "module": "studies/governed-discovery/lean/ThetaCatalan.lean"
+        }
+      ],
+      "related_reading": [
+        "studies/governed-discovery/history/public-evidence.md",
+        "studies/governed-discovery/research/theta.md"
+      ],
+      "public_sources": [
+        "https://oeis.org/A268301",
+        "https://oeis.org/A355870"
+      ]
+    },
+    {
+      "id": "A222013.parity",
+      "subjects": [
+        "A222013"
+      ],
+      "claim": "a(n) is odd iff n+1 is a power of two.",
+      "scope": "All n≥0.",
+      "validity": "FORMALLY_PROVED",
+      "originality": "KNOWN",
+      "attribution": "Hanna recorded the parity conjecture; The Omega Institute published an earlier proof of this exact statement.",
+      "limits": "The factorial weights must be reduced in the original product.",
+      "lean": [
+        {
+          "name": "GeneralizedParity.FactorialExamples.constructed_a222013_parity",
+          "module": "studies/governed-discovery/lean/AdditionalExamplesFactorial.lean"
+        }
+      ],
+      "related_reading": [
+        "studies/governed-discovery/history/public-evidence.md"
+      ],
+      "public_sources": [
+        "https://oeis.org/A222013",
+        "https://www.trureturing.org/research/oeis-a222013-factorial-product-sum-catalan-parity/"
+      ]
+    },
+    {
+      "id": "A222014.parity",
+      "subjects": [
+        "A222014"
+      ],
+      "claim": "a(n) is odd iff n+1 is a power of two.",
+      "scope": "All n≥0.",
+      "validity": "FORMALLY_PROVED",
+      "originality": "KNOWN",
+      "attribution": "Hanna recorded the parity conjecture; The Omega Institute published an earlier proof of this exact statement.",
+      "limits": "The factorial weights must be reduced in the original product.",
+      "lean": [
+        {
+          "name": "GeneralizedParity.FactorialExamples.constructed_a222014_parity",
+          "module": "studies/governed-discovery/lean/AdditionalExamplesFactorial.lean"
+        }
+      ],
+      "related_reading": [
+        "studies/governed-discovery/history/public-evidence.md"
+      ],
+      "public_sources": [
+        "https://oeis.org/A222014",
+        "https://www.trureturing.org/research/oeis-a222014-factorial-square-exponent-sum-parity/"
+      ]
+    },
+    {
+      "id": "A397588.parity",
+      "subjects": [
+        "A397588"
+      ],
+      "claim": "a(n) is odd iff n is a power of two.",
+      "scope": "All n≥0.",
+      "validity": "FORMALLY_PROVED",
+      "originality": "KNOWN",
+      "attribution": "Hanna recorded the parity conjecture; Wentao Li had an earlier Lean proof.",
+      "limits": "The derivative shifts the support and excludes n=0.",
+      "lean": [
+        {
+          "name": "GeneralizedParity.A397588.coeff_parity",
+          "module": "studies/governed-discovery/lean/AdditionalExamplesDerivative.lean"
+        }
+      ],
+      "related_reading": [
+        "studies/governed-discovery/history/public-evidence.md"
+      ],
+      "public_sources": [
+        "https://oeis.org/A397588",
+        "https://github.com/VictorLiwentao/lean-oeis-proofs/blob/0a23974e54b90afd1453ef02c27cf8f617bad940/LeanOeisProofs/NewFormalization/A397588.lean"
+      ]
+    },
+    {
+      "id": "failed.digit-incompatible-zero",
+      "subjects": [],
+      "claim": "Every binary two-state transition system with prescribed state outputs admits a normalized coefficient realization.",
+      "scope": "Universal existence claim, even for Boolean output.",
+      "validity": "DISPROVED",
+      "originality": "NEW_FORMALIZATION",
+      "attribution": "Elementary counterexample to dropping compatibility at digit zero.",
+      "limits": "The corrected inverse theorem assumes compatibility.",
+      "lean": [
+        {
+          "name": "GovernedDiscovery.DigitAutomaton.incompatible_flip",
+          "module": "studies/governed-discovery/lean/DigitDesign.lean"
+        }
+      ],
+      "related_reading": [
+        "studies/governed-discovery/research/inverse.md"
+      ],
+      "public_sources": [],
+      "refutation": "Take the prescribed output to be the state and let each digit flip it. At input zero the prescribed outputs would have to equal their negations."
+    },
+    {
+      "id": "failed.digit-unnormalized-uniqueness",
+      "subjects": [],
+      "claim": "With no prescribed constant outputs, the homogeneous branch equations define at most one coefficient sequence.",
+      "scope": "Universal uniqueness claim, already in a one-state binary system.",
+      "validity": "DISPROVED",
+      "originality": "NEW_FORMALIZATION",
+      "attribution": "Elementary counterexample to dropping the constant-term condition.",
+      "limits": "The corrected inverse theorem prescribes the output at zero.",
+      "lean": [
+        {
+          "name": "GovernedDiscovery.DigitAutomaton.unnormalized_not_unique",
+          "module": "studies/governed-discovery/lean/DigitDesign.lean"
+        }
+      ],
+      "related_reading": [
+        "studies/governed-discovery/research/inverse.md"
+      ],
+      "public_sources": [],
+      "refutation": "In the self-loop system the constant-zero and constant-one coefficient sequences both satisfy the homogeneous branches."
+    }
+  ],
+  "lean_source_sha256": {
+    "studies/governed-discovery/lean/A186997Resolution.lean": "9d52ab15a8caf1b471823a7a499062de728cdc34fdbab00e4d4552248735c5c7",
+    "studies/governed-discovery/lean/AdditionalExamplesDerivative.lean": "d20644734244a46a4df6296c3c5d13cb4e40096ca9532cea49ff9a467d632a73",
+    "studies/governed-discovery/lean/AdditionalExamplesFactorial.lean": "cdcb1a4b65204c1123c6060e3b73626fb8e242ce33a96429017e03a421241845",
+    "studies/governed-discovery/lean/BinaryParity.lean": "077f74417e2e173fd0bb1de83b31dba7bbce1d4cf823e5839dd2fcbac57981b2",
+    "studies/governed-discovery/lean/CompositeSupport.lean": "a22de59a9ba6a7088104f1b8075c896853890f813152da873d27a41b2ce3b91e",
+    "studies/governed-discovery/lean/DigitAutomatonSeries.lean": "e9e2fc7e4ce231a944c2d2abcd0440e76229e115625a1490702e291467d9124e",
+    "studies/governed-discovery/lean/DigitDesign.lean": "4ead5a3ad4b379ad67dd93081732ab86a05de0b09c6483fa87f6d9e3e4294d6e",
+    "studies/governed-discovery/lean/DigitDesignExample.lean": "171c1b74a03d699acbce0d27e6a90b59319e1c2693bd594ee3393117987057fa",
+    "studies/governed-discovery/lean/DigitIntegralLift.lean": "5028c5f4175da96e247268c9c5cf9e661cfb12445d6f407f6f21583a3241dded",
+    "studies/governed-discovery/lean/DigitKernel.lean": "21ceeec92d701086c2933ab4f3ae1c300b549c3f26258c12c11d218e8f5a9ea4",
+    "studies/governed-discovery/lean/FinitePicard.lean": "1c3c87e4411477a834c9e76f451c0b16dd53871747f2119af0443912f8283f49",
+    "studies/governed-discovery/lean/FrobeniusOverRing.lean": "053d3f18b3dd7ac412c7684d257fc1781653f51637dc73bd6d6ba1949903b2a5",
+    "studies/governed-discovery/lean/FussValuations.lean": "aa1816dcebc19f706a19e9c3a16173ae355b53daf80d6b605088955f20d97985",
+    "studies/governed-discovery/lean/HannaCoefficientValuation.lean": "5087007a2b3815740e3e8d8afefd30447a36c6494bfecef1bd4e2da0993e79c2",
+    "studies/governed-discovery/lean/HannaOddTailSharp.lean": "878ddd0d3c1add1f2261901aaf9cee9d4f3dedf57fcb8aeaa90699f6a8a9641d",
+    "studies/governed-discovery/lean/ImplicitCriterionPowerSeries.lean": "13d2101153bef523fe068db27b2cd165b9c5bf360a55411cdb662207ca2f4e17",
+    "studies/governed-discovery/lean/MixedArityGap.lean": "ab855aa70e06daafbd276f91d3924955950f8b81dc15c69a4667d951a48bb07c",
+    "studies/governed-discovery/lean/ModEightCoefficients.lean": "0d128bd5cfb1caab48aa86d6f7d3e66ee73a7745379451679288727d3b45e7bd",
+    "studies/governed-discovery/lean/OEISFamily.lean": "e3bad6f1a6fdedf8763afb4e421b1db0577f960cba8c3184dffc47dbaac2c528",
+    "studies/governed-discovery/lean/OriginalA368635.lean": "d59a1bc4c5c4c638eddd4878b3db13984bb387b1e87850a9e58b58e2797ef4cb",
+    "studies/governed-discovery/lean/ParameterModuli.lean": "71383f0b1febdec419ca1aa7521fd31b202975b22124af3465e65d116cb3a1f6",
+    "studies/governed-discovery/lean/PicardPrecision.lean": "10790bf44efed0cb2d3ca9912776bee9a56eb06f5179b0897009bacaeed2f510",
+    "studies/governed-discovery/lean/PicardSharpness.lean": "d52e9d6b501eabd61790faa44d24c576101115ba2419fa8baedc6ad19d7e25bf",
+    "studies/governed-discovery/lean/PointedCoefficients.lean": "386db7a4c4d3f7befd74bfb88166ce7c4a161de3359adb2b38e2df4151a37e1f",
+    "studies/governed-discovery/lean/PrescribedCorrection.lean": "b3b2ac122d5cb33ddcfc1491dde36cc915686b8d7422f445ae2f6dc4828b398c",
+    "studies/governed-discovery/lean/PrimeFrobenius.lean": "2c7065933d92f57220453c3396facff36dbcaa3ba38364394324dd976e1f7459",
+    "studies/governed-discovery/lean/PrimePowerGap.lean": "1829e758f028a6575cc5be1896005925d4cfdf48e560ccb5f9960b17b8077e99",
+    "studies/governed-discovery/lean/PriorA131935.lean": "a4802a6c25205cc57d8faf0dce53624c6c4edd3865b315c3561c98d7a47de692",
+    "studies/governed-discovery/lean/PriorA267515.lean": "031447ba754151a32ae06a0e486d59577f963f9795b248404913e86c43097a99",
+    "studies/governed-discovery/lean/PriorA389536.lean": "34b7cef0556ae0f657ae02fc18d10cd2e97e8dcc71eae39067864bc9d22d6772",
+    "studies/governed-discovery/lean/PriorA402459AllLengths.lean": "407059e4af0e9675cd64d46dbd7875eb0f5261a2e3713c7267ebe80fb245a992",
+    "studies/governed-discovery/lean/PriorA402459Family.lean": "8ea59eb83be6191a8f87c45a20885d58875a065767bcf10d8c1ec493610c3af7",
+    "studies/governed-discovery/lean/PriorA402459LocalObstruction.lean": "902c61af86e038a350ad21939ecc7c7c4b930ecdce2915c78c9ed8df7eaeda43",
+    "studies/governed-discovery/lean/PriorA402459Reduction.lean": "02c42ba65998e58284e0782bd1cbc0a8f637acc274efcb5df1b9642a3f17d416",
+    "studies/governed-discovery/lean/PriorA402459ScaledBranches.lean": "3bbc0e8f02177b544499c8c6c0942bc77f883e4d65c084f816ecb30d107dc90b",
+    "studies/governed-discovery/lean/PriorA402459SingleRun.lean": "950ac47a97d9695a7e06acc051ddeedc385d1b2c98a1438e92412bcc527458a4",
+    "studies/governed-discovery/lean/PriorA402459SingularCases.lean": "bc58acaaf7894c4ac1aa82a6996c929883232afd8f74ab57c5a71d33f879d312",
+    "studies/governed-discovery/lean/PriorA402459TwoOnes.lean": "a097601fa689c0c3599de5e3b3b32c0a67755838348c405ba7ffa2f0e78fad28",
+    "studies/governed-discovery/lean/PriorA402459UnitBranches.lean": "a8250c9afee3364ebf9446ab294c3be801d036a65c6ecee2d89d55aa14532d44",
+    "studies/governed-discovery/lean/SharpArity.lean": "a7f1be5d407910871a5a4a6ac67f2526e1cbcc400e523044bd1a8bbd619e215b",
+    "studies/governed-discovery/lean/ThetaCatalan.lean": "391f25318e85aadc46bd11bfdcd2e87331c1d9bfb7040205af67dc0c955b6d3a",
+    "studies/governed-discovery/lean/ThetaExistence.lean": "291b197271d2ee104462affa689bd6e14f52fe993e13f15f35c3e7222d505c8a",
+    "studies/governed-discovery/lean/ThetaIndexDivisibility.lean": "80fc2980325cbe47465df5ea77d4943df46a75894f6bdcbe3b1ac1342aac6f57",
+    "studies/governed-discovery/lean/ThetaSeriesBridge.lean": "fd58a6cfd4946caf12ac92ee376d2e6fff026d7652fd1d54632376538ddbd61b",
+    "studies/governed-discovery/lean/TwistedCoefficients.lean": "fea7794e7c4a69d94ffc62b3d504255a51099e6b194e0b28ce15804233d44d87",
+    "studies/governed-discovery/lean/UnscaledProducts.lean": "d44a47d944d287b1c90edb349868e312cd3c11023b36b4064d53d97918faeb8f"
+  }
+}
