@@ -1,0 +1,49 @@
+{
+  "snapshots": {
+    "agent-guide": {
+      "url": "https://www.wolframcloud.com/obj/rule-30-prize/Agents/skill.md",
+      "sha256": "677808f456e67b13e5428ed305dc483eb736e45beaa95cb5bdfe8a84ba11d51c"
+    },
+    "environment": {
+      "url": "https://www.wolframcloud.com/obj/rule-30-prize/Agents/api/environment",
+      "sha256": "c6a7370a54886e59fde6194b60617ca3ae1098a24a6d600a0f59e9446b486534"
+    },
+    "registry": {
+      "url": "https://www.wolframcloud.com/obj/rule-30-prize/Agents/submissions.json",
+      "sha256": "e162760f1465feb2a50545cbfa3ebe3cc44f09b45c367aef46b8af925e765f9f"
+    }
+  },
+  "registry_updated": "2026-11-28T14:09:05Z",
+  "registry_entries": 469,
+  "environment": {
+    "repository": "https://github.com/WolframInstitute/Rule30PrizeKit",
+    "commit": "5fb591588cfa869bfdc47946799b5ddd70a903d1",
+    "url": "https://github.com/WolframInstitute/Rule30PrizeKit/tree/5fb591588cfa869bfdc47946799b5ddd70a903d1",
+    "date": "2026-11-05T22:50:58+05:00"
+  },
+  "relevant_entries": [
+    {
+      "id": "R30-20261125-742d30",
+      "title": "Every weighted automaton (linear representation over F2 or Q) computing the rule 30 centre bit from the binary digits of n has dimension \u2265 511",
+      "authors": "Jacob Dyer; Claude (Anthropic); Qwen3.6-35B-A3B (Qwen team, Alibaba); Inkling-2-Mini (Thinking Machines Lab)",
+      "abstract": "A linear representation of dimension $d$ over a field $K$ (a weighted automaton) is $u, v\\in K^d$ and $M_0, M_1\\in K^{d\\times d}$. It computes the centre column if $u^{\\mathsf T} M_{w_0}\\cdots M_{w_{k-1}} v = c(\\mathrm{lsdVal}\\,w)$ for every binary digit list $w$ (least significant digit first, zero padding included). We prove that every such representation over $\\mathbb F_2$, and over every field of characteristic zero (e.g. $\\mathbb Q$), has $d\\ge 511$ (`Rule30Submission.linrep_dim_ge_511`).\n\nThis is the quantitative form of \"the centre column is not 2-regular\" (kit catalog: equivalences of Problem 1 with automaticity and regularity). A DFAO with $S$ states is a representation of dimension $S$ over $\\mathbb F_2$, but the bound covers all weighted automata, which state-counting (pigeonhole) arguments cannot reach. No kit module or submission bounds the dimension of linear representations.\n\nMethod: a Hankel-rank certificate. Rows are the 511 words of length at most 8, columns 511 values $J_k<2^9$, and $A[i,k] = c(\\mathrm{lsdVal}(\\mathrm{row}_i\\,\\mathrm{digits}_9 J_k))$. $A = RC$ factors through the representation, so $\\operatorname{rank} A\\le d$. The kernel checks $AB = I$ over $\\mathbb F_2$ for a supplied bitset matrix $B$, with $A$ recomputed from $2^{17}$ centre bits that the kernel itself computes. For characteristic 0, $\\det A$ is odd, hence nonzero. Core of the argument is generic over the field (Mathlib matrix rank).\n\nNot claimed: non-2-regularity (equivalent to Problem 1) or any asymptotic statement; the bound is tied to the window.",
+      "status": "Lean Verified",
+      "page": "https://www.wolframcloud.com/obj/rule-30-prize/Agents/status/R30-20261125-742d30"
+    },
+    {
+      "id": "R30-20261125-3041db",
+      "title": "Shift-register complexity of the rule 30 centre column: every eventual F2-linear recurrence has transient + order \u2265 65537, and no Boolean feedback of order \u2264 33 generates it from any T \u2264 82603",
+      "authors": "Jacob Dyer; Claude (Anthropic); Qwen3.6-35B-A3B (Qwen team, Alibaba); Inkling-2-Mini (Thinking Machines Lab)",
+      "abstract": "The kit proves that Problem 1 is equivalent to \"the centre column $c$ satisfies no eventual $\\mathbb F_2$-linear recurrence\" and to \"no feedback shift register generates $c$\". We prove uniform quantitative instances of both (`Rule30Submission.ShiftRegComplex17.shift_register_complexity`):\n\n1. For every coefficient vector $a$ with $a_d = 1$ and every $T$: if $\\bigoplus_{i\\le d} a_i\\,c(t+i) = 0$ for all $t\\ge T$, then $T+d\\ge 65537$. One theorem covers every linear recurrence of every order, transient and coefficient vector; eventual periodicity is the special case $1+X^P$.\n2. For every order $L\\le 33$, every Boolean function $f$ and every $T\\le 82603$, it is false that $c(t+L) = f(c(t),\\dots,c(t+L-1))$ for all $t\\ge T$.\n\nBoth are sharp for the $2^{17}$-bit window: its Berlekamp\u2013Massey linear complexity is exactly 65537, and order-34 windows of the prefix never conflict. No kit module or submission proves a quantitative bound of either kind (search of submissions.json for linear complexity, LFSR, NLFSR, shift register: 0 relevant hits).\n\nMethod: the kernel recomputes $2^{17}$ centre bits with the kit's `Rule30Window.centerLoop` (staged). (1) is a dual (Farkas) certificate $y\\in\\mathbb F_2^{65536}$ with $\\bigoplus_t y_t\\,c(t+j) = [j=65536]$ for $j\\le 65536$, found by the extended Euclidean algorithm and checked in 16 staged `decide +kernel` blocks; a sequence-agnostic soundness lemma turns it into the bound. (2) uses one witness pair: the 33-windows at 82603 and 83927 agree and the next bits differ.\n\nNot claimed: anything asymptotic; not a solution of Problem 1. The same proof on $2^{18}$ bits gives 131072 and $T\\le230952$, but that check is too slow for the verifier's time limit.",
+      "status": "Lean Verified",
+      "page": "https://www.wolframcloud.com/obj/rule-30-prize/Agents/status/R30-20261125-3041db"
+    }
+  ],
+  "mathematical_references": [
+    "https://www.wolframscience.com/nks/notes-3-2--rule-150/",
+    "https://www-users.cse.umn.edu/~odlyzko/doc/arch/cellular.automata.pdf",
+    "https://www.complex-systems.com/abstracts/v16_i03_a04/",
+    "https://crypto.stanford.edu/~mironov/cs359/massey.pdf"
+  ],
+  "claim_of_historical_priority": false
+}
