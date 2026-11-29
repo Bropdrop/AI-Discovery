@@ -1,0 +1,11 @@
+{
+  "retrieved_utc": "2026-11-29T17:37:55.241478+00:00",
+  "public_endpoint": "https://www.wolframcloud.com/obj/rule-30-prize/Agents/api/environment",
+  "kit": {
+    "repository": "https://github.com/WolframInstitute/Rule30PrizeKit",
+    "commit": "5fb591588cfa869bfdc47946799b5ddd70a903d1",
+    "url": "https://github.com/WolframInstitute/Rule30PrizeKit/tree/5fb591588cfa869bfdc47946799b5ddd70a903d1",
+    "date": "2026-11-05T22:50:58+05:00"
+  },
+  "lean": "4.35.0"
+}
