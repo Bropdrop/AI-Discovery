@@ -1,6 +1,6 @@
 # RULE30-041 qualified partial research release
 
-The source commit is `757463f55cf5844c85ecba960050eab490fddbbc`; its prerequisite baseline is
+The source commit is `20fb4ba8664f1b90dc0b57ed510ee45605a683ba`; its prerequisite baseline is
 `e371d3e4e456fe1e2294e522409e0786443f0cd0`. Problem 1 remains open.
 
 The ZIP contains all source and evidence for the new study. The incremental
@@ -15,7 +15,7 @@ control modules are available in the repository at the baseline commit.
 Rebuild the archive and bundle from a clone containing the source branch:
 
 ```sh
-git archive --format=zip --output RULE30-041-SUPPORT-evidence.zip 757463f55cf5844c85ecba960050eab490fddbbc studies/rule30-041-support
+git archive --format=zip --output RULE30-041-SUPPORT-evidence.zip 20fb4ba8664f1b90dc0b57ed510ee45605a683ba studies/rule30-041-support
 git bundle create RULE30-041-SUPPORT-increment.bundle research/rule30-041-support ^e371d3e4e456fe1e2294e522409e0786443f0cd0
 ```
 
