@@ -1,0 +1,31 @@
+/workspace/RULE30-011/studies/rule30-040/eastern-support/../recurrence/assemble.py: OK
+Verification started 2026-11-29T19:18:58Z
+Official kit 6289b3b984d26df4885564eced98164cad388bd2
+Module order: EmptyEastBarrier EtherSupport LocalizedEast SingletonDeadline
+2994cd8ac8b2eb6bf6aa806d172181abd0644b0bd3b2c4bccfec140f2c28ff3e EmptyEastBarrier.lean
+43242aa97bfb199b7311034743e0f1b56bf2e15aca391527f08d069012a00cf4 EtherSupport.lean
+27bff49921d7927e088f41e6748ae3d666c41bd287bfb34e6baa7905898706d4 LocalizedEast.lean
+4c4d4694aebe2ff5fec0abc1bc2065dee4192212cbb1b54a57e2efd7bda2448d SingletonDeadline.lean
+Build completed successfully (3155 jobs).
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+0fa0785124a210b068dc139ee3fe3c84fd3e3e6c023493c7638b09903dab19c9  Rule30Submission.lean
+/tmp/r016current/Check.lean:124:17: warning: `Lean.Environment.replay` has been deprecated: Use `Lean.Kernel.Environment.replay` instead
+
+Note: The updated constant has a different type:
+  Std.HashMap Name ConstantInfo → Kernel.Environment → IO Kernel.Environment
+instead of
+  Std.HashMap Name ConstantInfo → Environment → IO Environment
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.replay` to `Kernel.Environment.replay x`).
+{"claim":"partial","declared":[{"kind":"theorem","name":"Rule30Submission.EasternEther.break_by","standardAxioms":true},{"kind":"def","name":"Rule30Submission.EasternEther.lockedPrefix","standardAxioms":true},{"kind":"def","name":"Rule30Submission.EasternEther.nextBlack","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.EasternEther.sharp","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.EasternEther.support_of_kicks","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.EasternEther.support_of_prefix","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.EasternSupport.black_in_every_interval","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.EasternSupport.localized_black","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.EmptyEastBarrier.empty_avoids_both","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.SingletonDeadline.beyond_edge","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.SingletonDeadline.break_from_gate_prefix","standardAxioms":true},{"kind":"def","name":"Rule30Submission.SingletonDeadline.east","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.SingletonDeadline.finite_ether_bit","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.SingletonDeadline.east.eq_1","standardAxioms":true},{"kind":"theorem","name":"Ruliology.CellularAutomata.Rule30PeriodTwoSideways.Psi.eq_1","standardAxioms":true},{"kind":"theorem","name":"Ruliology.CellularAutomata.Rule30PeriodTwoSideways.glue.eq_1","standardAxioms":true}],"headlines":[{"axioms":["propext","Classical.choice","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.EmptyEastBarrier.empty_avoids_both","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Classical.choice","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.EasternEther.support_of_kicks","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Classical.choice","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.EasternEther.support_of_prefix","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Classical.choice","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.EasternEther.break_by","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Classical.choice","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.EasternEther.sharp","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.EasternSupport.localized_black","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.EasternSupport.black_in_every_interval","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.SingletonDeadline.beyond_edge","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Classical.choice","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.SingletonDeadline.finite_ether_bit","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Classical.choice","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.SingletonDeadline.break_from_gate_prefix","ok":true,"problems":[],"typeMatches":true}],"importsStatements":true,"module":"Rule30Submission","newAxioms":[],"official":[],"reasons":[],"replay":{"constants":63,"ok":true},"verdict":"pass","verifiedTargets":[]}
+Standalone kernel replay passed.
+Audit.lean:124:17: warning: `Lean.Environment.replay` has been deprecated: Use `Lean.Kernel.Environment.replay` instead
+
+Note: The updated constant has a different type:
+  Std.HashMap Name ConstantInfo → Kernel.Environment → IO Kernel.Environment
+instead of
+  Std.HashMap Name ConstantInfo → Environment → IO Environment
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.replay` to `Kernel.Environment.replay x`).
+All 63 local declarations passed transitive axiom audit. Union: #[propext, Classical.choice, Quot.sound]
+Verification finished 2026-11-29T19:19:24Z
