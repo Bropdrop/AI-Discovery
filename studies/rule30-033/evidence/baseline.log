@@ -1,0 +1,12 @@
+Source commit 63bacb64e6bcebb5ea0ebbc1acc67c1ec7739895
+Preservation commit 02d5dd44f5463433866a1872d0dff16c80a726b9. The source tree of the prior study is unchanged.
+current official kit 6289b3b984d26df4885564eced98164cad388bd2
+Exact source SHA-256 a766cd427b82317e8228352c01ca7ac008374c9bbc24251b163b93989f766f17
+R032 olean SHA-256 8da3718346be748a361ae6dd9990d15af55084af271a8c66fff8e96ace21f7df
+Both official checker JSONs (archived and fresh) match: 45 verified partial claims, 318 constants, no new axioms, no verified prize target.
+Fresh replay transcript SHA-256 7619b378b839434e02010f85789546369801af0755e73dc8093ea2812fe843f8
+independent official kit 5fb591588cfa869bfdc47946799b5ddd70a903d1
+Exact source SHA-256 a766cd427b82317e8228352c01ca7ac008374c9bbc24251b163b93989f766f17
+R032 olean SHA-256 8da3718346be748a361ae6dd9990d15af55084af271a8c66fff8e96ace21f7df
+Both official checker JSONs (archived and fresh) match: 45 verified partial claims, 318 constants, no new axioms, no verified prize target.
+Fresh replay transcript SHA-256 8bb71ee45226d19e68d62f12749c10123cabf7d8211993e4181fca0593c8784b
