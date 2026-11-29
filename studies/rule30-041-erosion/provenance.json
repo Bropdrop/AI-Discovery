@@ -1,0 +1,23 @@
+{
+  "baseline": "43839a9483616afb1669d38e4ee560f4f18e35bd",
+  "sources": [
+    {
+      "file": "Growth.lean",
+      "sha256": "ec30d476013cb56bc6e636320b4c7f12a1ab97c62b6931dd5e59fc43ba47f887",
+      "origin": "https://github.com/Bropdrop/AI-Discovery/blob/43839a9483616afb1669d38e4ee560f4f18e35bd/studies/rule30-040/checkerboard-growth/Growth.lean",
+      "unchanged": true
+    },
+    {
+      "file": "Reservoir.lean",
+      "sha256": "40be5eb6db6007eead824528d076e904607de456089bd204f72279b530362a65",
+      "origin": "https://github.com/Bropdrop/AI-Discovery/blob/43839a9483616afb1669d38e4ee560f4f18e35bd/studies/rule30-040/checkerboard-growth/Reservoir.lean",
+      "unchanged": true
+    },
+    {
+      "file": "ErosionControl.lean",
+      "sha256": "9c960c793308e4a03d1f8abece64e70ee486bc7aea91607c5272b91e6c43e47b",
+      "origin": "new addendum in this investigation",
+      "unchanged": true
+    }
+  ]
+}

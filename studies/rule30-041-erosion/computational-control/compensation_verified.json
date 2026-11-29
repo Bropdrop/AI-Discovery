@@ -1,0 +1,202 @@
+{
+  "verification": "independent opposite packed orientation, scalar Rule30 lookup, and predecessor-branch checks",
+  "start": {
+    "age": 29829,
+    "endpoint": -18,
+    "exact_width": 4,
+    "eastern_pair": [
+      1,
+      0
+    ],
+    "outgoing_move": "four"
+  },
+  "finish": {
+    "age": 29843,
+    "endpoint": -4,
+    "exact_width": 4,
+    "eastern_pair": [
+      1,
+      0
+    ],
+    "outgoing_move": "two"
+  },
+  "moves": {
+    "hold": 9,
+    "two": 3,
+    "four": 2
+  },
+  "net_width_gain": 0,
+  "scope": "Finite actual-singleton counterexample to a width/eastern-pair potential nondecreasing at every ancestry step and strictly increasing at every four-gain; no unbounded conclusion.",
+  "all_observations": [
+    {
+      "age": 29828,
+      "endpoint": -22,
+      "exact_width": 1,
+      "eastern_pair": [
+        1,
+        0
+      ],
+      "outgoing_move": "four"
+    },
+    {
+      "age": 29829,
+      "endpoint": -18,
+      "exact_width": 4,
+      "eastern_pair": [
+        1,
+        0
+      ],
+      "outgoing_move": "four"
+    },
+    {
+      "age": 29830,
+      "endpoint": -14,
+      "exact_width": 7,
+      "eastern_pair": [
+        1,
+        0
+      ],
+      "outgoing_move": "four"
+    },
+    {
+      "age": 29831,
+      "endpoint": -10,
+      "exact_width": 10,
+      "eastern_pair": [
+        1,
+        0
+      ],
+      "outgoing_move": "two"
+    },
+    {
+      "age": 29832,
+      "endpoint": -8,
+      "exact_width": 11,
+      "eastern_pair": [
+        1,
+        1
+      ],
+      "outgoing_move": "hold"
+    },
+    {
+      "age": 29833,
+      "endpoint": -8,
+      "exact_width": 10,
+      "eastern_pair": [
+        0,
+        0
+      ],
+      "outgoing_move": "hold"
+    },
+    {
+      "age": 29834,
+      "endpoint": -8,
+      "exact_width": 9,
+      "eastern_pair": [
+        1,
+        0
+      ],
+      "outgoing_move": "two"
+    },
+    {
+      "age": 29835,
+      "endpoint": -6,
+      "exact_width": 10,
+      "eastern_pair": [
+        0,
+        0
+      ],
+      "outgoing_move": "hold"
+    },
+    {
+      "age": 29836,
+      "endpoint": -6,
+      "exact_width": 9,
+      "eastern_pair": [
+        1,
+        1
+      ],
+      "outgoing_move": "hold"
+    },
+    {
+      "age": 29837,
+      "endpoint": -6,
+      "exact_width": 8,
+      "eastern_pair": [
+        0,
+        0
+      ],
+      "outgoing_move": "hold"
+    },
+    {
+      "age": 29838,
+      "endpoint": -6,
+      "exact_width": 7,
+      "eastern_pair": [
+        1,
+        0
+      ],
+      "outgoing_move": "two"
+    },
+    {
+      "age": 29839,
+      "endpoint": -4,
+      "exact_width": 8,
+      "eastern_pair": [
+        1,
+        1
+      ],
+      "outgoing_move": "hold"
+    },
+    {
+      "age": 29840,
+      "endpoint": -4,
+      "exact_width": 7,
+      "eastern_pair": [
+        0,
+        0
+      ],
+      "outgoing_move": "hold"
+    },
+    {
+      "age": 29841,
+      "endpoint": -4,
+      "exact_width": 6,
+      "eastern_pair": [
+        1,
+        1
+      ],
+      "outgoing_move": "hold"
+    },
+    {
+      "age": 29842,
+      "endpoint": -4,
+      "exact_width": 5,
+      "eastern_pair": [
+        0,
+        0
+      ],
+      "outgoing_move": "hold"
+    },
+    {
+      "age": 29843,
+      "endpoint": -4,
+      "exact_width": 4,
+      "eastern_pair": [
+        1,
+        0
+      ],
+      "outgoing_move": "two"
+    },
+    {
+      "age": 29844,
+      "endpoint": -2,
+      "exact_width": 5,
+      "eastern_pair": [
+        1,
+        1
+      ],
+      "outgoing_move": "end"
+    }
+  ]
+}

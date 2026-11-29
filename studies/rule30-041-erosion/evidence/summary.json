@@ -1,0 +1,44 @@
+{
+  "source_sha256": "6484d2f6d4b5fb3f33e77d0909cd790815107cdfa1c63f986ff83c94dd7fce27",
+  "lean": "4.35.0",
+  "same_host": true,
+  "official_kit_revisions": [
+    "6289b3b984d26df4885564eced98164cad388bd2",
+    "c8d7315957ec96a071e047e0a793c3cdb93acd54"
+  ],
+  "replays": [
+    {
+      "log": "evidence/official-6289b3b.log",
+      "sha256": "7fabfc6f09edba7b5c896f4aabd65e37d4621a9a2c7edef4316575a65d8b98c2",
+      "partial_verdict": "pass",
+      "headlines": [
+        "Rule30Submission.CheckerboardErosionControl.exact_erosion",
+        "Rule30Submission.CheckerboardErosionControl.arbitrary_growth_then_four"
+      ],
+      "standalone_kernel_replay": true,
+      "transitive_local_declarations": 191,
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "complete_prize_targets": []
+    },
+    {
+      "log": "evidence/official-c8d7315.log",
+      "sha256": "269dd4aa0af8dc029c001bf91ea76174228d21beb1412aa2316dfedce1e69999",
+      "partial_verdict": "pass",
+      "headlines": [
+        "Rule30Submission.CheckerboardErosionControl.exact_erosion",
+        "Rule30Submission.CheckerboardErosionControl.arbitrary_growth_then_four"
+      ],
+      "standalone_kernel_replay": true,
+      "transitive_local_declarations": 191,
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "complete_prize_targets": []
+    }
+  ],
+  "scope": "Arbitrary finite seeds depending on H; not the singleton; no fourCount equality claimed; Problem1 remains open."
+}
