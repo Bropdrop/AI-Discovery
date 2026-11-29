@@ -1,0 +1,8 @@
+current: official kit 6289b3b984d26df4885564eced98164cad388bd2; 2026-11-29T18:24:54Z through 2026-11-29T18:25:37Z; transcript SHA-256 48ffeab54bc6605b3ef97c72724d3703be1a303d9acbfb93e85c0aeea85d46e0
+independent: official kit 5fb591588cfa869bfdc47946799b5ddd70a903d1; 2026-11-29T18:24:54Z through 2026-11-29T18:25:36Z; transcript SHA-256 a60f24f22e52e178e5e13587e4f4c1c272058a6aad2cb960d1abb2bd08c89883
+Both runs regenerated AlternatingRanks.lean byte for byte using the Python standard library.
+Assembled source SHA-256 acc971f2b07b47aa9ab5906b6a1e08e9260613997625f54aab1f6d91cce37dc2
+All 7 study modules matched both transcripts and their frozen originals.
+Both local official partial-claim checker reports agree and accept all 11 advertised theorems. Both standalone kernel replays passed. Both transitive axiom audits covered all 125 local declarations.
+Standard axioms used: propext, Classical.choice, Quot.sound. New axioms: []. Official verified prize targets: [].
+Both Lean 4.35.0 builds used distinct pinned checkouts on this host. Each independently rebuilt the published CorrelatedWindows.lean from its recorded source SHA-256.

@@ -1,0 +1,3 @@
+graph 1024 1792
+cyclic-components [(2, 2, '10'), (4, 3, '010'), (7, 4, '0010')]
+period-bound 12
