@@ -1,0 +1,40 @@
+RULE30-034 anonymous public retrieval
+2026-11-29T14:37:45.614470+00:00
+No authorization header, credentials or cookies were supplied.
+Commit dcdffe37810c213ec8b1b141344eb005b8b50697 tree 442acb24cfe85d8400d00efa8c53a34c01feac62; author OpenAI Codex.
+Commit 941c476493d4ed9b74683e7a48f2513fa198c240 tree 05fa376780ab4d0d9da072d5173af1b6e78cd1fc; author OpenAI Codex.
+Open draft PR #15 and branch research/rule30-011 both point to 941c476493d4ed9b74683e7a48f2513fa198c240.
+Public manifest studies/rule30-034/SHA256SUMS 034674b356b1471ea871fd1641765e8dc71767ddf83f4204c9292c845662ea24
+9a361699eb16323ec656ff2aefeb48ca662c2b79fe747ab62e75d154cd5e661f  studies/rule30-034/AncestryDegree.lean
+0de23e5d1b002a396153e60365958586c3aa6817623a1ade9b8c440565d0034e  studies/rule30-034/DeepShadow.lean
+1ef487848d5dcea48081bc892377cd75c66d96cac49c17177acf60d6d4aad180  studies/rule30-034/EtherFork.lean
+eb05e3e297d5f9ae26891759ae12ebd2fd69dc3e00e74bea19b724d5591f3b5f  studies/rule30-034/Front150.lean
+53959a01461a2851901b50bea487e5b40b7a9ac3b0cfc698736827eed57edebd  studies/rule30-034/Genealogy.lean
+fa24cc38f57bdb00c42c093765b526140733b7ff8b3d8c4e14f8a7fb3dd24b1a  studies/rule30-034/Geometry.lean
+65a40145f5e69b1901f1cfda5585000030d43e497bcb8700d0546b76b9fbb2cb  studies/rule30-034/HistoricFork.lean
+7b331d3ffd25728b708b8c1fd75fa7bd86a6745c2afa98beb937aba32cb3591f  studies/rule30-034/HistoricFront.lean
+5898a9954bdb302adf2036c34fbab7c43fade9ef9f13e4a3b512330f6509c10b  studies/rule30-034/ProbeDefs.lean
+1a4630deba65b64f39e723a1dc1c0169fcea2597aee6cf0d7de64aca817dd422  studies/rule30-034/ProbeKernel.lean
+38d2535afe1e3de2a8126f9cecb47edbb1a29ee5f79c80cc574f7542e9811636  studies/rule30-034/README.md
+f39e306f89edcb3fa71e63ca63563f9c1223931a43e10c0bfc664e7d758f54d5  studies/rule30-034/evidence/baseline-public.log
+e520dc91dbe2a1fc88776f85723cc58a8b4f749379db43e294dad47802cffd0f  studies/rule30-034/evidence/baseline.log
+e26bc5f5039ba9e2891d49a02839a1b543d451b424634c52c00b92f1d986fffe  studies/rule30-034/evidence/current.log
+0af5a7f742e92a1d991059440ca29cf04acbd5573eafb9bb20207ab2d511f8f5  studies/rule30-034/evidence/independent.log
+5789e0b370350664039ac52ab216b8502250f5c017dd95362c96853b0a835212  studies/rule30-034/evidence/preparation-current.log
+384ebd58b99b47d22ea527f33baa4df16941151afd26529dff453f09445ce75f  studies/rule30-034/evidence/preparation-independent.log
+cbfd4fad5d6721120e4b40619ef73b204a1122f5ea3fa8504f188fc52e461697  studies/rule30-034/evidence/qualification.log
+b86407224cc8174923899291187d3c92b07f3544a356bb8f03ea22ede524627c  studies/rule30-034/prepare.sh
+b7ab0a75d86854ded2a214ba9f82a7bedd13986942d4094bbf2e864801c8eafc  studies/rule30-034/replay.sh
+Public manifest releases/RULE30-034/SHA256SUMS 576cbf0a08361373d35f379397eb35409203e653dd83fce6bd2f32d2103ee6b4
+416be3a38adc61dd7cf2b530cd04c329ce20ddcd3abc05da5de03d33cd69f0f3  releases/RULE30-034/SOURCE_COMMIT
+2e4ecd7b9a2380448898ba2603f980c03715cd1801a13a996fc704c122cdd329  releases/RULE30-034/RULE30-034-evidence.zip
+cd14df0c1df61c199ef00598bc57541cba015602312d681bbaa67b62ce89aa4d  releases/RULE30-034/RULE30-034-increment.bundle
+All 21 ZIP entries equal the source-tree bytes.
+Incremental bundle verification
+The bundle contains this ref:
+dcdffe37810c213ec8b1b141344eb005b8b50697 HEAD
+The bundle requires this ref:
+dc8874cd39dca2ca4960a9139f2c407cf2f36276 
+The bundle uses this hash algorithm: sha1
+/tmp/r035-raw-evidence/RULE30-034-increment.bundle is okay
+Verified at 2026-11-29T14:37:49.232544+00:00
