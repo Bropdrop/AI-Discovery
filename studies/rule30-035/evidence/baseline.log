@@ -1,0 +1,7 @@
+RULE30-034 source dcdffe37810c213ec8b1b141344eb005b8b50697; release 941c476493d4ed9b74683e7a48f2513fa198c240. The study tree is unchanged at release.
+current official kit 6289b3b984d26df4885564eced98164cad388bd2, fresh replay exit 0, transcript SHA-256 e26bc5f5039ba9e2891d49a02839a1b543d451b424634c52c00b92f1d986fffe.
+Fresh and archived official checker JSONs match. 28 partial headlines, 328 audited declarations, the standalone kernel passed. Verified prize targets and new axioms are empty.
+R034.lean SHA-256 e4e75b7ce5433e468d42800b65fe9221d597ad1fe3e1bd2c3aadfe83338ac9b2; R034.olean SHA-256 d9ecd20ef87f894480383cbf28859dd5535ba4fb08cd312e3e370ff39d735624.
+independent official kit 5fb591588cfa869bfdc47946799b5ddd70a903d1, fresh replay exit 0, transcript SHA-256 0af5a7f742e92a1d991059440ca29cf04acbd5573eafb9bb20207ab2d511f8f5.
+Fresh and archived official checker JSONs match. 28 partial headlines, 328 audited declarations, the standalone kernel passed. Verified prize targets and new axioms are empty.
+R034.lean SHA-256 e4e75b7ce5433e468d42800b65fe9221d597ad1fe3e1bd2c3aadfe83338ac9b2; R034.olean SHA-256 d9ecd20ef87f894480383cbf28859dd5535ba4fb08cd312e3e370ff39d735624.

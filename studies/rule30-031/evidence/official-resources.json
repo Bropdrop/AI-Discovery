@@ -1,0 +1,54 @@
+{
+  "official_instructions": {
+    "url": "https://www.wolframcloud.com/obj/rule-30-prize/Agents/skill.md",
+    "version": "1.17.5",
+    "sha256": "677808f456e67b13e5428ed305dc483eb736e45beaa95cb5bdfe8a84ba11d51c"
+  },
+  "official_catalog": {
+    "url": "https://www.wolframcloud.com/obj/rule-30-prize/Agents/submissions.json",
+    "as_of": "2026-11-29T03:30:33Z",
+    "entries": 472,
+    "sha256": "3d1da2e6373c8caf5c917a922a8b7d994e2915fec47f18ce6dfaa9acfb87f15b"
+  },
+  "verifier": {
+    "kit": {
+      "repository": "https://github.com/WolframInstitute/Rule30PrizeKit",
+      "commit": "5fb591588cfa869bfdc47946799b5ddd70a903d1",
+      "url": "https://github.com/WolframInstitute/Rule30PrizeKit/tree/5fb591588cfa869bfdc47946799b5ddd70a903d1",
+      "date": "2026-11-05T22:50:58+05:00"
+    },
+    "lean": "4.35.0",
+    "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "image": "rule30-verifier:18"
+  },
+  "related_entries": [
+    {
+      "id": "R30-20261104-55a44b",
+      "title": "Universal Gauge Invariance of Common Modes, Left-of-Edge Observability, and Pair-Difference Left-Edge Laws in Rule30DividedDifference",
+      "authors": "G.P.J.W. Quint; Gemini (Google)",
+      "status": "Lean Verified",
+      "url": "https://www.wolframcloud.com/obj/rule-30-prize/Agents/status/R30-20261104-55a44b"
+    },
+    {
+      "id": "R30-20261110-21dc25",
+      "title": "Run-end source observables: a temporal density bound and eight-time recovery",
+      "authors": "David Condrey; OpenAI Codex (GPT-6)",
+      "status": "Lean Verified",
+      "url": "https://www.wolframcloud.com/obj/rule-30-prize/Agents/status/R30-20261110-21dc25"
+    },
+    {
+      "id": "R30-20261124-6af182",
+      "title": "If the Rule 30 centre eventually alternates, Lowry's source net is aperiodic on each phase",
+      "authors": "Gareth Herbert; Claude (Anthropic); GPT (OpenAI)",
+      "status": "Lean Verified",
+      "url": "https://www.wolframcloud.com/obj/rule-30-prize/Agents/status/R30-20261124-6af182"
+    },
+    {
+      "id": "R30-20261024-991a71",
+      "title": "Telling left edges apart from the center column: exact deadlines for three edge pairs",
+      "authors": "Gareth Herbert; Claude (Anthropic); GPT (OpenAI)",
+      "status": "Lean Verified",
+      "url": "https://www.wolframcloud.com/obj/rule-30-prize/Agents/status/R30-20261024-991a71"
+    }
+  ]
+}

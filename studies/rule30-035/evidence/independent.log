@@ -1,0 +1,63 @@
+R017.lean: OK
+R017.olean: OK
+R018.lean: OK
+R018.olean: OK
+R019.lean: OK
+R019.olean: OK
+PeriodEcho.lean: OK
+PeriodEcho.olean: OK
+Diamond.lean: OK
+Diamond.olean: OK
+Pivot.lean: OK
+Pivot.olean: OK
+R026.lean: OK
+R026.olean: OK
+R027.lean: OK
+R027.olean: OK
+R028.lean: OK
+R028.olean: OK
+R029.lean: OK
+R029.olean: OK
+R030.lean: OK
+R030.olean: OK
+R031.lean: OK
+R031.olean: OK
+R031Fork.lean: OK
+R031Fork.olean: OK
+R032.lean: OK
+R032.olean: OK
+R033.lean: OK
+R033.olean: OK
+R034.lean: OK
+R034.olean: OK
+R034.lean: OK
+Official kit 5fb591588cfa869bfdc47946799b5ddd70a903d1
+Module order Alt EtherAge FiniteFront ForkAge Info ForkCorridor
+78554c2b4a0038587ddab9e6b1b403775adbf16a3627ad3de2804ae353838c30 Alt.lean
+da4e8cd61e2c075355069b10075b86094798ece0963a7a6883813a9ed4e76b92 EtherAge.lean
+414ad3506f2e35a64947b8d3311b84bbde52771aad7ce5993ddf4184b48f1bd9 FiniteFront.lean
+c5cdd46acba324e9abefaea0e1d2f9655823bbe89748124ddfe7254b799267f3 ForkAge.lean
+646cc6744dd501f9a7f1338bb4b05edaac0917b22e02a09d11ef4a719f3fb014 Info.lean
+fed27147d7403f3c226aafaaedc538a0d30ee0a889bd28e245640670c1b045ae ForkCorridor.lean
+Build completed successfully (821 jobs).
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+1e24b5c11ff15b7a7c1b02a34441460a8ef207cdfc97749245d2e1d1aa13bec3  Rule30Submission.lean
+/workspace/replay-rule30/Check.lean:124:17: warning: `Lean.Environment.replay` has been deprecated: Use `Lean.Kernel.Environment.replay` instead
+
+Note: The updated constant has a different type:
+  Std.HashMap Name ConstantInfo → Kernel.Environment → IO Kernel.Environment
+instead of
+  Std.HashMap Name ConstantInfo → Environment → IO Environment
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.replay` to `Kernel.Environment.replay x`).
+{"claim":"partial","declared":[{"kind":"theorem","name":"Rule30Submission.EtherAge.budget","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.EtherAge.exclusion","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.EtherAge.reset_cone","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.EtherAge.reset_cone_two","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.EtherAge.retreat","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.EtherAge.traveling","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.FiniteFront.additive_control","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.FiniteFront.boundary","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.FiniteFront.effective","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.FiniteFront.lag_only","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.FiniteFront.reconstruct","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.FiniteFront.strict_edge","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.FiniteFront.strict_edge_attained","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.ForkAge.bounded_fork","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.ForkAge.by_age","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.ForkCorridor.excludes","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.ForkCorridor.minimum_loss","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.ForkCorridor.necessary_depth","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.ForkCorridor.sharp","standardAxioms":true},{"kind":"def","name":"Rule30Submission.HiddenPast.common","standardAxioms":true},{"kind":"def","name":"Rule30Submission.HiddenPast.east","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.HiddenPast.endpoints","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.HiddenPast.finite","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.HiddenPast.future","standardAxioms":true},{"kind":"def","name":"Rule30Submission.HiddenPast.input","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.HiddenPast.inverse_degree","standardAxioms":true},{"kind":"def","name":"Rule30Submission.HiddenPast.output","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.HiddenPast.previous","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.HiddenPast.remote","standardAxioms":true},{"kind":"def","name":"Rule30Submission.HiddenPast.rightEnd","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.HiddenPast.transition","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.HiddenPast.window","standardAxioms":true},{"kind":"def","name":"Rule30Submission.HiddenPast.word","standardAxioms":true},{"kind":"def","name":"Rule30Submission.Info.Family","standardAxioms":true},{"kind":"def","name":"Rule30Submission.Info.Retained","standardAxioms":true},{"kind":"def","name":"Rule30Submission.Info.Sites","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.Info.basis","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.Info.center_and_east","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.Info.eastern","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.Info.omissions","standardAxioms":true},{"kind":"def","name":"Rule30Submission.Info.origin","standardAxioms":true},{"kind":"def","name":"Rule30Submission.Info.read","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.Info.singleton_omission","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.Info.size","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.HiddenPast.common.eq_1","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.HiddenPast.east.eq_1","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.HiddenPast.input.eq_1","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.HiddenPast.output.eq_1","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.HiddenPast.rightEnd.eq_1","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.HiddenPast.word.eq_1","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.Info.read.eq_1","standardAxioms":true}],"headlines":[{"axioms":["propext","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.HiddenPast.transition","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Classical.choice","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.HiddenPast.finite","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Classical.choice","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.HiddenPast.window","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Classical.choice","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.HiddenPast.future","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Classical.choice","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.HiddenPast.previous","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.HiddenPast.endpoints","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Classical.choice","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.HiddenPast.remote","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Classical.choice","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.HiddenPast.inverse_degree","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.EtherAge.traveling","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.EtherAge.reset_cone","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.EtherAge.reset_cone_two","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.EtherAge.retreat","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Classical.choice","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.EtherAge.budget","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Classical.choice","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.EtherAge.exclusion","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.FiniteFront.reconstruct","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.FiniteFront.boundary","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.FiniteFront.strict_edge","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.FiniteFront.strict_edge_attained","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Classical.choice","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.FiniteFront.effective","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Classical.choice","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.FiniteFront.lag_only","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Classical.choice","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.FiniteFront.additive_control","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Classical.choice","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.ForkAge.bounded_fork","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Classical.choice","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.ForkAge.by_age","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Classical.choice","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.Info.size","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Classical.choice","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.Info.basis","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Classical.choice","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.Info.omissions","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Classical.choice","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.Info.eastern","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Classical.choice","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.Info.center_and_east","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Classical.choice","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.Info.singleton_omission","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Classical.choice","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.ForkCorridor.excludes","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.ForkCorridor.minimum_loss","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.ForkCorridor.necessary_depth","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Classical.choice","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.ForkCorridor.sharp","ok":true,"problems":[],"typeMatches":true}],"importsStatements":true,"module":"Rule30Submission","newAxioms":[],"official":[],"reasons":[],"replay":{"constants":256,"ok":true},"verdict":"pass","verifiedTargets":[]}
+Standalone kernel replay passed.
+Audit.lean:124:17: warning: `Lean.Environment.replay` has been deprecated: Use `Lean.Kernel.Environment.replay` instead
+
+Note: The updated constant has a different type:
+  Std.HashMap Name ConstantInfo → Kernel.Environment → IO Kernel.Environment
+instead of
+  Std.HashMap Name ConstantInfo → Environment → IO Environment
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.replay` to `Kernel.Environment.replay x`).
+All 256 local declarations passed transitive axiom audit. Union: #[propext, Classical.choice, Quot.sound]

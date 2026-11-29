@@ -1,0 +1,34 @@
+Anonymous HTTPS verification
+https://raw.githubusercontent.com/Bropdrop/AI-Discovery/b219a41fbcfbd980f53ea0ab3e328be4f6f4fa2a/studies/rule30-029/SHA256SUMS
+Commit b219a41fbcfbd980f53ea0ab3e328be4f6f4fa2a
+Git tree 8cabaa6d18f551f9c3947f503d215160125a764b
+Study subtree 9b96888033c926f893ebc0f099e82dcb430d89d3
+Manifest SHA-256 35d74ec08e0385585fe382e879529729d174cc31057da43816e7bd193892379a
+Active.lean OK
+ActiveControl.lean OK
+Ancestry.lean OK
+AncestryBudget.lean OK
+AncestryOrder.lean OK
+Decoder.lean OK
+Latency.lean OK
+LineageBlocks.lean OK
+LineageHull.lean OK
+SnapshotTransfer.lean OK
+TileBoundary.lean OK
+TileCore.lean OK
+TileEdge.lean OK
+TileInterior.lean OK
+TileLocal.lean OK
+TileRepeat.lean OK
+TileTransfer.lean OK
+README.md OK
+controls.py OK
+prepare.sh OK
+replay.sh OK
+evidence/baseline-manifest.log OK
+evidence/baseline-public.log OK
+evidence/baseline.log OK
+evidence/current.log OK
+evidence/independent.log OK
+evidence/preparation-current.log OK
+evidence/preparation-independent.log OK

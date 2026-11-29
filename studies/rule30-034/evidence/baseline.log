@@ -1,0 +1,10 @@
+RULE30-033 baseline
+Source 2fab6080e4eed8ceee9f7a4bb61099ae403a97f4
+Release dc8874cd39dca2ca4960a9139f2c407cf2f36276
+Accepted 033 transcripts are the final dual replays for the 033 study. For the 034 dependency the identical source was separately compiled as R033 in each matching cache.
+current official kit 6289b3b984d26df4885564eced98164cad388bd2, accepted transcript 079ed306761f7f7b3c8f1c7eceb6856cfb02021ca915ebdb156789f7c071e4d1; 62 headlines, 613 audited.
+090ba33f001a932a373153c817d0b597f39548681fad0197117256715e0ef0a8  R033.lean
+b72128ba3712e70943c7aae9474c09844534f33201ff6729a8cfef29bb1d6e6d  R033.olean
+independent official kit 5fb591588cfa869bfdc47946799b5ddd70a903d1, accepted transcript 6068c7c0100adbc2cda7578ab2bac3adff046eee6c8449bc8d9e166f35ae6a03; 62 headlines, 613 audited.
+090ba33f001a932a373153c817d0b597f39548681fad0197117256715e0ef0a8  R033.lean
+b72128ba3712e70943c7aae9474c09844534f33201ff6729a8cfef29bb1d6e6d  R033.olean

@@ -1,0 +1,8 @@
+current: official kit 6289b3b984d26df4885564eced98164cad388bd2, 2026-11-29T15:26:57Z .. 2026-11-29T15:27:45Z, exit 0, transcript SHA-256 16ef001f8832eeb578f7f99d81f35cb52d1b953013109a5bc122181b60e8f863
+independent: official kit 5fb591588cfa869bfdc47946799b5ddd70a903d1, 2026-11-29T15:26:57Z .. 2026-11-29T15:27:46Z, exit 0, transcript SHA-256 5d8eaf519a9c07f814a454ed8696d48ed9284dbcda619c2199f6162c34df09ce
+All 5 theorem sources match the frozen originals and their per-module hashes in both transcripts.
+Assembled submission SHA-256 d24188ddbc20fee9e7fab795cefb021815b938598a6ded9e2e88971199438ea0
+Both official partial checker JSON reports are identical.
+Both standalone kernel replays passed. Both transitive axiom audits covered all 304 local declarations.
+23 public theorem headlines accepted. Standard axioms used: propext, Classical.choice, Quot.sound.
+Official verified prize targets: []. New axioms: [].

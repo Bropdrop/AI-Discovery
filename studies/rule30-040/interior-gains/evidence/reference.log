@@ -1,0 +1,11 @@
+age 1536, sites -9 through -5, west to east 11001
+age 1537, sites -6 through 4, west to east 11000111100
+age 6840, sites -9 through -5, west to east 10001
+age 6841, sites -6 through 4, west to east 11000111100
+age 7220, sites -13 through -9, west to east 10001
+age 7220, endpoint -14, exact width 1
+age 7221, sites -9 through -5, west to east 10001
+age 7221, endpoint -10, exact width 4
+age 7222, sites -5 through -1, west to east 10001
+age 7222, endpoint -6, exact width 7
+age 7223, endpoint -2, exact width 10

@@ -1,0 +1,42 @@
+RULE30-037 anonymous public retrieval
+2026-11-29T16:06:14.832776+00:00
+No authorization header, credentials or cookies were supplied.
+Commit 42933414a4ec144a03dc18534485b5c474ce5123 tree 288c37032c50fca542035652b4b879a553fa47c3; author Stack Bleed.
+Commit 5800aa84c9951c171008a14bc9664fa5a0970548 tree 852184ed83ce0be15a12f9b507d1479f5254c2c0; author Stack Bleed.
+Open draft PR #15 and branch research/rule30-011 both point to 5800aa84c9951c171008a14bc9664fa5a0970548.
+Public manifest studies/rule30-037/SHA256SUMS fa030cb88029f2428d1826c8e9bb2cc394e3b6e99229123504a4eca37a3dd670
+a82ad0dd4c4e581f4d9702ee29d6e94680c36da8dce919ce6127958e7d064726  studies/rule30-037/Arrival.lean
+2ad8c97f6db4b19d9af262ff92a4ffc04cc0aeaee35d2086e6fbfc0fba221653  studies/rule30-037/Block.lean
+4cb3ac0c81a37b8e065acb7094143cbdc1170b43817c8750d600c7118f0a15c0  studies/rule30-037/Cut.lean
+3ebaeb4caf2961543588106b157ea4704f4e4f4d315017b65e40239ea0e9d6e3  studies/rule30-037/EtherOrbit.lean
+f907614794a590055fd0e4989056b3335cb0cc0753e192be9d9d0bf7dbf54a3a  studies/rule30-037/Joint.lean
+3249aa19e37ceb60a46543b45ec89cf4c05fcee29534b4ad03d0fecdf2ec3714  studies/rule30-037/Limits.lean
+7e0b981e7450c9571f2677ecaab80c125a6cac395e34823de9d1177b1fea23ce  studies/rule30-037/Poly.lean
+973008532cb3b0377cac753bed2b7d4b3dd9a8b44e3ca8c4bcf226b0311e21ea  studies/rule30-037/README.md
+c8b3f31ef567b12c81006e09d632428202fb668dde8f801d4a8292aa7c02a3e1  studies/rule30-037/Tail.lean
+8c22e03a26a673a174a89ac4f9bf63196d543c0cbc1477bae145c7da700c47b1  studies/rule30-037/evidence/baseline-public.log
+a75d985148843acfea073bc51c49fd3a2cbecdfc67daf54775f7b86d47e01fe8  studies/rule30-037/evidence/baseline.log
+8e5498d067563e5077eb994395a3ceea3495adc3bed93d01c60db4dd281098e2  studies/rule30-037/evidence/current.log
+be167b128e59492ef4b94f2e0979466a0dc3224b5d72bb880d7320d4563122c8  studies/rule30-037/evidence/independent.log
+cf85fcbcace565621226a477bc60701a8024fa14b6e1c0cf49c4f057a63fa496  studies/rule30-037/evidence/official-pin.json
+0236047935e546b4008d21198bcf5da362e95d1ea8b6981649416819554eecde  studies/rule30-037/evidence/preparation-current.log
+78005bbf99167c72fcd417f8e0c528388e114ba300993d591af10a39b79cada6  studies/rule30-037/evidence/preparation-independent.log
+3ead566c6835861aaff2af973383ca811eae3e985fa5d16f48d8b219f4102610  studies/rule30-037/evidence/qualification.log
+06abfca435be484e3cd496edda69c524fbf1e151dfd9300c10ca453f737c5d80  studies/rule30-037/evidence/seven-source/current.log
+91cba446d09f0d66f0399de0f6162eef40ec146b9edfa652251d25982783ba0f  studies/rule30-037/evidence/seven-source/independent.log
+71a4d34a18552b5ff47b03498638515f26863c30bbf66ad98674db1c4a1bdb9f  studies/rule30-037/evidence/seven-source/qualification.log
+6ca826d1003c7fd419b8491cdfa440c66941e332d100039a0f6187db846af865  studies/rule30-037/prepare.sh
+d6e146b5040e66fc15f7d205b8989b31f5864403f0cf4a51d316893f3f984c36  studies/rule30-037/replay.sh
+Public manifest releases/RULE30-037/SHA256SUMS 473cc10b0a20daf7e167ee623cb99fe76de9745bba3e01473f82d26d2f5d2127
+5099505940cf023c2798bd7b656d6766bcebce2840cbba23a8eb10015feae948  releases/RULE30-037/RULE30-037-evidence.zip
+77b58675a170f31ecaf100e6dda4c08a127ce4a9fdb83fc1402fba0dd97cde64  releases/RULE30-037/RULE30-037-increment.bundle
+113137548451868d9ed8a659415ba454da2138c0032af07d794983edcb0932c2  releases/RULE30-037/SOURCE_COMMIT
+All 23 ZIP entries equal the source-tree bytes.
+Incremental bundle verification
+The bundle contains this ref:
+42933414a4ec144a03dc18534485b5c474ce5123 HEAD
+The bundle requires this ref:
+96a3c9bddf5e8be9cb4046fc67b39ba9ab081e25 
+The bundle uses this hash algorithm: sha1
+/tmp/r038-raw-evidence/RULE30-037-increment.bundle is okay
+Verified at 2026-11-29T16:06:17.507385+00:00

@@ -1,0 +1,10 @@
+RULE30-036 starting revision c20ef77a01121ec995b3471bd1a6006b0d07946d
+Dependency: frozen RULE30-035 aggregate from source c0741eca362b944c21cc65d44d0ab7b94256a037.
+rule30-035: all 18 manifest entries verified, manifest SHA-256 cf0413f5a71ff0b6faba0e8c776f304c267a2ddecb75e31dfa7a8dec530e8afa.
+rule30-035-threshold: all 17 manifest entries verified, manifest SHA-256 55afbd1709f2df31b05fe14a0118a2d949e143618f5b1d0431e135f9323ced31.
+rule30-035-synthesis: all 7 manifest entries verified, manifest SHA-256 3fe524a174b99e191e34f9c3e23a0538cdf0b267e1aaa492aca10408d3d542ca.
+current pinned kit 6289b3b984d26df4885564eced98164cad388bd2; previously verified dependency transcript SHA-256 c06010c40a024b4c6f321c3b850c5ee42b86c0e0f5682a6502f11a771662740e.
+R035.lean SHA-256 1e24b5c11ff15b7a7c1b02a34441460a8ef207cdfc97749245d2e1d1aa13bec3; R035.olean SHA-256 26a8979c7ef0fd7a1314f66a8399eafd384dad763faff9a5cd0951adf04828c2.
+independent pinned kit 5fb591588cfa869bfdc47946799b5ddd70a903d1; previously verified dependency transcript SHA-256 b61eaa94c5094a4bb0e2010592bdc06a84a09dda9e5e3a4e38cf241cbe417192.
+R035.lean SHA-256 1e24b5c11ff15b7a7c1b02a34441460a8ef207cdfc97749245d2e1d1aa13bec3; R035.olean SHA-256 26a8979c7ef0fd7a1314f66a8399eafd384dad763faff9a5cd0951adf04828c2.
+Existing separate verified caches were reused; the published dependency proof was not recompiled for this study.

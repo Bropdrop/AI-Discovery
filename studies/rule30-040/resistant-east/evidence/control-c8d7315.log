@@ -1,0 +1,30 @@
+/workspace/RULE30-011/studies/rule30-040/resistant-east/../recurrence/assemble.py: OK
+Verification started 2026-11-29T20:01:07Z
+Official kit c8d7315957ec96a071e047e0a793c3cdb93acd54
+/workspace/RULE30-011/studies/rule30-040/resistant-east/../recurrence/PeriodTenControl.lean: OK
+Module order: PeriodTenControl TorusPair
+8b63ea763b4551415b8c376a4b32cfeea7435b9674819b75fdbf6acd637d11af PeriodTenControl.lean
+438c4767401a9064517612c3bc63cb9acae6375d090262da901b7d749afec9de TorusPair.lean
+Build completed successfully (3154 jobs).
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+e42180cd9462323e54bc1e5e86c430d187a073d44fd8c245e71e31bedadcde28  Rule30Submission.lean
+/tmp/r042-kit-head/Check.lean:124:17: warning: `Lean.Environment.replay` has been deprecated: Use `Lean.Kernel.Environment.replay` instead
+
+Note: The updated constant has a different type:
+  Std.HashMap Name ConstantInfo → Kernel.Environment → IO Kernel.Environment
+instead of
+  Std.HashMap Name ConstantInfo → Environment → IO Environment
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.replay` to `Kernel.Environment.replay x`).
+{"claim":"partial","declared":[{"kind":"theorem","name":"Rule30Submission.PeriodTenControl.alternating","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.PeriodTenControl.consecutive","standardAxioms":true},{"kind":"def","name":"Rule30Submission.PeriodTenControl.east","standardAxioms":true},{"kind":"def","name":"Rule30Submission.PeriodTenControl.field","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.PeriodTenControl.orbit","standardAxioms":true},{"kind":"def","name":"Rule30Submission.PeriodTenControl.west","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.TorusPair.recurrent","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.PeriodTenControl.field.eq_1","standardAxioms":true}],"headlines":[{"axioms":["propext","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.PeriodTenControl.orbit","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.PeriodTenControl.alternating","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.PeriodTenControl.consecutive","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.TorusPair.recurrent","ok":true,"problems":[],"typeMatches":true}],"importsStatements":true,"module":"Rule30Submission","newAxioms":[],"official":[],"reasons":[],"replay":{"constants":32,"ok":true},"verdict":"pass","verifiedTargets":[]}
+Standalone kernel replay passed.
+Audit.lean:124:17: warning: `Lean.Environment.replay` has been deprecated: Use `Lean.Kernel.Environment.replay` instead
+
+Note: The updated constant has a different type:
+  Std.HashMap Name ConstantInfo → Kernel.Environment → IO Kernel.Environment
+instead of
+  Std.HashMap Name ConstantInfo → Environment → IO Environment
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.replay` to `Kernel.Environment.replay x`).
+All 32 local declarations passed transitive axiom audit. Union: #[propext, Quot.sound]
+Verification finished 2026-11-29T20:01:53Z

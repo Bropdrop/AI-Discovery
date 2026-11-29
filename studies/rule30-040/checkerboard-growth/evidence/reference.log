@@ -1,0 +1,9 @@
+Finite seed 0x74a19e3 with its low bit at -34
+8 four-site gains, terminal width 26 at -2
+Singleton age 5140, endpoint -16, width 2
+Singleton age 5141, endpoint -12, width 5
+Singleton age 5142, endpoint -8, width 8
+Singleton age 5143, endpoint -4, width 11
+Singleton age 5144, endpoint -2, width 12
+Singleton age 5159, sites 2 and 3 both black
+Six rightmost singleton bits, low bit at the edge [1, 7, 25, 47, 17, 55, 9, 63]

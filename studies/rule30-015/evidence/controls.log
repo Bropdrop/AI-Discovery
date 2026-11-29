@@ -1,0 +1,25 @@
+(1,3), horizon 9, (rank, isolates western edge): [(10, False), (16, True)]
+(2,4), horizon 17, (rank, isolates western edge): [(18, False), (33, True)]
+rule30-004/witnesses.py passed, output SHA-256 ab740ad819d91a0e58875b07769e8c5f550cdd4a0c59cd35acbe55b21d8fc208
+rule30-005/check_examples.py passed, output SHA-256 93eb2c0208c2599e9e8ae26867651cc452676667da9e6e7d68aeafee56b25bea
+rule30-006-transfer/controls.py passed, output SHA-256 466a358721c67188322bb497f6baa6be06a415a6b4e2229e4df6c9c326666419
+rule30-007/controls.py passed, output SHA-256 28ad6735f9dd80980a617c331b9fb8a9fd2397be65f2290a21d1449c98dd38c8
+rule30-008/controls.py passed, output SHA-256 c0ffc253ca729beb6f4994237fc157d77481ff141d9b201273be89c5b81d03be
+rule30-009/controls.py passed, output SHA-256 d45b1d73949febb240e89ac29da7a7f313438e3933c78270ca2227a560e14fe9
+rule30-009-refinement/frame_controls.py passed, output SHA-256 3a23ed8656d2bf92ec89f0088b00098cb0414a66666f3c1550ccc64932fb0612
+rule30-009-collective/controls.py passed, output SHA-256 90d9b0a0a2c187673a579d48ffaa9fd27569a5d36079b866a0dfd1801d624e06
+rule30-009-scaling/check_cross.py passed, output SHA-256 58a8db759ddfdd8f7d4699e9776c442542fd4cdd3308956987e65b8f38ada222
+rule30-013/controls.py passed, output SHA-256 11f61d6e69e8144351e9be4a61f6e6e0dcc0f4daa85fb36f5134e0fddb769952
+(1,3) through 9: full 10, east 2, west-only 8
+(1,3) through 15: full 12, east 3, west-only 9
+(1,3) through 16: full 13, east 3, west-only 10
+Isolates -9 at 16; dual trial sites [-9, -5, -4, -2, 2, 7].
+(2,4) through 17: full 18, east 4, west-only 14
+(2,4) through 18: full 19, east 4, west-only 15
+Isolates -17 at 18; dual trial sites [-17, -16, 6].
+(1, 3) ([0, 2, 3, 8, 9], [-9, 1, 4, 7], [-9, 1, 7], 1)
+(2, 4) ([1, 2, 3, 7, 8, 10, 15, 16, 17], [-17, 1, 2, 6, 8, 9], [-17, 1, 2, 6], 0)
+Rule 102, Rule 150, gated swap, and path-parity controls passed.
+Earlier paired-neighbor singleton cancellation and periodic ether controls passed.
+At exponent 6 the first contact is open at s=8. The next gate closes at s=9.
+Three closed ticks occur exactly in phase 5 modulo 8. No phase gives four.

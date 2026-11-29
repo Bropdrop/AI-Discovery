@@ -1,0 +1,8 @@
+current: 2026-11-29T14:14:20Z .. 2026-11-29T14:15:38Z, exit 0, transcript SHA-256 079ed306761f7f7b3c8f1c7eceb6856cfb02021ca915ebdb156789f7c071e4d1
+independent: 2026-11-29T14:14:20Z .. 2026-11-29T14:15:38Z, exit 0, transcript SHA-256 6068c7c0100adbc2cda7578ab2bac3adff046eee6c8449bc8d9e166f35ae6a03
+All 17 theorem sources match the per-module hashes in both transcripts.
+Assembled submission SHA-256 090ba33f001a932a373153c817d0b597f39548681fad0197117256715e0ef0a8
+Both official partial checker JSON reports are identical.
+Both standalone kernel replays passed. Both transitive audits checked 613 generated declarations.
+62 public theorem headlines accepted. Standard axioms used: propext, Classical.choice, Quot.sound.
+Official verified prize targets: []. New axioms: [].

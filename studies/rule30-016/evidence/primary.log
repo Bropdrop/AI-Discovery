@@ -1,0 +1,22 @@
+Build completed successfully (4065 jobs).
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+d38b928678bde75c54f9fc806d3cd086a7d45d42c3713fcc2e2ca46a5cf70662  Rule30Submission.lean
+/workspace/Rule30PrizeKit/Check.lean:124:17: warning: `Lean.Environment.replay` has been deprecated: Use `Lean.Kernel.Environment.replay` instead
+
+Note: The updated constant has a different type:
+  Std.HashMap Name ConstantInfo → Kernel.Environment → IO Kernel.Environment
+instead of
+  Std.HashMap Name ConstantInfo → Environment → IO Environment
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.replay` to `Kernel.Environment.replay x`).
+{"claim":"partial","declared":[{"kind":"theorem","name":"Rule30Submission.Rigidity.all_rays150","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.Rigidity.black_in_window","standardAxioms":true},{"kind":"def","name":"Rule30Submission.Rigidity.bondSilent","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.Rigidity.bond_pivot","standardAxioms":true},{"kind":"def","name":"Rule30Submission.Rigidity.bounded","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.Rigidity.center150","standardAxioms":true},{"kind":"def","name":"Rule30Submission.Rigidity.clock","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.Rigidity.exact_kernel","standardAxioms":true},{"kind":"def","name":"Rule30Submission.Rigidity.horizon","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.Rigidity.ray_separation","standardAxioms":true},{"kind":"def","name":"Rule30Submission.Rigidity.row150","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.Rigidity.clock.eq_1","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.Rigidity.row150.eq_1","standardAxioms":true}],"headlines":[{"axioms":["propext","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.Rigidity.black_in_window","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.Rigidity.ray_separation","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.Rigidity.bond_pivot","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.Rigidity.exact_kernel","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.Rigidity.center150","ok":true,"problems":[],"typeMatches":true},{"axioms":[],"found":true,"kind":"theorem","name":"Rule30Submission.Rigidity.all_rays150","ok":true,"problems":[],"typeMatches":true}],"importsStatements":true,"module":"Rule30Submission","newAxioms":[],"official":[],"reasons":[],"replay":{"constants":66,"ok":true},"verdict":"pass","verifiedTargets":[]}
+Standalone kernel replay passed.
+Audit.lean:124:17: warning: `Lean.Environment.replay` has been deprecated: Use `Lean.Kernel.Environment.replay` instead
+
+Note: The updated constant has a different type:
+  Std.HashMap Name ConstantInfo → Kernel.Environment → IO Kernel.Environment
+instead of
+  Std.HashMap Name ConstantInfo → Environment → IO Environment
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.replay` to `Kernel.Environment.replay x`).
+All 66 local declarations passed transitive axiom audit. Union: #[propext, Quot.sound]
