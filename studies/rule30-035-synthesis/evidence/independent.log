@@ -1,0 +1,59 @@
+Official kit 5fb591588cfa869bfdc47946799b5ddd70a903d1
+R017.lean: OK
+R017.olean: OK
+R018.lean: OK
+R018.olean: OK
+R019.lean: OK
+R019.olean: OK
+PeriodEcho.lean: OK
+PeriodEcho.olean: OK
+Diamond.lean: OK
+Diamond.olean: OK
+Pivot.lean: OK
+Pivot.olean: OK
+R026.lean: OK
+R026.olean: OK
+R027.lean: OK
+R027.olean: OK
+R028.lean: OK
+R028.olean: OK
+R029.lean: OK
+R029.olean: OK
+R030.lean: OK
+R030.olean: OK
+R031.lean: OK
+R031.olean: OK
+R031Fork.lean: OK
+R031Fork.olean: OK
+R032.lean: OK
+R032.olean: OK
+R033.lean: OK
+R033.olean: OK
+R034.lean: OK
+R034.olean: OK
+R035.lean: OK
+R035.olean: OK
+R034.lean: OK
+b95043f20df8c45fba1adba20fd82b48dd43c34d7b25763035e1e86cdbb79ca1  OnsetControl.lean
+5801f7001479a3a985eeb8657b0cbf4693b9a3c64c5776bc4cbe82e7600673e0  StripesGap.lean
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+72e1e31a86e444567b7ab735e053839863b1a75d675eb19f1613345011d82531  Rule30Submission.lean
+/workspace/replay-rule30/Check.lean:124:17: warning: `Lean.Environment.replay` has been deprecated: Use `Lean.Kernel.Environment.replay` instead
+
+Note: The updated constant has a different type:
+  Std.HashMap Name ConstantInfo → Kernel.Environment → IO Kernel.Environment
+instead of
+  Std.HashMap Name ConstantInfo → Environment → IO Environment
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.replay` to `Kernel.Environment.replay x`).
+{"claim":"partial","declared":[{"kind":"theorem","name":"Rule30Submission.OnsetControl.isolated","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.OnsetControl.prescribed","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.StripesGap.all_boxes","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.StripesGap.clock","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.StripesGap.five_gap","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.StripesGap.no_successive","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.StripesGap.odd_avoids","standardAxioms":true}],"headlines":[{"axioms":["propext","Classical.choice","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.OnsetControl.isolated","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Classical.choice","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.OnsetControl.prescribed","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.StripesGap.odd_avoids","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.StripesGap.all_boxes","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.StripesGap.no_successive","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.StripesGap.clock","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.StripesGap.five_gap","ok":true,"problems":[],"typeMatches":true}],"importsStatements":true,"module":"Rule30Submission","newAxioms":[],"official":[],"reasons":[],"replay":{"constants":46,"ok":true},"verdict":"pass","verifiedTargets":[]}
+Standalone kernel replay passed.
+Audit.lean:124:17: warning: `Lean.Environment.replay` has been deprecated: Use `Lean.Kernel.Environment.replay` instead
+
+Note: The updated constant has a different type:
+  Std.HashMap Name ConstantInfo → Kernel.Environment → IO Kernel.Environment
+instead of
+  Std.HashMap Name ConstantInfo → Environment → IO Environment
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.replay` to `Kernel.Environment.replay x`).
+All 46 local declarations passed transitive axiom audit. Union: #[propext, Classical.choice, Quot.sound]
