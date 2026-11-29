@@ -63,12 +63,16 @@ for module, source in texts.items():
     bodies[module] = "".join(body)
 order = list(TopologicalSorter(dependency).static_order())
 mode = sys.argv[2]
-if mode == "observer":
+groups = {
+    "observer": ["BlackRunFlip", "EncounterCover", "FiniteWindowFreedom", "MixedObserver",
+                 "NoIsolatedFlip", "Population", "PullbackStrip", "ReservoirGap",
+                 "ReservoirLinear150", "ReturningObserver", "SeedCylinder", "SevenEscape",
+                 "WidthCounts", "WidthLift"],
+    "fork": ["LiftedFork", "WestLift"],
+}
+if mode in groups:
     selected = set()
-    pending = ["BlackRunFlip", "EncounterCover", "FiniteWindowFreedom", "MixedObserver",
-               "NoIsolatedFlip", "Population", "PullbackStrip", "ReservoirGap",
-               "ReservoirLinear150", "ReturningObserver", "SeedCylinder", "SevenEscape",
-               "WidthCounts", "WidthLift"]
+    pending = list(groups[mode])
     while pending:
         item = pending.pop()
         if item not in selected:
@@ -78,7 +82,7 @@ if mode == "observer":
     external = {name for m in order for name in re.findall(r"^import ([\w.]+)$", texts[m], re.M)
                 if name not in texts and name not in archived}
 elif mode != "all":
-    raise ValueError("Use all or observer as the replay mode")
+    raise ValueError("Use all, observer or fork as the replay mode")
 print("Module order", " ".join(order))
 imports = sorted(external)
 Path("imports").write_text("".join(name + "\n" for name in imports))
@@ -134,3 +138,4 @@ LEAN
 "$bin/lean" Audit.lean
 if [[ -f "$study/controls.py" ]]; then python3 "$study/controls.py"; fi
 if [[ -f "$study/observer_controls.py" ]]; then python3 -B "$study/observer_controls.py"; fi
+if [[ "$mode" == "fork" || "$mode" == "all" ]]; then python3 -B "$study/component_control.py"; fi

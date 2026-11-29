@@ -1,5 +1,7 @@
 # RULE30-031 · Spatial periodicity and sustained cancellation
 
+A hypothetical singleton period forces two distinct recurrent eastern words with a common black-containing prefix to survive simultaneously in every wider phase graph. [Pair separation and its remaining proof obligation](persistent-pairs.md)
+
 A subsequent result excludes a twelve-tick center word from any singleton restart displaying a particular seven-bit eastern prefix. The same study gives a period-parameterized finite observer, an encounter criterion, and a sufficient width for pulling a later certificate back to the starting age, and new growth and finite-ancestry bounds. [Eastern-strip encounter study](encounter.md)
 
 **One genuine mechanism for perpetual cancellation requires an infinite periodic western half.** Consider any Rule 30 evolution, from any row, and any starting age $T$. Write $Q_t(x)=u_t(x)u_t(x+1)$ for its adjacent-black-pair source. The complete two-tick source contribution at the center is
