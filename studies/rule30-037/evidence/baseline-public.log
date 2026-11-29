@@ -1,0 +1,31 @@
+RULE30-036 anonymous public retrieval
+2026-11-29T15:43:14.389082+00:00
+No authorization header, credentials or cookies were supplied.
+Commit 5f048d5d3dc5353823a7c766afcc9d2c5d4964eb tree f9c5f47c13b171bd2d2f1dce5b45a5ea5b99ec35; author Stack Bleed.
+Commit 96a3c9bddf5e8be9cb4046fc67b39ba9ab081e25 tree e8cd1776263fbf16929e6b52c9b590941e24db24; author Stack Bleed.
+Open draft PR #15 and branch research/rule30-011 both point to 96a3c9bddf5e8be9cb4046fc67b39ba9ab081e25.
+Public manifest studies/rule30-036/SHA256SUMS 3f269c90d452f61a48cc2d99760349aed4d5c90a161da5f6e3f13912fb02df4d
+966c5fab48f980333caef9a2683c8a4c2c8e8819e381c366818cfbf63fd2b068  studies/rule30-036/EastLanguage.lean
+0e75b3ccc9bc01edda9bc3ba76507d4f0d35708c18a0c5c4fd23bb778bb91428  studies/rule30-036/Infinite.lean
+c97ac9bac48284cafa5318441039547feaadab04e4fab7fcda69c560c3ea343b  studies/rule30-036/Lock.lean
+297b0332f311b49613b040473996b490fa892c6bcbed079460cdb1460efd2302  studies/rule30-036/MaskDelay.lean
+f205af83b6216f03bfaa223d314ab835f5ec53ac870e5fec9f95076196da28d2  studies/rule30-036/Preload.lean
+2d244f6066b378831bfff221db50dc3c315fe3352d6571f3eb067cfe655b4684  studies/rule30-036/README.md
+807d586259fcacccac283a5b0e44f6c8fbf1a370c9b13878e909396ccac10b67  studies/rule30-036/evidence/baseline.log
+16ef001f8832eeb578f7f99d81f35cb52d1b953013109a5bc122181b60e8f863  studies/rule30-036/evidence/current.log
+5d8eaf519a9c07f814a454ed8696d48ed9284dbcda619c2199f6162c34df09ce  studies/rule30-036/evidence/independent.log
+56f947b4693a9b125987b0f1994c5909f76023d0405ec5b06569e3d803aca4c4  studies/rule30-036/evidence/qualification.log
+c8de3e735abc74352968cedade57e0269c3cfa6d36863b033220481e018baa50  studies/rule30-036/replay.sh
+Public manifest releases/RULE30-036/SHA256SUMS 03ff0e4785880bd496f54a9d8dadcabe8f06997a1551fd33fdd13956108cd5ab
+e49fb71db04ff1211fd707b5c45af47dcde99e57fff1b34df1adf7b7e8250467  releases/RULE30-036/RULE30-036-evidence.zip
+c2651ae024c322e774e7cae5a7ddabb23cd75585ef8d59918cc2e237aec82446  releases/RULE30-036/RULE30-036-increment.bundle
+43650876baa2b7e3793d03d8ac4ca7ce778d42655a27044c9a8b8039254f01a0  releases/RULE30-036/SOURCE_COMMIT
+All 12 ZIP entries equal the source-tree bytes.
+Incremental bundle verification
+The bundle contains this ref:
+5f048d5d3dc5353823a7c766afcc9d2c5d4964eb HEAD
+The bundle requires this ref:
+c20ef77a01121ec995b3471bd1a6006b0d07946d 
+The bundle uses this hash algorithm: sha1
+/tmp/r037-raw-evidence/RULE30-036-increment.bundle is okay
+Verified at 2026-11-29T15:43:17.602166+00:00

@@ -1,0 +1,9 @@
+RULE30-036 public dependency
+Source 5f048d5d3dc5353823a7c766afcc9d2c5d4964eb; preservation 96a3c9bddf5e8be9cb4046fc67b39ba9ab081e25.
+The official qualifications are the preserved RULE30-036 transcripts. The same source was separately compiled as R036 on each pinned checkout for the next study.
+current: kit 6289b3b984d26df4885564eced98164cad388bd2; published transcript SHA-256 16ef001f8832eeb578f7f99d81f35cb52d1b953013109a5bc122181b60e8f863.
+d24188ddbc20fee9e7fab795cefb021815b938598a6ded9e2e88971199438ea0  R036.lean
+f7c8ed0ef5711352af00a2e42f7870b5570b8263c1af4453bd999e27a6ab5a5a  R036.olean
+independent: kit 5fb591588cfa869bfdc47946799b5ddd70a903d1; published transcript SHA-256 5d8eaf519a9c07f814a454ed8696d48ed9284dbcda619c2199f6162c34df09ce.
+d24188ddbc20fee9e7fab795cefb021815b938598a6ded9e2e88971199438ea0  R036.lean
+f7c8ed0ef5711352af00a2e42f7870b5570b8263c1af4453bd999e27a6ab5a5a  R036.olean
