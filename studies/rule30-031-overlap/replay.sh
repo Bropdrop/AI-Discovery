@@ -21,7 +21,8 @@ fi
   echo '44fa03e5a7f1ca3fc5373854ef52a484daf918a250e1152d24cc8e4435df6931  R031.lean' | sha256sum -c -)
 echo "Official kit $revision"
 cd "$work"
-python3 - "$study" <<'PY'
+mode=${3:-all}
+python3 - "$study" "$mode" <<'PY'
 from graphlib import TopologicalSorter
 from hashlib import sha256
 from pathlib import Path
@@ -61,6 +62,23 @@ for module, source in texts.items():
     dependency[module] = dependencies
     bodies[module] = "".join(body)
 order = list(TopologicalSorter(dependency).static_order())
+mode = sys.argv[2]
+if mode == "observer":
+    selected = set()
+    pending = ["BlackRunFlip", "EncounterCover", "FiniteWindowFreedom", "MixedObserver",
+               "NoIsolatedFlip", "Population", "PullbackStrip", "ReservoirGap",
+               "ReservoirLinear150", "ReturningObserver", "SeedCylinder", "SevenEscape",
+               "WidthCounts", "WidthLift"]
+    while pending:
+        item = pending.pop()
+        if item not in selected:
+            selected.add(item)
+            pending.extend(dependency[item])
+    order = [m for m in order if m in selected]
+    external = {name for m in order for name in re.findall(r"^import ([\w.]+)$", texts[m], re.M)
+                if name not in texts and name not in archived}
+elif mode != "all":
+    raise ValueError("Use all or observer as the replay mode")
 print("Module order", " ".join(order))
 imports = sorted(external)
 Path("imports").write_text("".join(name + "\n" for name in imports))
@@ -115,3 +133,4 @@ open Lean in
 LEAN
 "$bin/lean" Audit.lean
 if [[ -f "$study/controls.py" ]]; then python3 "$study/controls.py"; fi
+if [[ -f "$study/observer_controls.py" ]]; then python3 -B "$study/observer_controls.py"; fi

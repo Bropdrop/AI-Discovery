@@ -1,0 +1,35 @@
+{
+  "qualification": "Initial aggregate check",
+  "mixed_graph_source": "e2c68f5647e66e098c41471b0d453dac6b1b086bee2140013c187f7da6b67748",
+  "current": {
+    "verdict": "fail",
+    "replay": {
+      "constants": 514,
+      "ok": true
+    },
+    "headline_problems": [
+      [
+        "Rule30Submission.MixedObserver.coding has universe parameters"
+      ],
+      [
+        "Rule30Submission.MixedObserver.mixed_paths has universe parameters"
+      ]
+    ]
+  },
+  "independent": {
+    "verdict": "fail",
+    "replay": {
+      "constants": 514,
+      "ok": true
+    },
+    "headline_problems": [
+      [
+        "Rule30Submission.MixedObserver.coding has universe parameters"
+      ],
+      [
+        "Rule30Submission.MixedObserver.mixed_paths has universe parameters"
+      ]
+    ]
+  },
+  "resolution": "The public graph theorems use Type, sufficient for the finite observation graphs. The original universe-polymorphic statements were accepted by the Lean kernel but the official headline checker requires closed universes."
+}
