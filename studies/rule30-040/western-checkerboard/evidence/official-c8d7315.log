@@ -1,0 +1,29 @@
+/workspace/RULE30-011/studies/rule30-040/western-checkerboard/../recurrence/assemble.py: OK
+Verification started 2026-11-29T21:30:53Z
+Official kit c8d7315957ec96a071e047e0a793c3cdb93acd54
+Module order: Patch Controls
+0d4dbe5e741a78944d924b81613c0fc10c99c2e1fa8c56588dba93c93bacc6d2 Patch.lean
+c4ce0d7b33613411add92832960f43b5e4cfa8ba99180bc304fe6bab437fa0ce Controls.lean
+Build completed successfully (21 jobs).
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+321f33a93c15777c4f5ba0446f76ce33901faa4fcb7df237b8087c3952dd0d55  Rule30Submission.lean
+/tmp/r042-kit-head/Check.lean:124:17: warning: `Lean.Environment.replay` has been deprecated: Use `Lean.Kernel.Environment.replay` instead
+
+Note: The updated constant has a different type:
+  Std.HashMap Name ConstantInfo → Kernel.Environment → IO Kernel.Environment
+instead of
+  Std.HashMap Name ConstantInfo → Environment → IO Environment
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.replay` to `Kernel.Environment.replay x`).
+{"claim":"partial","declared":[{"kind":"theorem","name":"Rule30Submission.CheckerboardControls.five_black","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.CheckerboardControls.periodic_control","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.CheckerboardControls.rule150_edge","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.CheckerboardControls.singleton_patch","standardAxioms":true},{"kind":"def","name":"Rule30Submission.WesternCheckerboard.Patch","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.WesternCheckerboard.advance","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.WesternCheckerboard.lag_witness","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.WesternCheckerboard.problem1_of_patches","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.WesternCheckerboard.reach_center","standardAxioms":true},{"kind":"def","name":"Rule30Submission.WesternCheckerboard.problem1_of_patches.match_1_1","standardAxioms":true}],"headlines":[{"axioms":["propext","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.WesternCheckerboard.advance","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.WesternCheckerboard.reach_center","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Classical.choice","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.WesternCheckerboard.lag_witness","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Classical.choice","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.WesternCheckerboard.problem1_of_patches","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.CheckerboardControls.singleton_patch","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.CheckerboardControls.five_black","ok":true,"problems":[],"typeMatches":true},{"axioms":[],"found":true,"kind":"theorem","name":"Rule30Submission.CheckerboardControls.rule150_edge","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.CheckerboardControls.periodic_control","ok":true,"problems":[],"typeMatches":true}],"importsStatements":true,"module":"Rule30Submission","newAxioms":[],"official":[],"reasons":[],"replay":{"constants":57,"ok":true},"verdict":"pass","verifiedTargets":[]}
+Standalone kernel replay passed.
+Audit.lean:124:17: warning: `Lean.Environment.replay` has been deprecated: Use `Lean.Kernel.Environment.replay` instead
+
+Note: The updated constant has a different type:
+  Std.HashMap Name ConstantInfo → Kernel.Environment → IO Kernel.Environment
+instead of
+  Std.HashMap Name ConstantInfo → Environment → IO Environment
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.replay` to `Kernel.Environment.replay x`).
+All 57 local declarations passed transitive axiom audit. Union: #[propext, Classical.choice, Quot.sound]
+Verification finished 2026-11-29T21:31:09Z
