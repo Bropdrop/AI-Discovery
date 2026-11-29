@@ -1,0 +1,28 @@
+/workspace/RULE30-011/studies/rule30-040/resistant-east/../recurrence/assemble.py: OK
+Verification started 2026-11-29T19:51:27Z
+Official kit 5fb591588cfa869bfdc47946799b5ddd70a903d1
+Module order: NoReturn
+48dccc562b698ece7b53cbaf295bd1f9a9a285bc0b2d46b93c35d75b78e12b09 NoReturn.lean
+Build completed successfully (19 jobs).
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+8b155bf5764698613d13b5a3004e6927068272461348331ab837324de142c4ab  Rule30Submission.lean
+/workspace/replay-rule30/Check.lean:124:17: warning: `Lean.Environment.replay` has been deprecated: Use `Lean.Kernel.Environment.replay` instead
+
+Note: The updated constant has a different type:
+  Std.HashMap Name ConstantInfo → Kernel.Environment → IO Kernel.Environment
+instead of
+  Std.HashMap Name ConstantInfo → Environment → IO Environment
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.replay` to `Kernel.Environment.replay x`).
+{"claim":"partial","declared":[{"kind":"theorem","name":"Rule30Submission.NoReturn.after_entry","standardAxioms":true},{"kind":"def","name":"Rule30Submission.NoReturn.anchor","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.NoReturn.cannot_restart","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.NoReturn.marker_at_293","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.NoReturn.predecessor","standardAxioms":true}],"headlines":[{"axioms":["propext"],"found":true,"kind":"theorem","name":"Rule30Submission.NoReturn.predecessor","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Classical.choice","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.NoReturn.after_entry","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.NoReturn.marker_at_293","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Classical.choice","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.NoReturn.cannot_restart","ok":true,"problems":[],"typeMatches":true}],"importsStatements":true,"module":"Rule30Submission","newAxioms":[],"official":[],"reasons":[],"replay":{"constants":14,"ok":true},"verdict":"pass","verifiedTargets":[]}
+Standalone kernel replay passed.
+Audit.lean:124:17: warning: `Lean.Environment.replay` has been deprecated: Use `Lean.Kernel.Environment.replay` instead
+
+Note: The updated constant has a different type:
+  Std.HashMap Name ConstantInfo → Kernel.Environment → IO Kernel.Environment
+instead of
+  Std.HashMap Name ConstantInfo → Environment → IO Environment
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.replay` to `Kernel.Environment.replay x`).
+All 14 local declarations passed transitive axiom audit. Union: #[propext, Classical.choice, Quot.sound]
+Verification finished 2026-11-29T19:51:57Z
