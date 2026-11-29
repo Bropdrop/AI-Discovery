@@ -1,0 +1,18 @@
+Preparing official kit 5fb591588cfa869bfdc47946799b5ddd70a903d1
+Build completed successfully (4067 jobs).
+R017.lean: OK
+R018.lean: OK
+R019.lean: OK
+PeriodEcho.lean: OK
+Diamond.lean: OK
+Pivot.lean: OK
+R026.lean: OK
+R026.lean:231:39: warning: This simp argument is unused:
+  Bool.xor_left_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Bool.xor_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+Baseline prepared at /tmp/r027-prereplay/independent
