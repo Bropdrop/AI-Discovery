@@ -1,0 +1,15 @@
+Independent reproduction of R031Fork at e04c86adb97ba86b2468384df92a2727e9f96058.
+Source assembled in fork mode. The previous study is preserved separately from RULE30-032.
+current official kit 6289b3b984d26df4885564eced98164cad388bd2
+R031Fork source SHA-256 edcfb6bc962c5f6a10d48b1afe4e88b7d7f1f70104bf7815ee4092176f922ff7
+R031Fork olean SHA-256 8710fec81b3f9d882358186b86d5feb481db853ff6db3b19ce5ca7fe52079062
+Fresh official checker JSON equals archived checker JSON: 52 headlines, 308 declarations, no new axioms, no verified prize target.
+Historical transcript SHA-256 6ca7d200adbfe16ba793233bc496fbe8949260987a115ee0e26f199d5f154470
+Fresh transcript SHA-256 6ca7d200adbfe16ba793233bc496fbe8949260987a115ee0e26f199d5f154470
+independent official kit 5fb591588cfa869bfdc47946799b5ddd70a903d1
+R031Fork source SHA-256 edcfb6bc962c5f6a10d48b1afe4e88b7d7f1f70104bf7815ee4092176f922ff7
+R031Fork olean SHA-256 8710fec81b3f9d882358186b86d5feb481db853ff6db3b19ce5ca7fe52079062
+Fresh official checker JSON equals archived checker JSON: 52 headlines, 308 declarations, no new axioms, no verified prize target.
+Historical transcript SHA-256 b96cdab5a7912187ed9ffc8dcf566b4b1a61493d810169714341d16ee1d0ef4c
+Fresh transcript SHA-256 b96cdab5a7912187ed9ffc8dcf566b4b1a61493d810169714341d16ee1d0ef4c
+Both replays recovered 31 phase-zero width-seven rows; exactly 27 lift from width eight. The omitted masks are 30, 50, 64, and 114.
