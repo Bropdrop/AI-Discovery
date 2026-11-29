@@ -1,0 +1,9 @@
+/workspace/scratch/80f0845853b2/rule30-041-work/kit-6289b3b/Check.lean:124:17: warning: `Lean.Environment.replay` has been deprecated: Use `Lean.Kernel.Environment.replay` instead
+
+Note: The updated constant has a different type:
+  Std.HashMap Name ConstantInfo → Kernel.Environment → IO Kernel.Environment
+instead of
+  Std.HashMap Name ConstantInfo → Environment → IO Environment
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.replay` to `Kernel.Environment.replay x`).
+{"claim":"partial","declared":[{"kind":"theorem","name":"Rule30Submission.StripLiftWitness.alternating_lifts","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.StripLiftWitness.alternating_resists","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.StripLiftWitness.failed_composition","standardAxioms":true}],"headlines":[{"axioms":["propext","Classical.choice","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.StripLiftWitness.alternating_lifts","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Classical.choice","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.StripLiftWitness.alternating_resists","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Classical.choice","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.StripLiftWitness.failed_composition","ok":true,"problems":[],"typeMatches":true}],"importsStatements":true,"module":"QualifiedStripLiftWitness","newAxioms":[],"official":[],"reasons":[],"replay":{"constants":37,"ok":true},"verdict":"pass","verifiedTargets":[]}

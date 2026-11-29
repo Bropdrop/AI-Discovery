@@ -1,0 +1,29 @@
+Verification started 2026-11-29T20:03:18Z
+Official kit c8d7315957ec96a071e047e0a793c3cdb93acd54
+Module order: Controls GateDeadline
+2b8d82d0cbd86074613b5f5989901e9bbd29ef6f2f167b588d126ea755134f77 Controls.lean
+2ed125c924685bee506496f8f408d8973941a25b4d56f199e2e9eb0af9ab0312 GateDeadline.lean
+Build completed successfully (15 jobs).
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+fc307993be5984e4f3e8c2abe7a2eddd75084fcc94ad22520b7d3dec4d1aceac  Rule30Submission.lean
+/workspace/scratch/80f0845853b2/rule30-041-work/Rule30PrizeKit/Check.lean:124:17: warning: `Lean.Environment.replay` has been deprecated: Use `Lean.Kernel.Environment.replay` instead
+
+Note: The updated constant has a different type:
+  Std.HashMap Name ConstantInfo → Kernel.Environment → IO Kernel.Environment
+instead of
+  Std.HashMap Name ConstantInfo → Environment → IO Environment
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.replay` to `Kernel.Environment.replay x`).
+{"claim":"partial","declared":[{"kind":"theorem","name":"Rule30Submission.GateDeadline.periodic_gate_escape","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.GateDeadline.reconstructed_black_before","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.SupportControls.empty_gate_even_gap_run","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.SupportControls.empty_reflection_extension_failure","standardAxioms":true},{"kind":"def","name":"Rule30Submission.SupportControls.tripleSeed","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.SupportControls.triple_center_readings","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.SupportControls.triple_first_mismatch","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.SupportControls.triple_support","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.SupportControls.tripleSeed.eq_1","standardAxioms":true},{"kind":"theorem","name":"Ruliology.CellularAutomata.Rule30PeriodTwoCoupled.altCol.eq_1","standardAxioms":true},{"kind":"theorem","name":"Ruliology.CellularAutomata.Rule30PeriodTwoSideways.glue.eq_1","standardAxioms":true},{"kind":"theorem","name":"Ruliology.CellularAutomata.Rule30ZeroBoundary.alt.eq_1","standardAxioms":true}],"headlines":[{"axioms":["propext","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.SupportControls.triple_support","ok":true,"problems":[],"typeMatches":true},{"axioms":[],"found":true,"kind":"theorem","name":"Rule30Submission.SupportControls.triple_center_readings","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.SupportControls.triple_first_mismatch","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Classical.choice","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.SupportControls.empty_gate_even_gap_run","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Classical.choice","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.SupportControls.empty_reflection_extension_failure","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Classical.choice","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.GateDeadline.periodic_gate_escape","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Classical.choice","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.GateDeadline.reconstructed_black_before","ok":true,"problems":[],"typeMatches":true}],"importsStatements":true,"module":"Rule30Submission","newAxioms":[],"official":[],"reasons":[],"replay":{"constants":42,"ok":true},"verdict":"pass","verifiedTargets":[]}
+Standalone kernel replay passed.
+Audit.lean:124:17: warning: `Lean.Environment.replay` has been deprecated: Use `Lean.Kernel.Environment.replay` instead
+
+Note: The updated constant has a different type:
+  Std.HashMap Name ConstantInfo → Kernel.Environment → IO Kernel.Environment
+instead of
+  Std.HashMap Name ConstantInfo → Environment → IO Environment
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.replay` to `Kernel.Environment.replay x`).
+All 42 local declarations passed transitive axiom audit. Union: #[propext, Classical.choice, Quot.sound]
+Complete-claim negative control: no prize target verified, as required for this partial result.
+Verification finished 2026-11-29T20:03:25Z
