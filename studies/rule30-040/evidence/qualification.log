@@ -1,0 +1,7 @@
+current: official kit 6289b3b984d26df4885564eced98164cad388bd2; 2026-11-29T18:02:36Z through 2026-11-29T18:03:32Z; transcript SHA-256 b7b0071d5a9156e70513b7505ece35ecee42555b70e0500f48d22ec19c4e4216
+independent: official kit 5fb591588cfa869bfdc47946799b5ddd70a903d1; 2026-11-29T18:02:36Z through 2026-11-29T18:03:33Z; transcript SHA-256 6d4c67d2dcd94998d01dfc3d6b3a18b4096e75c5b925662aaa6ee6796ef2c634
+Assembled source SHA-256 798d77a5b1ce188ac212ec1ba7f53a02e6eea4378674a75caa059b75460c035d
+All 18 study modules matched both transcripts and their frozen originals.
+Both local official partial-claim checker reports agree and accept all 50 advertised theorems. Both standalone kernel replays passed. Both transitive axiom audits covered all 476 local declarations.
+Standard axioms used: propext, Classical.choice, Quot.sound. New axioms: []. Official verified prize targets: [].
+Both Lean 4.35.0 builds used distinct pinned checkouts on this host. Each used its own verified R039 dependency cache, independently prepared with studies/rule30-040/prepare.sh.
