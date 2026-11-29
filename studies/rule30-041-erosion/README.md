@@ -64,11 +64,23 @@ give the same potential value despite two required strict increases.
 It does not refute potentials using additional ancestry information or
 establish an indefinitely repeatable spacetime loop.
 
+The richer endpoint comparison in `verify_local_return.py` shows that
+the same segment also returns to the identical width, ray index
+`j = t-r+w-1 = 29850`, and radius-three row neighborhood. The common
+word on relative sites `[-4,+3]` is `00101100`; the first differences
+are at offsets `-5` and `+4`. Thus adding that ray index and those
+nearby cells to the monotone potential is still insufficient. This
+witness does not exclude a radius-four potential or one using more
+history. Both starting rows permit a two-site gain, while only the
+first permits a four-site gain; no deterministic forward endpoint
+choice is assumed.
+
 Reproduce this finite control with:
 
 ```sh
 cd computational-control
 python3 verify_compensation.py
+python3 verify_local_return.py
 ```
 
 The fixed-site growth target remains stronger than center aperiodicity.

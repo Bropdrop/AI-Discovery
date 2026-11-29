@@ -1,0 +1,40 @@
+{
+  "verified_ages": [
+    29829,
+    29843
+  ],
+  "endpoints": [
+    -18,
+    -4
+  ],
+  "width": 4,
+  "common_ray_index": 29850,
+  "common_inclusive_offsets": [
+    -4,
+    3
+  ],
+  "common_word_west_to_east": "00101100",
+  "symmetric_common_radius": 3,
+  "first_difference_west": -5,
+  "first_difference_east": 4,
+  "next_observations": [
+    {
+      "age": 29829,
+      "endpoint": -18,
+      "old_eastern_five": "10001",
+      "next_bit_at_old_endpoint_plus_three": 0,
+      "next_width_at_endpoint_plus_two": 5,
+      "next_width_at_endpoint_plus_four": 7
+    },
+    {
+      "age": 29843,
+      "endpoint": -4,
+      "old_eastern_five": "10011",
+      "next_bit_at_old_endpoint_plus_three": 1,
+      "next_width_at_endpoint_plus_two": 5,
+      "next_width_at_endpoint_plus_four": 1
+    }
+  ],
+  "potential_scope": "Rules out a potential of width, ray index and radius<=3 row-neighborhood that is nondecreasing on each actual ancestry edge and strictly increasing on every four-gain.",
+  "limitation": "Does not rule out radius4 or greater, additional history, or potentials that allow losses. Forward ancestry is multivalued; no unique endpoint update is assumed."
+}
