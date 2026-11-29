@@ -1,0 +1,7 @@
+{
+  "source_sha256": "f38e789d28cc189438736bfb23dd716256ce0fa2c53a727cd46d65b95df22548",
+  "validator_sha256": "13d70e35f38c54e3f5c984e92c3e41a2539ace865ce72ceb44cfd80bba7598d1",
+  "export_sha256": "c2dfe888b199f6be8271f940a498b5b1071f419828beeef6a48660b0e540644d",
+  "result": "PASS independent cellwise update and forward/backward audit: states=16384 macros=3 ranks=14 edges=2633559 rank_preserving_edges=62656 source_macro_pairs_with_internal_paths=1105 nonzero_ranks=6",
+  "formal_status": "computational_cross_check_only"
+}

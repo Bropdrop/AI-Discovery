@@ -1,0 +1,20 @@
+{
+  "mask_constants": 3011,
+  "leaf_checks": 2396,
+  "atomic_checks": 1278,
+  "max_leaf_occupied_states": 256,
+  "source_bytes": 7195250,
+  "source_sha256": "f38e789d28cc189438736bfb23dd716256ce0fa2c53a727cd46d65b95df22548",
+  "byte_identity_checked": true,
+  "width": 14,
+  "all_initial_states": 16384,
+  "macros": [
+    "1000000000010000000000",
+    "1000000000011100000000000000000",
+    "11100000000000000000"
+  ],
+  "ranks": 14,
+  "first_image_states": 1124,
+  "search_stdout": "component 0 size 359 edges 62544 consistent 1 outputs (4179960,12294) (2147223544,245766) (1048448,120)\ncomponent 66 size 6 edges 36 consistent 1 outputs (4179960,12294) (0,0) (0,0)\ncomponent 211 size 10 edges 45 consistent 1 outputs (0,0) (2145388536,2080774) (1048512,56)\ncomponent 298 size 4 edges 5 consistent 1 outputs (4179960,12294) (0,0) (0,0)\ncomponent 357 size 3 edges 9 consistent 1 outputs (4179960,12294) (0,0) (0,0)\ncomponent 396 size 1 edges 1 consistent 1 outputs (0,0) (0,0) (1040384,8184)\ncomponent 719 size 4 edges 16 consistent 1 outputs (0,0) (2046,2147467264) (0,0)\ncomponents=16004 cyclic=7 bad=0\ncompressedRanks=14 counts: 359 6352 5741 1352 484 163 315 184 297 820 225 10 79 3\nwarm 1 size 1124 ranks: 359 353 240 60 42 17 15 5 13 10 5 4 1 0\nwarm 2 size 926 ranks: 359 276 162 52 30 15 12 5 7 3 1 4 0 0\nwarm 3 size 926 ranks: 359 276 162 52 30 15 12 5 7 3 1 4 0 0\nwarm 4 size 926 ranks: 359 276 162 52 30 15 12 5 7 3 1 4 0 0\nwarm 5 size 926 ranks: 359 276 162 52 30 15 12 5 7 3 1 4 0 0\n",
+  "search_stderr": "width=14 nodes=16384 edges=2633559\n"
+}

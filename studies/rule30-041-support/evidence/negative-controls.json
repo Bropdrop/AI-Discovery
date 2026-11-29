@@ -1,0 +1,1299 @@
+{
+  "alternating_68_tick_loops": {
+    "common_initial_row": 4,
+    "eastern_projection_widths": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "limitation": "Driven strips, with exterior boundary inputs; not a singleton history or arbitrary full-line loop concatenation",
+    "loop_length": 68,
+    "mask_mismatches": [
+      12
+    ],
+    "masks": [
+      "11010101110101011101110111011101010111010101011101110101010111010101",
+      "11010101110111011101110111011101010111010101011101110101010111010101"
+    ],
+    "updates_checked": 136
+  },
+  "archived_qualification": {
+    "rule30-033/evidence/current.log": {
+      "headlines": [
+        {
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ],
+          "name": "Rule30Submission.RayEther.update",
+          "ok": true
+        },
+        {
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ],
+          "name": "Rule30Submission.RayEther.exact_period",
+          "ok": true
+        }
+      ],
+      "sha256": "079ed306761f7f7b3c8f1c7eceb6856cfb02021ca915ebdb156789f7c071e4d1",
+      "status": "archived evidence inspected; not a fresh replay",
+      "transitive_audit": "All 613 local declarations passed transitive axiom audit. Union: #[propext, Classical.choice, Quot.sound]"
+    },
+    "rule30-033/evidence/independent.log": {
+      "headlines": [
+        {
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ],
+          "name": "Rule30Submission.RayEther.update",
+          "ok": true
+        },
+        {
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ],
+          "name": "Rule30Submission.RayEther.exact_period",
+          "ok": true
+        }
+      ],
+      "sha256": "6068c7c0100adbc2cda7578ab2bac3adff046eee6c8449bc8d9e166f35ae6a03",
+      "status": "archived evidence inspected; not a fresh replay",
+      "transitive_audit": "All 613 local declarations passed transitive axiom audit. Union: #[propext, Classical.choice, Quot.sound]"
+    },
+    "rule30-034/evidence/current.log": {
+      "headlines": [
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "Rule30Submission.Front150.recursion",
+          "ok": true
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "Rule30Submission.Front150.punctured",
+          "ok": true
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "Rule30Submission.ProbeKernel.kernel",
+          "ok": true
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "Rule30Submission.EtherFork.control",
+          "ok": true
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "Rule30Submission.EtherFork.masked",
+          "ok": true
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "Rule30Submission.Geometry.compensated",
+          "ok": true
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "Rule30Submission.DeepShadow.retained",
+          "ok": true
+        }
+      ],
+      "sha256": "e26bc5f5039ba9e2891d49a02839a1b543d451b424634c52c00b92f1d986fffe",
+      "status": "archived evidence inspected; not a fresh replay",
+      "transitive_audit": "All 328 local declarations passed transitive axiom audit. Union: #[propext, Classical.choice, Quot.sound]"
+    },
+    "rule30-034/evidence/independent.log": {
+      "headlines": [
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "Rule30Submission.Front150.recursion",
+          "ok": true
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "Rule30Submission.Front150.punctured",
+          "ok": true
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "Rule30Submission.ProbeKernel.kernel",
+          "ok": true
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "Rule30Submission.EtherFork.control",
+          "ok": true
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "Rule30Submission.EtherFork.masked",
+          "ok": true
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "Rule30Submission.Geometry.compensated",
+          "ok": true
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "Rule30Submission.DeepShadow.retained",
+          "ok": true
+        }
+      ],
+      "sha256": "0af5a7f742e92a1d991059440ca29cf04acbd5573eafb9bb20207ab2d511f8f5",
+      "status": "archived evidence inspected; not a fresh replay",
+      "transitive_audit": "All 328 local declarations passed transitive axiom audit. Union: #[propext, Classical.choice, Quot.sound]"
+    },
+    "rule30-036/evidence/current.log": {
+      "headlines": [
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "Rule30Submission.EastLanguage.language",
+          "ok": true
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "Rule30Submission.EastInfinite.trace",
+          "ok": true
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "Rule30Submission.EastInfinite.halfplane",
+          "ok": true
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "Rule30Submission.EastInfinite.admitted",
+          "ok": true
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "Rule30Submission.EastInfinite.nonlocking",
+          "ok": true
+        }
+      ],
+      "sha256": "16ef001f8832eeb578f7f99d81f35cb52d1b953013109a5bc122181b60e8f863",
+      "status": "archived evidence inspected; not a fresh replay",
+      "transitive_audit": "All 304 local declarations passed transitive axiom audit. Union: #[propext, Classical.choice, Quot.sound]"
+    },
+    "rule30-036/evidence/independent.log": {
+      "headlines": [
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "Rule30Submission.EastLanguage.language",
+          "ok": true
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "Rule30Submission.EastInfinite.trace",
+          "ok": true
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "Rule30Submission.EastInfinite.halfplane",
+          "ok": true
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "Rule30Submission.EastInfinite.admitted",
+          "ok": true
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "Rule30Submission.EastInfinite.nonlocking",
+          "ok": true
+        }
+      ],
+      "sha256": "5d8eaf519a9c07f814a454ed8696d48ed9284dbcda619c2199f6162c34df09ce",
+      "status": "archived evidence inspected; not a fresh replay",
+      "transitive_audit": "All 304 local declarations passed transitive axiom audit. Union: #[propext, Classical.choice, Quot.sound]"
+    },
+    "rule30-039/evidence/current.log": {
+      "headlines": [
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "Rule30Submission.StripLiftWitness.alternating_lifts",
+          "ok": true
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "Rule30Submission.StripLiftWitness.alternating_resists",
+          "ok": true
+        }
+      ],
+      "sha256": "b2b69af172df9920632240ee3412106f8272fee3937bde72c88ad111ee8d0f79",
+      "status": "archived evidence inspected; not a fresh replay",
+      "transitive_audit": "All 805 local declarations passed transitive axiom audit. Union: #[propext, Classical.choice, Quot.sound]"
+    },
+    "rule30-039/evidence/independent.log": {
+      "headlines": [
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "Rule30Submission.StripLiftWitness.alternating_lifts",
+          "ok": true
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "Rule30Submission.StripLiftWitness.alternating_resists",
+          "ok": true
+        }
+      ],
+      "sha256": "31aae25dda8872489a82bf8e02542e837fae8eb68120f1f57ef6bae850073634",
+      "status": "archived evidence inspected; not a fresh replay",
+      "transitive_audit": "All 805 local declarations passed transitive axiom audit. Union: #[propext, Classical.choice, Quot.sound]"
+    },
+    "rule30-040/overlap/evidence/current.log": {
+      "headlines": [
+        {
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ],
+          "name": "Rule30Submission.JointTimingControls.singleton_squares",
+          "ok": true
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "Rule30Submission.JointTimingControls.rule150_squares",
+          "ok": true
+        }
+      ],
+      "sha256": "d8cd8aab78cae9c42a2e71b9f6e14976a21ef3a4290c18ab6c011e0519e5c203",
+      "status": "archived evidence inspected; not a fresh replay",
+      "transitive_audit": "All 212 local declarations passed transitive axiom audit. Union: #[propext, Classical.choice, Quot.sound]"
+    },
+    "rule30-040/overlap/evidence/independent.log": {
+      "headlines": [
+        {
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ],
+          "name": "Rule30Submission.JointTimingControls.singleton_squares",
+          "ok": true
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "Rule30Submission.JointTimingControls.rule150_squares",
+          "ok": true
+        }
+      ],
+      "sha256": "df64b7272953c109e895a9641d622d301ac83e318f29bbbfe834ecdc1ffea431",
+      "status": "archived evidence inspected; not a fresh replay",
+      "transitive_audit": "All 212 local declarations passed transitive axiom audit. Union: #[propext, Classical.choice, Quot.sound]"
+    },
+    "rule30-040/recurrence/evidence/current.log": {
+      "headlines": [
+        {
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ],
+          "name": "Rule30Submission.PeriodTenControl.orbit",
+          "ok": true
+        },
+        {
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ],
+          "name": "Rule30Submission.PeriodTenControl.alternating",
+          "ok": true
+        },
+        {
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ],
+          "name": "Rule30Submission.PeriodTenControl.consecutive",
+          "ok": true
+        }
+      ],
+      "sha256": "48ffeab54bc6605b3ef97c72724d3703be1a303d9acbfb93e85c0aeea85d46e0",
+      "status": "archived evidence inspected; not a fresh replay",
+      "transitive_audit": "All 125 local declarations passed transitive axiom audit. Union: #[propext, Classical.choice, Quot.sound]"
+    },
+    "rule30-040/recurrence/evidence/independent.log": {
+      "headlines": [
+        {
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ],
+          "name": "Rule30Submission.PeriodTenControl.orbit",
+          "ok": true
+        },
+        {
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ],
+          "name": "Rule30Submission.PeriodTenControl.alternating",
+          "ok": true
+        },
+        {
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ],
+          "name": "Rule30Submission.PeriodTenControl.consecutive",
+          "ok": true
+        }
+      ],
+      "sha256": "a60f24f22e52e178e5e13587e4f4c1c272058a6aad2cb960d1abb2bd08c89883",
+      "status": "archived evidence inspected; not a fresh replay",
+      "transitive_audit": "All 125 local declarations passed transitive axiom audit. Union: #[propext, Classical.choice, Quot.sound]"
+    }
+  },
+  "baseline": "1be8097d1fc3e556f336d75e509a437d59b9f74a",
+  "classification": "Fresh exact Python computations and fresh unchanged-source Lean control replays; archived evidence remains separately labelled",
+  "finite_shadow_instance": {
+    "candidate_flip_sites": [
+      12,
+      21,
+      30,
+      39
+    ],
+    "central_box_checked_through": 4,
+    "collars_and_propagating_discrepancy_checked_through": 64,
+    "finite_ancestry_ticks": 3,
+    "flips": [
+      21,
+      30
+    ],
+    "nonzero_switch_mask": 6,
+    "parameters": {
+      "B": 48,
+      "D": 2,
+      "H": 4,
+      "R": 2,
+      "W": 4,
+      "k": 3,
+      "m": 3
+    },
+    "three_parities": [
+      1,
+      1,
+      0
+    ],
+    "universal_result": "DeepShadow.retained; bounded numerical checks do not replace its all-time collars and Outside proof"
+  },
+  "four_site_information": {
+    "complete_nondeterministic_transition_images_checked": 14,
+    "frame": "1,0,payload,0",
+    "language": "avoids 11 and 00000",
+    "mode_masks": {
+      "dead": 0,
+      "one": 35370,
+      "start": 65535,
+      "zero1": 55753,
+      "zero2": 55745,
+      "zero3": 39297,
+      "zero4": 4353
+    },
+    "mode_population": {
+      "dead": 0,
+      "one": 6,
+      "start": 16,
+      "zero1": 9,
+      "zero2": 8,
+      "zero3": 6,
+      "zero4": 3
+    },
+    "payloads_checked": 256,
+    "universal_result": "EastLanguage.language and EastInfinite.admitted/trace/halfplane; the coherent infinite construction is a Lean theorem, not a numerical inference"
+  },
+  "fresh_lean_qualification": {
+    "log_sha256": {
+      "audit-Infinite.log": "d295957a6be4ba28b776fcbecf15c8809d91f855118b63174a6bda20b9911286",
+      "audit-JointTimingControls.log": "0df337fae9457b4fee9fea2aeddb0175c06a99d64dbf6fa288e07798fa3e11aa",
+      "audit-PeriodTenControl.log": "5f2cb2957a979b2190f3e08956e5c916af0b08692eb6326c96b610a8c038bfcc",
+      "audit-StripLiftWitness.log": "b8c4d33ec732f96e622a9197c5b2c20017fba2dec7656fee47b4486d7a379704",
+      "check-Infinite.log": "7971c0aa10a791000bec89788d3e63b1f92903a375592c5543c98699ff5fb23c",
+      "check-JointTimingControls.log": "7075aa37377ee438130260a65b512c633bafd1cdc2ab04702029b843a33ad334",
+      "check-PeriodTenControl.log": "c3ca2c51cf9a63cbb4bf774bfae4eefe51cdaec150d543b29dfddba180261a55",
+      "check-StripLiftWitness.log": "fc34e9fa586196572c462077b4b1ccc2ceda500adeb48e5407605c1058ec6c11",
+      "compile-BranchAncestry.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "compile-ClockGraph.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "compile-EastLanguage.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "compile-GraphBase.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "compile-GraphCriterion.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "compile-GraphNecessary.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "compile-GraphSufficient.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "compile-Infinite.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "compile-JointTiming.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "compile-JointTimingControls.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "compile-PeriodTenControl.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "compile-QualifiedInfinite.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "compile-QualifiedJointTimingControls.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "compile-QualifiedPeriodTenControl.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "compile-QualifiedStripLiftWitness.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "compile-StripBase.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "compile-StripClock.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "compile-StripLiftWitness.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "compile-Timing.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "compile-TimingCertificate.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "dependencies.log": "5bc61ec7aacb03be821a4442dd258560313ba44ed0b18dd09e565fdcfc9139c3",
+      "kernel-Infinite.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kernel-JointTimingControls.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kernel-PeriodTenControl.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kernel-QualifiedInfinite.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kernel-QualifiedJointTimingControls.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kernel-QualifiedPeriodTenControl.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kernel-QualifiedStripLiftWitness.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kernel-StripLiftWitness.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "original-rule30-034.log": "78adace29b52fbfc9695af26ffbaf762e486cf76c906083500a359108e800d79"
+    },
+    "module_order": [
+      "EastLanguage",
+      "Infinite",
+      "StripBase",
+      "ClockGraph",
+      "GraphBase",
+      "StripClock",
+      "GraphSufficient",
+      "GraphNecessary",
+      "GraphCriterion",
+      "StripLiftWitness",
+      "BranchAncestry",
+      "Timing",
+      "TimingCertificate",
+      "JointTiming",
+      "JointTimingControls",
+      "PeriodTenControl"
+    ],
+    "official_kit": "6289b3b984d26df4885564eced98164cad388bd2",
+    "results": {
+      "Infinite": {
+        "axiom_audit": "AuditInfinite.lean:124:17: warning: `Lean.Environment.replay` has been deprecated: Use `Lean.Kernel.Environment.replay` instead\n\nNote: The updated constant has a different type:\n  Std.HashMap Name ConstantInfo \u2192 Kernel.Environment \u2192 IO Kernel.Environment\ninstead of\n  Std.HashMap Name ConstantInfo \u2192 Environment \u2192 IO Environment\n\nNote: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.replay` to `Kernel.Environment.replay x`).\nAll 65 local declarations passed transitive axiom audit. Union: #[propext, Classical.choice, Quot.sound]",
+        "entry_source_sha256": "b54f3c6da11b212cd3e2770176bd5a8e62b0c51cecd40562b1908a902358a5a7",
+        "headlines": [
+          {
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ],
+            "found": true,
+            "kind": "theorem",
+            "name": "Rule30Submission.EastInfinite.trace",
+            "ok": true,
+            "problems": [],
+            "typeMatches": true
+          },
+          {
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ],
+            "found": true,
+            "kind": "theorem",
+            "name": "Rule30Submission.EastInfinite.halfplane",
+            "ok": true,
+            "problems": [],
+            "typeMatches": true
+          },
+          {
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ],
+            "found": true,
+            "kind": "theorem",
+            "name": "Rule30Submission.EastInfinite.admitted",
+            "ok": true,
+            "problems": [],
+            "typeMatches": true
+          },
+          {
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ],
+            "found": true,
+            "kind": "theorem",
+            "name": "Rule30Submission.EastInfinite.nonlocking",
+            "ok": true,
+            "problems": [],
+            "typeMatches": true
+          }
+        ],
+        "original_source_sha256": "0e75b3ccc9bc01edda9bc3ba76507d4f0d35708c18a0c5c4fd23bb778bb91428",
+        "packaging_transformation": "Prepend exactly 'import Ruliology.CellularAutomata.Rule30Prize\\n' to the original source bytes, retaining every original import, definition, theorem statement, and proof.",
+        "qualification_entry": "QualifiedInfinite",
+        "replay": {
+          "constants": 65,
+          "ok": true
+        },
+        "standalone_kernel_replay": "unchanged module and qualified copy both passed",
+        "verdict": "pass"
+      },
+      "JointTimingControls": {
+        "axiom_audit": "AuditJointTimingControls.lean:124:17: warning: `Lean.Environment.replay` has been deprecated: Use `Lean.Kernel.Environment.replay` instead\n\nNote: The updated constant has a different type:\n  Std.HashMap Name ConstantInfo \u2192 Kernel.Environment \u2192 IO Kernel.Environment\ninstead of\n  Std.HashMap Name ConstantInfo \u2192 Environment \u2192 IO Environment\n\nNote: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.replay` to `Kernel.Environment.replay x`).\nAll 17 local declarations passed transitive axiom audit. Union: #[propext, Classical.choice, Quot.sound]",
+        "entry_source_sha256": "84c1ce0294c73c8ee0f8e9c4563a1b3b952f6dbe3de67e58ca4fd7f94e623124",
+        "headlines": [
+          {
+            "axioms": [
+              "propext",
+              "Quot.sound"
+            ],
+            "found": true,
+            "kind": "theorem",
+            "name": "Rule30Submission.JointTimingControls.singleton_squares",
+            "ok": true,
+            "problems": [],
+            "typeMatches": true
+          },
+          {
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ],
+            "found": true,
+            "kind": "theorem",
+            "name": "Rule30Submission.JointTimingControls.rule150_squares",
+            "ok": true,
+            "problems": [],
+            "typeMatches": true
+          }
+        ],
+        "original_source_sha256": "b5c6cde7c63ed08eaf8dd43523af2c7490aab4910509628db5afc437bb9a9bb7",
+        "packaging_transformation": "Prepend exactly 'import Ruliology.CellularAutomata.Rule30Prize\\n' to the original source bytes, retaining every original import, definition, theorem statement, and proof.",
+        "qualification_entry": "QualifiedJointTimingControls",
+        "replay": {
+          "constants": 17,
+          "ok": true
+        },
+        "standalone_kernel_replay": "unchanged module and qualified copy both passed",
+        "verdict": "pass"
+      },
+      "PeriodTenControl": {
+        "axiom_audit": "AuditPeriodTenControl.lean:124:17: warning: `Lean.Environment.replay` has been deprecated: Use `Lean.Kernel.Environment.replay` instead\n\nNote: The updated constant has a different type:\n  Std.HashMap Name ConstantInfo \u2192 Kernel.Environment \u2192 IO Kernel.Environment\ninstead of\n  Std.HashMap Name ConstantInfo \u2192 Environment \u2192 IO Environment\n\nNote: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.replay` to `Kernel.Environment.replay x`).\nAll 28 local declarations passed transitive axiom audit. Union: #[propext, Quot.sound]",
+        "entry_source_sha256": "9d8d1b1c9a032e4683611369d9ed2129e42e925942ca6ddb0c7c03006ef08a2d",
+        "headlines": [
+          {
+            "axioms": [
+              "propext",
+              "Quot.sound"
+            ],
+            "found": true,
+            "kind": "theorem",
+            "name": "Rule30Submission.PeriodTenControl.orbit",
+            "ok": true,
+            "problems": [],
+            "typeMatches": true
+          },
+          {
+            "axioms": [
+              "propext",
+              "Quot.sound"
+            ],
+            "found": true,
+            "kind": "theorem",
+            "name": "Rule30Submission.PeriodTenControl.alternating",
+            "ok": true,
+            "problems": [],
+            "typeMatches": true
+          },
+          {
+            "axioms": [
+              "propext",
+              "Quot.sound"
+            ],
+            "found": true,
+            "kind": "theorem",
+            "name": "Rule30Submission.PeriodTenControl.consecutive",
+            "ok": true,
+            "problems": [],
+            "typeMatches": true
+          }
+        ],
+        "original_source_sha256": "8b63ea763b4551415b8c376a4b32cfeea7435b9674819b75fdbf6acd637d11af",
+        "packaging_transformation": "Prepend exactly 'import Ruliology.CellularAutomata.Rule30Prize\\n' to the original source bytes, retaining every original import, definition, theorem statement, and proof.",
+        "qualification_entry": "QualifiedPeriodTenControl",
+        "replay": {
+          "constants": 28,
+          "ok": true
+        },
+        "standalone_kernel_replay": "unchanged module and qualified copy both passed",
+        "verdict": "pass"
+      },
+      "StripLiftWitness": {
+        "axiom_audit": "AuditStripLiftWitness.lean:124:17: warning: `Lean.Environment.replay` has been deprecated: Use `Lean.Kernel.Environment.replay` instead\n\nNote: The updated constant has a different type:\n  Std.HashMap Name ConstantInfo \u2192 Kernel.Environment \u2192 IO Kernel.Environment\ninstead of\n  Std.HashMap Name ConstantInfo \u2192 Environment \u2192 IO Environment\n\nNote: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.replay` to `Kernel.Environment.replay x`).\nAll 37 local declarations passed transitive axiom audit. Union: #[propext, Classical.choice, Quot.sound]",
+        "entry_source_sha256": "7035e48b10b6b4638321a75a863f517af94d7b528b21fbe380494c809df413ca",
+        "headlines": [
+          {
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ],
+            "found": true,
+            "kind": "theorem",
+            "name": "Rule30Submission.StripLiftWitness.alternating_lifts",
+            "ok": true,
+            "problems": [],
+            "typeMatches": true
+          },
+          {
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ],
+            "found": true,
+            "kind": "theorem",
+            "name": "Rule30Submission.StripLiftWitness.alternating_resists",
+            "ok": true,
+            "problems": [],
+            "typeMatches": true
+          },
+          {
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ],
+            "found": true,
+            "kind": "theorem",
+            "name": "Rule30Submission.StripLiftWitness.failed_composition",
+            "ok": true,
+            "problems": [],
+            "typeMatches": true
+          }
+        ],
+        "original_source_sha256": "b404ca9b979297d6088b615ac16df07586c697b38c33f36791068c8d0c20bb85",
+        "packaging_transformation": "Prepend exactly 'import Ruliology.CellularAutomata.Rule30Prize\\n' to the original source bytes, retaining every original import, definition, theorem statement, and proof.",
+        "qualification_entry": "QualifiedStripLiftWitness",
+        "replay": {
+          "constants": 37,
+          "ok": true
+        },
+        "standalone_kernel_replay": "unchanged module and qualified copy both passed",
+        "verdict": "pass"
+      },
+      "original-rule30-034": {
+        "axiom_audit": "All 328 local declarations passed transitive axiom audit. Union: #[propext, Classical.choice, Quot.sound]",
+        "headlines": [
+          {
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ],
+            "found": true,
+            "kind": "theorem",
+            "name": "Rule30Submission.Front150.punctured",
+            "ok": true,
+            "problems": [],
+            "typeMatches": true
+          },
+          {
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ],
+            "found": true,
+            "kind": "theorem",
+            "name": "Rule30Submission.EtherFork.masked",
+            "ok": true,
+            "problems": [],
+            "typeMatches": true
+          },
+          {
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ],
+            "found": true,
+            "kind": "theorem",
+            "name": "Rule30Submission.DeepShadow.retained",
+            "ok": true,
+            "problems": [],
+            "typeMatches": true
+          }
+        ],
+        "replay": {
+          "constants": 328,
+          "ok": true
+        },
+        "standalone_kernel_replay": "passed",
+        "verdict": "pass"
+      }
+    },
+    "source_copy_sha256": {
+      "BranchAncestry": "528b6aa3cb7e6011bc09b958da8ef32128a2c1c3b008e7b505ddefc7d3b0584c",
+      "ClockGraph": "00521c2778e9063da24b3b0490806044b78755334985193218a9b0df72f94650",
+      "EastLanguage": "966c5fab48f980333caef9a2683c8a4c2c8e8819e381c366818cfbf63fd2b068",
+      "GraphBase": "c18200a90ada78ea98df98fb590888d4f798f5d9730a6a1711de9888274033b4",
+      "GraphCriterion": "629caa03388e6ee66fc2902e76fd9445c32bc5f7b9b11e88ca0986f6c2227019",
+      "GraphNecessary": "117bbfb3cfbc1e469641073ba3b79f398a136782e1d413aed157d0d28cfcbb5f",
+      "GraphSufficient": "a36afbea8e71537b82f936009ee0d1bfab222f4921e461aa3cd2a23da04d81f2",
+      "Infinite": "0e75b3ccc9bc01edda9bc3ba76507d4f0d35708c18a0c5c4fd23bb778bb91428",
+      "JointTiming": "a2ebc16a41f7fdc7d160139e8c75ea55aae73d1eeea26138e9d1cbd1162a6f24",
+      "JointTimingControls": "b5c6cde7c63ed08eaf8dd43523af2c7490aab4910509628db5afc437bb9a9bb7",
+      "PeriodTenControl": "8b63ea763b4551415b8c376a4b32cfeea7435b9674819b75fdbf6acd637d11af",
+      "StripBase": "e68d529a552d309487bed3d696e05bda634115f44399c210f97e83caa6affe71",
+      "StripClock": "12f59f442b71dd7833a33b84b8990278bde79a5ce02623628a57a4c497797a96",
+      "StripLiftWitness": "b404ca9b979297d6088b615ac16df07586c697b38c33f36791068c8d0c20bb85",
+      "Timing": "42746c4e1690f3e0036d87887789bf946ccd75e0f6865a8ea5ef4d44229f171c",
+      "TimingCertificate": "2022666dddeb4363ef443831c564dcb962c70c51fef8919fcd046c73a180bca6"
+    },
+    "work_directory": "/tmp/rule30-041-fresh-controls-final"
+  },
+  "period10_separated_windows": {
+    "center": "10",
+    "local_updates_checked": 1550,
+    "spatial_period": 155,
+    "temporal_period": 10,
+    "windows": [
+      {
+        "east": [
+          "00",
+          "10",
+          "11",
+          "01"
+        ],
+        "launch": 8,
+        "west": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "west_xor": 1
+      },
+      {
+        "east": [
+          "10",
+          "11",
+          "01",
+          "11"
+        ],
+        "launch": 10,
+        "west": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "west_xor": 0
+      }
+    ]
+  },
+  "period36": {
+    "center_word": "001011110101011000111111011100000010",
+    "finite_repair_patches": [
+      {
+        "center_prefix_matches_through": 48,
+        "first_mask_split": 36,
+        "first_western_arrivals_depths_1_to_4": [
+          36,
+          35,
+          34,
+          33
+        ],
+        "flip_at": 37
+      },
+      {
+        "center_prefix_matches_through": 84,
+        "first_mask_split": 72,
+        "first_western_arrivals_depths_1_to_4": [
+          72,
+          71,
+          70,
+          69
+        ],
+        "flip_at": 73
+      },
+      {
+        "center_prefix_matches_through": 120,
+        "first_mask_split": 108,
+        "first_western_arrivals_depths_1_to_4": [
+          108,
+          107,
+          106,
+          105
+        ],
+        "flip_at": 109
+      }
+    ],
+    "least_center_period": 36,
+    "local_updates_checked": 1296,
+    "universal_result": "EtherFork.masked; needs the preserved Lean replay"
+  },
+  "rule150": {
+    "four_reflected_finite_seed_square": [
+      {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "east": "00",
+        "west": 0
+      },
+      {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "east": "01",
+        "west": 1
+      },
+      {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "east": "10",
+        "west": 0
+      },
+      {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "east": "11",
+        "west": 1
+      }
+    ],
+    "neighbor_recursion_instances": 512,
+    "punctured_controls": [
+      {
+        "ages": [
+          0,
+          1
+        ],
+        "k": 0,
+        "neighbor": [
+          0,
+          1
+        ]
+      },
+      {
+        "ages": [
+          1,
+          3
+        ],
+        "k": 1,
+        "neighbor": [
+          1,
+          0
+        ]
+      },
+      {
+        "ages": [
+          3,
+          7
+        ],
+        "k": 2,
+        "neighbor": [
+          0,
+          1
+        ]
+      },
+      {
+        "ages": [
+          7,
+          15
+        ],
+        "k": 3,
+        "neighbor": [
+          1,
+          0
+        ]
+      },
+      {
+        "ages": [
+          15,
+          31
+        ],
+        "k": 4,
+        "neighbor": [
+          0,
+          1
+        ]
+      },
+      {
+        "ages": [
+          31,
+          63
+        ],
+        "k": 5,
+        "neighbor": [
+          1,
+          0
+        ]
+      },
+      {
+        "ages": [
+          63,
+          127
+        ],
+        "k": 6,
+        "neighbor": [
+          0,
+          1
+        ]
+      },
+      {
+        "ages": [
+          127,
+          255
+        ],
+        "k": 7,
+        "neighbor": [
+          1,
+          0
+        ]
+      },
+      {
+        "ages": [
+          255,
+          511
+        ],
+        "k": 8,
+        "neighbor": [
+          0,
+          1
+        ]
+      }
+    ],
+    "singleton_center_black_through": 1024
+  },
+  "script_sha256": "6992713203cf84a48df89090134a00008c08eeeb13e80b900457c247b01c1620",
+  "singleton_and_compensation": [
+    {
+      "observations": [
+        {
+          "c": 1,
+          "c_next": 0,
+          "c_two": 0,
+          "east": "01",
+          "six_bit_reading": "100110",
+          "t": 16,
+          "west": 1
+        },
+        {
+          "c": 1,
+          "c_next": 0,
+          "c_two": 1,
+          "east": "00",
+          "six_bit_reading": "100011",
+          "t": 37,
+          "west": 1
+        },
+        {
+          "c": 1,
+          "c_next": 0,
+          "c_two": 1,
+          "east": "11",
+          "six_bit_reading": "101101",
+          "t": 58,
+          "west": 0
+        },
+        {
+          "c": 1,
+          "c_next": 0,
+          "c_two": 1,
+          "east": "10",
+          "six_bit_reading": "101001",
+          "t": 79,
+          "west": 0
+        }
+      ],
+      "western_xor": 0
+    },
+    {
+      "observations": [
+        {
+          "c": 0,
+          "c_next": 0,
+          "c_two": 0,
+          "east": "00",
+          "six_bit_reading": "000000",
+          "t": 292,
+          "west": 0
+        },
+        {
+          "c": 0,
+          "c_next": 0,
+          "c_two": 0,
+          "east": "01",
+          "six_bit_reading": "000110",
+          "t": 293,
+          "west": 1
+        },
+        {
+          "c": 0,
+          "c_next": 0,
+          "c_two": 0,
+          "east": "11",
+          "six_bit_reading": "001100",
+          "t": 294,
+          "west": 0
+        },
+        {
+          "c": 0,
+          "c_next": 0,
+          "c_two": 0,
+          "east": "10",
+          "six_bit_reading": "001000",
+          "t": 295,
+          "west": 0
+        }
+      ],
+      "western_xor": 1
+    }
+  ],
+  "source_provenance": {
+    "rule30-033/RayEther.lean": {
+      "baseline_bytes_identical": true,
+      "sha256": "3dfe1a210dfc63fb41bdbe075c48f6adf764c7670d946df5dd64aa08821fcb8c",
+      "theorems": [
+        "Rule30Submission.RayEther.update",
+        "Rule30Submission.RayEther.exact_period"
+      ]
+    },
+    "rule30-034/DeepShadow.lean": {
+      "baseline_bytes_identical": true,
+      "sha256": "0de23e5d1b002a396153e60365958586c3aa6817623a1ade9b8c440565d0034e",
+      "theorems": [
+        "Rule30Submission.DeepShadow.retained"
+      ]
+    },
+    "rule30-034/EtherFork.lean": {
+      "baseline_bytes_identical": true,
+      "sha256": "1ef487848d5dcea48081bc892377cd75c66d96cac49c17177acf60d6d4aad180",
+      "theorems": [
+        "Rule30Submission.EtherFork.control",
+        "Rule30Submission.EtherFork.masked"
+      ]
+    },
+    "rule30-034/Front150.lean": {
+      "baseline_bytes_identical": true,
+      "sha256": "eb05e3e297d5f9ae26891759ae12ebd2fd69dc3e00e74bea19b724d5591f3b5f",
+      "theorems": [
+        "Rule30Submission.Front150.recursion",
+        "Rule30Submission.Front150.punctured"
+      ]
+    },
+    "rule30-034/Geometry.lean": {
+      "baseline_bytes_identical": true,
+      "sha256": "fa24cc38f57bdb00c42c093765b526140733b7ff8b3d8c4e14f8a7fb3dd24b1a",
+      "theorems": [
+        "Rule30Submission.Geometry.compensated"
+      ]
+    },
+    "rule30-034/ProbeKernel.lean": {
+      "baseline_bytes_identical": true,
+      "sha256": "1a4630deba65b64f39e723a1dc1c0169fcea2597aee6cf0d7de64aca817dd422",
+      "theorems": [
+        "Rule30Submission.ProbeKernel.kernel"
+      ]
+    },
+    "rule30-036/EastLanguage.lean": {
+      "baseline_bytes_identical": true,
+      "sha256": "966c5fab48f980333caef9a2683c8a4c2c8e8819e381c366818cfbf63fd2b068",
+      "theorems": [
+        "Rule30Submission.EastLanguage.language"
+      ]
+    },
+    "rule30-036/Infinite.lean": {
+      "baseline_bytes_identical": true,
+      "sha256": "0e75b3ccc9bc01edda9bc3ba76507d4f0d35708c18a0c5c4fd23bb778bb91428",
+      "theorems": [
+        "Rule30Submission.EastInfinite.admitted",
+        "Rule30Submission.EastInfinite.trace",
+        "Rule30Submission.EastInfinite.halfplane",
+        "Rule30Submission.EastInfinite.nonlocking"
+      ]
+    },
+    "rule30-039/StripLiftWitness.lean": {
+      "baseline_bytes_identical": true,
+      "sha256": "b404ca9b979297d6088b615ac16df07586c697b38c33f36791068c8d0c20bb85",
+      "theorems": [
+        "Rule30Submission.StripLiftWitness.alternating_lifts",
+        "Rule30Submission.StripLiftWitness.alternating_resists"
+      ]
+    },
+    "rule30-039/strip_controls.py": {
+      "baseline_bytes_identical": true,
+      "sha256": "d9017e69d526c48eb8cdb26e1023cb160877d10015d086f9c3a46b6b2af45e72",
+      "theorems": []
+    },
+    "rule30-040/overlap/JointTimingControls.lean": {
+      "baseline_bytes_identical": true,
+      "sha256": "b5c6cde7c63ed08eaf8dd43523af2c7490aab4910509628db5afc437bb9a9bb7",
+      "theorems": [
+        "Rule30Submission.JointTimingControls.singleton_squares",
+        "Rule30Submission.JointTimingControls.rule150_squares"
+      ]
+    },
+    "rule30-040/recurrence/PeriodTenControl.lean": {
+      "baseline_bytes_identical": true,
+      "sha256": "8b63ea763b4551415b8c376a4b32cfeea7435b9674819b75fdbf6acd637d11af",
+      "theorems": [
+        "Rule30Submission.PeriodTenControl.orbit",
+        "Rule30Submission.PeriodTenControl.alternating",
+        "Rule30Submission.PeriodTenControl.consecutive"
+      ]
+    }
+  },
+  "unchanged_existing_scripts": {
+    "grammar_controls": {
+      "archived_output_byte_identical": true,
+      "bytes": 12879,
+      "output_sha256": "c4015cb521eb2b7db63b33ae4149ee3c879f16ab161a1dede344dd2f59e14ee2"
+    },
+    "periodic_control_search": {
+      "output": "fixed time period 10 shortest certified-cycle candidate (155, 581, 630, [2, 3, 1, 3, 0])",
+      "output_sha256": "8893263a82be8b9704110129d55aac909a31537a6ff313cc48d6f2afd97a2bb2"
+    },
+    "strip_controls": {
+      "archived_output_byte_identical": true,
+      "bytes": 4988,
+      "output_sha256": "6c858cdbb2451a39795de36546c887da66ad36524ab069bec90871699dc7a995"
+    }
+  }
+}

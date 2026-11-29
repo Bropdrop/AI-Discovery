@@ -1,0 +1,11 @@
+{
+  "launch_age": 124526,
+  "center_black": true,
+  "independent_row_orientations_agree": true,
+  "scalar_and_packed_western_updates_agree": true,
+  "western_prefix_nearest_first": "11000111101111110111101111000111110101001001100001101010000100100",
+  "nearest_west_trace": "101111101111111011111010111010110",
+  "first_even_white_tick": 32,
+  "scope": "Refutes uniform even western-test failure deadline 30; does not refute eventual failure or every possible birth-cell bound.",
+  "formal_status": "finite_computation_only"
+}

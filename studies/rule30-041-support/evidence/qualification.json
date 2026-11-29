@@ -1,0 +1,54 @@
+{
+  "status": "qualified_partial_result",
+  "problem1_proved": false,
+  "official_submission_made": false,
+  "same_host": true,
+  "independent_machine_replication": false,
+  "baseline_commit": "e371d3e4e456fe1e2294e522409e0786443f0cd0",
+  "lean_version": "4.35.0",
+  "assembled_source_sha256": "62a0ae0fcb66100fd39c90ab925896f124b3b71f9eef7141e75b467e4b3919b2",
+  "runs": [
+    {
+      "kit_commit": "c8d7315957ec96a071e047e0a793c3cdb93acd54",
+      "partial_verdict": "pass",
+      "headline_count": 12,
+      "local_declarations": 9260,
+      "standalone_kernel_replay": true,
+      "all_local_transitive_axiom_audit": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "complete_claim_negative_control": "problem1 rejected; no verified target",
+      "resources": {
+        "exit": 0,
+        "max_rss_kib": 1273968,
+        "seconds": 877.844
+      },
+      "log": "evidence/replay-c8d7315.log",
+      "log_sha256": "a1269f5ee10466d1cee0c56251186837358c4853389de91a9ad750b8b34f80df"
+    },
+    {
+      "kit_commit": "6289b3b984d26df4885564eced98164cad388bd2",
+      "partial_verdict": "pass",
+      "headline_count": 12,
+      "local_declarations": 9260,
+      "standalone_kernel_replay": true,
+      "all_local_transitive_axiom_audit": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "complete_claim_negative_control": "problem1 rejected; no verified target",
+      "resources": {
+        "exit": 0,
+        "max_rss_kib": 1273424,
+        "seconds": 886.501
+      },
+      "log": "evidence/replay-6289b3b.log",
+      "log_sha256": "1484dc6ed310472ad4a5709e352c8fdbd94c87f89e6765cb9adda704bc842ab2"
+    }
+  ]
+}

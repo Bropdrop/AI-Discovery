@@ -1,0 +1,9 @@
+/workspace/scratch/80f0845853b2/rule30-041-work/kit-6289b3b/Check.lean:124:17: warning: `Lean.Environment.replay` has been deprecated: Use `Lean.Kernel.Environment.replay` instead
+
+Note: The updated constant has a different type:
+  Std.HashMap Name ConstantInfo → Kernel.Environment → IO Kernel.Environment
+instead of
+  Std.HashMap Name ConstantInfo → Environment → IO Environment
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.replay` to `Kernel.Environment.replay x`).
+{"claim":"partial","declared":[{"kind":"theorem","name":"Rule30Submission.PeriodTenControl.alternating","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.PeriodTenControl.consecutive","standardAxioms":true},{"kind":"def","name":"Rule30Submission.PeriodTenControl.east","standardAxioms":true},{"kind":"def","name":"Rule30Submission.PeriodTenControl.field","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.PeriodTenControl.orbit","standardAxioms":true},{"kind":"def","name":"Rule30Submission.PeriodTenControl.west","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.PeriodTenControl.field.eq_1","standardAxioms":true}],"headlines":[{"axioms":["propext","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.PeriodTenControl.orbit","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.PeriodTenControl.alternating","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.PeriodTenControl.consecutive","ok":true,"problems":[],"typeMatches":true}],"importsStatements":true,"module":"QualifiedPeriodTenControl","newAxioms":[],"official":[],"reasons":[],"replay":{"constants":28,"ok":true},"verdict":"pass","verifiedTargets":[]}

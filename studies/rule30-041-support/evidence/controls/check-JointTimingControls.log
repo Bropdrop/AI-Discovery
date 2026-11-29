@@ -1,0 +1,9 @@
+/workspace/scratch/80f0845853b2/rule30-041-work/kit-6289b3b/Check.lean:124:17: warning: `Lean.Environment.replay` has been deprecated: Use `Lean.Kernel.Environment.replay` instead
+
+Note: The updated constant has a different type:
+  Std.HashMap Name ConstantInfo → Kernel.Environment → IO Kernel.Environment
+instead of
+  Std.HashMap Name ConstantInfo → Environment → IO Environment
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.replay` to `Kernel.Environment.replay x`).
+{"claim":"partial","declared":[{"kind":"def","name":"Rule30Submission.JointTimingControls.reading","standardAxioms":true},{"kind":"def","name":"Rule30Submission.JointTimingControls.reflected","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.JointTimingControls.rule150_squares","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.JointTimingControls.singleton_squares","standardAxioms":true},{"kind":"def","name":"Rule30Submission.JointTimingControls.visits","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.JointTimingControls.reading.eq_1","standardAxioms":true}],"headlines":[{"axioms":["propext","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.JointTimingControls.singleton_squares","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Classical.choice","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.JointTimingControls.rule150_squares","ok":true,"problems":[],"typeMatches":true}],"importsStatements":true,"module":"QualifiedJointTimingControls","newAxioms":[],"official":[],"reasons":[],"replay":{"constants":17,"ok":true},"verdict":"pass","verifiedTargets":[]}

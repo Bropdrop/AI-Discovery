@@ -1,0 +1,2307 @@
+{
+  "schema_version": 1,
+  "title": "Rule 30 progress: immutable source and evidence ledger",
+  "created_utc": "2026-11-29T22:47:49.583871+00:00",
+  "manuscript_path": "papers/rule30-progress/manuscript.md",
+  "manuscript_sha256": "60e72466d1b31872dc002e56c5aec0ab8ca80a154e588ac713053629b2d57a9d",
+  "document_kind": "Consolidation and evidence audit; not a new complete prize proof",
+  "research_repository": "https://github.com/Bropdrop/AI-Discovery",
+  "source_snapshot": "06816bd9b125a8a29c1d00a6f696f4286b43d839",
+  "preserved_research_baseline": "43839a9483616afb1669d38e4ee560f4f18e35bd",
+  "historical_manuscript_source_id": "HIST",
+  "integration_note": "The 28 preserved checkerboard study and release files were integrated unchanged in 06816bd9; integration is not counted as a new mathematical result.",
+  "target": {
+    "name": "Ruliology.CellularAutomata.Rule30Prize.Problem1",
+    "proved": false,
+    "official_complete_submission_reported": false,
+    "weakened_target_substituted": false
+  },
+  "official_kit_revisions": [
+    {
+      "commit": "6289b3b984d26df4885564eced98164cad388bd2",
+      "scope": "Recent support and erosion qualification"
+    },
+    {
+      "commit": "c8d7315957ec96a071e047e0a793c3cdb93acd54",
+      "scope": "Recent support and erosion, and historical checkerboard/other replays"
+    },
+    {
+      "commit": "5fb591588cfa869bfdc47946799b5ddd70a903d1",
+      "scope": "Historical verifier-pinned replays preserved in the baseline"
+    }
+  ],
+  "verification_scope": {
+    "lean_version": "4.35.0",
+    "same_host": true,
+    "independent_machine_replication": false,
+    "new_full_replays_performed_for_manuscript": false,
+    "review": "Pinned blobs and stored transcripts parsed; source and evidence hashes calculated. The complete claim remains rejected in the qualified support and erosion packages.",
+    "support": {
+      "status": "qualified_partial_result",
+      "problem1_proved": false,
+      "official_submission_made": false,
+      "same_host": true,
+      "independent_machine_replication": false,
+      "baseline_commit": "e371d3e4e456fe1e2294e522409e0786443f0cd0",
+      "lean_version": "4.35.0",
+      "assembled_source_sha256": "62a0ae0fcb66100fd39c90ab925896f124b3b71f9eef7141e75b467e4b3919b2",
+      "runs": [
+        {
+          "kit_commit": "c8d7315957ec96a071e047e0a793c3cdb93acd54",
+          "partial_verdict": "pass",
+          "headline_count": 12,
+          "local_declarations": 9260,
+          "standalone_kernel_replay": true,
+          "all_local_transitive_axiom_audit": true,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "complete_claim_negative_control": "problem1 rejected; no verified target",
+          "resources": {
+            "exit": 0,
+            "max_rss_kib": 1273968,
+            "seconds": 877.844
+          },
+          "log": "evidence/replay-c8d7315.log",
+          "log_sha256": "a1269f5ee10466d1cee0c56251186837358c4853389de91a9ad750b8b34f80df"
+        },
+        {
+          "kit_commit": "6289b3b984d26df4885564eced98164cad388bd2",
+          "partial_verdict": "pass",
+          "headline_count": 12,
+          "local_declarations": 9260,
+          "standalone_kernel_replay": true,
+          "all_local_transitive_axiom_audit": true,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "complete_claim_negative_control": "problem1 rejected; no verified target",
+          "resources": {
+            "exit": 0,
+            "max_rss_kib": 1273424,
+            "seconds": 886.501
+          },
+          "log": "evidence/replay-6289b3b.log",
+          "log_sha256": "1484dc6ed310472ad4a5709e352c8fdbd94c87f89e6765cb9adda704bc842ab2"
+        }
+      ]
+    },
+    "erosion": {
+      "source_sha256": "6484d2f6d4b5fb3f33e77d0909cd790815107cdfa1c63f986ff83c94dd7fce27",
+      "lean": "4.35.0",
+      "same_host": true,
+      "official_kit_revisions": [
+        "6289b3b984d26df4885564eced98164cad388bd2",
+        "c8d7315957ec96a071e047e0a793c3cdb93acd54"
+      ],
+      "replays": [
+        {
+          "log": "evidence/official-6289b3b.log",
+          "sha256": "7fabfc6f09edba7b5c896f4aabd65e37d4621a9a2c7edef4316575a65d8b98c2",
+          "partial_verdict": "pass",
+          "headlines": [
+            "Rule30Submission.CheckerboardErosionControl.exact_erosion",
+            "Rule30Submission.CheckerboardErosionControl.arbitrary_growth_then_four"
+          ],
+          "standalone_kernel_replay": true,
+          "transitive_local_declarations": 191,
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ],
+          "complete_prize_targets": []
+        },
+        {
+          "log": "evidence/official-c8d7315.log",
+          "sha256": "269dd4aa0af8dc029c001bf91ea76174228d21beb1412aa2316dfedce1e69999",
+          "partial_verdict": "pass",
+          "headlines": [
+            "Rule30Submission.CheckerboardErosionControl.exact_erosion",
+            "Rule30Submission.CheckerboardErosionControl.arbitrary_growth_then_four"
+          ],
+          "standalone_kernel_replay": true,
+          "transitive_local_declarations": 191,
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ],
+          "complete_prize_targets": []
+        }
+      ],
+      "scope": "Arbitrary finite seeds depending on H; not the singleton; no fourCount equality claimed; Problem1 remains open."
+    },
+    "archived_replay_groups": {
+      "support": [
+        {
+          "log_source_id": "LOG-SUPPORT-REPLAY-6289B3B",
+          "review_kind": "preserved transcript parsed during manuscript audit; not a newly run kernel replay",
+          "partial_checks": [
+            {
+              "verdict": "pass",
+              "selected_headlines": 12,
+              "headlines_all_ok": true,
+              "verified_prize_targets": [],
+              "kernel_replay": {
+                "constants": 9260,
+                "ok": true
+              },
+              "new_axioms": []
+            }
+          ],
+          "complete_check_results": [],
+          "standalone_kernel_log_lines": [
+            "Standalone kernel replay passed."
+          ],
+          "transitive_axiom_log_lines": [
+            "All 9260 local declarations passed transitive axiom audit. Union: #[propext, Classical.choice, Quot.sound]"
+          ]
+        },
+        {
+          "log_source_id": "LOG-SUPPORT-REPLAY-C8D7315",
+          "review_kind": "preserved transcript parsed during manuscript audit; not a newly run kernel replay",
+          "partial_checks": [
+            {
+              "verdict": "pass",
+              "selected_headlines": 12,
+              "headlines_all_ok": true,
+              "verified_prize_targets": [],
+              "kernel_replay": {
+                "constants": 9260,
+                "ok": true
+              },
+              "new_axioms": []
+            }
+          ],
+          "complete_check_results": [],
+          "standalone_kernel_log_lines": [
+            "Standalone kernel replay passed."
+          ],
+          "transitive_axiom_log_lines": [
+            "All 9260 local declarations passed transitive axiom audit. Union: #[propext, Classical.choice, Quot.sound]"
+          ]
+        }
+      ],
+      "erosion": [
+        {
+          "log_source_id": "LOG-EROSION-OFFICIAL-6289B3B",
+          "review_kind": "preserved transcript parsed during manuscript audit; not a newly run kernel replay",
+          "partial_checks": [
+            {
+              "verdict": "pass",
+              "selected_headlines": 2,
+              "headlines_all_ok": true,
+              "verified_prize_targets": [],
+              "kernel_replay": {
+                "constants": 191,
+                "ok": true
+              },
+              "new_axioms": []
+            }
+          ],
+          "complete_check_results": [],
+          "standalone_kernel_log_lines": [
+            "Standalone kernel replay passed."
+          ],
+          "transitive_axiom_log_lines": [
+            "All 191 local declarations passed transitive axiom audit. Union: #[propext, Quot.sound]"
+          ]
+        },
+        {
+          "log_source_id": "LOG-EROSION-OFFICIAL-C8D7315",
+          "review_kind": "preserved transcript parsed during manuscript audit; not a newly run kernel replay",
+          "partial_checks": [
+            {
+              "verdict": "pass",
+              "selected_headlines": 2,
+              "headlines_all_ok": true,
+              "verified_prize_targets": [],
+              "kernel_replay": {
+                "constants": 191,
+                "ok": true
+              },
+              "new_axioms": []
+            }
+          ],
+          "complete_check_results": [],
+          "standalone_kernel_log_lines": [
+            "Standalone kernel replay passed."
+          ],
+          "transitive_axiom_log_lines": [
+            "All 191 local declarations passed transitive axiom audit. Union: #[propext, Quot.sound]"
+          ]
+        }
+      ],
+      "checkerboard_growth": [
+        {
+          "log_source_id": "LOG-CHECKERBOARD-GROWTH-OFFICIAL-5FB5915",
+          "review_kind": "preserved transcript parsed during manuscript audit; not a newly run kernel replay",
+          "partial_checks": [
+            {
+              "verdict": "pass",
+              "selected_headlines": 18,
+              "headlines_all_ok": true,
+              "verified_prize_targets": [],
+              "kernel_replay": {
+                "constants": 244,
+                "ok": true
+              },
+              "new_axioms": []
+            }
+          ],
+          "complete_check_results": [],
+          "standalone_kernel_log_lines": [
+            "Standalone kernel replay passed."
+          ],
+          "transitive_axiom_log_lines": [
+            "All 244 local declarations passed transitive axiom audit. Union: #[propext, Quot.sound]"
+          ]
+        },
+        {
+          "log_source_id": "LOG-CHECKERBOARD-GROWTH-OFFICIAL-C8D7315",
+          "review_kind": "preserved transcript parsed during manuscript audit; not a newly run kernel replay",
+          "partial_checks": [
+            {
+              "verdict": "pass",
+              "selected_headlines": 18,
+              "headlines_all_ok": true,
+              "verified_prize_targets": [],
+              "kernel_replay": {
+                "constants": 244,
+                "ok": true
+              },
+              "new_axioms": []
+            }
+          ],
+          "complete_check_results": [],
+          "standalone_kernel_log_lines": [
+            "Standalone kernel replay passed."
+          ],
+          "transitive_axiom_log_lines": [
+            "All 244 local declarations passed transitive axiom audit. Union: #[propext, Quot.sound]"
+          ]
+        }
+      ],
+      "checkerboard_patch": [
+        {
+          "log_source_id": "LOG-CHECKERBOARD-PATCH-OFFICIAL-5FB5915",
+          "review_kind": "preserved transcript parsed during manuscript audit; not a newly run kernel replay",
+          "partial_checks": [
+            {
+              "verdict": "pass",
+              "selected_headlines": 8,
+              "headlines_all_ok": true,
+              "verified_prize_targets": [],
+              "kernel_replay": {
+                "constants": 57,
+                "ok": true
+              },
+              "new_axioms": []
+            }
+          ],
+          "complete_check_results": [],
+          "standalone_kernel_log_lines": [
+            "Standalone kernel replay passed."
+          ],
+          "transitive_axiom_log_lines": [
+            "All 57 local declarations passed transitive axiom audit. Union: #[propext, Classical.choice, Quot.sound]"
+          ]
+        },
+        {
+          "log_source_id": "LOG-CHECKERBOARD-PATCH-OFFICIAL-C8D7315",
+          "review_kind": "preserved transcript parsed during manuscript audit; not a newly run kernel replay",
+          "partial_checks": [
+            {
+              "verdict": "pass",
+              "selected_headlines": 8,
+              "headlines_all_ok": true,
+              "verified_prize_targets": [],
+              "kernel_replay": {
+                "constants": 57,
+                "ok": true
+              },
+              "new_axioms": []
+            }
+          ],
+          "complete_check_results": [],
+          "standalone_kernel_log_lines": [
+            "Standalone kernel replay passed."
+          ],
+          "transitive_axiom_log_lines": [
+            "All 57 local declarations passed transitive axiom audit. Union: #[propext, Classical.choice, Quot.sound]"
+          ]
+        }
+      ],
+      "parity_and_returns": [
+        {
+          "log_source_id": "LOG-PARITY-AND-RETURNS-KIT-5FB5915",
+          "review_kind": "preserved transcript parsed during manuscript audit; not a newly run kernel replay",
+          "partial_checks": [
+            {
+              "verdict": "pass",
+              "selected_headlines": 16,
+              "headlines_all_ok": true,
+              "verified_prize_targets": [],
+              "kernel_replay": {
+                "constants": 211,
+                "ok": true
+              },
+              "new_axioms": []
+            }
+          ],
+          "complete_check_results": [],
+          "standalone_kernel_log_lines": [
+            "Standalone kernel replay passed."
+          ],
+          "transitive_axiom_log_lines": [
+            "All 211 local declarations passed transitive axiom audit. Union: #[propext, Classical.choice, Quot.sound]"
+          ]
+        },
+        {
+          "log_source_id": "LOG-PARITY-AND-RETURNS-KIT-6289B3B",
+          "review_kind": "preserved transcript parsed during manuscript audit; not a newly run kernel replay",
+          "partial_checks": [
+            {
+              "verdict": "pass",
+              "selected_headlines": 16,
+              "headlines_all_ok": true,
+              "verified_prize_targets": [],
+              "kernel_replay": {
+                "constants": 211,
+                "ok": true
+              },
+              "new_axioms": []
+            }
+          ],
+          "complete_check_results": [],
+          "standalone_kernel_log_lines": [
+            "Standalone kernel replay passed."
+          ],
+          "transitive_axiom_log_lines": [
+            "All 211 local declarations passed transitive axiom audit. Union: #[propext, Classical.choice, Quot.sound]"
+          ]
+        }
+      ],
+      "joint_recurrence": [
+        {
+          "log_source_id": "LOG-JOINT-RECURRENCE-CURRENT",
+          "review_kind": "preserved transcript parsed during manuscript audit; not a newly run kernel replay",
+          "partial_checks": [
+            {
+              "verdict": "pass",
+              "selected_headlines": 11,
+              "headlines_all_ok": true,
+              "verified_prize_targets": [],
+              "kernel_replay": {
+                "constants": 125,
+                "ok": true
+              },
+              "new_axioms": []
+            }
+          ],
+          "complete_check_results": [],
+          "standalone_kernel_log_lines": [
+            "Standalone kernel replay passed."
+          ],
+          "transitive_axiom_log_lines": [
+            "All 125 local declarations passed transitive axiom audit. Union: #[propext, Classical.choice, Quot.sound]"
+          ]
+        },
+        {
+          "log_source_id": "LOG-JOINT-RECURRENCE-INDEPENDENT",
+          "review_kind": "preserved transcript parsed during manuscript audit; not a newly run kernel replay",
+          "partial_checks": [
+            {
+              "verdict": "pass",
+              "selected_headlines": 11,
+              "headlines_all_ok": true,
+              "verified_prize_targets": [],
+              "kernel_replay": {
+                "constants": 125,
+                "ok": true
+              },
+              "new_axioms": []
+            }
+          ],
+          "complete_check_results": [],
+          "standalone_kernel_log_lines": [
+            "Standalone kernel replay passed."
+          ],
+          "transitive_axiom_log_lines": [
+            "All 125 local declarations passed transitive axiom audit. Union: #[propext, Classical.choice, Quot.sound]"
+          ]
+        }
+      ],
+      "original_west": [
+        {
+          "log_source_id": "LOG-ORIGINAL-WEST-KIT-5FB5915",
+          "review_kind": "preserved transcript parsed during manuscript audit; not a newly run kernel replay",
+          "partial_checks": [
+            {
+              "verdict": "pass",
+              "selected_headlines": 46,
+              "headlines_all_ok": true,
+              "verified_prize_targets": [],
+              "kernel_replay": {
+                "constants": 424,
+                "ok": true
+              },
+              "new_axioms": []
+            }
+          ],
+          "complete_check_results": [],
+          "standalone_kernel_log_lines": [
+            "Standalone kernel replay passed."
+          ],
+          "transitive_axiom_log_lines": [
+            "All 424 local declarations passed transitive axiom audit. Union: #[propext, Classical.choice, Quot.sound]"
+          ]
+        },
+        {
+          "log_source_id": "LOG-ORIGINAL-WEST-KIT-C8D7315",
+          "review_kind": "preserved transcript parsed during manuscript audit; not a newly run kernel replay",
+          "partial_checks": [
+            {
+              "verdict": "pass",
+              "selected_headlines": 46,
+              "headlines_all_ok": true,
+              "verified_prize_targets": [],
+              "kernel_replay": {
+                "constants": 424,
+                "ok": true
+              },
+              "new_axioms": []
+            }
+          ],
+          "complete_check_results": [],
+          "standalone_kernel_log_lines": [
+            "Standalone kernel replay passed."
+          ],
+          "transitive_axiom_log_lines": [
+            "All 424 local declarations passed transitive axiom audit. Union: #[propext, Classical.choice, Quot.sound]"
+          ]
+        }
+      ],
+      "period_witnesses": [
+        {
+          "log_source_id": "LOG-PERIOD-WITNESSES-KIT-5FB5915",
+          "review_kind": "preserved transcript parsed during manuscript audit; not a newly run kernel replay",
+          "partial_checks": [
+            {
+              "verdict": "pass",
+              "selected_headlines": 21,
+              "headlines_all_ok": true,
+              "verified_prize_targets": [],
+              "kernel_replay": {
+                "constants": 166,
+                "ok": true
+              },
+              "new_axioms": []
+            }
+          ],
+          "complete_check_results": [],
+          "standalone_kernel_log_lines": [
+            "Standalone kernel replay passed."
+          ],
+          "transitive_axiom_log_lines": [
+            "All 166 local declarations passed transitive axiom audit. Union: #[propext, Classical.choice, Quot.sound]"
+          ]
+        },
+        {
+          "log_source_id": "LOG-PERIOD-WITNESSES-KIT-C8D7315",
+          "review_kind": "preserved transcript parsed during manuscript audit; not a newly run kernel replay",
+          "partial_checks": [
+            {
+              "verdict": "pass",
+              "selected_headlines": 21,
+              "headlines_all_ok": true,
+              "verified_prize_targets": [],
+              "kernel_replay": {
+                "constants": 166,
+                "ok": true
+              },
+              "new_axioms": []
+            }
+          ],
+          "complete_check_results": [],
+          "standalone_kernel_log_lines": [
+            "Standalone kernel replay passed."
+          ],
+          "transitive_axiom_log_lines": [
+            "All 166 local declarations passed transitive axiom audit. Union: #[propext, Classical.choice, Quot.sound]"
+          ]
+        }
+      ],
+      "resistant_east": [
+        {
+          "log_source_id": "LOG-RESISTANT-EAST-KIT-5FB5915",
+          "review_kind": "preserved transcript parsed during manuscript audit; not a newly run kernel replay",
+          "partial_checks": [
+            {
+              "verdict": "pass",
+              "selected_headlines": 42,
+              "headlines_all_ok": true,
+              "verified_prize_targets": [],
+              "kernel_replay": {
+                "constants": 555,
+                "ok": true
+              },
+              "new_axioms": []
+            }
+          ],
+          "complete_check_results": [],
+          "standalone_kernel_log_lines": [
+            "Standalone kernel replay passed."
+          ],
+          "transitive_axiom_log_lines": [
+            "All 555 local declarations passed transitive axiom audit. Union: #[propext, Classical.choice, Quot.sound]"
+          ]
+        },
+        {
+          "log_source_id": "LOG-RESISTANT-EAST-KIT-C8D7315",
+          "review_kind": "preserved transcript parsed during manuscript audit; not a newly run kernel replay",
+          "partial_checks": [
+            {
+              "verdict": "pass",
+              "selected_headlines": 42,
+              "headlines_all_ok": true,
+              "verified_prize_targets": [],
+              "kernel_replay": {
+                "constants": 555,
+                "ok": true
+              },
+              "new_axioms": []
+            }
+          ],
+          "complete_check_results": [],
+          "standalone_kernel_log_lines": [
+            "Standalone kernel replay passed."
+          ],
+          "transitive_axiom_log_lines": [
+            "All 555 local declarations passed transitive axiom audit. Union: #[propext, Classical.choice, Quot.sound]"
+          ]
+        }
+      ]
+    },
+    "mandatory_controls_source_id": "CONTROLS"
+  },
+  "publication_coverage_audit": {
+    "complete_git_trees_checked": [
+      "43839a9483616afb1669d38e4ee560f4f18e35bd",
+      "06816bd9b125a8a29c1d00a6f696f4286b43d839"
+    ],
+    "tracked_manuscripts_found": [
+      "studies/rule30-005/manuscript.md"
+    ],
+    "new_consolidation_path": "papers/rule30-progress/manuscript.md",
+    "historical_manuscripts_modified": false,
+    "existing_qualified_files_modified": false,
+    "priority_claim": false,
+    "contribution_count_claim": false,
+    "official_catalog_acceptance_claim": false,
+    "support_resource_limitation": "Recorded isolated core compile 235.09 seconds and full qualification about 878/887 seconds; exceeds inspected one-minute certificate build budget."
+  },
+  "claims": [
+    {
+      "id": "exact_prize_target",
+      "status": "open_hypothesis",
+      "statement": "For every positive P and every transient T, some t >= T satisfies c(t+P) != c(t) for the exact centered singleton.",
+      "scope": "Exact official Problem1; all positive periods; all transients.",
+      "limitations": "No complete theorem or verified prize target is present.",
+      "source_ids": [
+        "KIT"
+      ],
+      "lean_declarations": [],
+      "evidence_groups": []
+    },
+    {
+      "id": "two_visit_parity",
+      "status": "formally_verified_partial_result",
+      "statement": "On a black-to-white launch c(t+2)=1 XOR w(t) XOR z(t); equal west and unequal vacancy at two visits force unequal centers two ticks later.",
+      "scope": "All Rule 30 rows for the local identity; exact singleton for the lag witness.",
+      "limitations": "The identity does not force existence of the pair.",
+      "source_ids": [
+        "PARITY",
+        "OVERLAP"
+      ],
+      "lean_declarations": [
+        "Rule30Submission.EmptyWindow.ledger",
+        "Rule30Submission.EmptyWindow.two_visits",
+        "Rule30Submission.EmptyWindow.singleton_lag_witness"
+      ],
+      "evidence_groups": [
+        "parity_and_returns"
+      ]
+    },
+    {
+      "id": "period14_finite_onsets",
+      "status": "formally_verified_partial_result",
+      "statement": "Singleton ages 53 and 67 have western bit 1 and eastern pairs 00 and 01, so c(55)!=c(69).",
+      "scope": "Excludes period 14 for every onset T <= 55.",
+      "limitations": "No exclusion of all later onsets follows from this finite witness.",
+      "source_ids": [
+        "PARITY"
+      ],
+      "lean_declarations": [
+        "Rule30Submission.EmptyWindow.repeated_word_witness"
+      ],
+      "evidence_groups": [
+        "parity_and_returns"
+      ]
+    },
+    {
+      "id": "marked_return_classification",
+      "status": "formally_verified_partial_result",
+      "statement": "For successive black center visits A and A+g with a marked eastern 00 and following white center, the complete antecedent classification fixes the output to u(A,-g-2).",
+      "scope": "Every full-line Rule 30 evolution and every positive gap.",
+      "limitations": "Arbitrary finite seeds can realize either output; the older controlling bit is not forced universally for the singleton.",
+      "source_ids": [
+        "MARKED",
+        "RETURN-FRONT",
+        "EMPTY-PREIMAGE"
+      ],
+      "lean_declarations": [
+        "Rule30Submission.MarkedReturn.classified",
+        "Rule30Submission.MarkedReturn.marks_separated"
+      ],
+      "evidence_groups": [
+        "parity_and_returns"
+      ]
+    },
+    {
+      "id": "western_even_recurrence",
+      "status": "formally_verified_conditional_result",
+      "statement": "Under singleton center period P>0 after T, for every a>=T a four-visit even western window with next centers white begins at B with a<=B<2a+7P.",
+      "scope": "All positive proposed periods and arbitrary transient; conditional on hypothetical periodicity.",
+      "limitations": "Does not impose odd eastern distinguished-pattern parity on that same window.",
+      "source_ids": [
+        "RECURRENCE"
+      ],
+      "lean_declarations": [
+        "Rule30Submission.WhitePhaseParity.forced_even"
+      ],
+      "evidence_groups": [
+        "joint_recurrence"
+      ]
+    },
+    {
+      "id": "alternating_square_recurrence",
+      "status": "formally_verified_conditional_result",
+      "statement": "Under a singleton alternating tail, full eastern squares occur arbitrarily late on four consecutive black-phase visits.",
+      "scope": "Hypothetical alternating singleton; actual driven east, with arbitrary onset.",
+      "limitations": "Does not imply the western parity is even at the square window.",
+      "source_ids": [
+        "SQUARE"
+      ],
+      "lean_declarations": [
+        "Rule30Submission.AlternatingSquare.arbitrarily_late"
+      ],
+      "evidence_groups": [
+        "joint_recurrence"
+      ]
+    },
+    {
+      "id": "periodic_separation_control",
+      "status": "formally_verified_partial_result",
+      "statement": "A spatially 155-periodic, temporally ten-periodic genuine Rule 30 orbit separates square windows from even western windows indefinitely.",
+      "scope": "Full-line periodic configuration with infinite spatial support.",
+      "limitations": "Not the singleton and not a counterexample to Problem1.",
+      "source_ids": [
+        "TORUS",
+        "CONTROLS"
+      ],
+      "lean_declarations": [
+        "Rule30Submission.PeriodTenControl.orbit",
+        "Rule30Submission.PeriodTenControl.alternating",
+        "Rule30Submission.PeriodTenControl.consecutive"
+      ],
+      "evidence_groups": [
+        "joint_recurrence",
+        "mandatory_controls"
+      ]
+    },
+    {
+      "id": "nonperiodic_observer_control",
+      "status": "formally_verified_partial_result",
+      "statement": "A genuine Rule 30 configuration has a nonperiodic center with black gaps at most six and matching parity tests on every even selection of black visits.",
+      "scope": "All-white initial east, unrestricted initial west; differs from singleton already at first center update.",
+      "limitations": "Shows incompleteness of the observation test outside singleton ancestry.",
+      "source_ids": [
+        "OBSERVER"
+      ],
+      "lean_declarations": [
+        "Rule30Submission.RestrictedObserver.nonperiodic_control"
+      ],
+      "evidence_groups": [
+        "parity_and_returns"
+      ]
+    },
+    {
+      "id": "periodic_completion_collar",
+      "status": "formally_verified_partial_result",
+      "statement": "Every T>=0,P>0 admits a periodic-center completion agreeing with singleton for every n,j with j>n-(T+P).",
+      "scope": "Complete eastern half and original western collar of depth T+P-1; unrestricted farther west.",
+      "limitations": "Does not assert the completion differs from singleton in unresolved cases.",
+      "source_ids": [
+        "COLLAR",
+        "ORIGIN"
+      ],
+      "lean_declarations": [
+        "Rule30Submission.WesternWitness.seed_collar_all_multiples"
+      ],
+      "evidence_groups": [
+        "period_witnesses"
+      ]
+    },
+    {
+      "id": "short_alternating_birth",
+      "status": "formally_verified_partial_result",
+      "statement": "For proposed alternation from age one using genuine center readings 110, the first original western black is at depth four.",
+      "scope": "Onset T=1, period P=2 only.",
+      "limitations": "No arbitrary-onset exclusion.",
+      "source_ids": [
+        "SHORT",
+        "ORIGIN"
+      ],
+      "lean_declarations": [
+        "Rule30Submission.ShortReturn.first_at_four"
+      ],
+      "evidence_groups": [
+        "original_west"
+      ]
+    },
+    {
+      "id": "finite_alternating_match",
+      "status": "formally_verified_conditional_result",
+      "statement": "A gate match of length j+floor(S/2)+e between i<j at black-phase onset S forces an original black at depth at most 2(S+2j+e).",
+      "scope": "Exact prescribed alternating reconstruction and genuine prelude; e=0 or 1.",
+      "limitations": "No proof every genuine onset supplies the required match.",
+      "source_ids": [
+        "ALT-RETURN",
+        "ORIGINAL-GAP"
+      ],
+      "lean_declarations": [
+        "Rule30Submission.AlternatingReturn.alternating_root"
+      ],
+      "evidence_groups": [
+        "original_west"
+      ]
+    },
+    {
+      "id": "synthetic_gate_limit",
+      "status": "formally_verified_partial_result",
+      "statement": "The preserved synthetic three-or-five-gap gate defeats all qualifying match pairs when started at S>=182.",
+      "scope": "Synthetic gate and specified driven-strip realizations.",
+      "limitations": "Full singleton realizability is not established; width-44 rejection is one aligned restart.",
+      "source_ids": [
+        "PRIOR-GATE",
+        "RESISTANT"
+      ],
+      "lean_declarations": [],
+      "evidence_groups": [
+        "original_west",
+        "resistant_east"
+      ]
+    },
+    {
+      "id": "periodic_gate_birth",
+      "status": "formally_verified_conditional_result",
+      "statement": "A positive gate period p from sample K forces a reconstructed black beyond support budget W by depth W+4K+4p.",
+      "scope": "Any gate satisfying the stated periodicity; eventual periodic gap order transfers to gate periodicity.",
+      "limitations": "The actual singleton-driven gap order has not been proved periodic.",
+      "source_ids": [
+        "GATE",
+        "PULSE-ORDER",
+        "KICK-AGES"
+      ],
+      "lean_declarations": [
+        "Rule30Submission.GateDeadline.periodic_gate_escape",
+        "Rule30Submission.GateDeadline.reconstructed_black_before"
+      ],
+      "evidence_groups": [
+        "support",
+        "resistant_east"
+      ]
+    },
+    {
+      "id": "western_only_birth",
+      "status": "formally_verified_conditional_result",
+      "statement": "A white even-time zero-boundary test for genuine western launch L_S forces a birth black at S<d<=S+2n+1.",
+      "scope": "Actual singleton prelude and west; proposed black-first alternation after S.",
+      "limitations": "SingletonWestEscapes is an assumption, not a theorem.",
+      "source_ids": [
+        "WESTERN"
+      ],
+      "lean_declarations": [
+        "Rule30Submission.WesternBirth.black_birth_of_western_failure",
+        "Rule30Submission.WesternBirth.reconstructed_black_of_western_failure"
+      ],
+      "evidence_groups": [
+        "support"
+      ]
+    },
+    {
+      "id": "singleton_west_escapes",
+      "status": "open_hypothesis",
+      "statement": "Every black singleton launch S eventually has a white nearest-west value on some even tick under the effective white boundary.",
+      "scope": "All black launch ages S.",
+      "limitations": "Would exclude all alternating tails; not proved.",
+      "source_ids": [
+        "WESTERN"
+      ],
+      "lean_declarations": [],
+      "evidence_groups": []
+    },
+    {
+      "id": "western_deadline_30_refuted",
+      "status": "finite_computational_control",
+      "statement": "At singleton launch age 124526 the first even white western test occurs at relative tick 32.",
+      "scope": "Finite exact launch row and tested even times; packed orientations and scalar check.",
+      "limitations": "Refutes the uniform bound 30, not eventual escape or every possible bound.",
+      "source_ids": [
+        "WEST-CONTROL",
+        "WEST-CONTROL-CHECKER"
+      ],
+      "lean_declarations": [],
+      "evidence_groups": []
+    },
+    {
+      "id": "mixed_ab_family",
+      "status": "formally_verified_partial_result",
+      "statement": "No nonempty finite word over A=1 followed by ten zeros and B=111 followed by seventeen zeros eventually repeats in the singleton center.",
+      "scope": "Every finite arrangement and length of block word; arbitrary transient and cyclic phase.",
+      "limitations": "Does not exclude all binary words of the resulting physical period lengths; pure A and pure B already covered in the official kit.",
+      "source_ids": [
+        "MIXED",
+        "PARSING",
+        "MIXED-CERTIFICATE",
+        "SUPPORT-ASSEMBLED",
+        "RANKED",
+        "MASKED-JEN"
+      ],
+      "lean_declarations": [
+        "Rule30Submission.MixedClockFamily.no_eventual_mixed_word",
+        "Rule30Submission.MixedClockFamily.no_eventual_macro_word",
+        "Rule30Submission.CyclicParsing.excludes_binary_of_excludes_macros"
+      ],
+      "evidence_groups": [
+        "support"
+      ]
+    },
+    {
+      "id": "mixed_independent_finite_audit",
+      "status": "finite_computational_control",
+      "statement": "All 2633559 endpoint edges pass the final fourteen-rank check; 62656 preserve rank, with 1105 initial-state/macro pairs admitting such paths and no ambiguous white response.",
+      "scope": "All 16384 width-fourteen states, macros AA/AB/B, arbitrary exterior inputs each tick.",
+      "limitations": "This independent calculation supplements the formal certificate; it is not the sole proof of the infinite family.",
+      "source_ids": [
+        "MIXED-AUDIT",
+        "MIXED-VALIDATOR",
+        "MIXED-VALIDATOR-CPP"
+      ],
+      "lean_declarations": [],
+      "evidence_groups": []
+    },
+    {
+      "id": "patch_propagation",
+      "status": "formally_verified_conditional_result",
+      "statement": "A black-at-even patch of width L ending at -2q, with q>=1 and L>=N+7q for N>=2, produces at least N black center ticks starting at a+9q.",
+      "scope": "Any full-line Rule 30 configuration; arbitrary exterior.",
+      "limitations": "Occurrence of such singleton patches at unbounded excess is not proved.",
+      "source_ids": [
+        "PATCH",
+        "FINITE-BLACK-RUNS"
+      ],
+      "lean_declarations": [
+        "Rule30Submission.WesternCheckerboard.advance",
+        "Rule30Submission.WesternCheckerboard.reach_center"
+      ],
+      "evidence_groups": [
+        "checkerboard_patch"
+      ]
+    },
+    {
+      "id": "patch_implies_prize",
+      "status": "formally_verified_conditional_result",
+      "statement": "Unbounded useful singleton checkerboard excess implies Problem1 through long black center runs and recurrent white centers.",
+      "scope": "Exact singleton occurrence hypothesis.",
+      "limitations": "The hypothesis is open and stronger than nonperiodicity alone.",
+      "source_ids": [
+        "PATCH",
+        "CENTER-RUNS"
+      ],
+      "lean_declarations": [
+        "Rule30Submission.WesternCheckerboard.problem1_of_patches",
+        "Rule30Submission.WesternCheckerboard.lag_witness"
+      ],
+      "evidence_groups": [
+        "checkerboard_patch"
+      ]
+    },
+    {
+      "id": "patch_occurrence",
+      "status": "open_hypothesis",
+      "statement": "For every N>=2, the exact singleton has a correctly phased patch at -2q with width L>=N+7q for some age and q>=1.",
+      "scope": "One fixed singleton, not a different seed for each N.",
+      "limitations": "Unbounded width without control of location is insufficient.",
+      "source_ids": [
+        "PATCH",
+        "GROWTH",
+        "SUPPORT"
+      ],
+      "lean_declarations": [],
+      "evidence_groups": []
+    },
+    {
+      "id": "growth_classification",
+      "status": "formally_verified_partial_result",
+      "statement": "Every new black-endpoint patch of width at least four has one of the exhaustive ancestry width increments -1,+1,+3, with exact first-mismatch transport.",
+      "scope": "Generic local classification; singleton count bound at western endpoints <=-2.",
+      "limitations": "w<=4+3*fourCount is an upper budget, not a lower bound on retained growth.",
+      "source_ids": [
+        "GROWTH"
+      ],
+      "lean_declarations": [
+        "Rule30Submission.CheckerboardGrowth.hold",
+        "Rule30Submission.CheckerboardGrowth.two",
+        "Rule30Submission.CheckerboardGrowth.four",
+        "Rule30Submission.CheckerboardGrowth.after_two",
+        "Rule30Submission.CheckerboardGrowth.singleton_bound"
+      ],
+      "evidence_groups": [
+        "checkerboard_growth"
+      ]
+    },
+    {
+      "id": "singleton_patch_5144",
+      "status": "formally_verified_partial_result",
+      "statement": "The singleton ages 5140 through 5144 have the recorded exact-width chain 2,5,8,11,12 ending at -2; the final patch forces black centers 5153 through 5157.",
+      "scope": "Exact finite singleton observations with kernel-checked packed-row soundness.",
+      "limitations": "Not an unbounded occurrence theorem.",
+      "source_ids": [
+        "EXAMPLE",
+        "PATCH-CONTROLS"
+      ],
+      "lean_declarations": [
+        "Rule30Submission.CheckerboardHistory.singleton_record",
+        "Rule30Submission.CheckerboardControls.singleton_patch",
+        "Rule30Submission.CheckerboardControls.five_black"
+      ],
+      "evidence_groups": [
+        "checkerboard_growth",
+        "checkerboard_patch"
+      ]
+    },
+    {
+      "id": "finite_seed_reservoir",
+      "status": "formally_verified_partial_result",
+      "statement": "For every H>0 a finite seed on [-2-4H,-H] realizes exact width 2+3k at endpoint -2-4H+4k for all k<=H.",
+      "scope": "Initial seed depends on H and is supported strictly west of origin.",
+      "limitations": "Not the singleton; no claimed equality fourCount=H.",
+      "source_ids": [
+        "RESERVOIR"
+      ],
+      "lean_declarations": [
+        "Rule30Submission.FiniteGrowth.arbitrary_finite_seed"
+      ],
+      "evidence_groups": [
+        "checkerboard_growth"
+      ]
+    },
+    {
+      "id": "singleton_right_edge_barrier",
+      "status": "formally_verified_partial_result",
+      "statement": "At every singleton age t, four correctly phased alternating cells at endpoint t-2 are impossible, by the eight-cycle of the six rightmost cells.",
+      "scope": "Moving right edge only.",
+      "limitations": "Does not exclude large interior patches at the fixed site -2.",
+      "source_ids": [
+        "WALL"
+      ],
+      "lean_declarations": [
+        "Rule30Submission.CheckerboardWall.right_six",
+        "Rule30Submission.CheckerboardWall.forbids_edge_patch"
+      ],
+      "evidence_groups": [
+        "checkerboard_growth"
+      ]
+    },
+    {
+      "id": "carried_ray_interruption",
+      "status": "formally_verified_partial_result",
+      "statement": "Every continuously carried singleton checkerboard along a fixed right-moving ray of index j>=2 is eventually interrupted.",
+      "scope": "A fixed ray and its continuously carried episode.",
+      "limitations": "Different finite episodes may still attain unbounded peaks.",
+      "source_ids": [
+        "RAY"
+      ],
+      "lean_declarations": [
+        "Rule30Submission.CheckerboardRay.ray_reset",
+        "Rule30Submission.CheckerboardRay.interruption"
+      ],
+      "evidence_groups": [
+        "checkerboard_growth"
+      ]
+    },
+    {
+      "id": "reservoir_transplant",
+      "status": "formally_verified_partial_result",
+      "statement": "Agreement with a sufficient 5H+3-cell finite word transplants reservoir growth, and for H>=2 that word also forces H-1 white center readings.",
+      "scope": "Conditional finite-word occurrence in an arbitrary row.",
+      "limitations": "Does not prove unbounded occurrence in singleton rows.",
+      "source_ids": [
+        "TRANSPLANT"
+      ],
+      "lean_declarations": [
+        "Rule30Submission.CheckerboardTransplant.finite_word"
+      ],
+      "evidence_groups": [
+        "checkerboard_growth"
+      ]
+    },
+    {
+      "id": "exact_erosion",
+      "status": "formally_verified_partial_result",
+      "statement": "An exact width w patch at a fixed endpoint has exact width w-k there after every k<=w updates.",
+      "scope": "Every Rule 30 row and arbitrary eastern exterior.",
+      "limitations": "A statement at a fixed endpoint, not a prohibition of new wider patches elsewhere.",
+      "source_ids": [
+        "EROSION-LEAN",
+        "EROSION-ASSEMBLED",
+        "GROWTH"
+      ],
+      "lean_declarations": [
+        "Rule30Submission.CheckerboardErosionControl.exact_erosion"
+      ],
+      "evidence_groups": [
+        "erosion"
+      ]
+    },
+    {
+      "id": "arbitrary_growth_then_four",
+      "status": "formally_verified_partial_result",
+      "statement": "For every H>0 a finite seed has the reservoir growth chain, peaks at width 3H+2 at site -2 and tick H, and has exact width four there at tick 4H-2.",
+      "scope": "Finite seed depends on H; no new singleton assertion.",
+      "limitations": "No fourCount equality; does not refute unbounded singleton peak widths.",
+      "source_ids": [
+        "EROSION-LEAN",
+        "EROSION-ASSEMBLED",
+        "RESERVOIR"
+      ],
+      "lean_declarations": [
+        "Rule30Submission.CheckerboardErosionControl.arbitrary_growth_then_four"
+      ],
+      "evidence_groups": [
+        "erosion"
+      ]
+    },
+    {
+      "id": "actual_compensation_segment",
+      "status": "finite_computational_control",
+      "statement": "The genuine singleton segment from (29829,-18,width4) to (29843,-4,width4) has two large gains, three small gains and nine holds, always retaining width at least four.",
+      "scope": "Fourteen specific transitions of the genuine singleton.",
+      "limitations": "Finite observation, not an indefinitely repeatable orbit.",
+      "source_ids": [
+        "COMPENSATION",
+        "COMPENSATION-CHECKER"
+      ],
+      "lean_declarations": [],
+      "evidence_groups": []
+    },
+    {
+      "id": "local_potential_obstruction",
+      "status": "finite_computational_control",
+      "statement": "Those endpoints also share ray index 29850 and radius-three row neighborhood, excluding a potential of those variables that never decreases on actual ancestry edges and strictly increases on every large gain.",
+      "scope": "Potentials depending on width, ray index and radius at most three; the conclusion is a direct consequence of the verified finite return.",
+      "limitations": "Does not exclude radius four, more history, losses, or nonlocal potentials.",
+      "source_ids": [
+        "LOCAL-RETURN",
+        "LOCAL-RETURN-CHECKER",
+        "COMPENSATION"
+      ],
+      "lean_declarations": [],
+      "evidence_groups": []
+    },
+    {
+      "id": "net_surplus_bookkeeping",
+      "status": "mathematical_consequence_of_recorded_theorems",
+      "statement": "For a finite ancestry episode, final width equals b+3F+G-H0, and useful excess at endpoint -2q equals b+3F+G-H0-7q.",
+      "scope": "Finite valid histories, ordinary integer addition.",
+      "limitations": "No separate Lean declaration is claimed for this summed notation; no unbounded occurrence follows.",
+      "source_ids": [
+        "GROWTH",
+        "PATCH"
+      ],
+      "lean_declarations": [],
+      "evidence_groups": []
+    },
+    {
+      "id": "unbounded_singleton_surplus",
+      "status": "open_hypothesis",
+      "statement": "Useful final excess b+3F+G-H0-7q is unbounded on valid ancestry histories of the one exact singleton ending at negative even sites.",
+      "scope": "Different finite episodes may supply different peaks; no immortal history is required.",
+      "limitations": "No independent net-loss bound or occurrence theorem presently supplies this claim.",
+      "source_ids": [
+        "GROWTH",
+        "PATCH",
+        "EROSION",
+        "LOCAL-RETURN"
+      ],
+      "lean_declarations": [],
+      "evidence_groups": []
+    },
+    {
+      "id": "new_alphabet_extension_pending",
+      "status": "unqualified_work_in_progress",
+      "statement": "A proposed enlargement by further long-black/long-white blocks is under investigation after the pinned manuscript snapshot.",
+      "scope": "Outside this version and outside all verified claim counts.",
+      "limitations": "Reset, composition and parsing obligations must receive qualification before the paper can state a larger family.",
+      "source_ids": [
+        "SUPPORT"
+      ],
+      "lean_declarations": [],
+      "evidence_groups": []
+    }
+  ],
+  "mandatory_negative_controls": [
+    {
+      "id": "period36",
+      "source_ids": [
+        "CONTROLS"
+      ],
+      "configuration": "Periodic full-line histories and recorded finite defect controls",
+      "scope": "RayEther.update/exact_period; EtherFork.masked; no singleton claim"
+    },
+    {
+      "id": "period10_window_separation",
+      "source_ids": [
+        "TORUS",
+        "CONTROLS"
+      ],
+      "configuration": "Spatially 155-periodic, temporally ten-periodic full-line orbit",
+      "scope": "All 1550 local tile updates; infinite spatial support"
+    },
+    {
+      "id": "singleton_16_37_58_79",
+      "source_ids": [
+        "CONTROLS"
+      ],
+      "configuration": "Exact centered singleton",
+      "scope": "Eastern 01,00,11,10 and western 1,1,0,0"
+    },
+    {
+      "id": "singleton_292_295_compensation",
+      "source_ids": [
+        "CONTROLS"
+      ],
+      "configuration": "Exact centered singleton",
+      "scope": "Eastern 00,01,11,10 and western 0,1,0,0, with compared centers agreeing"
+    },
+    {
+      "id": "alternating_68_tick_loops",
+      "source_ids": [
+        "CONTROLS"
+      ],
+      "configuration": "Driven strips with exterior control",
+      "scope": "Not arbitrary full-line loop concatenation or singleton history"
+    },
+    {
+      "id": "four_site_information",
+      "source_ids": [
+        "CONTROLS"
+      ],
+      "configuration": "Driven eastern construction with control at site five",
+      "scope": "Arbitrary payload theorem; not uncontrolled full singleton east"
+    },
+    {
+      "id": "finite_shadow_ancestry",
+      "source_ids": [
+        "CONTROLS"
+      ],
+      "configuration": "Preserved full-line shadow construction and finite instance",
+      "scope": "Retained finite information is not exact whole-seed ancestry"
+    },
+    {
+      "id": "rule150_singleton",
+      "source_ids": [
+        "CONTROLS"
+      ],
+      "configuration": "Rule 150, not Rule 30",
+      "scope": "Formal recursive and puncture controls with separate finite tests"
+    }
+  ],
+  "sources": [
+    {
+      "id": "ALT-RETURN",
+      "repository": "https://github.com/Bropdrop/AI-Discovery",
+      "commit": "43839a9483616afb1669d38e4ee560f4f18e35bd",
+      "path": "studies/rule30-040/original-west/Alternating.lean",
+      "url": "https://github.com/Bropdrop/AI-Discovery/blob/43839a9483616afb1669d38e4ee560f4f18e35bd/studies/rule30-040/original-west/Alternating.lean",
+      "sha256": "bbb1126dbdaec2cd316324ec33cf5c9f6c77bdc67c0a798a9a71f7457169957e",
+      "bytes": 3485,
+      "kind": "lean_source"
+    },
+    {
+      "id": "CENTER-RUNS",
+      "repository": "https://github.com/WolframInstitute/Rule30PrizeKit",
+      "commit": "c8d7315957ec96a071e047e0a793c3cdb93acd54",
+      "path": "lean/Ruliology/CellularAutomata/Rule30CenterRuns.lean",
+      "url": "https://github.com/WolframInstitute/Rule30PrizeKit/blob/c8d7315957ec96a071e047e0a793c3cdb93acd54/lean/Ruliology/CellularAutomata/Rule30CenterRuns.lean",
+      "sha256": "939289c25afdfb31261f2d5f1601be56afd02aaf9f09755b14ca3786cd4b9ab7",
+      "bytes": 27778,
+      "kind": "lean_source"
+    },
+    {
+      "id": "COLLAR",
+      "repository": "https://github.com/Bropdrop/AI-Discovery",
+      "commit": "43839a9483616afb1669d38e4ee560f4f18e35bd",
+      "path": "studies/rule30-040/period-witnesses/WesternWitness.lean",
+      "url": "https://github.com/Bropdrop/AI-Discovery/blob/43839a9483616afb1669d38e4ee560f4f18e35bd/studies/rule30-040/period-witnesses/WesternWitness.lean",
+      "sha256": "a0e0878aed009965d6d890ea3fd37c89cc0664feea6f669ebeb014fed68ad4db",
+      "bytes": 8225,
+      "kind": "lean_source"
+    },
+    {
+      "id": "COMPENSATION",
+      "repository": "https://github.com/Bropdrop/AI-Discovery",
+      "commit": "06816bd9b125a8a29c1d00a6f696f4286b43d839",
+      "path": "studies/rule30-041-erosion/computational-control/compensation_verified.json",
+      "url": "https://github.com/Bropdrop/AI-Discovery/blob/06816bd9b125a8a29c1d00a6f696f4286b43d839/studies/rule30-041-erosion/computational-control/compensation_verified.json",
+      "sha256": "9ff8aa995c4f6558a1d500860bc109314b6e7254de821fde3a8ae99c3227bc6e",
+      "bytes": 3501,
+      "kind": "evidence_json"
+    },
+    {
+      "id": "COMPENSATION-CHECKER",
+      "repository": "https://github.com/Bropdrop/AI-Discovery",
+      "commit": "06816bd9b125a8a29c1d00a6f696f4286b43d839",
+      "path": "studies/rule30-041-erosion/computational-control/verify_compensation.py",
+      "url": "https://github.com/Bropdrop/AI-Discovery/blob/06816bd9b125a8a29c1d00a6f696f4286b43d839/studies/rule30-041-erosion/computational-control/verify_compensation.py",
+      "sha256": "d6a4b9401f761492487a9d07aa4c6c248cf7b344b0b6f1f05e39315206a7e3ec",
+      "bytes": 2844,
+      "kind": "replay_or_manifest"
+    },
+    {
+      "id": "CONTROL-RULE30-033-RAYETHER-LEAN",
+      "repository": "https://github.com/Bropdrop/AI-Discovery",
+      "commit": "43839a9483616afb1669d38e4ee560f4f18e35bd",
+      "path": "studies/rule30-033/RayEther.lean",
+      "url": "https://github.com/Bropdrop/AI-Discovery/blob/43839a9483616afb1669d38e4ee560f4f18e35bd/studies/rule30-033/RayEther.lean",
+      "sha256": "3dfe1a210dfc63fb41bdbe075c48f6adf764c7670d946df5dd64aa08821fcb8c",
+      "bytes": 2921,
+      "kind": "lean_source"
+    },
+    {
+      "id": "CONTROL-RULE30-034-DEEPSHADOW-LEAN",
+      "repository": "https://github.com/Bropdrop/AI-Discovery",
+      "commit": "43839a9483616afb1669d38e4ee560f4f18e35bd",
+      "path": "studies/rule30-034/DeepShadow.lean",
+      "url": "https://github.com/Bropdrop/AI-Discovery/blob/43839a9483616afb1669d38e4ee560f4f18e35bd/studies/rule30-034/DeepShadow.lean",
+      "sha256": "0de23e5d1b002a396153e60365958586c3aa6817623a1ade9b8c440565d0034e",
+      "bytes": 3165,
+      "kind": "lean_source"
+    },
+    {
+      "id": "CONTROL-RULE30-034-ETHERFORK-LEAN",
+      "repository": "https://github.com/Bropdrop/AI-Discovery",
+      "commit": "43839a9483616afb1669d38e4ee560f4f18e35bd",
+      "path": "studies/rule30-034/EtherFork.lean",
+      "url": "https://github.com/Bropdrop/AI-Discovery/blob/43839a9483616afb1669d38e4ee560f4f18e35bd/studies/rule30-034/EtherFork.lean",
+      "sha256": "1ef487848d5dcea48081bc892377cd75c66d96cac49c17177acf60d6d4aad180",
+      "bytes": 6123,
+      "kind": "lean_source"
+    },
+    {
+      "id": "CONTROL-RULE30-034-FRONT150-LEAN",
+      "repository": "https://github.com/Bropdrop/AI-Discovery",
+      "commit": "43839a9483616afb1669d38e4ee560f4f18e35bd",
+      "path": "studies/rule30-034/Front150.lean",
+      "url": "https://github.com/Bropdrop/AI-Discovery/blob/43839a9483616afb1669d38e4ee560f4f18e35bd/studies/rule30-034/Front150.lean",
+      "sha256": "eb05e3e297d5f9ae26891759ae12ebd2fd69dc3e00e74bea19b724d5591f3b5f",
+      "bytes": 3211,
+      "kind": "lean_source"
+    },
+    {
+      "id": "CONTROL-RULE30-034-GEOMETRY-LEAN",
+      "repository": "https://github.com/Bropdrop/AI-Discovery",
+      "commit": "43839a9483616afb1669d38e4ee560f4f18e35bd",
+      "path": "studies/rule30-034/Geometry.lean",
+      "url": "https://github.com/Bropdrop/AI-Discovery/blob/43839a9483616afb1669d38e4ee560f4f18e35bd/studies/rule30-034/Geometry.lean",
+      "sha256": "fa24cc38f57bdb00c42c093765b526140733b7ff8b3d8c4e14f8a7fb3dd24b1a",
+      "bytes": 5863,
+      "kind": "lean_source"
+    },
+    {
+      "id": "CONTROL-RULE30-034-PROBEKERNEL-LEAN",
+      "repository": "https://github.com/Bropdrop/AI-Discovery",
+      "commit": "43839a9483616afb1669d38e4ee560f4f18e35bd",
+      "path": "studies/rule30-034/ProbeKernel.lean",
+      "url": "https://github.com/Bropdrop/AI-Discovery/blob/43839a9483616afb1669d38e4ee560f4f18e35bd/studies/rule30-034/ProbeKernel.lean",
+      "sha256": "1a4630deba65b64f39e723a1dc1c0169fcea2597aee6cf0d7de64aca817dd422",
+      "bytes": 5315,
+      "kind": "lean_source"
+    },
+    {
+      "id": "CONTROL-RULE30-036-EASTLANGUAGE-LEAN",
+      "repository": "https://github.com/Bropdrop/AI-Discovery",
+      "commit": "43839a9483616afb1669d38e4ee560f4f18e35bd",
+      "path": "studies/rule30-036/EastLanguage.lean",
+      "url": "https://github.com/Bropdrop/AI-Discovery/blob/43839a9483616afb1669d38e4ee560f4f18e35bd/studies/rule30-036/EastLanguage.lean",
+      "sha256": "966c5fab48f980333caef9a2683c8a4c2c8e8819e381c366818cfbf63fd2b068",
+      "bytes": 5929,
+      "kind": "lean_source"
+    },
+    {
+      "id": "CONTROL-RULE30-036-INFINITE-LEAN",
+      "repository": "https://github.com/Bropdrop/AI-Discovery",
+      "commit": "43839a9483616afb1669d38e4ee560f4f18e35bd",
+      "path": "studies/rule30-036/Infinite.lean",
+      "url": "https://github.com/Bropdrop/AI-Discovery/blob/43839a9483616afb1669d38e4ee560f4f18e35bd/studies/rule30-036/Infinite.lean",
+      "sha256": "0e75b3ccc9bc01edda9bc3ba76507d4f0d35708c18a0c5c4fd23bb778bb91428",
+      "bytes": 8440,
+      "kind": "lean_source"
+    },
+    {
+      "id": "CONTROL-RULE30-039-STRIPLIFTWITNESS-LEAN",
+      "repository": "https://github.com/Bropdrop/AI-Discovery",
+      "commit": "43839a9483616afb1669d38e4ee560f4f18e35bd",
+      "path": "studies/rule30-039/StripLiftWitness.lean",
+      "url": "https://github.com/Bropdrop/AI-Discovery/blob/43839a9483616afb1669d38e4ee560f4f18e35bd/studies/rule30-039/StripLiftWitness.lean",
+      "sha256": "b404ca9b979297d6088b615ac16df07586c697b38c33f36791068c8d0c20bb85",
+      "bytes": 5120,
+      "kind": "lean_source"
+    },
+    {
+      "id": "CONTROL-RULE30-039-STRIP_CONTROLS-PY",
+      "repository": "https://github.com/Bropdrop/AI-Discovery",
+      "commit": "43839a9483616afb1669d38e4ee560f4f18e35bd",
+      "path": "studies/rule30-039/strip_controls.py",
+      "url": "https://github.com/Bropdrop/AI-Discovery/blob/43839a9483616afb1669d38e4ee560f4f18e35bd/studies/rule30-039/strip_controls.py",
+      "sha256": "d9017e69d526c48eb8cdb26e1023cb160877d10015d086f9c3a46b6b2af45e72",
+      "bytes": 7202,
+      "kind": "replay_or_manifest"
+    },
+    {
+      "id": "CONTROL-RULE30-040-OVERLAP-JOINTTIMINGCONTROLS-LEAN",
+      "repository": "https://github.com/Bropdrop/AI-Discovery",
+      "commit": "43839a9483616afb1669d38e4ee560f4f18e35bd",
+      "path": "studies/rule30-040/overlap/JointTimingControls.lean",
+      "url": "https://github.com/Bropdrop/AI-Discovery/blob/43839a9483616afb1669d38e4ee560f4f18e35bd/studies/rule30-040/overlap/JointTimingControls.lean",
+      "sha256": "b5c6cde7c63ed08eaf8dd43523af2c7490aab4910509628db5afc437bb9a9bb7",
+      "bytes": 2818,
+      "kind": "lean_source"
+    },
+    {
+      "id": "CONTROL-RULE30-040-RECURRENCE-PERIODTENCONTROL-LEAN",
+      "repository": "https://github.com/Bropdrop/AI-Discovery",
+      "commit": "43839a9483616afb1669d38e4ee560f4f18e35bd",
+      "path": "studies/rule30-040/recurrence/PeriodTenControl.lean",
+      "url": "https://github.com/Bropdrop/AI-Discovery/blob/43839a9483616afb1669d38e4ee560f4f18e35bd/studies/rule30-040/recurrence/PeriodTenControl.lean",
+      "sha256": "8b63ea763b4551415b8c376a4b32cfeea7435b9674819b75fdbf6acd637d11af",
+      "bytes": 3768,
+      "kind": "lean_source"
+    },
+    {
+      "id": "CONTROLS",
+      "repository": "https://github.com/Bropdrop/AI-Discovery",
+      "commit": "06816bd9b125a8a29c1d00a6f696f4286b43d839",
+      "path": "studies/rule30-041-support/evidence/negative-controls.json",
+      "url": "https://github.com/Bropdrop/AI-Discovery/blob/06816bd9b125a8a29c1d00a6f696f4286b43d839/studies/rule30-041-support/evidence/negative-controls.json",
+      "sha256": "9ddee03bf25fdd22e784eeac3c2e34e7cdc47ea859e2342047846f9423213c92",
+      "bytes": 42028,
+      "kind": "evidence_json"
+    },
+    {
+      "id": "DIAGONALS",
+      "repository": "https://github.com/WolframInstitute/Rule30PrizeKit",
+      "commit": "c8d7315957ec96a071e047e0a793c3cdb93acd54",
+      "path": "lean/Ruliology/CellularAutomata/Rule30Diagonals.lean",
+      "url": "https://github.com/WolframInstitute/Rule30PrizeKit/blob/c8d7315957ec96a071e047e0a793c3cdb93acd54/lean/Ruliology/CellularAutomata/Rule30Diagonals.lean",
+      "sha256": "4bbdd2e9fbe0ba2cd47479c5054b01f37be9df7724b5cd8758917f1ecc500791",
+      "bytes": 12305,
+      "kind": "lean_source"
+    },
+    {
+      "id": "EMPTY-PREIMAGE",
+      "repository": "https://github.com/Bropdrop/AI-Discovery",
+      "commit": "43839a9483616afb1669d38e4ee560f4f18e35bd",
+      "path": "studies/rule30-040/empty-parity/EmptyPreimage.lean",
+      "url": "https://github.com/Bropdrop/AI-Discovery/blob/43839a9483616afb1669d38e4ee560f4f18e35bd/studies/rule30-040/empty-parity/EmptyPreimage.lean",
+      "sha256": "2544f3bb969fda6fce881648e2f477b1d139480956122dc6a2f91af8707a41f6",
+      "bytes": 4851,
+      "kind": "lean_source"
+    },
+    {
+      "id": "EQUAL",
+      "repository": "https://github.com/Bropdrop/AI-Discovery",
+      "commit": "06816bd9b125a8a29c1d00a6f696f4286b43d839",
+      "path": "studies/rule30-041-erosion/evidence/summary.json",
+      "url": "https://github.com/Bropdrop/AI-Discovery/blob/06816bd9b125a8a29c1d00a6f696f4286b43d839/studies/rule30-041-erosion/evidence/summary.json",
+      "sha256": "3e6432ae6efa7bf37571b7edfde7e11d811de15db76c6d2f1327b2d56ebecaee",
+      "bytes": 1490,
+      "kind": "evidence_json"
+    },
+    {
+      "id": "EROSION",
+      "repository": "https://github.com/Bropdrop/AI-Discovery",
+      "commit": "06816bd9b125a8a29c1d00a6f696f4286b43d839",
+      "path": "studies/rule30-041-erosion/README.md",
+      "url": "https://github.com/Bropdrop/AI-Discovery/blob/06816bd9b125a8a29c1d00a6f696f4286b43d839/studies/rule30-041-erosion/README.md",
+      "sha256": "c3284cfd8d2533e3200386282e9e82e4eaac4eb7a56f06c01d279e59bf13131d",
+      "bytes": 7558,
+      "kind": "prose"
+    },
+    {
+      "id": "EROSION-ASSEMBLED",
+      "repository": "https://github.com/Bropdrop/AI-Discovery",
+      "commit": "06816bd9b125a8a29c1d00a6f696f4286b43d839",
+      "path": "studies/rule30-041-erosion/Rule30Submission.lean",
+      "url": "https://github.com/Bropdrop/AI-Discovery/blob/06816bd9b125a8a29c1d00a6f696f4286b43d839/studies/rule30-041-erosion/Rule30Submission.lean",
+      "sha256": "6484d2f6d4b5fb3f33e77d0909cd790815107cdfa1c63f986ff83c94dd7fce27",
+      "bytes": 24249,
+      "kind": "lean_source"
+    },
+    {
+      "id": "EROSION-LEAN",
+      "repository": "https://github.com/Bropdrop/AI-Discovery",
+      "commit": "06816bd9b125a8a29c1d00a6f696f4286b43d839",
+      "path": "studies/rule30-041-erosion/sources/ErosionControl.lean",
+      "url": "https://github.com/Bropdrop/AI-Discovery/blob/06816bd9b125a8a29c1d00a6f696f4286b43d839/studies/rule30-041-erosion/sources/ErosionControl.lean",
+      "sha256": "9c960c793308e4a03d1f8abece64e70ee486bc7aea91607c5272b91e6c43e47b",
+      "bytes": 2832,
+      "kind": "lean_source"
+    },
+    {
+      "id": "EROSION-MANIFEST",
+      "repository": "https://github.com/Bropdrop/AI-Discovery",
+      "commit": "06816bd9b125a8a29c1d00a6f696f4286b43d839",
+      "path": "studies/rule30-041-erosion/SHA256SUMS",
+      "url": "https://github.com/Bropdrop/AI-Discovery/blob/06816bd9b125a8a29c1d00a6f696f4286b43d839/studies/rule30-041-erosion/SHA256SUMS",
+      "sha256": "0d08b295ed72b96af6c3c2542df95796e9ea08208ab7958ea51e90edc7ab78b2",
+      "bytes": 1524,
+      "kind": "replay_or_manifest"
+    },
+    {
+      "id": "EROSION-PROVENANCE",
+      "repository": "https://github.com/Bropdrop/AI-Discovery",
+      "commit": "06816bd9b125a8a29c1d00a6f696f4286b43d839",
+      "path": "studies/rule30-041-erosion/provenance.json",
+      "url": "https://github.com/Bropdrop/AI-Discovery/blob/06816bd9b125a8a29c1d00a6f696f4286b43d839/studies/rule30-041-erosion/provenance.json",
+      "sha256": "d5659f2f738872ed1d6af6ea62ee3d55797e6dd1caf775f9dba9e06ced8fb391",
+      "bytes": 912,
+      "kind": "evidence_json"
+    },
+    {
+      "id": "EROSION-REPLAY",
+      "repository": "https://github.com/Bropdrop/AI-Discovery",
+      "commit": "06816bd9b125a8a29c1d00a6f696f4286b43d839",
+      "path": "studies/rule30-041-erosion/replay.sh",
+      "url": "https://github.com/Bropdrop/AI-Discovery/blob/06816bd9b125a8a29c1d00a6f696f4286b43d839/studies/rule30-041-erosion/replay.sh",
+      "sha256": "c6636e1cae819f9ce95299dd94ae1fe23df78e391f3f3d32a5be0267d67cd731",
+      "bytes": 2706,
+      "kind": "replay_or_manifest"
+    },
+    {
+      "id": "EXAMPLE",
+      "repository": "https://github.com/Bropdrop/AI-Discovery",
+      "commit": "43839a9483616afb1669d38e4ee560f4f18e35bd",
+      "path": "studies/rule30-040/checkerboard-growth/Example.lean",
+      "url": "https://github.com/Bropdrop/AI-Discovery/blob/43839a9483616afb1669d38e4ee560f4f18e35bd/studies/rule30-040/checkerboard-growth/Example.lean",
+      "sha256": "367f2600a07561a969a9576b948efb9f74c136f73c8c67ba11adbadd9372e651",
+      "bytes": 2413,
+      "kind": "lean_source"
+    },
+    {
+      "id": "FINITE-BLACK-RUNS",
+      "repository": "https://github.com/WolframInstitute/Rule30PrizeKit",
+      "commit": "c8d7315957ec96a071e047e0a793c3cdb93acd54",
+      "path": "lean/Ruliology/CellularAutomata/Rule30FiniteBlackRuns.lean",
+      "url": "https://github.com/WolframInstitute/Rule30PrizeKit/blob/c8d7315957ec96a071e047e0a793c3cdb93acd54/lean/Ruliology/CellularAutomata/Rule30FiniteBlackRuns.lean",
+      "sha256": "5910d8912eff9cee6e66dbf3d59a3b4f3d25cc3ec01534cce3a09bb3b076d033",
+      "bytes": 30193,
+      "kind": "lean_source"
+    },
+    {
+      "id": "GATE",
+      "repository": "https://github.com/Bropdrop/AI-Discovery",
+      "commit": "06816bd9b125a8a29c1d00a6f696f4286b43d839",
+      "path": "studies/rule30-041-support/GateDeadline.lean",
+      "url": "https://github.com/Bropdrop/AI-Discovery/blob/06816bd9b125a8a29c1d00a6f696f4286b43d839/studies/rule30-041-support/GateDeadline.lean",
+      "sha256": "2ed125c924685bee506496f8f408d8973941a25b4d56f199e2e9eb0af9ab0312",
+      "bytes": 3974,
+      "kind": "lean_source"
+    },
+    {
+      "id": "GRAMMAR-RUNS",
+      "repository": "https://github.com/WolframInstitute/Rule30PrizeKit",
+      "commit": "c8d7315957ec96a071e047e0a793c3cdb93acd54",
+      "path": "lean/Ruliology/CellularAutomata/Rule30GrammarRuns.lean",
+      "url": "https://github.com/WolframInstitute/Rule30PrizeKit/blob/c8d7315957ec96a071e047e0a793c3cdb93acd54/lean/Ruliology/CellularAutomata/Rule30GrammarRuns.lean",
+      "sha256": "0d0f86bc5bdbf1a9d8111827e5e9e2391c58e48456ee78a6e096d4108840cad2",
+      "bytes": 11385,
+      "kind": "lean_source"
+    },
+    {
+      "id": "GROWTH",
+      "repository": "https://github.com/Bropdrop/AI-Discovery",
+      "commit": "43839a9483616afb1669d38e4ee560f4f18e35bd",
+      "path": "studies/rule30-040/checkerboard-growth/Growth.lean",
+      "url": "https://github.com/Bropdrop/AI-Discovery/blob/43839a9483616afb1669d38e4ee560f4f18e35bd/studies/rule30-040/checkerboard-growth/Growth.lean",
+      "sha256": "ec30d476013cb56bc6e636320b4c7f12a1ab97c62b6931dd5e59fc43ba47f887",
+      "bytes": 9299,
+      "kind": "lean_source"
+    },
+    {
+      "id": "GROWTH-LOG",
+      "repository": "https://github.com/Bropdrop/AI-Discovery",
+      "commit": "43839a9483616afb1669d38e4ee560f4f18e35bd",
+      "path": "studies/rule30-040/checkerboard-growth/evidence/official-c8d7315.log",
+      "url": "https://github.com/Bropdrop/AI-Discovery/blob/43839a9483616afb1669d38e4ee560f4f18e35bd/studies/rule30-040/checkerboard-growth/evidence/official-c8d7315.log",
+      "sha256": "deeab598504631e2354938f502398d487ab74623a3ba043587c03ff8a1df0037",
+      "bytes": 10119,
+      "kind": "evidence_log"
+    },
+    {
+      "id": "GROWTH-MANIFEST",
+      "repository": "https://github.com/Bropdrop/AI-Discovery",
+      "commit": "43839a9483616afb1669d38e4ee560f4f18e35bd",
+      "path": "studies/rule30-040/checkerboard-growth/SHA256SUMS",
+      "url": "https://github.com/Bropdrop/AI-Discovery/blob/43839a9483616afb1669d38e4ee560f4f18e35bd/studies/rule30-040/checkerboard-growth/SHA256SUMS",
+      "sha256": "b6bb897bc4bf8df7c8cb6afa2a2496d3b4fdbd24d7f8dba3768ca5443ca9cc91",
+      "bytes": 979,
+      "kind": "replay_or_manifest"
+    },
+    {
+      "id": "GROWTH-README",
+      "repository": "https://github.com/Bropdrop/AI-Discovery",
+      "commit": "43839a9483616afb1669d38e4ee560f4f18e35bd",
+      "path": "studies/rule30-040/checkerboard-growth/README.md",
+      "url": "https://github.com/Bropdrop/AI-Discovery/blob/43839a9483616afb1669d38e4ee560f4f18e35bd/studies/rule30-040/checkerboard-growth/README.md",
+      "sha256": "7536eb9f3dce7a5774aca77d756275b1c0240f0e260adf87282232c6139ca892",
+      "bytes": 8610,
+      "kind": "prose"
+    },
+    {
+      "id": "GROWTH-REPLAY",
+      "repository": "https://github.com/Bropdrop/AI-Discovery",
+      "commit": "43839a9483616afb1669d38e4ee560f4f18e35bd",
+      "path": "studies/rule30-040/checkerboard-growth/replay.sh",
+      "url": "https://github.com/Bropdrop/AI-Discovery/blob/43839a9483616afb1669d38e4ee560f4f18e35bd/studies/rule30-040/checkerboard-growth/replay.sh",
+      "sha256": "24ceb1ff2843e2c2d5a8f482d76d8200499203f7296b99227c76a1eb92e08594",
+      "bytes": 2315,
+      "kind": "replay_or_manifest"
+    },
+    {
+      "id": "HIST",
+      "repository": "https://github.com/Bropdrop/AI-Discovery",
+      "commit": "43839a9483616afb1669d38e4ee560f4f18e35bd",
+      "path": "studies/rule30-005/manuscript.md",
+      "url": "https://github.com/Bropdrop/AI-Discovery/blob/43839a9483616afb1669d38e4ee560f4f18e35bd/studies/rule30-005/manuscript.md",
+      "sha256": "55e6898e17c3957fbe3314cdc2b5ed5418dd9649b622d5a1b81c171626dabb9b",
+      "bytes": 9622,
+      "kind": "prose"
+    },
+    {
+      "id": "KICK-AGES",
+      "repository": "https://github.com/Bropdrop/AI-Discovery",
+      "commit": "43839a9483616afb1669d38e4ee560f4f18e35bd",
+      "path": "studies/rule30-040/resistant-east/restart/KickAges.lean",
+      "url": "https://github.com/Bropdrop/AI-Discovery/blob/43839a9483616afb1669d38e4ee560f4f18e35bd/studies/rule30-040/resistant-east/restart/KickAges.lean",
+      "sha256": "8cd9c6c803858f295d465f2e53f5183d6a31ac2c88d9319b1045b67fce5b40c6",
+      "bytes": 3249,
+      "kind": "lean_source"
+    },
+    {
+      "id": "KIT",
+      "repository": "https://github.com/WolframInstitute/Rule30PrizeKit",
+      "commit": "c8d7315957ec96a071e047e0a793c3cdb93acd54",
+      "path": "lean/Ruliology/CellularAutomata/Rule30Prize.lean",
+      "url": "https://github.com/WolframInstitute/Rule30PrizeKit/blob/c8d7315957ec96a071e047e0a793c3cdb93acd54/lean/Ruliology/CellularAutomata/Rule30Prize.lean",
+      "sha256": "9d6bc9deff317ec056d9d321c1fb0373fdaba808d91112da3c7870e7562f283c",
+      "bytes": 5280,
+      "kind": "lean_source"
+    },
+    {
+      "id": "LOCAL-RETURN",
+      "repository": "https://github.com/Bropdrop/AI-Discovery",
+      "commit": "06816bd9b125a8a29c1d00a6f696f4286b43d839",
+      "path": "studies/rule30-041-erosion/computational-control/local_state_return_verified.json",
+      "url": "https://github.com/Bropdrop/AI-Discovery/blob/06816bd9b125a8a29c1d00a6f696f4286b43d839/studies/rule30-041-erosion/computational-control/local_state_return_verified.json",
+      "sha256": "eb56130b88ee40f93b9c78aa3565a6b15306a7a0379583c00d0485de5f81e7f1",
+      "bytes": 1172,
+      "kind": "evidence_json"
+    },
+    {
+      "id": "LOCAL-RETURN-CHECKER",
+      "repository": "https://github.com/Bropdrop/AI-Discovery",
+      "commit": "06816bd9b125a8a29c1d00a6f696f4286b43d839",
+      "path": "studies/rule30-041-erosion/computational-control/verify_local_return.py",
+      "url": "https://github.com/Bropdrop/AI-Discovery/blob/06816bd9b125a8a29c1d00a6f696f4286b43d839/studies/rule30-041-erosion/computational-control/verify_local_return.py",
+      "sha256": "1468f9894911cc85c50b924a7971923cf5470375d746dc168dd393541a472ba9",
+      "bytes": 2844,
+      "kind": "replay_or_manifest"
+    },
+    {
+      "id": "LOG-CHECKERBOARD-GROWTH-OFFICIAL-5FB5915",
+      "repository": "https://github.com/Bropdrop/AI-Discovery",
+      "commit": "43839a9483616afb1669d38e4ee560f4f18e35bd",
+      "path": "studies/rule30-040/checkerboard-growth/evidence/official-5fb5915.log",
+      "url": "https://github.com/Bropdrop/AI-Discovery/blob/43839a9483616afb1669d38e4ee560f4f18e35bd/studies/rule30-040/checkerboard-growth/evidence/official-5fb5915.log",
+      "sha256": "fd098062f0e227fb715070dc5041b9c20c43dd889a7c8055bcddd463a9ee97ef",
+      "bytes": 10125,
+      "kind": "evidence_log"
+    },
+    {
+      "id": "LOG-CHECKERBOARD-GROWTH-OFFICIAL-C8D7315",
+      "repository": "https://github.com/Bropdrop/AI-Discovery",
+      "commit": "43839a9483616afb1669d38e4ee560f4f18e35bd",
+      "path": "studies/rule30-040/checkerboard-growth/evidence/official-c8d7315.log",
+      "url": "https://github.com/Bropdrop/AI-Discovery/blob/43839a9483616afb1669d38e4ee560f4f18e35bd/studies/rule30-040/checkerboard-growth/evidence/official-c8d7315.log",
+      "sha256": "deeab598504631e2354938f502398d487ab74623a3ba043587c03ff8a1df0037",
+      "bytes": 10119,
+      "kind": "evidence_log"
+    },
+    {
+      "id": "LOG-CHECKERBOARD-PATCH-OFFICIAL-5FB5915",
+      "repository": "https://github.com/Bropdrop/AI-Discovery",
+      "commit": "43839a9483616afb1669d38e4ee560f4f18e35bd",
+      "path": "studies/rule30-040/western-checkerboard/evidence/official-5fb5915.log",
+      "url": "https://github.com/Bropdrop/AI-Discovery/blob/43839a9483616afb1669d38e4ee560f4f18e35bd/studies/rule30-040/western-checkerboard/evidence/official-5fb5915.log",
+      "sha256": "b06167c8a0040ad67517803b5f14f06a4f66513f4140502a1e845a88e6dfb83d",
+      "bytes": 4370,
+      "kind": "evidence_log"
+    },
+    {
+      "id": "LOG-CHECKERBOARD-PATCH-OFFICIAL-C8D7315",
+      "repository": "https://github.com/Bropdrop/AI-Discovery",
+      "commit": "43839a9483616afb1669d38e4ee560f4f18e35bd",
+      "path": "studies/rule30-040/western-checkerboard/evidence/official-c8d7315.log",
+      "url": "https://github.com/Bropdrop/AI-Discovery/blob/43839a9483616afb1669d38e4ee560f4f18e35bd/studies/rule30-040/western-checkerboard/evidence/official-c8d7315.log",
+      "sha256": "2089c1b20ca8c438030e27f7f74ee989077320e591e10833adf3e70c8200d009",
+      "bytes": 4364,
+      "kind": "evidence_log"
+    },
+    {
+      "id": "LOG-EROSION-OFFICIAL-6289B3B",
+      "repository": "https://github.com/Bropdrop/AI-Discovery",
+      "commit": "06816bd9b125a8a29c1d00a6f696f4286b43d839",
+      "path": "studies/rule30-041-erosion/evidence/official-6289b3b.log",
+      "url": "https://github.com/Bropdrop/AI-Discovery/blob/06816bd9b125a8a29c1d00a6f696f4286b43d839/studies/rule30-041-erosion/evidence/official-6289b3b.log",
+      "sha256": "7fabfc6f09edba7b5c896f4aabd65e37d4621a9a2c7edef4316575a65d8b98c2",
+      "bytes": 6205,
+      "kind": "evidence_log"
+    },
+    {
+      "id": "LOG-EROSION-OFFICIAL-C8D7315",
+      "repository": "https://github.com/Bropdrop/AI-Discovery",
+      "commit": "06816bd9b125a8a29c1d00a6f696f4286b43d839",
+      "path": "studies/rule30-041-erosion/evidence/official-c8d7315.log",
+      "url": "https://github.com/Bropdrop/AI-Discovery/blob/06816bd9b125a8a29c1d00a6f696f4286b43d839/studies/rule30-041-erosion/evidence/official-c8d7315.log",
+      "sha256": "269dd4aa0af8dc029c001bf91ea76174228d21beb1412aa2316dfedce1e69999",
+      "bytes": 6208,
+      "kind": "evidence_log"
+    },
+    {
+      "id": "LOG-JOINT-RECURRENCE-CURRENT",
+      "repository": "https://github.com/Bropdrop/AI-Discovery",
+      "commit": "43839a9483616afb1669d38e4ee560f4f18e35bd",
+      "path": "studies/rule30-040/recurrence/evidence/current.log",
+      "url": "https://github.com/Bropdrop/AI-Discovery/blob/43839a9483616afb1669d38e4ee560f4f18e35bd/studies/rule30-040/recurrence/evidence/current.log",
+      "sha256": "48ffeab54bc6605b3ef97c72724d3703be1a303d9acbfb93e85c0aeea85d46e0",
+      "bytes": 6459,
+      "kind": "evidence_log"
+    },
+    {
+      "id": "LOG-JOINT-RECURRENCE-INDEPENDENT",
+      "repository": "https://github.com/Bropdrop/AI-Discovery",
+      "commit": "43839a9483616afb1669d38e4ee560f4f18e35bd",
+      "path": "studies/rule30-040/recurrence/evidence/independent.log",
+      "url": "https://github.com/Bropdrop/AI-Discovery/blob/43839a9483616afb1669d38e4ee560f4f18e35bd/studies/rule30-040/recurrence/evidence/independent.log",
+      "sha256": "a60f24f22e52e178e5e13587e4f4c1c272058a6aad2cb960d1abb2bd08c89883",
+      "bytes": 6467,
+      "kind": "evidence_log"
+    },
+    {
+      "id": "LOG-ORIGINAL-WEST-KIT-5FB5915",
+      "repository": "https://github.com/Bropdrop/AI-Discovery",
+      "commit": "43839a9483616afb1669d38e4ee560f4f18e35bd",
+      "path": "studies/rule30-040/original-west/evidence/kit-5fb5915.log",
+      "url": "https://github.com/Bropdrop/AI-Discovery/blob/43839a9483616afb1669d38e4ee560f4f18e35bd/studies/rule30-040/original-west/evidence/kit-5fb5915.log",
+      "sha256": "2ca1a444c151bcd43a94b68adccadb3533615f084734e4958941f8aad2f7c124",
+      "bytes": 17281,
+      "kind": "evidence_log"
+    },
+    {
+      "id": "LOG-ORIGINAL-WEST-KIT-C8D7315",
+      "repository": "https://github.com/Bropdrop/AI-Discovery",
+      "commit": "43839a9483616afb1669d38e4ee560f4f18e35bd",
+      "path": "studies/rule30-040/original-west/evidence/kit-c8d7315.log",
+      "url": "https://github.com/Bropdrop/AI-Discovery/blob/43839a9483616afb1669d38e4ee560f4f18e35bd/studies/rule30-040/original-west/evidence/kit-c8d7315.log",
+      "sha256": "6b419e26caa858bfcdea8465e6fc1b563cdd07711dcfa0a065a71259a7b1d18d",
+      "bytes": 17275,
+      "kind": "evidence_log"
+    },
+    {
+      "id": "LOG-PARITY-AND-RETURNS-KIT-5FB5915",
+      "repository": "https://github.com/Bropdrop/AI-Discovery",
+      "commit": "43839a9483616afb1669d38e4ee560f4f18e35bd",
+      "path": "studies/rule30-040/empty-parity/evidence/kit-5fb5915.log",
+      "url": "https://github.com/Bropdrop/AI-Discovery/blob/43839a9483616afb1669d38e4ee560f4f18e35bd/studies/rule30-040/empty-parity/evidence/kit-5fb5915.log",
+      "sha256": "7983b03af0a4df15980656d96a338e320fc73d4f71f03893101ab3eac2a6d4ca",
+      "bytes": 8110,
+      "kind": "evidence_log"
+    },
+    {
+      "id": "LOG-PARITY-AND-RETURNS-KIT-6289B3B",
+      "repository": "https://github.com/Bropdrop/AI-Discovery",
+      "commit": "43839a9483616afb1669d38e4ee560f4f18e35bd",
+      "path": "studies/rule30-040/empty-parity/evidence/kit-6289b3b.log",
+      "url": "https://github.com/Bropdrop/AI-Discovery/blob/43839a9483616afb1669d38e4ee560f4f18e35bd/studies/rule30-040/empty-parity/evidence/kit-6289b3b.log",
+      "sha256": "e0b3e9aea5470883e0592d172ce063ea56f7c52d5bb388425010037f0438bade",
+      "bytes": 8102,
+      "kind": "evidence_log"
+    },
+    {
+      "id": "LOG-PERIOD-WITNESSES-KIT-5FB5915",
+      "repository": "https://github.com/Bropdrop/AI-Discovery",
+      "commit": "43839a9483616afb1669d38e4ee560f4f18e35bd",
+      "path": "studies/rule30-040/period-witnesses/evidence/kit-5fb5915.log",
+      "url": "https://github.com/Bropdrop/AI-Discovery/blob/43839a9483616afb1669d38e4ee560f4f18e35bd/studies/rule30-040/period-witnesses/evidence/kit-5fb5915.log",
+      "sha256": "5823c48c42dcc2f146a3d4400800356c9975ea41ce236a685937a24b641ccd9e",
+      "bytes": 8320,
+      "kind": "evidence_log"
+    },
+    {
+      "id": "LOG-PERIOD-WITNESSES-KIT-C8D7315",
+      "repository": "https://github.com/Bropdrop/AI-Discovery",
+      "commit": "43839a9483616afb1669d38e4ee560f4f18e35bd",
+      "path": "studies/rule30-040/period-witnesses/evidence/kit-c8d7315.log",
+      "url": "https://github.com/Bropdrop/AI-Discovery/blob/43839a9483616afb1669d38e4ee560f4f18e35bd/studies/rule30-040/period-witnesses/evidence/kit-c8d7315.log",
+      "sha256": "36964910ebd0f9540eb7d5bf909d11eea88d120173b92693b5ccfbc31eea60a8",
+      "bytes": 8314,
+      "kind": "evidence_log"
+    },
+    {
+      "id": "LOG-RESISTANT-EAST-KIT-5FB5915",
+      "repository": "https://github.com/Bropdrop/AI-Discovery",
+      "commit": "43839a9483616afb1669d38e4ee560f4f18e35bd",
+      "path": "studies/rule30-040/resistant-east/evidence/kit-5fb5915.log",
+      "url": "https://github.com/Bropdrop/AI-Discovery/blob/43839a9483616afb1669d38e4ee560f4f18e35bd/studies/rule30-040/resistant-east/evidence/kit-5fb5915.log",
+      "sha256": "9c3f61dbb2bc1d861363aee14ed1600675ec80c31f9aee535c7649aa5c48e231",
+      "bytes": 20359,
+      "kind": "evidence_log"
+    },
+    {
+      "id": "LOG-RESISTANT-EAST-KIT-C8D7315",
+      "repository": "https://github.com/Bropdrop/AI-Discovery",
+      "commit": "43839a9483616afb1669d38e4ee560f4f18e35bd",
+      "path": "studies/rule30-040/resistant-east/evidence/kit-c8d7315.log",
+      "url": "https://github.com/Bropdrop/AI-Discovery/blob/43839a9483616afb1669d38e4ee560f4f18e35bd/studies/rule30-040/resistant-east/evidence/kit-c8d7315.log",
+      "sha256": "b5d6b5898a573767e55b3bd01cd8f4942b7edefb4ae4632eb42b4ecd504683c6",
+      "bytes": 20353,
+      "kind": "evidence_log"
+    },
+    {
+      "id": "LOG-SUPPORT-REPLAY-6289B3B",
+      "repository": "https://github.com/Bropdrop/AI-Discovery",
+      "commit": "06816bd9b125a8a29c1d00a6f696f4286b43d839",
+      "path": "studies/rule30-041-support/evidence/replay-6289b3b.log",
+      "url": "https://github.com/Bropdrop/AI-Discovery/blob/06816bd9b125a8a29c1d00a6f696f4286b43d839/studies/rule30-041-support/evidence/replay-6289b3b.log",
+      "sha256": "1484dc6ed310472ad4a5709e352c8fdbd94c87f89e6765cb9adda704bc842ab2",
+      "bytes": 637853,
+      "kind": "evidence_log"
+    },
+    {
+      "id": "LOG-SUPPORT-REPLAY-C8D7315",
+      "repository": "https://github.com/Bropdrop/AI-Discovery",
+      "commit": "06816bd9b125a8a29c1d00a6f696f4286b43d839",
+      "path": "studies/rule30-041-support/evidence/replay-c8d7315.log",
+      "url": "https://github.com/Bropdrop/AI-Discovery/blob/06816bd9b125a8a29c1d00a6f696f4286b43d839/studies/rule30-041-support/evidence/replay-c8d7315.log",
+      "sha256": "a1269f5ee10466d1cee0c56251186837358c4853389de91a9ad750b8b34f80df",
+      "bytes": 637712,
+      "kind": "evidence_log"
+    },
+    {
+      "id": "MARKED",
+      "repository": "https://github.com/Bropdrop/AI-Discovery",
+      "commit": "43839a9483616afb1669d38e4ee560f4f18e35bd",
+      "path": "studies/rule30-040/empty-parity/MarkedReturn.lean",
+      "url": "https://github.com/Bropdrop/AI-Discovery/blob/43839a9483616afb1669d38e4ee560f4f18e35bd/studies/rule30-040/empty-parity/MarkedReturn.lean",
+      "sha256": "78a1d7a3251b45fdb19da75cafa3c0bf4d5dbeeab16cfd47ba3108c61ff0f7d3",
+      "bytes": 5166,
+      "kind": "lean_source"
+    },
+    {
+      "id": "MASKED-JEN",
+      "repository": "https://github.com/WolframInstitute/Rule30PrizeKit",
+      "commit": "c8d7315957ec96a071e047e0a793c3cdb93acd54",
+      "path": "lean/Ruliology/CellularAutomata/Rule30MaskedJen.lean",
+      "url": "https://github.com/WolframInstitute/Rule30PrizeKit/blob/c8d7315957ec96a071e047e0a793c3cdb93acd54/lean/Ruliology/CellularAutomata/Rule30MaskedJen.lean",
+      "sha256": "44fe75c8865d6edd4a6cddeeec9430d32fed7e06e47803c35b267024192dbfb5",
+      "bytes": 11261,
+      "kind": "lean_source"
+    },
+    {
+      "id": "MIXED",
+      "repository": "https://github.com/Bropdrop/AI-Discovery",
+      "commit": "06816bd9b125a8a29c1d00a6f696f4286b43d839",
+      "path": "studies/rule30-041-support/MixedClockFinal.lean",
+      "url": "https://github.com/Bropdrop/AI-Discovery/blob/06816bd9b125a8a29c1d00a6f696f4286b43d839/studies/rule30-041-support/MixedClockFinal.lean",
+      "sha256": "a5023550c98197878e93c8273ad486054e4f3a2be23056200993776cf91de5f1",
+      "bytes": 3422,
+      "kind": "lean_source"
+    },
+    {
+      "id": "MIXED-AUDIT",
+      "repository": "https://github.com/Bropdrop/AI-Discovery",
+      "commit": "06816bd9b125a8a29c1d00a6f696f4286b43d839",
+      "path": "studies/rule30-041-support/evidence/mixed-independent-audit.json",
+      "url": "https://github.com/Bropdrop/AI-Discovery/blob/06816bd9b125a8a29c1d00a6f696f4286b43d839/studies/rule30-041-support/evidence/mixed-independent-audit.json",
+      "sha256": "d26d827996a3c4fcb70110731ac9753133be616b685e641e99d2fdf60e5cdd30",
+      "bytes": 529,
+      "kind": "evidence_json"
+    },
+    {
+      "id": "MIXED-CERTIFICATE",
+      "repository": "https://github.com/Bropdrop/AI-Discovery",
+      "commit": "06816bd9b125a8a29c1d00a6f696f4286b43d839",
+      "path": "studies/rule30-041-support/MixedClock.lean",
+      "url": "https://github.com/Bropdrop/AI-Discovery/blob/06816bd9b125a8a29c1d00a6f696f4286b43d839/studies/rule30-041-support/MixedClock.lean",
+      "sha256": "f38e789d28cc189438736bfb23dd716256ce0fa2c53a727cd46d65b95df22548",
+      "bytes": 7195250,
+      "kind": "lean_source"
+    },
+    {
+      "id": "MIXED-GENERATOR",
+      "repository": "https://github.com/Bropdrop/AI-Discovery",
+      "commit": "06816bd9b125a8a29c1d00a6f696f4286b43d839",
+      "path": "studies/rule30-041-support/generate_mixed_clock.py",
+      "url": "https://github.com/Bropdrop/AI-Discovery/blob/06816bd9b125a8a29c1d00a6f696f4286b43d839/studies/rule30-041-support/generate_mixed_clock.py",
+      "sha256": "9e0b1f3aa208fe171e2b53f0da985081edb9554ec32ab56aca91bb28687ad224",
+      "bytes": 26065,
+      "kind": "replay_or_manifest"
+    },
+    {
+      "id": "MIXED-VALIDATOR",
+      "repository": "https://github.com/Bropdrop/AI-Discovery",
+      "commit": "06816bd9b125a8a29c1d00a6f696f4286b43d839",
+      "path": "studies/rule30-041-support/audit_mixed_clock.py",
+      "url": "https://github.com/Bropdrop/AI-Discovery/blob/06816bd9b125a8a29c1d00a6f696f4286b43d839/studies/rule30-041-support/audit_mixed_clock.py",
+      "sha256": "85efa392c4322e84c09593e501f52e1c9dd623d6ead7bb412dfbe079adba3024",
+      "bytes": 3665,
+      "kind": "replay_or_manifest"
+    },
+    {
+      "id": "MIXED-VALIDATOR-CPP",
+      "repository": "https://github.com/Bropdrop/AI-Discovery",
+      "commit": "06816bd9b125a8a29c1d00a6f696f4286b43d839",
+      "path": "studies/rule30-041-support/audit_mixed_clock.cpp",
+      "url": "https://github.com/Bropdrop/AI-Discovery/blob/06816bd9b125a8a29c1d00a6f696f4286b43d839/studies/rule30-041-support/audit_mixed_clock.cpp",
+      "sha256": "13d70e35f38c54e3f5c984e92c3e41a2539ace865ce72ceb44cfd80bba7598d1",
+      "bytes": 3946,
+      "kind": "replay_or_manifest"
+    },
+    {
+      "id": "NO-RETURN",
+      "repository": "https://github.com/Bropdrop/AI-Discovery",
+      "commit": "43839a9483616afb1669d38e4ee560f4f18e35bd",
+      "path": "studies/rule30-040/resistant-east/restart/NoReturn.lean",
+      "url": "https://github.com/Bropdrop/AI-Discovery/blob/43839a9483616afb1669d38e4ee560f4f18e35bd/studies/rule30-040/resistant-east/restart/NoReturn.lean",
+      "sha256": "48dccc562b698ece7b53cbaf295bd1f9a9a285bc0b2d46b93c35d75b78e12b09",
+      "bytes": 2185,
+      "kind": "lean_source"
+    },
+    {
+      "id": "OBSERVER",
+      "repository": "https://github.com/Bropdrop/AI-Discovery",
+      "commit": "43839a9483616afb1669d38e4ee560f4f18e35bd",
+      "path": "studies/rule30-040/empty-parity/RestrictedObserver.lean",
+      "url": "https://github.com/Bropdrop/AI-Discovery/blob/43839a9483616afb1669d38e4ee560f4f18e35bd/studies/rule30-040/empty-parity/RestrictedObserver.lean",
+      "sha256": "5c2459ab2f68979fe6f672b239e8e8b17046d4c900759ddb0e728bf7edeedd92",
+      "bytes": 3646,
+      "kind": "lean_source"
+    },
+    {
+      "id": "ORIGIN",
+      "repository": "https://github.com/Bropdrop/AI-Discovery",
+      "commit": "43839a9483616afb1669d38e4ee560f4f18e35bd",
+      "path": "studies/rule30-040/original-west/Origin.lean",
+      "url": "https://github.com/Bropdrop/AI-Discovery/blob/43839a9483616afb1669d38e4ee560f4f18e35bd/studies/rule30-040/original-west/Origin.lean",
+      "sha256": "be38d3d6b48c4a0a401ebc7a3e5751aa118ae7f183d5d8959df2775c9fa49fd7",
+      "bytes": 2069,
+      "kind": "lean_source"
+    },
+    {
+      "id": "ORIGINAL-GAP",
+      "repository": "https://github.com/Bropdrop/AI-Discovery",
+      "commit": "43839a9483616afb1669d38e4ee560f4f18e35bd",
+      "path": "studies/rule30-040/original-west/Gap.lean",
+      "url": "https://github.com/Bropdrop/AI-Discovery/blob/43839a9483616afb1669d38e4ee560f4f18e35bd/studies/rule30-040/original-west/Gap.lean",
+      "sha256": "0868ece03bb02ca536f7534e557a9e82ff187370b940d46024601f3f863d4a8d",
+      "bytes": 5681,
+      "kind": "lean_source"
+    },
+    {
+      "id": "ORIGINAL-MIXED",
+      "repository": "https://github.com/Bropdrop/AI-Discovery",
+      "commit": "43839a9483616afb1669d38e4ee560f4f18e35bd",
+      "path": "studies/rule30-040/original-west/Mixed.lean",
+      "url": "https://github.com/Bropdrop/AI-Discovery/blob/43839a9483616afb1669d38e4ee560f4f18e35bd/studies/rule30-040/original-west/Mixed.lean",
+      "sha256": "8efe5bb31d63ea222ab7c89f7a0005c3dbe9d90946aa74d25024a164bffded75",
+      "bytes": 3269,
+      "kind": "lean_source"
+    },
+    {
+      "id": "ORIGINAL-STRIPES",
+      "repository": "https://github.com/Bropdrop/AI-Discovery",
+      "commit": "43839a9483616afb1669d38e4ee560f4f18e35bd",
+      "path": "studies/rule30-040/original-west/Stripes.lean",
+      "url": "https://github.com/Bropdrop/AI-Discovery/blob/43839a9483616afb1669d38e4ee560f4f18e35bd/studies/rule30-040/original-west/Stripes.lean",
+      "sha256": "2d31e2a6537d64a7070c4f1a37a166372896438014bc2dccd3d2739aa732bef3",
+      "bytes": 9521,
+      "kind": "lean_source"
+    },
+    {
+      "id": "ORIGINAL-WEST",
+      "repository": "https://github.com/Bropdrop/AI-Discovery",
+      "commit": "43839a9483616afb1669d38e4ee560f4f18e35bd",
+      "path": "studies/rule30-040/original-west/README.md",
+      "url": "https://github.com/Bropdrop/AI-Discovery/blob/43839a9483616afb1669d38e4ee560f4f18e35bd/studies/rule30-040/original-west/README.md",
+      "sha256": "ca2e1d87cfce9ca02e7c255184106d752ccafa0062a79c7d391a36b523ed8884",
+      "bytes": 9564,
+      "kind": "prose"
+    },
+    {
+      "id": "OVERLAP",
+      "repository": "https://github.com/Bropdrop/AI-Discovery",
+      "commit": "43839a9483616afb1669d38e4ee560f4f18e35bd",
+      "path": "studies/rule30-040/overlap/JointTiming.lean",
+      "url": "https://github.com/Bropdrop/AI-Discovery/blob/43839a9483616afb1669d38e4ee560f4f18e35bd/studies/rule30-040/overlap/JointTiming.lean",
+      "sha256": "a2ebc16a41f7fdc7d160139e8c75ea55aae73d1eeea26138e9d1cbd1162a6f24",
+      "bytes": 5182,
+      "kind": "lean_source"
+    },
+    {
+      "id": "PARITY",
+      "repository": "https://github.com/Bropdrop/AI-Discovery",
+      "commit": "43839a9483616afb1669d38e4ee560f4f18e35bd",
+      "path": "studies/rule30-040/empty-parity/EmptyWindows.lean",
+      "url": "https://github.com/Bropdrop/AI-Discovery/blob/43839a9483616afb1669d38e4ee560f4f18e35bd/studies/rule30-040/empty-parity/EmptyWindows.lean",
+      "sha256": "552231ba80e3eac56f45c08083edbc04725417af394def9726d2541fc67f04f4",
+      "bytes": 5483,
+      "kind": "lean_source"
+    },
+    {
+      "id": "PARSING",
+      "repository": "https://github.com/Bropdrop/AI-Discovery",
+      "commit": "06816bd9b125a8a29c1d00a6f696f4286b43d839",
+      "path": "studies/rule30-041-support/CyclicParsing.lean",
+      "url": "https://github.com/Bropdrop/AI-Discovery/blob/06816bd9b125a8a29c1d00a6f696f4286b43d839/studies/rule30-041-support/CyclicParsing.lean",
+      "sha256": "7f78665c284f2ab52072a75eb7729cf06d0affdbfc0ae0d66fe58276992fdda1",
+      "bytes": 5786,
+      "kind": "lean_source"
+    },
+    {
+      "id": "PATCH",
+      "repository": "https://github.com/Bropdrop/AI-Discovery",
+      "commit": "43839a9483616afb1669d38e4ee560f4f18e35bd",
+      "path": "studies/rule30-040/western-checkerboard/Patch.lean",
+      "url": "https://github.com/Bropdrop/AI-Discovery/blob/43839a9483616afb1669d38e4ee560f4f18e35bd/studies/rule30-040/western-checkerboard/Patch.lean",
+      "sha256": "0d4dbe5e741a78944d924b81613c0fc10c99c2e1fa8c56588dba93c93bacc6d2",
+      "bytes": 5583,
+      "kind": "lean_source"
+    },
+    {
+      "id": "PATCH-CONTROLS",
+      "repository": "https://github.com/Bropdrop/AI-Discovery",
+      "commit": "43839a9483616afb1669d38e4ee560f4f18e35bd",
+      "path": "studies/rule30-040/western-checkerboard/Controls.lean",
+      "url": "https://github.com/Bropdrop/AI-Discovery/blob/43839a9483616afb1669d38e4ee560f4f18e35bd/studies/rule30-040/western-checkerboard/Controls.lean",
+      "sha256": "c4ce0d7b33613411add92832960f43b5e4cfa8ba99180bc304fe6bab437fa0ce",
+      "bytes": 2330,
+      "kind": "lean_source"
+    },
+    {
+      "id": "PATCH-LOG",
+      "repository": "https://github.com/Bropdrop/AI-Discovery",
+      "commit": "43839a9483616afb1669d38e4ee560f4f18e35bd",
+      "path": "studies/rule30-040/western-checkerboard/evidence/official-c8d7315.log",
+      "url": "https://github.com/Bropdrop/AI-Discovery/blob/43839a9483616afb1669d38e4ee560f4f18e35bd/studies/rule30-040/western-checkerboard/evidence/official-c8d7315.log",
+      "sha256": "2089c1b20ca8c438030e27f7f74ee989077320e591e10833adf3e70c8200d009",
+      "bytes": 4364,
+      "kind": "evidence_log"
+    },
+    {
+      "id": "PATCH-MANIFEST",
+      "repository": "https://github.com/Bropdrop/AI-Discovery",
+      "commit": "43839a9483616afb1669d38e4ee560f4f18e35bd",
+      "path": "studies/rule30-040/western-checkerboard/SHA256SUMS",
+      "url": "https://github.com/Bropdrop/AI-Discovery/blob/43839a9483616afb1669d38e4ee560f4f18e35bd/studies/rule30-040/western-checkerboard/SHA256SUMS",
+      "sha256": "f7fb860dc56a5c683a7d7321e6a3dc1b4e612bdb135d8e00235c6c2ac727d1f1",
+      "bytes": 501,
+      "kind": "replay_or_manifest"
+    },
+    {
+      "id": "PATCH-README",
+      "repository": "https://github.com/Bropdrop/AI-Discovery",
+      "commit": "43839a9483616afb1669d38e4ee560f4f18e35bd",
+      "path": "studies/rule30-040/western-checkerboard/README.md",
+      "url": "https://github.com/Bropdrop/AI-Discovery/blob/43839a9483616afb1669d38e4ee560f4f18e35bd/studies/rule30-040/western-checkerboard/README.md",
+      "sha256": "35d72303bab8d70cbc6cb856c39cc322f1372545725dade874f3adcb3948b031",
+      "bytes": 4655,
+      "kind": "prose"
+    },
+    {
+      "id": "PATCH-REPLAY",
+      "repository": "https://github.com/Bropdrop/AI-Discovery",
+      "commit": "43839a9483616afb1669d38e4ee560f4f18e35bd",
+      "path": "studies/rule30-040/western-checkerboard/replay.sh",
+      "url": "https://github.com/Bropdrop/AI-Discovery/blob/43839a9483616afb1669d38e4ee560f4f18e35bd/studies/rule30-040/western-checkerboard/replay.sh",
+      "sha256": "24ceb1ff2843e2c2d5a8f482d76d8200499203f7296b99227c76a1eb92e08594",
+      "bytes": 2315,
+      "kind": "replay_or_manifest"
+    },
+    {
+      "id": "PRIOR-GATE",
+      "repository": "https://github.com/Bropdrop/AI-Discovery",
+      "commit": "43839a9483616afb1669d38e4ee560f4f18e35bd",
+      "path": "studies/rule30-040/original-west/PriorGate.lean",
+      "url": "https://github.com/Bropdrop/AI-Discovery/blob/43839a9483616afb1669d38e4ee560f4f18e35bd/studies/rule30-040/original-west/PriorGate.lean",
+      "sha256": "3c4c43fb068fb6a6b385b259728f51c81565d2acfe920341afa15cd8cbe15c2a",
+      "bytes": 642,
+      "kind": "lean_source"
+    },
+    {
+      "id": "PULSE-ORDER",
+      "repository": "https://github.com/Bropdrop/AI-Discovery",
+      "commit": "43839a9483616afb1669d38e4ee560f4f18e35bd",
+      "path": "studies/rule30-040/resistant-east/restart/PulseOrder.lean",
+      "url": "https://github.com/Bropdrop/AI-Discovery/blob/43839a9483616afb1669d38e4ee560f4f18e35bd/studies/rule30-040/resistant-east/restart/PulseOrder.lean",
+      "sha256": "26e80e51f6b97f7521bcd951c079e95c7fd9f0c81be50fb5ba64bea91c4cc3b3",
+      "bytes": 4440,
+      "kind": "lean_source"
+    },
+    {
+      "id": "QUAL",
+      "repository": "https://github.com/Bropdrop/AI-Discovery",
+      "commit": "06816bd9b125a8a29c1d00a6f696f4286b43d839",
+      "path": "studies/rule30-041-support/evidence/qualification.json",
+      "url": "https://github.com/Bropdrop/AI-Discovery/blob/06816bd9b125a8a29c1d00a6f696f4286b43d839/studies/rule30-041-support/evidence/qualification.json",
+      "sha256": "074c38bec35cba1448fb36e1110c71c879bd0311e84ed14ce7ef7b98338ba48b",
+      "bytes": 1731,
+      "kind": "evidence_json"
+    },
+    {
+      "id": "RANKED",
+      "repository": "https://github.com/WolframInstitute/Rule30PrizeKit",
+      "commit": "c8d7315957ec96a071e047e0a793c3cdb93acd54",
+      "path": "lean/Ruliology/CellularAutomata/Rule30RankedWords.lean",
+      "url": "https://github.com/WolframInstitute/Rule30PrizeKit/blob/c8d7315957ec96a071e047e0a793c3cdb93acd54/lean/Ruliology/CellularAutomata/Rule30RankedWords.lean",
+      "sha256": "a52c7cfae710083c41b1d1dbad437821822bacd344e00f10fc7588ae8639313a",
+      "bytes": 7175,
+      "kind": "lean_source"
+    },
+    {
+      "id": "RAY",
+      "repository": "https://github.com/Bropdrop/AI-Discovery",
+      "commit": "43839a9483616afb1669d38e4ee560f4f18e35bd",
+      "path": "studies/rule30-040/checkerboard-growth/Ray.lean",
+      "url": "https://github.com/Bropdrop/AI-Discovery/blob/43839a9483616afb1669d38e4ee560f4f18e35bd/studies/rule30-040/checkerboard-growth/Ray.lean",
+      "sha256": "6945fae79783d88e8f6381b1b9bf492d7d34e8fa21873e46834a063182e110f3",
+      "bytes": 2781,
+      "kind": "lean_source"
+    },
+    {
+      "id": "REALIZATION",
+      "repository": "https://github.com/WolframInstitute/Rule30PrizeKit",
+      "commit": "c8d7315957ec96a071e047e0a793c3cdb93acd54",
+      "path": "lean/Ruliology/CellularAutomata/Rule30Realization.lean",
+      "url": "https://github.com/WolframInstitute/Rule30PrizeKit/blob/c8d7315957ec96a071e047e0a793c3cdb93acd54/lean/Ruliology/CellularAutomata/Rule30Realization.lean",
+      "sha256": "da6444504fc3d9789ccdae0f042f63e980b6f0de1ce23958d5387e6d4999eac5",
+      "bytes": 21971,
+      "kind": "lean_source"
+    },
+    {
+      "id": "RECURRENCE",
+      "repository": "https://github.com/Bropdrop/AI-Discovery",
+      "commit": "43839a9483616afb1669d38e4ee560f4f18e35bd",
+      "path": "studies/rule30-040/recurrence/WhitePhaseParity.lean",
+      "url": "https://github.com/Bropdrop/AI-Discovery/blob/43839a9483616afb1669d38e4ee560f4f18e35bd/studies/rule30-040/recurrence/WhitePhaseParity.lean",
+      "sha256": "050782b1c8a027a94eb4a554c389edfc5070879f4288a29246a94110a168564f",
+      "bytes": 4843,
+      "kind": "lean_source"
+    },
+    {
+      "id": "RESERVOIR",
+      "repository": "https://github.com/Bropdrop/AI-Discovery",
+      "commit": "43839a9483616afb1669d38e4ee560f4f18e35bd",
+      "path": "studies/rule30-040/checkerboard-growth/Reservoir.lean",
+      "url": "https://github.com/Bropdrop/AI-Discovery/blob/43839a9483616afb1669d38e4ee560f4f18e35bd/studies/rule30-040/checkerboard-growth/Reservoir.lean",
+      "sha256": "40be5eb6db6007eead824528d076e904607de456089bd204f72279b530362a65",
+      "bytes": 11413,
+      "kind": "lean_source"
+    },
+    {
+      "id": "RESISTANT",
+      "repository": "https://github.com/Bropdrop/AI-Discovery",
+      "commit": "43839a9483616afb1669d38e4ee560f4f18e35bd",
+      "path": "studies/rule30-040/resistant-east/README.md",
+      "url": "https://github.com/Bropdrop/AI-Discovery/blob/43839a9483616afb1669d38e4ee560f4f18e35bd/studies/rule30-040/resistant-east/README.md",
+      "sha256": "dafaada381949d5c92a289e32d8054363418b300c137b7e69ac344fedc31109f",
+      "bytes": 16374,
+      "kind": "prose"
+    },
+    {
+      "id": "RETURN-FRONT",
+      "repository": "https://github.com/Bropdrop/AI-Discovery",
+      "commit": "43839a9483616afb1669d38e4ee560f4f18e35bd",
+      "path": "studies/rule30-040/empty-parity/ReturnFront.lean",
+      "url": "https://github.com/Bropdrop/AI-Discovery/blob/43839a9483616afb1669d38e4ee560f4f18e35bd/studies/rule30-040/empty-parity/ReturnFront.lean",
+      "sha256": "0afdd0ab3450c93246cfa3e9a8d7fd14043377affbe5f047fca8d6b1cb09e893",
+      "bytes": 7785,
+      "kind": "lean_source"
+    },
+    {
+      "id": "SHORT",
+      "repository": "https://github.com/Bropdrop/AI-Discovery",
+      "commit": "43839a9483616afb1669d38e4ee560f4f18e35bd",
+      "path": "studies/rule30-040/original-west/ShortReturn.lean",
+      "url": "https://github.com/Bropdrop/AI-Discovery/blob/43839a9483616afb1669d38e4ee560f4f18e35bd/studies/rule30-040/original-west/ShortReturn.lean",
+      "sha256": "01a0ada2d495ba5b7aa90e775f0a2021248349ad6db6aab1f300a05da5c50cd5",
+      "bytes": 3102,
+      "kind": "lean_source"
+    },
+    {
+      "id": "SQUARE",
+      "repository": "https://github.com/Bropdrop/AI-Discovery",
+      "commit": "43839a9483616afb1669d38e4ee560f4f18e35bd",
+      "path": "studies/rule30-040/recurrence/AlternatingSquare.lean",
+      "url": "https://github.com/Bropdrop/AI-Discovery/blob/43839a9483616afb1669d38e4ee560f4f18e35bd/studies/rule30-040/recurrence/AlternatingSquare.lean",
+      "sha256": "e08fac8bf32a3b83454c060516754599b4331f34bddff4dad2e28466b98de88b",
+      "bytes": 3854,
+      "kind": "lean_source"
+    },
+    {
+      "id": "SUPPORT",
+      "repository": "https://github.com/Bropdrop/AI-Discovery",
+      "commit": "06816bd9b125a8a29c1d00a6f696f4286b43d839",
+      "path": "studies/rule30-041-support/README.md",
+      "url": "https://github.com/Bropdrop/AI-Discovery/blob/06816bd9b125a8a29c1d00a6f696f4286b43d839/studies/rule30-041-support/README.md",
+      "sha256": "5e284eb9b9f605c5f4063c79cdf930028734af90e4fc5e0a80c6b06dc08b1aaa",
+      "bytes": 16529,
+      "kind": "prose"
+    },
+    {
+      "id": "SUPPORT-ASSEMBLED",
+      "repository": "https://github.com/Bropdrop/AI-Discovery",
+      "commit": "06816bd9b125a8a29c1d00a6f696f4286b43d839",
+      "path": "studies/rule30-041-support/submission/Rule30Submission.lean",
+      "url": "https://github.com/Bropdrop/AI-Discovery/blob/06816bd9b125a8a29c1d00a6f696f4286b43d839/studies/rule30-041-support/submission/Rule30Submission.lean",
+      "sha256": "62a0ae0fcb66100fd39c90ab925896f124b3b71f9eef7141e75b467e4b3919b2",
+      "bytes": 7216126,
+      "kind": "lean_source"
+    },
+    {
+      "id": "SUPPORT-HEADLINES",
+      "repository": "https://github.com/Bropdrop/AI-Discovery",
+      "commit": "06816bd9b125a8a29c1d00a6f696f4286b43d839",
+      "path": "studies/rule30-041-support/headlines.txt",
+      "url": "https://github.com/Bropdrop/AI-Discovery/blob/06816bd9b125a8a29c1d00a6f696f4286b43d839/studies/rule30-041-support/headlines.txt",
+      "sha256": "8c87da9f78e66d00962249fe4fb623dc0e414aa95d78e6da0be182eb95c49db6",
+      "bytes": 854,
+      "kind": "replay_or_manifest"
+    },
+    {
+      "id": "SUPPORT-MANIFEST",
+      "repository": "https://github.com/Bropdrop/AI-Discovery",
+      "commit": "06816bd9b125a8a29c1d00a6f696f4286b43d839",
+      "path": "studies/rule30-041-support/SHA256SUMS",
+      "url": "https://github.com/Bropdrop/AI-Discovery/blob/06816bd9b125a8a29c1d00a6f696f4286b43d839/studies/rule30-041-support/SHA256SUMS",
+      "sha256": "f1ed88092e7d7b9cd8e1b3fe2d1db39d849fef121819bbbb5e49b552498a4350",
+      "bytes": 7156,
+      "kind": "replay_or_manifest"
+    },
+    {
+      "id": "SUPPORT-REPLAY",
+      "repository": "https://github.com/Bropdrop/AI-Discovery",
+      "commit": "06816bd9b125a8a29c1d00a6f696f4286b43d839",
+      "path": "studies/rule30-041-support/replay.sh",
+      "url": "https://github.com/Bropdrop/AI-Discovery/blob/06816bd9b125a8a29c1d00a6f696f4286b43d839/studies/rule30-041-support/replay.sh",
+      "sha256": "2105039da69a6445d61afc57ad887e230fa9ae3b47c63d861ce6ccfa5184ac32",
+      "bytes": 2879,
+      "kind": "replay_or_manifest"
+    },
+    {
+      "id": "TORUS",
+      "repository": "https://github.com/Bropdrop/AI-Discovery",
+      "commit": "43839a9483616afb1669d38e4ee560f4f18e35bd",
+      "path": "studies/rule30-040/recurrence/PeriodTenControl.lean",
+      "url": "https://github.com/Bropdrop/AI-Discovery/blob/43839a9483616afb1669d38e4ee560f4f18e35bd/studies/rule30-040/recurrence/PeriodTenControl.lean",
+      "sha256": "8b63ea763b4551415b8c376a4b32cfeea7435b9674819b75fdbf6acd637d11af",
+      "bytes": 3768,
+      "kind": "lean_source"
+    },
+    {
+      "id": "TRANSPLANT",
+      "repository": "https://github.com/Bropdrop/AI-Discovery",
+      "commit": "43839a9483616afb1669d38e4ee560f4f18e35bd",
+      "path": "studies/rule30-040/checkerboard-growth/Transplant.lean",
+      "url": "https://github.com/Bropdrop/AI-Discovery/blob/43839a9483616afb1669d38e4ee560f4f18e35bd/studies/rule30-040/checkerboard-growth/Transplant.lean",
+      "sha256": "7af018724fb6b2b222ba0ef46c1327cd80aeb22072a3b47bb59350f4a426891c",
+      "bytes": 2703,
+      "kind": "lean_source"
+    },
+    {
+      "id": "WALL",
+      "repository": "https://github.com/Bropdrop/AI-Discovery",
+      "commit": "43839a9483616afb1669d38e4ee560f4f18e35bd",
+      "path": "studies/rule30-040/checkerboard-growth/Wall.lean",
+      "url": "https://github.com/Bropdrop/AI-Discovery/blob/43839a9483616afb1669d38e4ee560f4f18e35bd/studies/rule30-040/checkerboard-growth/Wall.lean",
+      "sha256": "ff1a5a52b926abb0d5ef53f1ce6ef6fa1837ed32b7584934db06aca98686259c",
+      "bytes": 2454,
+      "kind": "lean_source"
+    },
+    {
+      "id": "WEST-CONTROL",
+      "repository": "https://github.com/Bropdrop/AI-Discovery",
+      "commit": "06816bd9b125a8a29c1d00a6f696f4286b43d839",
+      "path": "studies/rule30-041-support/evidence/western-deadline-control.json",
+      "url": "https://github.com/Bropdrop/AI-Discovery/blob/06816bd9b125a8a29c1d00a6f696f4286b43d839/studies/rule30-041-support/evidence/western-deadline-control.json",
+      "sha256": "fb738aa9ff06ecf392f00a3633e821f31716c1a48840c6bcd99f62b3e9882fd4",
+      "bytes": 527,
+      "kind": "evidence_json"
+    },
+    {
+      "id": "WEST-CONTROL-CHECKER",
+      "repository": "https://github.com/Bropdrop/AI-Discovery",
+      "commit": "06816bd9b125a8a29c1d00a6f696f4286b43d839",
+      "path": "studies/rule30-041-support/western_deadline_control.py",
+      "url": "https://github.com/Bropdrop/AI-Discovery/blob/06816bd9b125a8a29c1d00a6f696f4286b43d839/studies/rule30-041-support/western_deadline_control.py",
+      "sha256": "aa95ad89fffcb70e9499f459b6d1a102b3737495e737b26d6d30b30a4a61018d",
+      "bytes": 1681,
+      "kind": "replay_or_manifest"
+    },
+    {
+      "id": "WESTERN",
+      "repository": "https://github.com/Bropdrop/AI-Discovery",
+      "commit": "06816bd9b125a8a29c1d00a6f696f4286b43d839",
+      "path": "studies/rule30-041-support/WesternBirth.lean",
+      "url": "https://github.com/Bropdrop/AI-Discovery/blob/06816bd9b125a8a29c1d00a6f696f4286b43d839/studies/rule30-041-support/WesternBirth.lean",
+      "sha256": "6d68284c6dc2b3c93c3cb9f73b59b91f92f86ddad5dd844c1dba797de08cd00e",
+      "bytes": 4525,
+      "kind": "lean_source"
+    },
+    {
+      "id": "WHITE17-RUNS",
+      "repository": "https://github.com/WolframInstitute/Rule30PrizeKit",
+      "commit": "c8d7315957ec96a071e047e0a793c3cdb93acd54",
+      "path": "lean/Ruliology/CellularAutomata/Rule30White17Runs.lean",
+      "url": "https://github.com/WolframInstitute/Rule30PrizeKit/blob/c8d7315957ec96a071e047e0a793c3cdb93acd54/lean/Ruliology/CellularAutomata/Rule30White17Runs.lean",
+      "sha256": "6cf09e488209211c122482625da1fb2173e7a0dbd07af4badf9f9d9f49244ace",
+      "bytes": 12060,
+      "kind": "lean_source"
+    }
+  ]
+}
