@@ -1,0 +1,14 @@
+RULE30-037 public dependency
+Source 42933414a4ec144a03dc18534485b5c474ce5123; preservation 5800aa84c9951c171008a14bc9664fa5a0970548.
+The official qualifications are the published RULE30-037 transcripts. The same source was separately compiled as R037 on each pinned checkout for the next study.
+current: kit 6289b3b984d26df4885564eced98164cad388bd2; published transcript SHA-256 8e5498d067563e5077eb994395a3ceea3495adc3bed93d01c60db4dd281098e2.
+84d99870610330014fc18575e31a8ead6f6936e6940a486e322dc9f7565d2af5  R037.lean
+0eef75f879cedc199e4d1c740c3d1a55c58bb85249bec14fff59c246b3ff6cd3  R037.olean
+independent: kit 5fb591588cfa869bfdc47946799b5ddd70a903d1; published transcript SHA-256 be167b128e59492ef4b94f2e0979466a0dc3224b5d72bb880d7320d4563122c8.
+84d99870610330014fc18575e31a8ead6f6936e6940a486e322dc9f7565d2af5  R037.lean
+0eef75f879cedc199e4d1c740c3d1a55c58bb85249bec14fff59c246b3ff6cd3  R037.olean
+Return directly imports the separately archived UniformFive from RULE30-035 threshold. The complete 037 aggregate does not contain this separate module.
+current: 8 UniformFive claims in the archived threshold check, transcript SHA-256 261ebe1482d41127afdfc48dff1d0003fcc167a86fadc75c36d9b4d9b7014ac2.
+independent: 8 UniformFive claims in the archived threshold check, transcript SHA-256 6de5d93bced9ed2a161ebc12625b03cfc77f99bca733779ff9890f7940174563.
+01ec039d2422978d89b296778ffb95495158fa2a4988b21b9e0b407e4032ef2b  UniformFive.lean
+5619f2ddb3f54eca4c8338d8dfdbe16bf1027829ab387f2c9dca5f98a9e9e36e  UniformFive.olean

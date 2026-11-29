@@ -1,0 +1,96 @@
+R017.lean: OK
+R017.olean: OK
+R018.lean: OK
+R018.olean: OK
+R019.lean: OK
+R019.olean: OK
+PeriodEcho.lean: OK
+PeriodEcho.olean: OK
+Diamond.lean: OK
+Diamond.olean: OK
+Pivot.lean: OK
+Pivot.olean: OK
+R026.lean: OK
+R026.olean: OK
+R027.lean: OK
+R027.olean: OK
+R028.lean: OK
+R028.olean: OK
+R029.lean: OK
+R029.olean: OK
+R030.lean: OK
+R030.olean: OK
+R031.lean: OK
+R031.olean: OK
+R031Fork.lean: OK
+R031Fork.olean: OK
+R032.lean: OK
+R032.olean: OK
+R033.lean: OK
+R033.olean: OK
+R034.lean: OK
+R034.olean: OK
+R035.lean: OK
+R035.olean: OK
+R036.lean: OK
+R036.olean: OK
+R037.lean: OK
+R037.olean: OK
+UniformFive.lean: OK
+UniformFive.olean: OK
+R038Inverse.ir: OK
+R038Inverse.ir.sig: OK
+R038Inverse.lean: OK
+R038Inverse.olean: OK
+R038Inverse.olean.private: OK
+R038Inverse.olean.server: OK
+R037.lean: OK
+UniformFive.lean: OK
+Official kit 5fb591588cfa869bfdc47946799b5ddd70a903d1
+Module order Fiber Nine Pulse Suffix Ray Return RingGlue RingWindow Sparse West VacuumCount PulseRelay RingLift WestControl ReturnCount PulseMass VacuumControl
+5779d15c4acb0a44606c0ce843e9875f69f6cc185254d41e0616bf81e1ffee8d Fiber.lean
+b314c477845012e47cdeffd311135cdb085513d3f4f2f640744960076182480d Nine.lean
+3676b875f89e8b77117e0865532f67dbe40cd1d7eb5b96c9ca0ce1213ce77222 Pulse.lean
+9e8c7b401a08e8c9daf8c5e7d40649b522fb5e471142db6560170ebb93f934ec Suffix.lean
+958c6131abf2de5da6ab1c5c87febf99573381f4b74dcdb528ae040344d7cc39 Ray.lean
+5d1ebb4d797288ab920be201b70d2601f3a292ce7aaefd65a637915c953b6c1a Return.lean
+25da804b01a27120ec92ba8a12ff1f0c44ce9b4e4beaa4244a06c36ff66685c3 RingGlue.lean
+35bc74e6d2bc76bcd21625a9bbfdfff36b8601d3c24659073d6e02ed96b446bc RingWindow.lean
+0474c03b8c0cf1231ad2a1fbe8d5ff53739197f9cd7a9675e3ac8778827675da Sparse.lean
+3862989d2027859d4ded1d7d27107d54537111edaeee644a77b76a044ebe5a38 West.lean
+d83f6ea568012d520dce51c22a9edfd781af623545bfd34d85d85dcd1690ea6f VacuumCount.lean
+0f5eda12ee14c18ca22eb1e5bdeb8e02334a7399da06c610b6cea379f9079a12 PulseRelay.lean
+70eee7e4ac4b4c3181c7d4ad862019787d7a3231a140c49098a3349c0142370c RingLift.lean
+8b49dc939876eeeab860676e2ac113fc22c4446fe8555f6634d88ec8058dd918 WestControl.lean
+ddc403bbac6b2191d671148f89f400b52413aa693d207dd92c25cc283d9fe817 ReturnCount.lean
+2760e19416e227938a83da24d13ba0555dc263a047621acc19783f6169b1cf53 PulseMass.lean
+669d130383ee36555c8b03514cc34133fe29c6211de5fc02938f1528404fad2a VacuumControl.lean
+Generic counting proofs included in full replay; official headlines use the concrete Rule 30 instances.
+Build completed successfully (1847 jobs).
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+9ace4f8bf8427779753d7db08333fe23c5fdb5966ba7a9768e45969075964578  Rule30Submission.lean
+/workspace/replay-rule30/Check.lean:124:17: warning: `Lean.Environment.replay` has been deprecated: Use `Lean.Kernel.Environment.replay` instead
+
+Note: The updated constant has a different type:
+  Std.HashMap Name ConstantInfo → Kernel.Environment → IO Kernel.Environment
+instead of
+  Std.HashMap Name ConstantInfo → Environment → IO Environment
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.replay` to `Kernel.Environment.replay x`).
+{"claim":"partial","declared":[{"kind":"theorem","name":"Rule30Submission.BlackPulse.bounded","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.BlackPulse.captured","standardAxioms":true},{"kind":"def","name":"Rule30Submission.BlackPulse.clip","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.BlackPulse.countdown","standardAxioms":true},{"kind":"def","name":"Rule30Submission.BlackPulse.decode","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.BlackPulse.decode_row","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.BlackPulse.finite_exception","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.BlackPulse.fork_exception","standardAxioms":true},{"kind":"def","name":"Rule30Submission.BlackPulse.fromVoid","standardAxioms":true},{"kind":"def","name":"Rule30Submission.BlackPulse.latency","standardAxioms":true},{"kind":"def","name":"Rule30Submission.BlackPulse.radius","standardAxioms":true},{"kind":"def","name":"Rule30Submission.Fiber.Binary","standardAxioms":true},{"kind":"def","name":"Rule30Submission.Fiber.Counts","standardAxioms":true},{"kind":"def","name":"Rule30Submission.Fiber.Unique","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.Fiber.grouped","standardAxioms":true},{"kind":"def","name":"Rule30Submission.NineWhite.bits","standardAxioms":true},{"kind":"def","name":"Rule30Submission.NineWhite.initial","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.NineWhite.support","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.NineWhite.two_nines","standardAxioms":true},{"kind":"def","name":"Rule30Submission.PulseMass.VacuumWord","standardAxioms":true},{"kind":"def","name":"Rule30Submission.PulseMass.allowed","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.PulseMass.arbitrary_accuracy","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.PulseMass.fraction","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.PulseMass.necessary","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.PulseRelay.anchored","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.PulseRelay.five","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.PulseRelay.relay","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.ReturnCount.actual","standardAxioms":true},{"kind":"def","name":"Rule30Submission.RigidRay.Copies","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.RigidRay.decode","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.RigidRay.finite_edge","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.RigidRay.previous","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.RigidRay.rule150_control","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.RigidRay.sampled_lock","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.RigidRay.spatial_period","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.RigidRay.unit_white","standardAxioms":true},{"kind":"def","name":"Rule30Submission.RigidRay.width","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.RigidRay.word_bound","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.RingGlue.glue","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.RingLift.lift","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.RingWindow.seam","standardAxioms":true},{"kind":"def","name":"Rule30Submission.RingWindow.width","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.Sparse.nearby_black","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.Sparse.sparse_mask","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.Sparse.two_gaps","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.VacuumControl.coherent","standardAxioms":true},{"kind":"def","name":"Rule30Submission.VacuumControl.word","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.VacuumCount.vacuum","standardAxioms":true},{"kind":"def","name":"Rule30Submission.VacuumTree.F","standardAxioms":true},{"kind":"def","name":"Rule30Submission.VacuumTree.G","standardAxioms":true},{"kind":"def","name":"Rule30Submission.VacuumTree.Row","standardAxioms":true},{"kind":"def","name":"Rule30Submission.VacuumTree.black","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.VacuumTree.closed","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.VacuumTree.forced_five","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.VacuumTree.iterF","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.VacuumTree.pairBound","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.VacuumTree.propagate_period","standardAxioms":true},{"kind":"def","name":"Rule30Submission.VacuumTree.white","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.WestControl.delayed","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.WestReturn.black_parent","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.WestReturn.coupled_faces","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.WestReturn.recurring","standardAxioms":true},{"kind":"def","name":"Rule30Submission.WordSuffix.Word","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.WordSuffix.count","standardAxioms":true},{"kind":"def","name":"Rule30Submission.WordSuffix.last","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.BlackPulse.clip.eq_1","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.Lock.finiteSeed.eq_1","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.NineWhite.initial.eq_1","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.PulseMass.allowed.congr_simp","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.PulseMass.allowed.eq_1","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.VacuumTree.F.eq_1","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.VacuumTree.black.eq_1","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.WordSuffix.last.congr_simp","standardAxioms":true},{"kind":"theorem","name":"Rule30Submission.WordSuffix.last.eq_1","standardAxioms":true}],"headlines":[{"axioms":["propext","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.NineWhite.support","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.NineWhite.two_nines","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Classical.choice","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.BlackPulse.countdown","ok":true,"problems":[],"typeMatches":true},{"axioms":[],"found":true,"kind":"theorem","name":"Rule30Submission.BlackPulse.bounded","ok":true,"problems":[],"typeMatches":true},{"axioms":[],"found":true,"kind":"theorem","name":"Rule30Submission.BlackPulse.captured","ok":true,"problems":[],"typeMatches":true},{"axioms":[],"found":true,"kind":"theorem","name":"Rule30Submission.BlackPulse.decode_row","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Classical.choice","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.BlackPulse.fork_exception","ok":true,"problems":[],"typeMatches":true},{"axioms":[],"found":true,"kind":"theorem","name":"Rule30Submission.BlackPulse.finite_exception","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Classical.choice","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.WordSuffix.count","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.RigidRay.previous","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.RigidRay.decode","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Classical.choice","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.RigidRay.word_bound","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext"],"found":true,"kind":"theorem","name":"Rule30Submission.RigidRay.unit_white","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Classical.choice","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.RigidRay.spatial_period","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Classical.choice","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.RigidRay.sampled_lock","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.RigidRay.finite_edge","ok":true,"problems":[],"typeMatches":true},{"axioms":[],"found":true,"kind":"theorem","name":"Rule30Submission.RigidRay.rule150_control","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Classical.choice","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.VacuumTree.closed","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Classical.choice","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.VacuumTree.pairBound","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.VacuumTree.iterF","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.VacuumTree.propagate_period","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Classical.choice","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.VacuumTree.forced_five","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Classical.choice","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.RingGlue.glue","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Classical.choice","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.RingWindow.seam","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Classical.choice","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.Sparse.two_gaps","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Classical.choice","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.Sparse.sparse_mask","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Classical.choice","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.Sparse.nearby_black","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.WestReturn.black_parent","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.WestReturn.coupled_faces","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Classical.choice","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.WestReturn.recurring","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Classical.choice","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.PulseRelay.five","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Classical.choice","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.PulseRelay.relay","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Classical.choice","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.PulseRelay.anchored","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Classical.choice","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.RingLift.lift","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Classical.choice","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.WestControl.delayed","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Classical.choice","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.ReturnCount.actual","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Classical.choice","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.PulseMass.fraction","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Classical.choice","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.PulseMass.necessary","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Classical.choice","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.PulseMass.arbitrary_accuracy","ok":true,"problems":[],"typeMatches":true},{"axioms":["propext","Classical.choice","Quot.sound"],"found":true,"kind":"theorem","name":"Rule30Submission.VacuumControl.coherent","ok":true,"problems":[],"typeMatches":true}],"importsStatements":true,"module":"Rule30Submission","newAxioms":[],"official":[],"reasons":[],"replay":{"constants":480,"ok":true},"verdict":"pass","verifiedTargets":[]}
+Standalone kernel replay passed.
+Audit.lean:124:17: warning: `Lean.Environment.replay` has been deprecated: Use `Lean.Kernel.Environment.replay` instead
+
+Note: The updated constant has a different type:
+  Std.HashMap Name ConstantInfo → Kernel.Environment → IO Kernel.Environment
+instead of
+  Std.HashMap Name ConstantInfo → Environment → IO Environment
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.replay` to `Kernel.Environment.replay x`).
+All 480 local declarations passed transitive axiom audit. Union: #[propext, Classical.choice, Quot.sound]
+env1 contains 69 distinct eight-site prefixes
+after1 contains 66 distinct eight-site prefixes
+env2 contains 38 distinct eight-site prefixes
+after2 contains 29 distinct eight-site prefixes
+Every surviving prefix reads 001 from west to east.
+The nine-white control instead reads 010 at age 21.

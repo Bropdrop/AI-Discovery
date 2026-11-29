@@ -1,0 +1,11 @@
+current: official kit 6289b3b984d26df4885564eced98164cad388bd2, 2026-11-29T16:26:46Z .. 2026-11-29T16:28:06Z, exit 0, transcript SHA-256 8be2ffd658b535d6fd7225eca48817706ffb9648355560404f3525a4d644628a
+independent: official kit 5fb591588cfa869bfdc47946799b5ddd70a903d1, 2026-11-29T16:26:46Z .. 2026-11-29T16:28:06Z, exit 0, transcript SHA-256 e16b073058cba62c603e41bf93911c6ffff4db422a528667547cb524cf138504
+All 17 theorem sources match the frozen originals and their per-module hashes in both transcripts.
+Assembled submission SHA-256 9ace4f8bf8427779753d7db08333fe23c5fdb5966ba7a9768e45969075964578
+Both official partial checker JSON reports are identical.
+Both standalone kernel replays passed. Both transitive axiom audits covered all 480 local declarations.
+40 public theorem headlines accepted. The universe-polymorphic theorems Fiber.grouped and VacuumCount.vacuum remain declared and fully audited. The official checker allows monomorphic headlines and accepted the concrete applications ReturnCount.actual and PulseMass.fraction.
+The ternary seam bound is 3^k. The arbitrary-accuracy theorem takes k=5(z+6), requires m>=max(k,3^k) and r>=10m+11, and bounds the proportion of allowed words by 2^(-z).
+Independent controls in both runs reproduced state counts 69, 66, 38, 29 and terminal prefixes 001 for the ten-white test and 010 for the genuine nine-white control at age 21.
+Both pinned builds used the byte-identical SHA-256-checked upstream auxiliary source documented in official-dependency.txt. The upstream module was independently replayed by the standalone kernel on both pins.
+Standard axioms used: propext, Classical.choice, Quot.sound. Official verified prize targets: []. New axioms: [].

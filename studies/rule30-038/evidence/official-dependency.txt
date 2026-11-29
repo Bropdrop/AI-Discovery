@@ -1,0 +1,8 @@
+Ruliology.CellularAutomata.Rule30InverseSpatialPeriod
+Exact upstream revision 6289b3b984d26df4885564eced98164cad388bd2
+Upstream introduction b5b9dbd0aaf3dbb17881efeca40e0463adb9b7f7, WolframInstitute/Rule30PrizeKit pull request 388
+Source attribution “Contributed by Troy Lowry with OpenAI Codex.”
+Public source https://raw.githubusercontent.com/WolframInstitute/Rule30PrizeKit/6289b3b984d26df4885564eced98164cad388bd2/lean/Ruliology/CellularAutomata/Rule30InverseSpatialPeriod.lean
+Source SHA-256 c46f70991e83bc026f55d79f8c186c8988410c33e46eb00a62d33d1b4d03a056. Anonymous source retrieval matched the pinned Git blob byte for byte.
+The official checker pin 5fb591588cfa869bfdc47946799b5ddd70a903d1 predates this module. The study builds these exact upstream bytes as the flat Lean module R038Inverse on both pins. Its public declaration names are unchanged. The study assembly translates only the corresponding import. Each replay checks the hash, the separate module's kernel acceptance, and the new claims' transitive axioms.
+The upstream repository tree at the recorded revision contained no license, copying or notice file. GitHub's repository metadata reported no license. The source remains upstream. The preparation script reads the pinned Git blob or retrieves the SHA-256-checked public bytes for a fresh build.
