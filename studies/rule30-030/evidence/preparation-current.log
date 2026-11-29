@@ -1,0 +1,26 @@
+Preparing official kit 6289b3b984d26df4885564eced98164cad388bd2
+R017.lean: OK
+R017.olean: OK
+R018.lean: OK
+R018.olean: OK
+R019.lean: OK
+R019.olean: OK
+PeriodEcho.lean: OK
+PeriodEcho.olean: OK
+Diamond.lean: OK
+Diamond.olean: OK
+Pivot.lean: OK
+Pivot.olean: OK
+R026.lean: OK
+R026.olean: OK
+R027.lean: OK
+R027.olean: OK
+R028.lean: OK
+R028.olean: OK
+R026.lean: OK
+R027.lean: OK
+R028.lean: OK
+R029.lean: OK
+Build completed successfully (2017 jobs).
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+Baseline prepared at /tmp/r030-current

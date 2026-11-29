@@ -1,0 +1,9 @@
+RULE30-029 baseline b219a41fbcfbd980f53ea0ab3e328be4f6f4fa2a
+Preserved source tree 8cabaa6d18f551f9c3947f503d215160125a764b
+current official kit 6289b3b984d26df4885564eced98164cad388bd2
+7f6457dae09d19371db4153977ce2b7cf4552f035734a613b97bc8de746c25c1  R029.lean
+2395407a8d81011b3154169465abf157651cbdf3e70560de3cf84a926ac45d5a  R029.olean
+independent official kit 5fb591588cfa869bfdc47946799b5ddd70a903d1
+7f6457dae09d19371db4153977ce2b7cf4552f035734a613b97bc8de746c25c1  R029.lean
+2395407a8d81011b3154169465abf157651cbdf3e70560de3cf84a926ac45d5a  R029.olean
+Archived R029 replay checked 615 local declarations. Its published two replay logs were retrieved independently.
