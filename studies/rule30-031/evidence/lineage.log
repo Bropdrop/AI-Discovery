@@ -1,0 +1,117 @@
+R017.lean: OK
+R017.olean: OK
+R018.lean: OK
+R018.olean: OK
+R019.lean: OK
+R019.olean: OK
+PeriodEcho.lean: OK
+PeriodEcho.olean: OK
+Diamond.lean: OK
+Diamond.olean: OK
+Pivot.lean: OK
+Pivot.olean: OK
+R026.lean: OK
+R026.olean: OK
+R027.lean: OK
+R027.olean: OK
+R028.lean: OK
+R028.olean: OK
+R029.lean: OK
+R029.olean: OK
+R030.lean: OK
+R030.olean: OK
+Independent lineage replay with official kit 5fb591588cfa869bfdc47946799b5ddd70a903d1
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+R025.lean: OK
+R025.lean exact historical SHA-256 3dad2dfd672fbadb5a616b8c42dba5a930dd34959c897d76061bd676435589f3
+R025 official partial checker passed; 15 headlines; 187 replayed declarations
+R025 standalone kernel replay passed.
+Audit.lean:124:17: warning: `Lean.Environment.replay` has been deprecated: Use `Lean.Kernel.Environment.replay` instead
+
+Note: The updated constant has a different type:
+  Std.HashMap Name ConstantInfo → Kernel.Environment → IO Kernel.Environment
+instead of
+  Std.HashMap Name ConstantInfo → Environment → IO Environment
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.replay` to `Kernel.Environment.replay x`).
+R025: all 187 local declarations passed transitive axiom audit. Union: #[propext, Classical.choice, Quot.sound]
+R026.lean exact historical SHA-256 72e264e882c1eeeb291b1a29b7e427b7285d0bffb0748d08db68d4ac87d012a5
+R026 official partial checker passed; 89 headlines; 613 replayed declarations
+R026 standalone kernel replay passed.
+Audit.lean:124:17: warning: `Lean.Environment.replay` has been deprecated: Use `Lean.Kernel.Environment.replay` instead
+
+Note: The updated constant has a different type:
+  Std.HashMap Name ConstantInfo → Kernel.Environment → IO Kernel.Environment
+instead of
+  Std.HashMap Name ConstantInfo → Environment → IO Environment
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.replay` to `Kernel.Environment.replay x`).
+R026: all 613 local declarations passed transitive axiom audit. Union: #[propext, Classical.choice, Quot.sound]
+R027.lean exact historical SHA-256 a78995328a152079e4b5a28c05ca6b2b87a6a03fab9fd167003e9f9628f3685e
+R027 official partial checker passed; 68 headlines; 681 replayed declarations
+R027 standalone kernel replay passed.
+Audit.lean:124:17: warning: `Lean.Environment.replay` has been deprecated: Use `Lean.Kernel.Environment.replay` instead
+
+Note: The updated constant has a different type:
+  Std.HashMap Name ConstantInfo → Kernel.Environment → IO Kernel.Environment
+instead of
+  Std.HashMap Name ConstantInfo → Environment → IO Environment
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.replay` to `Kernel.Environment.replay x`).
+R027: all 681 local declarations passed transitive axiom audit. Union: #[propext, Classical.choice, Quot.sound]
+R028.lean exact historical SHA-256 ba6362b751b58923f160551837429ccfbca221a2862762ea9423919c26f21968
+R028 official partial checker passed; 73 headlines; 637 replayed declarations
+R028 standalone kernel replay passed.
+Audit.lean:124:17: warning: `Lean.Environment.replay` has been deprecated: Use `Lean.Kernel.Environment.replay` instead
+
+Note: The updated constant has a different type:
+  Std.HashMap Name ConstantInfo → Kernel.Environment → IO Kernel.Environment
+instead of
+  Std.HashMap Name ConstantInfo → Environment → IO Environment
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.replay` to `Kernel.Environment.replay x`).
+R028: all 637 local declarations passed transitive axiom audit. Union: #[propext, Classical.choice, Quot.sound]
+R029.lean exact historical SHA-256 7f6457dae09d19371db4153977ce2b7cf4552f035734a613b97bc8de746c25c1
+R029 official partial checker passed; 63 headlines; 615 replayed declarations
+R029 standalone kernel replay passed.
+Audit.lean:124:17: warning: `Lean.Environment.replay` has been deprecated: Use `Lean.Kernel.Environment.replay` instead
+
+Note: The updated constant has a different type:
+  Std.HashMap Name ConstantInfo → Kernel.Environment → IO Kernel.Environment
+instead of
+  Std.HashMap Name ConstantInfo → Environment → IO Environment
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.replay` to `Kernel.Environment.replay x`).
+R029: all 615 local declarations passed transitive axiom audit. Union: #[propext, Classical.choice, Quot.sound]
+R030.lean exact historical SHA-256 c5ca65310fb7773d072f592c4f0b82f3165b27baf0de083bb26e3c86ef9fb9ac
+R030 official partial checker passed; 68 headlines; 745 replayed declarations
+R030 standalone kernel replay passed.
+Audit.lean:124:17: warning: `Lean.Environment.replay` has been deprecated: Use `Lean.Kernel.Environment.replay` instead
+
+Note: The updated constant has a different type:
+  Std.HashMap Name ConstantInfo → Kernel.Environment → IO Kernel.Environment
+instead of
+  Std.HashMap Name ConstantInfo → Environment → IO Environment
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.replay` to `Kernel.Environment.replay x`).
+R030: all 745 local declarations passed transitive axiom audit. Union: #[propext, Classical.choice, Quot.sound]
+d=256 t=274 center=[0, 0] driven=[0, 1] parities=(0, 1)
+d=512 t=530 center=[0, 1] driven=[0, 0] parities=(1, 0)
+d=1280 t=1298 center=[1, 0, 1, 0, 1, 1] driven=[0, 1, 1, 0, 1, 0] parities=(0, 1)
+d=512 seam_terms=[0, 1] core_samples=[0, 0] seam=1 core=0
+d=1280 seam_terms=[0, 0] core_samples=[0, 1, 0, 1, 0, 0] seam=0 core=0
+width 512: ordered boundary (1, 0), recursive true-source core 0
+width 1280: ordered boundary (1, 0), recursive true-source core 0
+restart=530 decoded_row_matches=True next_bonds_match=True next_black_bonds=257
+restart=1298 decoded_row_matches=True next_bonds_match=True next_black_bonds=654
+width=5376 inner_start=5906 terminal_age=6162 genuine_bond_events=16464 outer_response=0
+width=4608 inner_start=5650 terminal_age=6162 genuine_bond_events=65603 outer_response=0
+width=3072 inner_start=5138 terminal_age=6162 genuine_bond_events=262716 outer_response=0
+p=8 D=3 d=24 weighted_black_bonds=11 physical_parity=1 sparse_parity=1
+p=8 D=9 d=72 weighted_black_bonds=14 physical_parity=0 sparse_parity=0
+p=256 D=3 d=768 weighted_black_bonds=5102 physical_parity=0 sparse_parity=0
+p=256 D=9 d=2304 weighted_black_bonds=5162 physical_parity=0 sparse_parity=0
+p=256 D=15 d=3840 weighted_black_bonds=4987 physical_parity=1 sparse_parity=1
+d=512 age=531 depth=21 site=510 adjacent=(1,1) emission=1
+d=1280 age=1299 depth=21 site=1278 adjacent=(1,1) emission=1
+All six exact historical modules and their direct controls replayed.
