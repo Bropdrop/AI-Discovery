@@ -205,17 +205,21 @@ The preserved RULE30-005 theorem `all_black_runs_suffice` already proves
 the full prize target from arbitrarily long black center runs. The new
 propagation route suggested during this investigation asks for spatial
 checkerboards before they reach the center. The useful occurrence target
-is: for every `N`, find `a,q,L` with
+is: for every `N >= 2`, find `a,q,L` with
 
 \[
-q\ge1,\qquad L\ge N+9q-1,\qquad
+q\ge1,\qquad L\ge N+7q,\qquad
 u(a,-2q-k)=[k\text{ is even}]\quad(0\le k<L).
 \]
 
-The checkerboard endpoint stays black for `L` ticks. The official
-`black_shield` theorem then gives black center readings from `a+9q`
-through `a+L`, namely `L-9q+1` readings. Thus width must exceed the travel
-cost. A checkerboard of the opposite phase is not sufficient for black
+The published [western patch proof](https://github.com/Bropdrop/AI-Discovery/blob/c8ada6749107e409606e3186b209a27cbf45bc2a/studies/rule30-040/western-checkerboard/Patch.lean)
+gives the sharper propagation bound used here. Each nine-tick advance
+loses nine cells on the western side and adds two on the eastern side,
+so the net width cost is seven. After `q` advances, at age `a+9q`, a
+checkerboard of width `L-7q` ends at the center and forces that many
+consecutive black center readings. This improves the conservative
+`L-9q+1` bound from the initial version of this research note. A
+checkerboard of the opposite phase is not sufficient for black
 center readings: the infinite stationary checkerboard with black odd
 sites has a permanently white center.
 
