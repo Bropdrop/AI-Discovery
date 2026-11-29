@@ -1,0 +1,10 @@
+Threshold study dependency: frozen six-module RULE30-035 proofs.
+Two separate imports were compiled from the identical source accepted in the preceding two pinned replays.
+current kit 6289b3b984d26df4885564eced98164cad388bd2; accepted 035 transcript SHA-256 c06010c40a024b4c6f321c3b850c5ee42b86c0e0f5682a6502f11a771662740e.
+1e24b5c11ff15b7a7c1b02a34441460a8ef207cdfc97749245d2e1d1aa13bec3  R035.lean
+26a8979c7ef0fd7a1314f66a8399eafd384dad763faff9a5cd0951adf04828c2  R035.olean
+independent kit 5fb591588cfa869bfdc47946799b5ddd70a903d1; accepted 035 transcript SHA-256 b61eaa94c5094a4bb0e2010592bdc06a84a09dda9e5e3a4e38cf241cbe417192.
+1e24b5c11ff15b7a7c1b02a34441460a8ef207cdfc97749245d2e1d1aa13bec3  R035.lean
+26a8979c7ef0fd7a1314f66a8399eafd384dad763faff9a5cd0951adf04828c2  R035.olean
+Frozen study source commit c0741eca362b944c21cc65d44d0ab7b94256a037.
+Preservation commit ea24fa68cb3a32f83ac4583a3198719726621c1f.
