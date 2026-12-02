@@ -1,0 +1,218 @@
+{
+  "schema": "finite_even_base_repunit_barrier_v1",
+  "bases": [
+    2,
+    4,
+    8
+  ],
+  "blocks": [
+    {
+      "base": 2,
+      "period": 12,
+      "repunit_at_period": "4095",
+      "divisor_count": 24,
+      "classes": [
+        {
+          "index": 0,
+          "modulus": "65",
+          "residue": "0"
+        },
+        {
+          "index": 1,
+          "modulus": "91",
+          "residue": "1"
+        },
+        {
+          "index": 2,
+          "modulus": "105",
+          "residue": "3"
+        },
+        {
+          "index": 3,
+          "modulus": "117",
+          "residue": "7"
+        },
+        {
+          "index": 4,
+          "modulus": "195",
+          "residue": "15"
+        },
+        {
+          "index": 5,
+          "modulus": "273",
+          "residue": "31"
+        },
+        {
+          "index": 6,
+          "modulus": "315",
+          "residue": "63"
+        },
+        {
+          "index": 7,
+          "modulus": "455",
+          "residue": "127"
+        },
+        {
+          "index": 8,
+          "modulus": "585",
+          "residue": "255"
+        },
+        {
+          "index": 9,
+          "modulus": "819",
+          "residue": "511"
+        },
+        {
+          "index": 10,
+          "modulus": "1365",
+          "residue": "1023"
+        },
+        {
+          "index": 11,
+          "modulus": "4095",
+          "residue": "2047"
+        }
+      ]
+    },
+    {
+      "base": 4,
+      "period": 12,
+      "repunit_at_period": "5592405",
+      "divisor_count": 64,
+      "classes": [
+        {
+          "index": 0,
+          "modulus": "86037",
+          "residue": "0"
+        },
+        {
+          "index": 1,
+          "modulus": "109655",
+          "residue": "1"
+        },
+        {
+          "index": 2,
+          "modulus": "143395",
+          "residue": "5"
+        },
+        {
+          "index": 3,
+          "modulus": "159783",
+          "residue": "21"
+        },
+        {
+          "index": 4,
+          "modulus": "266305",
+          "residue": "85"
+        },
+        {
+          "index": 5,
+          "modulus": "328965",
+          "residue": "341"
+        },
+        {
+          "index": 6,
+          "modulus": "372827",
+          "residue": "1365"
+        },
+        {
+          "index": 7,
+          "modulus": "430185",
+          "residue": "5461"
+        },
+        {
+          "index": 8,
+          "modulus": "798915",
+          "residue": "21845"
+        },
+        {
+          "index": 9,
+          "modulus": "1118481",
+          "residue": "87381"
+        },
+        {
+          "index": 10,
+          "modulus": "1864135",
+          "residue": "349525"
+        },
+        {
+          "index": 11,
+          "modulus": "5592405",
+          "residue": "1398101"
+        }
+      ]
+    },
+    {
+      "base": 8,
+      "period": 12,
+      "repunit_at_period": "9817068105",
+      "divisor_count": 256,
+      "classes": [
+        {
+          "index": 0,
+          "modulus": "172229265",
+          "residue": "0"
+        },
+        {
+          "index": 1,
+          "modulus": "218157069",
+          "residue": "1"
+        },
+        {
+          "index": 2,
+          "modulus": "251719695",
+          "residue": "9"
+        },
+        {
+          "index": 3,
+          "modulus": "265326165",
+          "residue": "73"
+        },
+        {
+          "index": 4,
+          "modulus": "363595115",
+          "residue": "585"
+        },
+        {
+          "index": 5,
+          "modulus": "516687795",
+          "residue": "4681"
+        },
+        {
+          "index": 6,
+          "modulus": "654471207",
+          "residue": "37449"
+        },
+        {
+          "index": 7,
+          "modulus": "755159085",
+          "residue": "299593"
+        },
+        {
+          "index": 8,
+          "modulus": "1090785345",
+          "residue": "2396745"
+        },
+        {
+          "index": 9,
+          "modulus": "1963413621",
+          "residue": "19173961"
+        },
+        {
+          "index": 10,
+          "modulus": "3272356035",
+          "residue": "153391689"
+        },
+        {
+          "index": 11,
+          "modulus": "9817068105",
+          "residue": "1227133513"
+        }
+      ]
+    }
+  ],
+  "density_upper_bound": "345381948454/5520464631045",
+  "density_target": "1/10",
+  "uncovered_integer": "2",
+  "claim_scope": "all repunits in bases 2,4,8; not all integers"
+}

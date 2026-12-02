@@ -1,0 +1,445 @@
+{
+  "status": "PASS",
+  "scope": "Exact finite computations and rational certificates; no Lean proof, no solution of Erd\u0151s #7, no novelty claim.",
+  "python_version": "3.12.16",
+  "repunit_certificate": {
+    "status": "PASS",
+    "certificate_sha256": "0dbcb3af2c339a94072f303eb351fc7bf16822f8c39caa77817f852e95afe91d",
+    "distinct_odd_moduli": 36,
+    "blocks": [
+      {
+        "base": 2,
+        "period": 12,
+        "classes": 12,
+        "all_exponents_covered_by_periodic_orbit": true
+      },
+      {
+        "base": 4,
+        "period": 12,
+        "classes": 12,
+        "all_exponents_covered_by_periodic_orbit": true
+      },
+      {
+        "base": 8,
+        "period": 12,
+        "classes": 12,
+        "all_exponents_covered_by_periodic_orbit": true
+      }
+    ],
+    "density_upper_bound": "345381948454/5520464631045",
+    "density_decimal": 0.06256392741141803,
+    "uncovered_integer": 2,
+    "integer_arithmetic_only": true,
+    "formalization": "ordinary proof plus exact certificate; not Lean"
+  },
+  "coverage_945": {
+    "exact_maximum": 754,
+    "minimum_uncovered": 191,
+    "witness": [
+      [
+        3,
+        0
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        7,
+        0
+      ],
+      [
+        9,
+        1
+      ],
+      [
+        15,
+        2
+      ],
+      [
+        21,
+        2
+      ],
+      [
+        27,
+        4
+      ],
+      [
+        35,
+        1
+      ],
+      [
+        45,
+        7
+      ],
+      [
+        63,
+        5
+      ],
+      [
+        105,
+        8
+      ],
+      [
+        135,
+        13
+      ],
+      [
+        189,
+        76
+      ],
+      [
+        315,
+        11
+      ],
+      [
+        945,
+        16
+      ]
+    ],
+    "witness_multiplicity_histogram": {
+      "0": 191,
+      "1": 546,
+      "2": 195,
+      "3": 13
+    },
+    "python_runs": [
+      {
+        "period": 945,
+        "target_total_coverage_upper_bound": 754,
+        "certified": true,
+        "timed_out": false,
+        "counterexample_to_target": null,
+        "nodes_by_depth": {
+          "0": 1,
+          "1": 1,
+          "2": 8,
+          "3": 48,
+          "4": 432,
+          "5": 3456,
+          "6": 51840
+        },
+        "prunes_by_depth": {
+          "2": 4,
+          "3": 24,
+          "4": 288,
+          "5": 1296,
+          "6": 51840
+        },
+        "visited_nodes": 55786,
+        "elapsed_seconds": 1.7913422470010119,
+        "arithmetic": "Python integer bitsets and integer cardinalities only",
+        "modulus_order": [
+          9,
+          15,
+          21,
+          27,
+          35,
+          45,
+          63,
+          105,
+          135,
+          189,
+          315,
+          945
+        ]
+      },
+      {
+        "period": 945,
+        "target_total_coverage_upper_bound": 753,
+        "certified": false,
+        "timed_out": false,
+        "counterexample_to_target": [
+          [
+            9,
+            1
+          ],
+          [
+            15,
+            2
+          ],
+          [
+            21,
+            2
+          ],
+          [
+            27,
+            4
+          ],
+          [
+            35,
+            1
+          ],
+          [
+            45,
+            7
+          ],
+          [
+            63,
+            5
+          ],
+          [
+            105,
+            8
+          ],
+          [
+            135,
+            13
+          ],
+          [
+            189,
+            76
+          ],
+          [
+            315,
+            11
+          ],
+          [
+            945,
+            16
+          ]
+        ],
+        "nodes_by_depth": {
+          "0": 1,
+          "1": 1,
+          "2": 1,
+          "3": 1,
+          "4": 1,
+          "5": 1,
+          "6": 1,
+          "7": 1,
+          "8": 1,
+          "9": 1,
+          "10": 1,
+          "11": 1,
+          "12": 1
+        },
+        "prunes_by_depth": {},
+        "visited_nodes": 13,
+        "elapsed_seconds": 0.015188009998382768,
+        "arithmetic": "Python integer bitsets and integer cardinalities only",
+        "modulus_order": [
+          9,
+          15,
+          21,
+          27,
+          35,
+          45,
+          63,
+          105,
+          135,
+          189,
+          315,
+          945
+        ]
+      }
+    ],
+    "cpp_runs": [
+      {
+        "period": 945,
+        "target": 754,
+        "certified": true,
+        "timed_out": false,
+        "verified_witness_coverage": 754,
+        "visited_nodes": 81758,
+        "elapsed_seconds": 0.152599,
+        "counterexample_to_target": []
+      },
+      {
+        "period": 945,
+        "target": 753,
+        "certified": false,
+        "timed_out": false,
+        "verified_witness_coverage": 754,
+        "visited_nodes": 62,
+        "elapsed_seconds": 0.00107484,
+        "counterexample_to_target": [
+          [
+            9,
+            1
+          ],
+          [
+            21,
+            2
+          ],
+          [
+            15,
+            2
+          ],
+          [
+            27,
+            4
+          ],
+          [
+            35,
+            1
+          ],
+          [
+            63,
+            5
+          ],
+          [
+            45,
+            7
+          ],
+          [
+            105,
+            8
+          ],
+          [
+            189,
+            13
+          ],
+          [
+            135,
+            22
+          ],
+          [
+            315,
+            11
+          ],
+          [
+            945,
+            16
+          ]
+        ]
+      }
+    ]
+  },
+  "shearer_checks": [
+    {
+      "primes": [
+        3,
+        5,
+        7
+      ],
+      "pure_power_survivor_density_lower_bound": "5/16",
+      "conditional_union_bound_gap": "1/3",
+      "Q_full": "1/3",
+      "all_prime_subset_checks": 8,
+      "all_Q_strictly_positive": true,
+      "smallest_Q": "1/3",
+      "uncovered_density_lower_bound": "5/48"
+    },
+    {
+      "primes": [
+        3,
+        5,
+        7,
+        11
+      ],
+      "pure_power_survivor_density_lower_bound": "9/32",
+      "conditional_union_bound_gap": "4/45",
+      "Q_full": "1/9",
+      "all_prime_subset_checks": 16,
+      "all_Q_strictly_positive": true,
+      "smallest_Q": "1/9",
+      "uncovered_density_lower_bound": "1/32"
+    },
+    {
+      "primes": [
+        3,
+        5,
+        7,
+        11,
+        13
+      ],
+      "pure_power_survivor_density_lower_bound": "33/128",
+      "conditional_union_bound_gap": "-71/495",
+      "Q_full": "-116/1485",
+      "all_prime_subset_checks": 32,
+      "all_Q_strictly_positive": false,
+      "smallest_Q": "-116/1485",
+      "uncovered_density_lower_bound": null
+    },
+    {
+      "primes": [
+        3,
+        5,
+        7,
+        11,
+        17
+      ],
+      "pure_power_survivor_density_lower_bound": "135/512",
+      "conditional_union_bound_gap": "-11/135",
+      "Q_full": "-56/2025",
+      "all_prime_subset_checks": 32,
+      "all_Q_strictly_positive": false,
+      "smallest_Q": "-56/2025",
+      "uncovered_density_lower_bound": null
+    },
+    {
+      "primes": [
+        3,
+        5,
+        7,
+        11,
+        19
+      ],
+      "pure_power_survivor_density_lower_bound": "17/64",
+      "conditional_union_bound_gap": "-47/765",
+      "Q_full": "-26/2295",
+      "all_prime_subset_checks": 32,
+      "all_Q_strictly_positive": false,
+      "smallest_Q": "-26/2295",
+      "uncovered_density_lower_bound": null
+    },
+    {
+      "primes": [
+        3,
+        5,
+        7,
+        11,
+        23
+      ],
+      "pure_power_survivor_density_lower_bound": "189/704",
+      "conditional_union_bound_gap": "-31/945",
+      "Q_full": "34/2835",
+      "all_prime_subset_checks": 32,
+      "all_Q_strictly_positive": true,
+      "smallest_Q": "34/2835",
+      "uncovered_density_lower_bound": "17/5280"
+    },
+    {
+      "primes": [
+        3,
+        5,
+        7,
+        11,
+        29
+      ],
+      "pure_power_survivor_density_lower_bound": "243/896",
+      "conditional_union_bound_gap": "-7/1215",
+      "Q_full": "124/3645",
+      "all_prime_subset_checks": 32,
+      "all_Q_strictly_positive": true,
+      "smallest_Q": "124/3645",
+      "uncovered_density_lower_bound": "31/3360"
+    },
+    {
+      "primes": [
+        3,
+        5,
+        7,
+        11,
+        31
+      ],
+      "pure_power_survivor_density_lower_bound": "87/320",
+      "conditional_union_bound_gap": "1/1305",
+      "Q_full": "154/3915",
+      "all_prime_subset_checks": 32,
+      "all_Q_strictly_positive": true,
+      "smallest_Q": "154/3915",
+      "uncovered_density_lower_bound": "77/7200"
+    }
+  ],
+  "source_sha256": {
+    "verify_all.py": "3dd2d5ea1dad5c0717d2acb992ac3f2279e7fab282205bc556049c2f498e7a5c",
+    "theory/check_repunit_barrier.py": "ef6a7e477de151abeb44b5b479af59d88b18ebae512026eb0cccdf2d2312bad7",
+    "theory/repunit_barrier_2_4_8.json": "0dbcb3af2c339a94072f303eb351fc7bf16822f8c39caa77817f852e95afe91d",
+    "computation/coverage_exact_945.py": "64f295051833b489c54f75510c2b423faed249d30e9e6bdeeb0a6b1d7cefdf54",
+    "computation/fiber_caps.py": "6fa820d1d893516008109d1ee4c62d87cfb25d809887685f9a410a65f5ba01e1",
+    "computation/verify_945.cpp": "ca9be287d058731894501cc9b7a77cb1eb1b6f7443e7a21f943a27d555210f81",
+    "computation/support_shearer.py": "f247d9031af5e06c267934dc6d67cd1fdd73c161c0d5e94b4b1711684ad35dec"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "period": 945,
+  "target_total_coverage_upper_bound": 754,
+  "certified": true,
+  "timed_out": false,
+  "counterexample_to_target": null,
+  "nodes_by_depth": {
+    "0": 1,
+    "1": 1,
+    "2": 8,
+    "3": 48,
+    "4": 432,
+    "5": 3456,
+    "6": 51840
+  },
+  "prunes_by_depth": {
+    "2": 4,
+    "3": 24,
+    "4": 288,
+    "5": 1296,
+    "6": 51840
+  },
+  "visited_nodes": 55786,
+  "elapsed_seconds": 1.8871193309969385,
+  "arithmetic": "Python integer bitsets and integer cardinalities only",
+  "modulus_order": [
+    9,
+    15,
+    21,
+    27,
+    35,
+    45,
+    63,
+    105,
+    135,
+    189,
+    315,
+    945
+  ]
+}

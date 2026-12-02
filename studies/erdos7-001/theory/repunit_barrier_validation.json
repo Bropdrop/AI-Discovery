@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "certificate_sha256": "0dbcb3af2c339a94072f303eb351fc7bf16822f8c39caa77817f852e95afe91d",
+  "distinct_odd_moduli": 36,
+  "blocks": [
+    {
+      "base": 2,
+      "period": 12,
+      "classes": 12,
+      "all_exponents_covered_by_periodic_orbit": true
+    },
+    {
+      "base": 4,
+      "period": 12,
+      "classes": 12,
+      "all_exponents_covered_by_periodic_orbit": true
+    },
+    {
+      "base": 8,
+      "period": 12,
+      "classes": 12,
+      "all_exponents_covered_by_periodic_orbit": true
+    }
+  ],
+  "density_upper_bound": "345381948454/5520464631045",
+  "density_decimal": 0.06256392741141803,
+  "uncovered_integer": 2,
+  "integer_arithmetic_only": true,
+  "formalization": "ordinary proof plus exact certificate; not Lean"
+}

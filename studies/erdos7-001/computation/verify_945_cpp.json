@@ -1,0 +1,10 @@
+{
+  "period": 945,
+  "target": 754,
+  "certified": true,
+  "timed_out": false,
+  "verified_witness_coverage": 754,
+  "visited_nodes": 81758,
+  "elapsed_seconds": 0.161413,
+  "counterexample_to_target": []
+}

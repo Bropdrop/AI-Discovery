@@ -1,0 +1,74 @@
+{
+  "period": 945,
+  "elapsed_seconds": 4.676322104001883,
+  "solver_status": 0,
+  "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+  "solver_upper_bound_is_not_a_proof": true,
+  "baseline_certified_upper_bound": 770,
+  "verified_witness_coverage": 754,
+  "uncovered_count": 191,
+  "witness": [
+    {
+      "modulus": 3,
+      "residue": 0
+    },
+    {
+      "modulus": 5,
+      "residue": 0
+    },
+    {
+      "modulus": 7,
+      "residue": 0
+    },
+    {
+      "modulus": 9,
+      "residue": 1
+    },
+    {
+      "modulus": 15,
+      "residue": 2
+    },
+    {
+      "modulus": 21,
+      "residue": 2
+    },
+    {
+      "modulus": 27,
+      "residue": 16
+    },
+    {
+      "modulus": 35,
+      "residue": 8
+    },
+    {
+      "modulus": 45,
+      "residue": 31
+    },
+    {
+      "modulus": 63,
+      "residue": 40
+    },
+    {
+      "modulus": 105,
+      "residue": 41
+    },
+    {
+      "modulus": 135,
+      "residue": 34
+    },
+    {
+      "modulus": 189,
+      "residue": 160
+    },
+    {
+      "modulus": 315,
+      "residue": 101
+    },
+    {
+      "modulus": 945,
+      "residue": 83
+    }
+  ],
+  "diagnostic_mip_gap": 0.0,
+  "diagnostic_total_coverage_upper_bound": 754.0000000000003
+}

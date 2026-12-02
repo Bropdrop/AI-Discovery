@@ -1,0 +1,73 @@
+{
+  "period": 945,
+  "prefix_moduli": [
+    9,
+    15,
+    21,
+    27,
+    35
+  ],
+  "enumerated_prefix_assignments": 41472,
+  "prime_classes_fixed_zero": [
+    3,
+    5,
+    7
+  ],
+  "modulus_9_fixed_residue": 1,
+  "prime_survivors": 432,
+  "maximum_residual_upper_bound": 244,
+  "certified_total_coverage_upper_bound": 757,
+  "certified_uncovered_lower_bound": 188,
+  "maximizing_prefix": [
+    {
+      "modulus": 9,
+      "residue": 1
+    },
+    {
+      "modulus": 15,
+      "residue": 2
+    },
+    {
+      "modulus": 21,
+      "residue": 2
+    },
+    {
+      "modulus": 27,
+      "residue": 4
+    },
+    {
+      "modulus": 35,
+      "residue": 1
+    }
+  ],
+  "bound_histogram": {
+    "188": 648,
+    "194": 1080,
+    "197": 72,
+    "203": 1584,
+    "206": 360,
+    "208": 2160,
+    "209": 360,
+    "210": 1944,
+    "212": 1944,
+    "215": 144,
+    "216": 3456,
+    "218": 1080,
+    "220": 648,
+    "221": 1080,
+    "222": 648,
+    "223": 144,
+    "224": 1800,
+    "226": 3024,
+    "228": 1368,
+    "229": 2160,
+    "230": 3240,
+    "232": 432,
+    "234": 6480,
+    "235": 1296,
+    "237": 2160,
+    "244": 2160
+  },
+  "elapsed_seconds": 1.5184787589969346,
+  "is_exact_optimum": false
+}
